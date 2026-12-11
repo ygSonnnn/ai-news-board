@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향을 한국어 핵심 요약으로 빠르게 읽는 GeekNews 스타일 정적 게시판" />
+  <title>AI News Board — 핵심 기술·업계 뉴스 요약</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ainews:theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <a href="./" class="brand" id="brand-home" aria-label="AI News Board 홈">
+          <span class="brand-mark" aria-hidden="true">AI</span>
+          <span class="brand-title">AI News Board</span>
+        </a>
+        <span class="sample-pill" id="sample-badge" hidden>샘플 목 데이터</span>
+        <div class="header-meta">
+          <span class="updated-at" id="updated-at" title="마지막 수집·요약 시각">불러오는 중…</span>
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="다크모드 전환"
+            title="라이트/다크 테마 전환"
+          >
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+            <span class="btn-label" id="theme-label">다크</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="category-nav" aria-label="카테고리 필터">
+        <div class="category-tabs" id="category-tabs" role="tablist">
+          <!-- JS로 렌더링 -->
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="toolbar" aria-label="검색 및 보기 도구">
+      <div class="search-box">
+        <label for="search-input" class="sr-only">뉴스 검색</label>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="제목 · 요약 · 태그 · 출처 검색 (단축키 /)"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" class="search-clear" id="search-clear" aria-label="검색어 지우기" hidden>×</button>
+      </div>
+
+      <div class="toolbar-actions">
+        <span class="result-count" id="result-count" aria-live="polite"></span>
+        <button type="button" class="text-btn" id="toggle-all-btn" aria-pressed="false">전체 펼치기</button>
+        <button type="button" class="text-btn subtle-btn" id="clear-read-btn" hidden>읽음 초기화</button>
+      </div>
+    </section>
+
+    <div class="notice-banner" id="sample-banner" hidden>
+      <strong>2단계 MVP 샘플 데이터 표시 중</strong> — 실제 자동 수집 파이프라인(3단계) 및 호스팅 배포(4단계) 연동 전 UI 검증용 목 데이터입니다.
+    </div>
+
+    <div class="status-box" id="status-box" role="status" hidden></div>
+
+    <section class="news-feed" id="news-feed" aria-label="뉴스 목록">
+      <!-- 날짜 그룹 및 뉴스 리스트 렌더링 -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>AI News Board</strong> · GeekNews 스타일 초경량 정적 뉴스 요약 게시판
+        <span class="sep">·</span>
+        키보드 <kbd>/</kbd> 검색, <kbd>Esc</kbd> 초기화
+      </p>
+      <p class="footer-note">
+        원문 링크는 새 탭으로 열리며, 요약은 AI가 생성한 핵심 브리핑입니다.
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
