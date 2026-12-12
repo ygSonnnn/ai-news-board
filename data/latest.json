@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-12T14:12:41Z",
+  "updated_at": "2026-12-12T14:16:10Z",
   "counts": {
-    "total": 50,
-    "web-ai": 14,
-    "streaming": 12,
-    "vtuber-mcn": 12,
-    "ai-bigtech": 12
+    "total": 75,
+    "web-ai": 21,
+    "streaming": 18,
+    "vtuber-mcn": 18,
+    "ai-bigtech": 18
   },
   "items": [
     {
@@ -168,6 +168,50 @@
       "collected_at": "2026-12-12T14:12:41Z"
     },
     {
+      "id": "65329cb00f5b",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 사무소 네오포르테, 소속 탤런트 히라기 츠루기의 미성년자 음주 동석 의혹 부인",
+      "title_orig": "VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定（スポニチアネックス） - Yahoo!ニュース",
+      "summary_bullets": [
+        "VTuber 사무소 네오포르테가 소속 탤런트 '히라기 츠루기'의 미성년자 음주 동석 의혹을 공식 부인했습니다.",
+        "언론 보도 및 관련 의혹 제기에 대해 사실관계를 명확히 하며 의혹을 일축했습니다.",
+        "소속사는 앞으로도 소속 탤런트의 활동 관리와 관련하여 적절한 대응을 이어갈 방침입니다."
+      ],
+      "takeaway": "VTuber MCN 업계에서 소속 탤런트의 사생활 및 루머 이슈에 대한 신속하고 명확한 공식 입장의 중요성을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZdENZQkFkbmV2Y3AyQ1pzVFVYcnR2WGZ1NlJ5UVJQWW5NbzdmUi1SSzBWSFpqVnRSVVFwc0tVak9URVliNG5fT2JvdHRabVluWVZYTlRPeGlEOHhGWjB4czJGYi1XNnhoMDZxWnUzeDRSdTAzNUYyUEdFUHNkZmM",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "네오포르테",
+        "버튜버mcn"
+      ],
+      "published_at": "2026-12-12T08:19:10Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "74e4bcb33783",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 사무소 네오포르테, 소속 탤런트 히이라기 츠루기의 미성년자 음주 동석 의혹 부인",
+      "title_orig": "VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 (スポニチアネックス) - Yahoo!ニュース",
+      "summary_bullets": [
+        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 'VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 (スポニチアネックス) - Yahoo!ニュース' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 (スポニチアネックス) Yahoo!ニュース",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "VTuber MCN 업계에서 소속 탤런트의 구설수나 의혹에 대해 소속사의 신속하고 명확한 사실관계 확인과 공식 입장이 중요해지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSUpwQlhyQlBBcVdyNGI5M3A2ZXV0ZUpVMzVEUWI0cHBHa25NekJsbHJKZE5VdXZTNUw5dTlPckE5TjFjUnVQWGhUVGF5VGpmYmxXeWZmS0RVYUJBU2FqekFnNHFfb3Vpemd3cGIzZ1VLRDFxOW1oSnFGZ19rVmRRTkVmNFdOUkQzVDAxdEpR",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "네오포르테",
+        "버튜버mcn"
+      ],
+      "published_at": "2026-12-12T08:19:10Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
       "id": "2aca05a3ae9a",
       "category": "ai-bigtech",
       "title_ko": "구글, '제미나이 4'로 수학 난제 해결…증명 코드 17억 8000만 줄 생성",
@@ -189,6 +233,53 @@
       ],
       "published_at": "2026-12-12T07:14:35Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "dffed9ba4870",
+      "category": "web-ai",
+      "title_ko": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "title_orig": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "summary_bullets": [
+        "Crush는 원하는 AI 모델을 연결하여 터미널에서 코드 수정과 명령 실행을 수행하는 코딩 에이전트입니다.",
+        "1.0 버전에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 인터페이스가 추가되었습니다.",
+        "긴 세션 압축 시 최근 대화는 유지하고 오래된 대화만 요약하며, 컨텍스트가 차면 오래된 도구 출력을 축소합니다.",
+        "내장 명령 도구 Turtle이 모든 지원 플랫폼에서 기본 활성화되어 OS와 무관하게 동일한 명령 사용이 가능합니다."
+      ],
+      "takeaway": "CLI 환경에서 AI 코딩 에이전트의 활용도가 대화형 제어와 컨텍스트 관리 기능을 통해 한층 더 고도화되고 있습니다.",
+      "url": "https://news.hada.io/topic?id=38845",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "터미널",
+        "코딩에이전트",
+        "개발도구"
+      ],
+      "published_at": "2026-12-12T06:38:17Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "a2f378dd2008",
+      "category": "web-ai",
+      "title_ko": "Cosmopolitan Libc 5.0 출시: C/C++ 표준 호환성 및 Windows 지원 대폭 개선",
+      "title_orig": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
+      "summary_bullets": [
+        "한 번의 빌드로 Linux, macOS, Windows, BSD 등 다양한 OS에서 실행 가능한 Cosmopolitan Libc 5.0이 출시되었습니다.",
+        "EINVAL, O_CREAT, SIGINT 등의 상수가 컴파일 시점에 사용할 수 있도록 변경되었습니다.",
+        "malloc()과 realloc()의 스레드 확장성이 개선되었으며, Windows 지원과 메모리 할당 성능이 향상되었습니다."
+      ],
+      "takeaway": "크로스플랫폼 C/C++ 애플리케이션 개발 시 빌드 복잡도를 낮추고 이식성을 높일 수 있는 강력한 대안을 제시합니다.",
+      "url": "https://news.hada.io/topic?id=38844",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "c",
+        "cpp",
+        "crossplatform",
+        "libc"
+      ],
+      "published_at": "2026-12-12T06:35:17Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "21ff64da1cb1",
@@ -237,6 +328,29 @@
       "collected_at": "2026-12-12T14:12:41Z"
     },
     {
+      "id": "066678a02162",
+      "category": "ai-bigtech",
+      "title_ko": "챗GPT, 컴퓨터 상담 중 사용자의 뇌졸중 의심 증세 포착해 응급실 권고",
+      "title_orig": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고 - AI타임스",
+      "summary_bullets": [
+        "챗GPT가 컴퓨터 관련 상담을 진행하는 도중 사용자의 이상 증세를 감지했습니다.",
+        "인공지능이 뇌졸중 의심 증세를 포착하고 즉시 응급실 방문을 권고했습니다.",
+        "대화형 AI의 활용 범위가 단순 정보 제공을 넘어 건강 및 응급 상황 감지로 확대될 가능성을 보여줍니다."
+      ],
+      "takeaway": "AI가 대화 맥락 속에서 미세한 생체·건강 이상 신호를 포착해 실질적인 안전 조치를 권고하는 사례가 늘고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TkJYYzJLVDhRT28xbzNRNFpXcWNmM2I2Q2ZxcEotMEVlZVpYSWRNZU1KVW53N3plcTY3WHptRThKa3hBOEZsOEZ5M3UyemlRVUdFa0VPb1pXUTE0ZXNiV0M4MHlCbThrNnc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "인공지능",
+        "챗gpt",
+        "헬스케어",
+        "ai-bigtech"
+      ],
+      "published_at": "2026-12-12T05:59:48Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
       "id": "896dc038a0aa",
       "category": "streaming",
       "title_ko": "기초생물학연구소, 빗자루갯지렁이(쿠시쿠라게) 합체·재생 실험 니코니코동에서 48시간 생중계",
@@ -258,6 +372,29 @@
       ],
       "published_at": "2026-12-12T05:30:01Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "e2e91f6c04a4",
+      "category": "vtuber-mcn",
+      "title_ko": "VRChat 아바타용 상호작용 기믹 'MochiContacts' BOOTH 출시",
+      "title_orig": "VRChatアバター向けの触れ合いギミック「MochiContacts」が発売 12/17まではセール価格で800円",
+      "summary_bullets": [
+        "요후카시 공작실은 VRChat 아바타용 상호작용 기믹 'MochiContacts'를 12월 10일에 BOOTH를 통해 발매했습니다.",
+        "출시 기념으로 12월 17일까지 할인가인 800엔에 판매됩니다.",
+        "본 상품은 VRChat 내에서 아바타 간의 원활하고 자연스러운 접촉을 지원하는 기믹입니다."
+      ],
+      "takeaway": "VRChat 생태계에서 아바타 간의 몰입감 있는 소통을 돕는 유틸리티 및 기믹 상품의 수요가 지속되고 있습니다.",
+      "url": "https://panora.tokyo/archives/166577",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vrchat",
+        "버튜버",
+        "booth",
+        "아바타"
+      ],
+      "published_at": "2026-12-12T04:43:54Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "4f1ed4e7db7b",
@@ -304,6 +441,28 @@
       ],
       "published_at": "2026-12-12T03:21:39Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "80a87ccd8c97",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지, 라이버 23명이 등장하는 홀리데이 시즌 기획 '니지산지 Santa를 찾아라' 개최",
+      "title_orig": "にじさんじ、ライバー23名が登場するホリデーシーズン企画「にじサンタを探せ」を開催",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 시부야 거리에서 홀리데이 시즌 기획 '니지산지 Santa를 찾아라'를 개최한다.",
+        "선명한 산타클로스 의상을 입은 '니지산타' 라이버 23명이 도쿄 시부야의 7색 크리스마스 일루미네이션과 함께 등장한다.",
+        "크리스마스 시즌을 맞아 팬들에게 시각적인 즐거움을 선사하는 오프라인 연계 이벤트로 진행된다."
+      ],
+      "takeaway": "인기 버튜버 IP가 오프라인 도시 일루미네이션과 결합하여 팬들과 소통하는 대표적인 홀리데이 마케팅 사례입니다.",
+      "url": "https://panora.tokyo/archives/166571",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "버튜버",
+        "이벤트"
+      ],
+      "published_at": "2026-12-12T03:20:58Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "655eae19f3b2",
@@ -375,6 +534,28 @@
       "collected_at": "2026-12-12T14:12:41Z"
     },
     {
+      "id": "e048d8decf1c",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지, 도쿄 시부야에서 홀리데이 시즌 야외 광고 '#니지산타를찾아라' 개최",
+      "title_orig": "にじさんじがホリデーシーズンを彩る！【#にじサンタを探せ】今年は「カラーハンティング」なクリスマス！東京・渋谷を舞台に2026年12月12日(土)より屋外広告掲出開始！ | ANYCOLOR株式会社のプレスリリース - PR TIMES",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 버튜버 그룹 '니지산지'의 홀리데이 시즌 기념 야외 광고 캠페인을 발표했습니다.",
+        "이번 캠페인은 '컬러 ハンティング(헌팅)'을 주제로 하여 크리스마스 분위기를 연출합니다.",
+        "2026년 12월 12일(토)부터 일본 도쿄 시부야를 무대로 본격적인 야외 광고가 게출될 예정입니다."
+      ],
+      "takeaway": "주요 버튜버 MCN의 오프라인 대규모 OOH(옥외광고) 마케팅은 팬 참여를 유도하고 IP의 대중적 인지도를 높이는 핵심 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNFJISTlfRFFiT05jT0hfUmRnT3liM1E0amhVaUR0Z1p4dlA3clRja192MXE1djZONTBxSFQxeGZXS3ptSUVmR1lUbjlMQkFLRW85YmgzU0VidXVjUXJIVFdWWXVrZHctZHc",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "버튜버",
+        "마케팅"
+      ],
+      "published_at": "2026-12-12T02:00:01Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
       "id": "240177be74fd",
       "category": "ai-bigtech",
       "title_ko": "[AINews] TRACE법안, 오픈웨이트 다운로드 추적 도입",
@@ -395,6 +576,29 @@
       ],
       "published_at": "2026-12-12T01:57:00Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "0c4d5ac7b58e",
+      "category": "ai-bigtech",
+      "title_ko": "미국, 첨단 AI '소프트 국유화' 논의…정부 승인 및 연구 기밀화 거론",
+      "title_orig": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론 - AI타임스",
+      "summary_bullets": [
+        "미국에서 첨단 인공지능(AI) 기술에 대한 이른바 '소프트 국유화' 논의가 진행되고 있습니다.",
+        "정부의 사전 승인 절차 도입과 핵심 AI 연구의 기밀화 방안이 주요 쟁점으로 거론됩니다.",
+        "국가 안보와 기술 패권 유지를 위해 AI 산업에 대한 정부 통제를 강화하려는 움직임입니다."
+      ],
+      "takeaway": "AI 기술의 전략적 중요성이 커지면서 민간 주도였던 첨단 AI 개발 영역에 국가 안보 규제와 통제가 개입될 가능성이 높아지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObEt2UTlCREhDa2g3MDg4c0pKdjFuQVNzSWRpYkl4T3NhaWhzWTdBQ19hV0JsdDYtN1JqQlNtaWREd0lNY3VqRjZvcTlIbF9iT1ZkZ3ZZbGQ0SUlENWJRdkNLMzU2LWUybHc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "규제",
+        "미국정부",
+        "국가안보"
+      ],
+      "published_at": "2026-12-12T00:47:59Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "5601cba7ffab",
@@ -739,6 +943,29 @@
       "collected_at": "2026-12-12T01:38:32Z"
     },
     {
+      "id": "e27a1dbbe2b6",
+      "category": "ai-bigtech",
+      "title_ko": "아마존 베드락, 클로드 매니지드 에이전트 프리뷰 공개",
+      "title_orig": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary_bullets": [
+        "AWS 서비스로 실행되는 앤트로픽의 매니지드 에이전트 루프가 프리뷰로 제공됩니다.",
+        "모델 호출은 사용자 계정의 IAM 역할 하에서 실행되며, 도구는 통제된 환경에서 작동합니다.",
+        "프리웨이트 및 프라이빗 시스템은 AgentCore Gateway를 통해 안전하게 연결됩니다."
+      ],
+      "takeaway": "AWS 환경에서 보안과 제어권을 유지하면서 클로드 기반의 에이전트를 손쉽게 구축할 수 있게 되었습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "bedrock",
+        "claude",
+        "ai-agents"
+      ],
+      "published_at": "2026-12-11T16:12:47Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
       "id": "f2471b025da7",
       "category": "vtuber-mcn",
       "title_ko": "[버튜버 MCN] 8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes",
@@ -781,6 +1008,73 @@
       ],
       "published_at": "2026-12-11T16:02:59Z",
       "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "48bc2c378faf",
+      "category": "ai-bigtech",
+      "title_ko": "2027년을 향한 7가지 빅 퀘스천",
+      "title_orig": "7 Big Questions for 2027",
+      "summary_bullets": [
+        "Microsoft AI Blog에서 공개한 '7 Big Questions for 2027' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: The post 7 Big Questions for 2027 appeared first on Source .",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "급변하는 AI 환경 속에서 다가올 2027년을 대비하기 위한 전략적 통찰을 제공합니다.",
+      "url": "https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027",
+      "source": "Microsoft AI Blog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "마이크로소프트",
+        "미래전망"
+      ],
+      "published_at": "2026-12-11T16:00:03Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "29b2d71d44b8",
+      "category": "web-ai",
+      "title_ko": "AI 학습을 위한 기술 서적 및 논문 추천을 묻는 Ask HN",
+      "title_orig": "Ask HN: Technical books for learning AI?",
+      "summary_bullets": [
+        "Hacker News 커뮤니티에 AI 학습을 위한 기술 서적 추천을 요청하는 글이 게시되었습니다.",
+        "작성자는 특히 심도 있는 수학적 세부 사항을 다루는 책이나 논문을 원한다고 밝혔습니다.",
+        "해당 게시글은 266개 이상의 추천과 116개의 댓글을 모으며 큰 관심을 받았습니다."
+      ],
+      "takeaway": "단순 개론서를 넘어 수학적 원리와 수식을 깊이 파고드는 AI 전문 서적에 대한 개발자들의 수요가 높음을 보여줍니다.",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "인공지능",
+        "도서추천",
+        "머신러닝"
+      ],
+      "published_at": "2026-12-11T15:57:15Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "f1ec2fe81b07",
+      "category": "ai-bigtech",
+      "title_ko": "구글 딥마인드, CANOS-PST 및 CANOS-Switch로 전력망 혼잡 완화 기술 공개",
+      "title_orig": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch - Google DeepMind",
+      "summary_bullets": [
+        "구글 딥마인드가 전력망 혼잡 문제를 해결하기 위한 새로운 기술인 CANOS-PST와 CANOS-Switch를 발표했다.",
+        "급증하는 전력 수요 속에서 기존 전력망의 효율성을 높이고 제약을 완화하는 데 초점을 맞추고 있다.",
+        "AI 기반 최적화 기법을 활용해 전력망 운영의 안정성과 효율성을 동시에 개선하고자 한다."
+      ],
+      "takeaway": "재생에너지 확대와 AI 데이터센터로 인해 가중되는 전력망 부하 문제를 AI 기반 최적화 기술로 해결하려는 빅테크의 시도가 본격화되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdCcktHNGhObmN1UDRaNk10UF9zOGZ3LVRUMzBWUUt3Mlltb2NfMk53N2F5dUNWYWFOMjFrTkllRnRMNG9ZZmVoc1lFWjhIQnJXenl0a1ZYY1JwdDdlelBRRkthYjE3eEVTTzlmYXFjR2RQRkluUFVkUVFmZzE2THlhT0ttOWlGMXdjZjln",
+      "source": "Google DeepMind Blog (Google News)",
+      "lang": "en",
+      "tags": [
+        "구글딥마인드",
+        "전력망",
+        "인공지능",
+        "에너지"
+      ],
+      "published_at": "2026-12-11T15:02:06Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "efee1d4f8651",
@@ -891,6 +1185,74 @@
       ],
       "published_at": "2026-12-11T13:01:21Z",
       "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "7fac7a299d1f",
+      "category": "streaming",
+      "title_ko": "에어소프트 스포츠를 충실히 재현한 FPS 'Airsoft Online' Steam 얼리 액세스 출시",
+      "title_orig": "当たったらしっかりヒット宣言。エアソフトスポーツを忠実に再現したFPS「Airsoft Online」，Steamで配信開始",
+      "summary_bullets": [
+        "PixomniaStudio는 2026년 12월 10일 신작 'Airsoft Online'의 얼리 액세스 버전을 Steam에 출시했다.",
+        "이 게임은 개발자의 실제 경험과 세계 각국의 플레이 영상을 바탕으로 에어소프트 스포츠를 충실히 재현한 스포츠 FPS이다.",
+        "에어소프트 건을 활용한 슈팅 게임의 독특한 플레이 방식을 경험할 수 있다."
+      ],
+      "takeaway": "실제 에어소프트 경험과 글로벌 플레이어들의 연구를 바탕으로 한 틈새시장 공략형 스포츠 FPS 게임의 등장.",
+      "url": "https://www.4gamer.net/games/066/G106673/20261211097",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "fps",
+        "steam",
+        "에어소프트",
+        "얼리액세스"
+      ],
+      "published_at": "2026-12-11T11:43:52Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "c34a20ad2cf2",
+      "category": "vtuber-mcn",
+      "title_ko": "어벤져스: 두스데이, 홀로라이브와 함께하는 전국 5대 도시 상영회 및 애프터 토크 개최 결정",
+      "title_orig": "『アベンジャーズ／ドゥームズデイ』ホロライブと映画館にアッセンブル！ホロライブと一緒に楽しむ、上映会＆アフタートーク 全国５都市で開催決定！ | カバー株式会社のプレスリリース - PR TIMES",
+      "summary_bullets": [
+        "영화 '어벤져스: 두스데이'와 홀로라이브가 협업한 특별 상영회와 애프터 토크가 개최됩니다.",
+        "이번 행사는 일본 전국 5개 도시의 영화관에서 진행될 예정입니다.",
+        "홀로라이브 버튜버들과 팬들이 함께 영화를 관람하고 소통하는 자리가 마련됩니다."
+      ],
+      "takeaway": "IP 간의 경계를 넘어선 버튜버와 블록버스터 영화의 극장 제휴 마케팅이 오프라인 팬덤 참여를 확대하는 주요 전략으로 자리 잡고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjalVfUDB6ZGNUbWdxVU82ZjdUenNTNDkzUmtkLTZWYk5DVWxoRTZoVlR0UV9zSFlKa2k5TmhJNWFQQ2RkNFRDTWxoNmUwcEVhNVFQWHFhdTJ4UWxPelFFTFpNM09hcmIxN0E",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "어벤져스",
+        "콜라보"
+      ],
+      "published_at": "2026-12-11T11:21:10Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "2a95ae767e3b",
+      "category": "streaming",
+      "title_ko": "D2 메가텐, 12월 14일 20시부터 9주년 직전 방송 스트리밍 예고",
+      "title_orig": "「Ｄ2メガテン」，12月14日20時から「師走の9周年直前放送！」を配信",
+      "summary_bullets": [
+        "모바일 게임 'D2 Megami Tensei Liberation'이 9주년을 앞두고 특별 생방송을 진행합니다.",
+        "방송은 2026년 12월 14일 오후 8시부터 시작될 예정입니다.",
+        "9주년 관련 최신 정보와 다양한 업데이트 소식이 공개될 것으로 기대됩니다."
+      ],
+      "takeaway": "장수 모바일 게임의 주기적인 라이브 스트리밍은 유저 참여를 높이고 핵심 업데이트를 효과적으로 알리는 주요 채널입니다.",
+      "url": "https://www.4gamer.net/games/393/G039361/20261211093",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "d2메가텐",
+        "모바일게임",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-11T11:06:47Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     },
     {
       "id": "49557147eca3",
@@ -1118,6 +1480,98 @@
       "collected_at": "2026-12-12T14:12:41Z"
     },
     {
+      "id": "7c99397b366f",
+      "category": "streaming",
+      "title_ko": "테일즈 오브 지 어비스 리프라이즈 2027년 발매 결정",
+      "title_orig": "「テイルズ オブ ジ アビス リプライズ」2027年発売決定！ 刷新されたビジュアルやバトル、再構成されたシナリオで「ルークの冒険譚」が蘇る鈴木千尋さんとゆかなさんが登場するスペシャル番組の配信も決定",
+      "summary_bullets": [
+        "반다이 남코 엔터테인먼트가 RPG '테일즈 오브 지 어비스 리프라이즈'를 2027년에 발매한다고 공식 발표했다.",
+        "대응 플랫폼은 PS5, Xbox Series X|S, Nintendo Switch 2, Steam이다.",
+        "비주얼과 배틀이 쇄신되고 시나리오가 재구성되어 루크의 모험담이 새롭게 부활할 예정이다.",
+        "발매 결정과 함께 아나운스먼트 트레일러와 공식 사이트가 공개되었다."
+      ],
+      "takeaway": "명작 RPG의 리메이크를 통해 차세대 플랫폼 및 최신 환경에서 IP의 생명력을 연장하려는 시도입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164082.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "테일즈오브지어비스",
+        "반다이남코"
+      ],
+      "published_at": "2026-12-11T06:02:50Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "b1d31ed510a8",
+      "category": "streaming",
+      "title_ko": "다카쓰키 시장 vs 시마모토 정장 주장기 대국 제7국, 니코니코 생방송 중계 결정",
+      "title_orig": "高槻市長VS島本町長 中将棋対局 第7局 配信決定！スペシャルゲストに「将棋のまち高槻PR大使」つるの剛士さんが登場！1月11日15:30～ニコニコ生放送で配信！ - PONY CANYON NEWS",
+      "summary_bullets": [
+        "다카쓰키 시장과 시마모토 정장의 주장기 대국 제7국이 니코니코 생방송을 통해 중계됩니다.",
+        "특별 게스트로 '장기의 도시 다카쓰키 PR 대사'인 츠루노 타케시가 출연합니다.",
+        "방송은 1월 11일 오후 3시 30분부터 시작될 예정입니다."
+      ],
+      "takeaway": "지자체 단체장 간의 이색 대국과 대중문화 인사의 협업을 통해 지역 문화와 플랫폼 생태계의 관심을 높이는 좋은 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GUzFuRjZsaEdOVU1JWEhEVUJVY1pjQjNncmQ3Nml2X0l6UVFfcUJtaFNfUVNXek9wcXg2dmpCMFZIdThkODJmOUxwWG1YTXA0Q1NUQXJrWQ",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "니코니코",
+        "스트리밍",
+        "장기",
+        "이벤트"
+      ],
+      "published_at": "2026-12-11T05:03:49Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "f7db52b72000",
+      "category": "streaming",
+      "title_ko": "17LIVE와 DAZN, 첫 협업으로 스포츠 라이브 스트리밍 커뮤니티 창출",
+      "title_orig": "17LIVEとDAZNが初協業、“スポーツ×ライブ配信”による新たなファンコミュニティの創出へ - PR TIMES",
+      "summary_bullets": [
+        "17LIVE와 DAZN이 최초로 협업을 진행한다고 발표했다.",
+        "스포츠와 라이브 스트리밍의 결합을 통해 새로운 팬 커뮤니티를 창출할 예정이다.",
+        "양사의 강점을 활용한 콘텐츠와 서비스 전개가 기대된다."
+      ],
+      "takeaway": "스포츠 중계와 실시간 라이브 스트리밍 플랫폼의 결합은 팬덤 비즈니스의 새로운 수익 모델과 몰입도 높은 커뮤니티 형성을 가속화할 것입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJRUUwQ2thcTFFTTZTSE5vUnlTeTBMLWJSaHUxc3NTNTdjeWJ1eUlqZE5TeU1CSzRPSzBFVUppRnJLazNSbDNsRF92UG8zNVpIVndyN1ByZDFCS1NRYlQ4NzhzUFZJTTdNMGc",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "17live",
+        "dazn",
+        "라이브스트리밍",
+        "스포츠"
+      ],
+      "published_at": "2026-12-11T04:00:02Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "33218e770a8f",
+      "category": "streaming",
+      "title_ko": "SOOP, 내년 홀로라이브 음원 협업 추진으로 글로벌 진출 박차",
+      "title_orig": "SOOP \"내년 홀로라이브 음원 협업 추진, 글로벌 진출 박차\" - 게임뷰",
+      "summary_bullets": [
+        "SOOP이 내년 버추얼 유튜버 그룹 홀로라이브와의 음원 협업을 추진할 계획이다.",
+        "이번 협업을 통해 글로벌 시장 진출에 더욱 박차를 가할 예정이다.",
+        "국내외 버추얼 스트리밍 및 콘텐츠 생태계 확장이 기대된다."
+      ],
+      "takeaway": "국내외 팬덤이 두터운 버추얼 IP와의 협업을 통해 플랫폼의 글로벌 경쟁력을 높이려는 전략으로 평가됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5UXlZQnRldVdqTUxldlZLUFNkOWFGRjZNVVdHMDZrZTQzVVotWDNsRi1tT1BfY0NvOXQ4NUJwZDdodGxIT1FPUWVTYlJ1aTljVW5fX1Iya1ZVMW41dnhPaklWWWl6VDVGdFE",
+      "source": "Google News KR (치지직·SOOP·트위치)",
+      "lang": "ko",
+      "tags": [
+        "soop",
+        "홀로라이브",
+        "스트리밍",
+        "글로벌"
+      ],
+      "published_at": "2026-12-11T03:46:37Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
       "id": "8417073b3574",
       "category": "web-ai",
       "title_ko": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
@@ -1139,6 +1593,119 @@
       ],
       "published_at": "2026-12-11T02:00:00Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "5bdecc29ce31",
+      "category": "ai-bigtech",
+      "title_ko": "엔비디아 주가, 젠슨 황 효과로 얻은 상승분 모두 반납",
+      "title_orig": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary_bullets": [
+        "엔비디아의 CEO 젠슨 황은 지난 11월 23일 투자자들로부터 뜨거운 환호를 받았습니다.",
+        "그러나 불과 3주도 지나지 않아 엔비디아 주가는 당시 기록했던 상승분을 거의 모두 반납했습니다.",
+        "이번 주가 하락은 단기적인 시장의 변동성과 투자 심리 변화를 보여줍니다."
+      ],
+      "takeaway": "최고경영자의 방문과 같은 단기 호재에 따른 주가 상승은 시장 상황에 따라 빠르게 희석될 수 있으므로 실무자는 신중한 접근이 필요합니다.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "엔비디아",
+        "주식",
+        "젠슨황",
+        "ai"
+      ],
+      "published_at": "2026-12-11T00:55:42Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "8b4581cfaa89",
+      "category": "web-ai",
+      "title_ko": "Vercel, 2027년 1월 20일까지 모든 계정에 2단계 인증(2FA) 의무화",
+      "title_orig": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "summary_bullets": [
+        "Vercel은 2027년 1월 20일부터 모든 사용자 계정에 2단계 인증(2FA)을 의무화합니다.",
+        "엔터프라이즈 팀을 시작으로 단계별로 적용되며 대상 계정에는 이메일과 대시보드로 사전 안내됩니다.",
+        "적용 대상 계정은 대시보드, CLI, API를 계속 사용하려면 인증기 앱을 필수로 설정해야 합니다."
+      ],
+      "takeaway": "보안 강화를 위해 플랫폼들의 2FA 의무화가 가속화되고 있으므로, CI/CD 및 API 연동 계정을 미리 점검해야 합니다.",
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "보안",
+        "vercel",
+        "2fa"
+      ],
+      "published_at": "2026-12-11T00:00:00Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "103d433453ec",
+      "category": "web-ai",
+      "title_ko": "Vercel Connect, 커넥터 승인 요청 기능 도입",
+      "title_orig": "Request Vercel Connect connectors for approval",
+      "summary_bullets": [
+        "Vercel Connect가 팀원들이 권한 변경 없이 커넥터를 요청하고 검토할 수 있는 기능을 도입했습니다.",
+        "요청 시 서비스, 권한 범위, 사용 목적 등을 지정할 수 있으며 누락된 설정은 리뷰어가 보완할 수 있습니다.",
+        "Vercel CLI와 MCP 서버를 통한 요청 생성을 지원하며, Pro 및 Enterprise 플랜에서 사용할 수 있습니다."
+      ],
+      "takeaway": "개발팀 내 권한 분산과 보안을 유지하면서도 필요한 인프라 및 서비스 연동 요청 프로세스를 효율화할 수 있습니다.",
+      "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "webdev",
+        "security"
+      ],
+      "published_at": "2026-12-11T00:00:00Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "e435c0fed747",
+      "category": "web-ai",
+      "title_ko": "sqlite-utils 4.3 출시: SQLite 데이터베이스 마이그레이션 및 CLI 도구 지원",
+      "title_orig": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "summary_bullets": [
+        "sqlite-utils v4에서 도입된 데이터베이스 마이그레이션 기능이 v4.3에서 새로운 CLI 명령어로 확장되었습니다.",
+        "CLI 도구를 통해 테이블을 생성하고 수정하며, 변경 사항을 'migrations.py' 파일로 기록할 수 있습니다.",
+        "기록된 마이그레이션 파일은 동일한 데이터베이스의 다른 복사본에도 반복적으로 적용 가능합니다."
+      ],
+      "takeaway": "SQLite 기반 프로젝트에서도 체계적이고 반복 가능한 스키마 버전 관리가 더욱 편리해졌습니다.",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "sqlite",
+        "database",
+        "cli"
+      ],
+      "published_at": "2026-12-10T23:29:13Z",
+      "collected_at": "2026-12-12T14:16:10Z"
+    },
+    {
+      "id": "781227bf6571",
+      "category": "web-ai",
+      "title_ko": "sqlite-utils 4.3 릴리스: CLI를 통한 마이그레이션 파일 생성 기능 추가",
+      "title_orig": "sqlite-utils 4.3",
+      "summary_bullets": [
+        "sqlite-utils 4.3 버전이 새롭게 릴리스되었습니다.",
+        "CLI를 사용하여 데이터베이스 변경 사항을 직접 적용하는 대신 마이그레이션 파일(migrations.py)로 생성 및 업데이트할 수 있게 되었습니다.",
+        "R (--record) 옵션을 통해 테이블 생성 및 컬럼 추가 등의 변경 사항을 마이그레이션 기록으로 남길 수 있습니다.",
+        "생성된 마이그레이션 파일은 간단한 명령어로 데이터베이스에 적용할 수 있습니다."
+      ],
+      "takeaway": "SQLite 기반 프로젝트에서 마이그레이션 관리와 버전 제어를 CLI를 통해 더욱 체계적이고 손쉽게 수행할 수 있게 되었습니다.",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "sqlite",
+        "cli",
+        "database",
+        "python"
+      ],
+      "published_at": "2026-12-10T23:17:18Z",
+      "collected_at": "2026-12-12T14:16:10Z"
     }
   ]
 }
