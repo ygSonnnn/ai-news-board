@@ -105,6 +105,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
@@ -773,21 +777,6 @@ kbd {
   color: var(--accent);
   background-color: var(--accent-soft);
   font-weight: 600;
-}
-
-.admin-active-banner {
-  margin-bottom: 12px;
-  padding: 8px 12px;
-  font-size: 0.82rem;
-  color: var(--text-primary);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--accent);
-  border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
 }
 
 .meta-action-btn.is-danger {

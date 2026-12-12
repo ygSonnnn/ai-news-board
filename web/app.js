@@ -66,8 +66,6 @@
     // Admin elements
     adminOpenBtn: document.getElementById("admin-open-btn"),
     adminBtnLabel: document.getElementById("admin-btn-label"),
-    adminActiveBanner: document.getElementById("admin-active-banner"),
-    adminBannerManageBtn: document.getElementById("admin-banner-manage-btn"),
     adminModal: document.getElementById("admin-modal"),
     adminCloseBtn: document.getElementById("admin-close-btn"),
     adminLoginForm: document.getElementById("admin-login-form"),
@@ -547,11 +545,11 @@
     if (state.adminLoggedIn) {
       els.adminOpenBtn.classList.add("is-admin-on");
       els.adminBtnLabel.textContent = "관리자 ●";
-      if (els.adminActiveBanner) els.adminActiveBanner.hidden = false;
+      els.adminOpenBtn.title = "관리자 모드 활성 (클릭하여 패널 열기)";
     } else {
       els.adminOpenBtn.classList.remove("is-admin-on");
       els.adminBtnLabel.textContent = "관리자";
-      if (els.adminActiveBanner) els.adminActiveBanner.hidden = true;
+      els.adminOpenBtn.title = "관리자 모드 열기";
     }
   }
 
@@ -1140,7 +1138,6 @@
 
     // Admin events
     if (els.adminOpenBtn) els.adminOpenBtn.addEventListener("click", openAdminModal);
-    if (els.adminBannerManageBtn) els.adminBannerManageBtn.addEventListener("click", openAdminModal);
     if (els.adminCloseBtn) els.adminCloseBtn.addEventListener("click", closeAdminModal);
     if (els.adminModal) {
       els.adminModal.addEventListener("click", (e) => {
