@@ -261,7 +261,7 @@ class GeminiSummarizer(BaseSummarizer):
             raise ValueError("GEMINI_API_KEY is required for GeminiSummarizer.")
         self.model = (model or os.environ.get("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)).strip()
         self.delay_sec = (
-            float(os.environ.get("LLM_REQUEST_DELAY_SEC", "1.5"))
+            float(os.environ.get("LLM_REQUEST_DELAY_SEC", "4.2"))
             if delay_sec is None
             else float(delay_sec)
         )
@@ -301,9 +301,19 @@ class GeminiSummarizer(BaseSummarizer):
             },
             method="POST",
         )
-        self._last_call_ts = time.monotonic()
-        with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
-            raw = json.loads(resp.read().decode("utf-8"))
+        raw: dict[str, Any] | None = None
+        for attempt in range(3):
+            self._last_call_ts = time.monotonic()
+            try:
+                with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
+                    raw = json.loads(resp.read().decode("utf-8"))
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429 and attempt < 2:
+                    time.sleep(10.0 * (attempt + 1))
+                    continue
+                raise
+        assert raw is not None
 
         candidates = raw.get("candidates") or []
         if not candidates:
