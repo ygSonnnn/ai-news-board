@@ -116,3 +116,20 @@ def test_age_filter_and_balanced_total_limit() -> None:
     assert len(candidates) == 3
     # Round-robin ensures all 3 active categories are represented rather than web-ai taking 2 slots first
     assert {c.entry.category for c in candidates} == {"web-ai", "vtuber-mcn", "ai-bigtech"}
+
+
+def test_per_source_limit_prevents_single_source_monopoly() -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    now = datetime(2026, 12, 12, 1, 0, tzinfo=timezone.utc)
+    entries = [
+        _make_entry(url=f"https://example.com/sw-{i}", category="web-ai", source_id="simon-willison")
+        for i in range(5)
+    ] + [
+        _make_entry(url="https://example.com/toss-1", category="web-ai", source_id="toss-tech")
+    ]
+
+    candidates, stats = filter_and_dedup(entries, cfg, {}, max_age_hours=48, total_limit=10, now_utc=now)
+    sw_count = sum(1 for c in candidates if c.entry.source_id == "simon-willison")
+    assert sw_count == cfg.defaults.per_source_limit
+    assert any(c.entry.source_id == "toss-tech" for c in candidates)
+    assert stats["capped"] >= 3

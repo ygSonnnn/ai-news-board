@@ -21,7 +21,13 @@ from src.publisher import (
     rebuild_feed_from_latest,
     rebuild_sources_catalog,
 )
-from src.summarizer import BaseSummarizer, GeminiSummarizer, MockSummarizer, SummarizedItem
+from src.summarizer import (
+    AgyCliSummarizer,
+    BaseSummarizer,
+    GeminiSummarizer,
+    MockSummarizer,
+    SummarizedItem,
+)
 
 
 @dataclass(frozen=True)
@@ -39,6 +45,8 @@ def _select_summarizer(mock_llm: bool) -> BaseSummarizer:
     provider = os.environ.get("LLM_PROVIDER", "gemini").strip().lower()
     if mock_llm or provider == "mock":
         return MockSummarizer()
+    if provider == "agy":
+        return AgyCliSummarizer()
     return GeminiSummarizer()
 
 
@@ -98,7 +106,7 @@ def run_pipeline(
             active_summarizer.summarize(cand, cat_cfg.label_ko, collected_at)
         )
 
-    if isinstance(active_summarizer, GeminiSummarizer) and active_summarizer.warnings:
+    if getattr(active_summarizer, "warnings", None):
         warnings.extend(active_summarizer.warnings)
 
     publish_res: PublishResult | None = None

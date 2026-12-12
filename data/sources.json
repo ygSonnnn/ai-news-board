@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:50:11Z",
+  "updated_at": "2026-12-12T13:51:26Z",
   "summary": {
     "total_categories": 4,
     "total_sources": 50,
@@ -779,9 +779,9 @@
         },
         {
           "id": "kai-you-vtuber",
-          "name": "KAI-YOU",
-          "url": "https://kai-you.net/feed",
-          "type": "rss",
+          "name": "KAI-YOU (Google News)",
+          "url": "https://news.google.com/rss/search?q=site:kai-you.net+(VTuber+OR+%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96+OR+%E3%81%AB%E3%81%98%E3%81%95%E3%82%93%E3%81%98+OR+%E3%82%AB%E3%83%90%E3%83%BC+OR+ANYCOLOR)&hl=ja&gl=JP&ceid=JP:ja",
+          "type": "google_news_rss",
           "lang": "ja",
           "enabled": true,
           "require_filter": true,
@@ -1029,9 +1029,9 @@
         },
         {
           "id": "deepmind-blog",
-          "name": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/rss.xml",
-          "type": "rss",
+          "name": "Google DeepMind Blog (Google News)",
+          "url": "https://news.google.com/rss/search?q=site:deepmind.google&hl=en-US&gl=US&ceid=US:en",
+          "type": "google_news_rss",
           "lang": "en",
           "enabled": true,
           "require_filter": false,
@@ -1087,7 +1087,7 @@
         {
           "id": "microsoft-ai-blog",
           "name": "Microsoft AI Blog",
-          "url": "https://blogs.microsoft.com/ai/feed/",
+          "url": "https://news.microsoft.com/source/tag/ai/feed/",
           "type": "rss",
           "lang": "en",
           "enabled": true,

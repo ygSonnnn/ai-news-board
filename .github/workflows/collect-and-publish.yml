@@ -48,7 +48,7 @@ jobs:
       - name: Run collect, dedup, summarize, and RSS publish pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           LLM_PROVIDER: gemini
           CUSTOM_SITE_URL: ${{ vars.SITE_BASE_URL }}
           REPO_OWNER: ${{ github.repository_owner }}

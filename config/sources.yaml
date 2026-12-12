@@ -11,6 +11,7 @@ defaults:
   max_age_hours: 48
   max_total_items_per_run: 25
   default_max_items_per_category: 6
+  per_source_limit: 2
   latest_window_days: 14
   latest_max_items: 200
   feed_timeout_sec: 10
@@ -618,9 +619,9 @@ categories:
         note: "일본 XR·VTuber 3D 스튜디오·메타버스·MCN 기술/산업 기사"
 
       - id: "kai-you-vtuber"
-        name: "KAI-YOU"
-        url: "https://kai-you.net/feed"
-        type: "rss"
+        name: "KAI-YOU (Google News)"
+        url: "https://news.google.com/rss/search?q=site:kai-you.net+(VTuber+OR+%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96+OR+%E3%81%AB%E3%81%98%E3%81%95%E3%82%93%E3%81%98+OR+%E3%82%AB%E3%83%90%E3%83%BC+OR+ANYCOLOR)&hl=ja&gl=JP&ceid=JP:ja"
+        type: "google_news_rss"
         lang: "ja"
         enabled: true
         require_filter: true
@@ -808,9 +809,9 @@ categories:
         note: "Anthropic 공식 발표·엔지니어링·리서치 피드 보강"
 
       - id: "deepmind-blog"
-        name: "Google DeepMind Blog"
-        url: "https://deepmind.google/blog/rss.xml"
-        type: "rss"
+        name: "Google DeepMind Blog (Google News)"
+        url: "https://news.google.com/rss/search?q=site:deepmind.google&hl=en-US&gl=US&ceid=US:en"
+        type: "google_news_rss"
         lang: "en"
         enabled: true
         require_filter: false
@@ -850,7 +851,7 @@ categories:
 
       - id: "microsoft-ai-blog"
         name: "Microsoft AI Blog"
-        url: "https://blogs.microsoft.com/ai/feed/"
+        url: "https://news.microsoft.com/source/tag/ai/feed/"
         type: "rss"
         lang: "en"
         enabled: true

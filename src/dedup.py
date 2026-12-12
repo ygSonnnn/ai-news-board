@@ -229,13 +229,27 @@ def filter_and_dedup(
             )
         )
 
-    # Sort each category newest-first and apply per-category cap
+    # Sort each category newest-first, apply per-source cap, and apply per-category cap
+    per_source_limit = config.defaults.per_source_limit
     cat_queues: dict[str, list[CandidateEntry]] = {}
     for cat_key, cat_items in by_category.items():
         cat_items.sort(key=lambda c: c.entry.published_at, reverse=True)
+        if per_source_limit > 0:
+            source_counts: dict[str, int] = {}
+            source_filtered: list[CandidateEntry] = []
+            for cand in cat_items:
+                cnt = source_counts.get(cand.entry.source_id, 0)
+                if cnt >= per_source_limit:
+                    stats["capped"] += 1
+                    continue
+                source_counts[cand.entry.source_id] = cnt + 1
+                source_filtered.append(cand)
+        else:
+            source_filtered = cat_items
+
         cat_cap = config.categories[cat_key].max_items_per_run
-        kept = cat_items[:cat_cap]
-        stats["capped"] += max(0, len(cat_items) - len(kept))
+        kept = source_filtered[:cat_cap]
+        stats["capped"] += max(0, len(source_filtered) - len(kept))
         cat_queues[cat_key] = kept
 
     # Balanced round-robin selection up to effective_total_limit

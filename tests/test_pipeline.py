@@ -171,3 +171,50 @@ def test_cli_dry_run_exit_zero(tmp_path: Path) -> None:
         ]
     )
     assert rc == 0
+
+
+def test_agy_cli_summarizer_parses_structured_json_and_falls_back(monkeypatch) -> None:
+    import subprocess
+    from src.summarizer import AgyCliSummarizer
+
+    cand = CandidateEntry(
+        entry=RawEntry(
+            source_id="toss-tech",
+            source_name="Toss Tech",
+            category="web-ai",
+            lang="ko",
+            title="Toss AI Engineering",
+            url="https://toss.tech/article/1",
+            published_at="2026-12-12T00:00:00Z",
+            summary="Toss frontend AI article",
+        ),
+        normalized_url="https://toss.tech/article/1",
+        url_hash="b" * 64,
+        item_id="b" * 12,
+    )
+
+    def _ok_run(cmd, **kwargs):
+        payload = {
+            "structured_output": {
+                "title_ko": "토스 AI 엔지니어링",
+                "summary_bullets": ["첫 번째 요약입니다.", "두 번째 요약입니다.", "세 번째 요약입니다."],
+                "takeaway": "실무 적용 가치가 높습니다.",
+                "tags": ["ai", "frontend"],
+            }
+        }
+        return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(payload), stderr="")
+
+    monkeypatch.setattr(subprocess, "run", _ok_run)
+    summ = AgyCliSummarizer(agy_bin="agy")
+    ok_item = summ.summarize(cand, "웹개발 × AI", "2026-12-12T01:00:00Z")
+    assert ok_item.title_ko == "토스 AI 엔지니어링"
+    assert len(ok_item.summary_bullets) == 3
+    assert summ.warnings == []
+
+    def _fail_run(cmd, **kwargs):
+        return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="boom")
+
+    monkeypatch.setattr(subprocess, "run", _fail_run)
+    fb_item = summ.summarize(cand, "웹개발 × AI", "2026-12-12T01:00:00Z")
+    assert fb_item.title_ko == "Toss AI Engineering"
+    assert len(summ.warnings) == 1

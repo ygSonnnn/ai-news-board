@@ -22,6 +22,7 @@ class PipelineDefaults:
     max_age_hours: int = 48
     max_total_items_per_run: int = 25
     default_max_items_per_category: int = 6
+    per_source_limit: int = 0
     latest_window_days: int = 14
     latest_max_items: int = 200
     feed_timeout_sec: float = 10.0
@@ -119,6 +120,7 @@ def load_sources_config(path: Path | str) -> SourcesConfig:
         max_age_hours=int(raw_defaults.get("max_age_hours", 48)),
         max_total_items_per_run=int(raw_defaults.get("max_total_items_per_run", 25)),
         default_max_items_per_category=int(raw_defaults.get("default_max_items_per_category", 6)),
+        per_source_limit=max(0, int(raw_defaults.get("per_source_limit", 0))),
         latest_window_days=int(raw_defaults.get("latest_window_days", 14)),
         latest_max_items=int(raw_defaults.get("latest_max_items", 200)),
         feed_timeout_sec=float(raw_defaults.get("feed_timeout_sec", 10.0)),

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -14,9 +15,22 @@ from typing import Any
 
 from src.dedup import CandidateEntry
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_ENDPOINT_TEMPLATE = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+)
+SUMMARY_JSON_SCHEMA = json.dumps(
+    {
+        "type": "object",
+        "properties": {
+            "title_ko": {"type": "string"},
+            "summary_bullets": {"type": "array", "items": {"type": "string"}},
+            "takeaway": {"type": "string"},
+            "tags": {"type": "array", "items": {"type": "string"}},
+        },
+        "required": ["title_ko", "summary_bullets", "takeaway", "tags"],
+    },
+    ensure_ascii=False,
 )
 
 _TOKEN_RE = re.compile(r"[A-Za-z0-9가-힣][A-Za-z0-9가-힣._+-]{1,20}")
@@ -204,8 +218,35 @@ class MockSummarizer(BaseSummarizer):
         )
 
 
+def _build_summary_prompt(
+    candidate: CandidateEntry, category_label: str, max_content_chars: int = 6000
+) -> str:
+    entry = candidate.entry
+    body = (entry.summary or "")[:max_content_chars]
+    return (
+        "당신은 GeekNews 스타일 기술·업계 뉴스 큐레이터입니다.\n"
+        "아래 기사 정보를 읽고 반드시 JSON 객체만 출력하세요.\n\n"
+        "요구 스키마:\n"
+        "{\n"
+        '  "title_ko": "간결하고 자연스러운 한국어 제목 (원문이 한국어면 핵심 유지)",\n'
+        '  "summary_bullets": ["핵심 요약 1문장", "핵심 요약 2문장", "핵심 요약 3문장"],\n'
+        '  "takeaway": "실무자/업계 관점의 한 줄 시사점",\n'
+        '  "tags": ["짧은태그1", "짧은태그2", "짧은태그3"]\n'
+        "}\n\n"
+        "제약:\n"
+        "- summary_bullets는 3~5개 항목, 각 항목은 사실 기반의 간결한 한국어 한 문장\n"
+        "- tags는 2~4개, 소문자 영문 또는 짧은 한국어 키워드 (# 제외)\n"
+        "- 기사 내용에 없는 사실을 지어내지 말 것\n\n"
+        f"카테고리: {category_label} ({entry.category})\n"
+        f"출처: {entry.source_name} (언어: {entry.lang})\n"
+        f"원문 제목: {entry.title}\n"
+        f"URL: {candidate.normalized_url}\n"
+        f"본문/요약 발췌: {body}\n"
+    )
+
+
 class GeminiSummarizer(BaseSummarizer):
-    """Google Gemini 2.5 Flash REST API summarizer with JSON validation and fallback."""
+    """Google Gemini REST API summarizer with JSON validation and fallback."""
 
     def __init__(
         self,
@@ -235,28 +276,7 @@ class GeminiSummarizer(BaseSummarizer):
         self.warnings: list[str] = []
 
     def _build_prompt(self, candidate: CandidateEntry, category_label: str) -> str:
-        entry = candidate.entry
-        body = (entry.summary or "")[: self.max_content_chars]
-        return (
-            "당신은 GeekNews 스타일 기술·업계 뉴스 큐레이터입니다.\n"
-            "아래 기사 정보를 읽고 반드시 JSON 객체만 출력하세요.\n\n"
-            "요구 스키마:\n"
-            "{\n"
-            '  "title_ko": "간결하고 자연스러운 한국어 제목 (원문이 한국어면 핵심 유지)",\n'
-            '  "summary_bullets": ["핵심 요약 1문장", "핵심 요약 2문장", "핵심 요약 3문장"],\n'
-            '  "takeaway": "실무자/업계 관점의 한 줄 시사점",\n'
-            '  "tags": ["짧은태그1", "짧은태그2", "짧은태그3"]\n'
-            "}\n\n"
-            "제약:\n"
-            "- summary_bullets는 3~5개 항목, 각 항목은 사실 기반의 간결한 한국어 한 문장\n"
-            "- tags는 2~4개, 소문자 영문 또는 짧은 한국어 키워드 (# 제외)\n"
-            "- 기사 내용에 없는 사실을 지어내지 말 것\n\n"
-            f"카테고리: {category_label} ({entry.category})\n"
-            f"출처: {entry.source_name} (언어: {entry.lang})\n"
-            f"원문 제목: {entry.title}\n"
-            f"URL: {candidate.normalized_url}\n"
-            f"본문/요약 발췌: {body}\n"
-        )
+        return _build_summary_prompt(candidate, category_label, self.max_content_chars)
 
     def _call_api(self, prompt: str) -> dict[str, Any]:
         if self.delay_sec > 0 and self._last_call_ts > 0:
@@ -311,5 +331,91 @@ class GeminiSummarizer(BaseSummarizer):
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
             self.warnings.append(
                 f"[{candidate.item_id}] Gemini 요약 실패, 폴백 요약 적용: {exc}"
+            )
+            return fallback_item
+
+
+class AgyCliSummarizer(BaseSummarizer):
+    """Local Antigravity CLI (`agy -p`) summarizer with JSON schema enforcement and fallback."""
+
+    def __init__(
+        self,
+        agy_bin: str | None = None,
+        model: str | None = None,
+        timeout_sec: float | None = None,
+        max_content_chars: int | None = None,
+    ) -> None:
+        self.agy_bin = (agy_bin or os.environ.get("AGY_BIN", "agy")).strip()
+        self.model = (model or os.environ.get("AGY_MODEL", "")).strip()
+        self.timeout_sec = (
+            float(os.environ.get("AGY_TIMEOUT_SEC", "90"))
+            if timeout_sec is None
+            else float(timeout_sec)
+        )
+        self.max_content_chars = (
+            int(os.environ.get("MAX_CONTENT_CHARS", "6000"))
+            if max_content_chars is None
+            else int(max_content_chars)
+        )
+        self._fallback = MockSummarizer()
+        self.warnings: list[str] = []
+
+    def _call_cli(self, prompt: str) -> dict[str, Any]:
+        cmd = [
+            self.agy_bin,
+            "-p",
+            prompt,
+            "--output-format",
+            "json",
+            "--json-schema",
+            SUMMARY_JSON_SCHEMA,
+            "--disable-slash-commands",
+        ]
+        if self.model:
+            cmd.extend(["--model", self.model])
+
+        proc = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            timeout=self.timeout_sec,
+            check=False,
+        )
+        if proc.returncode != 0:
+            err_msg = (proc.stderr or proc.stdout or "").strip()[:240]
+            raise RuntimeError(f"agy exit {proc.returncode}: {err_msg}")
+
+        raw_out = (proc.stdout or "").strip()
+        if not raw_out:
+            raise ValueError("agy CLI returned empty stdout.")
+
+        parsed = json.loads(raw_out)
+        if isinstance(parsed, dict) and "structured_output" in parsed:
+            inner = parsed["structured_output"]
+            if isinstance(inner, dict):
+                return inner
+        if isinstance(parsed, dict) and "result" in parsed and isinstance(parsed["result"], str):
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", parsed["result"].strip(), flags=re.DOTALL).strip()
+            inner = json.loads(text)
+            if isinstance(inner, dict):
+                return inner
+        if isinstance(parsed, dict) and ("title_ko" in parsed or "summary_bullets" in parsed):
+            return parsed
+        raise ValueError("agy CLI JSON output missing expected summary fields.")
+
+    def summarize(
+        self,
+        candidate: CandidateEntry,
+        category_label: str,
+        collected_at: str,
+    ) -> SummarizedItem:
+        fallback_item = self._fallback.summarize(candidate, category_label, collected_at)
+        try:
+            prompt = _build_summary_prompt(candidate, category_label, self.max_content_chars)
+            data = self._call_cli(prompt)
+            return _validate_summary_payload(data, fallback_item)
+        except (subprocess.SubprocessError, OSError, RuntimeError, ValueError, json.JSONDecodeError) as exc:
+            self.warnings.append(
+                f"[{candidate.item_id}] agy CLI 요약 실패, 폴백 요약 적용: {exc}"
             )
             return fallback_item
