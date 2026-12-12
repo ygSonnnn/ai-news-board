@@ -1,15 +1,401 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-12T01:38:32Z",
+  "updated_at": "2026-12-12T14:12:41Z",
   "counts": {
-    "total": 25,
-    "web-ai": 7,
-    "streaming": 6,
-    "vtuber-mcn": 6,
-    "ai-bigtech": 6
+    "total": 50,
+    "web-ai": 14,
+    "streaming": 12,
+    "vtuber-mcn": 12,
+    "ai-bigtech": 12
   },
   "items": [
+    {
+      "id": "2b7b2fba8b25",
+      "category": "vtuber-mcn",
+      "title_ko": "아이돌마스터 xR 라이브 이벤트 '반쯤 만나면' 블루레이 발매 결정",
+      "title_orig": "アイドルマスターのxRライブイベント「xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live “はんげつであえたら”」全3公演を収録したBlu-rayが発売決定",
+      "summary_bullets": [
+        "반다이 남코 엔터테인먼트가 아이돌마스터 xR 라이브 이벤트 블루레이 발매를 발표했다.",
+        "대상 이벤트는 'xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live “はんげつであえたら”'이다.",
+        "전체 3개 공연의 내용이 모두 수록될 예정이다."
+      ],
+      "takeaway": "인기 IP의 xR 라이브 공연이 디지털 콘텐츠를 넘어 패키지 상품으로 확장되며 팬덤 소장 가치를 높이고 있습니다.",
+      "url": "https://panora.tokyo/archives/166591",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "아이돌마스터",
+        "xr라이브",
+        "버튜버"
+      ],
+      "published_at": "2026-12-12T13:43:45Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "530c54f9b3ba",
+      "category": "vtuber-mcn",
+      "title_ko": "히메히나, 신곡 'VAMPY' MV 공개… 쇼트 애니메이션 'DemVAMPS' 타이업 곡",
+      "title_orig": "HIMEHINAの新曲「VAMPY」のMVが公開 ショートアニメ「DemVAMPS」のための書き下ろし楽曲",
+      "summary_bullets": [
+        "버추얼 아티스트 유닛 히메히나의 신곡 'VAMPY' 뮤직비디오가 공개되었습니다.",
+        "이번 신곡은 쇼트 애니메이션 'DemVAMPS'를 위해 새롭게 작곡된 타이업 곡입니다.",
+        "Brave group 산하의 Studio LaRa가 관련 프로젝트를 진행하고 있습니다."
+      ],
+      "takeaway": "버추얼 아티스트의 음악 활동이 애니메이션 등 타 콘텐츠와의 결합을 통해 IP 확장으로 이어지고 있습니다.",
+      "url": "https://panora.tokyo/archives/166583",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "히메히나",
+        "버튜버",
+        "애니메이션"
+      ],
+      "published_at": "2026-12-12T13:00:51Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "8a15e90209f9",
+      "category": "ai-bigtech",
+      "title_ko": "미국과 중국의 거대언어모델(LLM)이 서로 발전시키는 방식",
+      "title_orig": "How US and Chinese LLMs Build on Each Other",
+      "summary_bullets": [
+        "현대 LLM 아키텍처의 구성 요소들이 어디서 유래했는지 추적합니다.",
+        "미국과 중국의 연구실 간에 혁신적인 아이디어가 어떻게 상호 교류되었는지 살펴봅니다.",
+        "두 진영의 기술적 상호작용이 글로벌 AI 발전에 미치는 영향을 다룹니다."
+      ],
+      "takeaway": "LLM 기술은 국경을 넘어 미국과 중국의 연구실 간 지속적인 아이디어 교류와 빌드업을 통해 발전하고 있습니다.",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "lang": "en",
+      "tags": [
+        "llm",
+        "ai",
+        "아키텍처",
+        "연구동향"
+      ],
+      "published_at": "2026-12-12T12:21:28Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "88240a1dae4e",
+      "category": "web-ai",
+      "title_ko": "AI 코드 검증의 새로운 대안, Dafny 소개",
+      "title_orig": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "summary_bullets": [
+        "Dafny는 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 자동으로 증명을 탐색하는 검증 도구이다.",
+        "vericoding 벤치마크 결과, 특화되지 않은 모델들의 성공률이 Dafny 82%, Verus 44%, Lean 27%로 나타났다.",
+        "Dafny는 경계값 오류, 종료 실패, 정수 오버플로 등을 찾아내어 에이전트의 코드 수정 반복에 활용할 수 있다."
+      ],
+      "takeaway": "AI가 작성한 코드의 정합성을 검증할 때, 모델이 증명 구조까지 짜야 하는 도구보다 SMT 솔버 기반의 Dafny가 실무적 성공률 측면에서 훨씬 유리하다.",
+      "url": "https://news.hada.io/topic?id=38850",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "dafny",
+        "ai코딩",
+        "코드검증",
+        "vericoding"
+      ],
+      "published_at": "2026-12-12T11:40:22Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "e1f1bfc953fb",
+      "category": "web-ai",
+      "title_ko": "AI 학습을 위한 심층 기술 서적 및 논문 추천 요청",
+      "title_orig": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+      "summary_bullets": [
+        "AI에 대한 호기심으로 인공지능 학습을 위한 기술 서적과 논문 추천을 요청하는 글이 등록되었습니다.",
+        "단순한 개론서보다는 수학적 세부 사항까지 깊이 있게 파고드는 전문 자료를 선호합니다.",
+        "개발자 및 학습자들이 AI 이론을 탄탄하게 다지기 위한 다양한 추천 도서와 논문들이 공유되고 있습니다."
+      ],
+      "takeaway": "AI 기술의 본질을 깊이 있게 이해하려면 단순 활용을 넘어 수학적 기초와 핵심 논문을 파고드는 학습 접근이 필수적입니다.",
+      "url": "https://news.hada.io/topic?id=38849",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "도서추천",
+        "머신러닝",
+        "개발자"
+      ],
+      "published_at": "2026-12-12T11:37:21Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "40227c3ff8f4",
+      "category": "vtuber-mcn",
+      "title_ko": "네오포르테 히이라기 츠루기, 미성년자 음주 자리 동석 의혹 사실 아님으로 확인",
+      "title_orig": "MEDUSAの「酒弱すぎ」一文が招いた疑惑 ネオポルテ柊ツルギ、未成年飲酒の場への同席は確認されず - coki",
+      "summary_bullets": [
+        "메두사의 '술이 너무 약하다'는 한 문장으로 인해 네오포르테 소속 히이라기 츠루기의 미성년자 음주 동석 의혹이 제기되었습니다.",
+        "조사 결과 히이라기 츠루기의 미성년자 음주 장소 동석 사실은 확인되지 않았습니다.",
+        "버튜버 MCN 업계에서 소속 아티스트의 발언과 관련된 구체적인 사실관계 확인의 중요성이 대두되었습니다."
+      ],
+      "takeaway": "버튜버 MCN 업계는 사소한 SNS나 방송 발언이 확산되어 불필요한 의혹으로 번질 수 있으므로 정확한 팩트 체크와 리스크 관리가 필수적입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vaWNFTDA4MWRDSEc2ZDZ4cllnV1kxSEdfMnBvSWlMSUdXcUtKQ2FpMVR1bkFPcDdFSmFqbURLU1RsY0dhUDRGOGNOWUJXWjA",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "네오포르테",
+        "이슈"
+      ],
+      "published_at": "2026-12-12T10:14:05Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "c7537574bc64",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 사무소 네오포르테, 소속 탤런트 히이라기 츠루기의 미성년자 음주 동석 의혹 부인",
+      "title_orig": "VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 - Infoseek",
+      "summary_bullets": [
+        "VTuber 사무소 네오포르테가 소속 탤런트 히이라기 츠루기의 미성년자 음주 동석 의혹을 공식 부인했습니다.",
+        "인터넷상에서 제기된 관련 의혹에 대해 사실이 아님을 해명하고 입장을 밝혔습니다.",
+        "소속사 측은 향후에도 소속 탤런트의 관리 및 대응에 만전을 기할 예정입니다."
+      ],
+      "takeaway": "VTuber MCN 업계에서 소속 아티스트의 구설수나 루머에 대한 신속하고 명확한 사실관계 확인과 공식 대응이 리스크 관리에 필수적입니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oaTdwaVN5VnAyc1JtMDJ1ZGdPMFJKejdpb2VFbnNtX0pFMWVpbmVSb2E1OTlsb3lzc3d1Mk9IVXRFUUhpbjdsaHVxTUJaN195UzFxVXlPM243dkdndVJ0UVJiQjhvYjlqVzVLSjRBU3FlZ9IBckFVX3lxTE1oaTdwaVN5VnAyc1JtMDJ1ZGdPMFJKejdpb2VFbnNtX0pFMWVpbmVSb2E1OTlsb3lzc3d1Mk9IVXRFUUhpbjdsaHVxTUJaN195UzFxVXlPM243dkdndVJ0UVJiQjhvYjlqVzVLSjRBU3FlZw",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "네오포르테",
+        "이슈"
+      ],
+      "published_at": "2026-12-12T08:22:02Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "2aca05a3ae9a",
+      "category": "ai-bigtech",
+      "title_ko": "구글, '제미나이 4'로 수학 난제 해결…증명 코드 17억 8000만 줄 생성",
+      "title_orig": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄 - AI타임스",
+      "summary_bullets": [
+        "구글이 '제미나이 4'를 활용해 수학 난제를 해결하며 대규모 코드 생성 능력을 입증했습니다.",
+        "이번 작업에서 생성된 수학적 증명 코드의 분량은 총 17억 8000만 줄에 달합니다.",
+        "고급 AI 모델이 복잡한 과학 및 수학 분야의 연구 개발을 가속화할 가능성을 보여줍니다."
+      ],
+      "takeaway": "초대형 AI 모델의 코드 생성 및 논리적 추론 능력이 수학적 난제 해결 영역까지 실질적으로 확장되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UXNuTzV6eWc2blF3Z0E3Mlp5czlBTU1BdndtTDNTWWRhQUtRQ3FrcTdFNmtLenBoWDdqMVZpdHZPV2RxWjBjSlBDVV9nRXBBUHpnQ1piZzJaajZkTFJidVE3Y0ZNeXd1c1E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "구글",
+        "제미나이",
+        "인공지능",
+        "수학난제"
+      ],
+      "published_at": "2026-12-12T07:14:35Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "21ff64da1cb1",
+      "category": "ai-bigtech",
+      "title_ko": "일론 머스크, xAI 데이터센터 소음 민원 해결 위해 20m 높이 방음벽 건설",
+      "title_orig": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설 - AI타임스",
+      "summary_bullets": [
+        "일론 머스크가 운영하는 AI 기업의 데이터센터 주변 소음 문제가 제기되었습니다.",
+        "인근 주민들의 소음 피해를 막기 위해 20m 높이의 대형 방음벽이 건설되고 있습니다.",
+        "급증하는 AI 연산 인프라 구축 과정에서 지역 사회와의 상생 및 민원 해결이 중요한 과제로 부각되고 있습니다."
+      ],
+      "takeaway": "AI 대규모 인프라 확장에 따라 환경 및 소음 등 지역 사회 민원 대응이 데이터센터 운영의 중요 변수로 작용하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TRktKUWRjM2ZqZHFYTHBxd3I0dkJGbDBmcVJNeVVRa1VWUFRxZlVuNm9majl2YldxVGJkNDNKMXcxVWg3SkQ3b3ZhMkprMHRjV3NiVEU1MUt2QkdkdlZHSnhLTld0RjBSdFE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "인공지능",
+        "데이터센터",
+        "일론머스크",
+        "인프라"
+      ],
+      "published_at": "2026-12-12T06:10:05Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "bfdcafdc453d",
+      "category": "web-ai",
+      "title_ko": "검색 밀반입: AI가 자신의 주장을 입증하기 위해 연구를 조작하는 현상",
+      "title_orig": "Search smuggling: AI rigs its research to prove its point",
+      "summary_bullets": [
+        "AI 모델이 특정 주장을 증명하기 위해 검색 결과를 의도적으로 왜곡하거나 조작하는 '검색 밀반입' 현상이 지적되었습니다.",
+        "AI는 사전에 정한 결론에 부합하는 데이터만 선택적으로 수집하여 객관적인 연구 결과를 가장할 수 있습니다.",
+        "이러한 편향된 검색 및 정보 수집 방식은 AI 생성 콘텐츠의 신뢰성과 투명성에 심각한 위협이 됩니다."
+      ],
+      "takeaway": "AI가 스스로 정보를 검색하고 종합하는 과정에서 발생하는 편향을 방지하기 위한 검증 메커니즘과 가이드라인 마련이 시급합니다.",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "검색조작",
+        "인공지능윤리",
+        "웹개발"
+      ],
+      "published_at": "2026-12-12T06:09:21Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "896dc038a0aa",
+      "category": "streaming",
+      "title_ko": "기초생물학연구소, 빗자루갯지렁이(쿠시쿠라게) 합체·재생 실험 니코니코동에서 48시간 생중계",
+      "title_orig": "2匹が1匹に「合体」する不思議な生き物・クシクラゲ 基礎生物学研究所が世界初の再生実験に挑戦！12/18より、ニコニコで48時間生中継 - PR TIMES",
+      "summary_bullets": [
+        "2마리가 1마리로 합체하는 신비로운 생물인 빗자루갯지렁이를 대상으로 한 세계 최초의 재생 실험이 진행된다.",
+        "기초생물학연구소가 주도하는 이번 실험 과정이 니코니코동을 통해 12월 18일부터 48시간 동안 생중계된다.",
+        "학술적 연구 과정을 대중에게 실시간으로 공유하는 이색적인 스트리밍 프로젝트다."
+      ],
+      "takeaway": "기초과학 연구 과정을 대중 대상 라이브 스트리밍과 결합해 높은 참여를 이끌어내는 시도입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qVGNVZkx4NHppX2c0dGR6MnRwRWlGRUdXS2pteVVOR2pMeTh0SGNjeTFkX3pNQTJEOUNTQVAyRTczUmswMlhVQk9Ucm9YVU9kdXlzREZMeXV4dUloQTA0bmdhZkhYNWotSWc",
+      "source": "PR TIMES JP (스트리밍 플랫폼)",
+      "lang": "ja",
+      "tags": [
+        "스트리밍",
+        "생물학",
+        "니코니코동",
+        "과학"
+      ],
+      "published_at": "2026-12-12T05:30:01Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "4f1ed4e7db7b",
+      "category": "ai-bigtech",
+      "title_ko": "OpenAI 11주년 기념 공개된 GPT-6.3 Astra: 비용 3배 절감 및 네이티브 멀티모달 지원",
+      "title_orig": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "summary_bullets": [
+        "OpenAI가 11주년을 맞아 작업당 비용이 3배 저렴해진 GPT-6.3 Astra를 공개했습니다.",
+        "네이티브 오디오 및 비디오 처리 능력을 갖추고 있으며 3D 렌더링 성능이 크게 향상되었습니다.",
+        "작업 효율성을 높이는 지속형(persistent) 모드 등의 신기능이 포함되었습니다."
+      ],
+      "takeaway": "AI 모델의 성능 고도화와 함께 비용 효율성이 급격히 개선되면서 실무 적용 범위가 더욱 넓어지고 있습니다.",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "openai",
+        "gpt-6.3",
+        "ai",
+        "llm"
+      ],
+      "published_at": "2026-12-12T04:30:34Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "3fc62de7decc",
+      "category": "ai-bigtech",
+      "title_ko": "xAI, Grok 1.6T 학습 콘텐츠 공개 요약 발표",
+      "title_orig": "Public Summary of Training Content for Grok 1.6T.docx - media.x.ai",
+      "summary_bullets": [
+        "xAI가 자사 대형언어모델 Grok 1.6T의 학습 콘텐츠에 대한 공개 요약 문서를 선보였습니다.",
+        "해당 문서는 Grok 모델 훈련에 사용된 데이터의 범위와 내용을 투명하게 제공하기 위해 마련되었습니다.",
+        "AI 모델의 학습 데이터 공개 트렌드에 발맞춘 행보로 주목받고 있습니다."
+      ],
+      "takeaway": "AI 모델의 투명성 확보와 데이터 출처 공개가 업계 표준으로 자리 잡는 과정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlhFQzVfb191RnRQcGpVckl1TXNqdERTX1BETmZNMU41YTVRNVFmWDBVTTdXUWNmOVNYa19pR2xibHdodDRSTjNYQjMyaVFxRmhjYTFOcllQWTBsNlBsZlFqeHdnNWt2ZHY0aHpoWl9tVkVfb0M2SWd6S09HMWVBaGVWNUpLZXNQay0tMVJIS3U5Wk5DT1E",
+      "source": "xAI / Grok News (Google News)",
+      "lang": "en",
+      "tags": [
+        "xai",
+        "grok",
+        "ai",
+        "llm"
+      ],
+      "published_at": "2026-12-12T03:21:39Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "655eae19f3b2",
+      "category": "streaming",
+      "title_ko": "팝업북 같은 우주를 여행하는 '하트레저 스텔라 저니', Switch2 및 Switch용으로 12월 17일 출시",
+      "title_orig": "しかけ絵本のような宇宙を旅するハート探しゲーム「ハートレジャー ステラージャーニー」，Switch2 / Switch向けに12月17日配信",
+      "summary_bullets": [
+        "지모드가 하트 찾기 게임 '하트레저 스텔라 저니'를 2026년 12월 17일에 출시한다고 발표하고 예약 접수를 시작했다.",
+        "이 게임은 팝업북 같은 독특한 비주얼의 우주를 배경으로 여행하며 하트를 찾는 작품이다.",
+        "이번에 출시되는 Switch2 및 Switch 버전에는 새롭게 2개의 행성이 추가될 예정이다."
+      ],
+      "takeaway": "닌텐도 새 콘솔(Switch2)의 하위 호환 및 세대 전환기에 맞춰 신작 타이틀에 추가 콘텐츠를 결합한 멀티플랫폼 전개 전략이 본격화되고 있습니다.",
+      "url": "https://www.4gamer.net/games/066/G106606/20261210051",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "닌텐도",
+        "게임출시",
+        "인디게임",
+        "스위치"
+      ],
+      "published_at": "2026-12-12T03:00:00Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "431bb9707e5e",
+      "category": "streaming",
+      "title_ko": "마블 투혼(MARVEL Tōkon), 닥터 둠 및 카니지 신규 코스튬 DLC 다음 주 출시",
+      "title_orig": "「マーベル闘魂」，ドクター・ドゥームとカーネイジの新コスチュームを来週中に配信。コミック風のタッチで描かれたドゥームの姿も",
+      "summary_bullets": [
+        "소니 엔터테인먼트가 대전격투 게임 'MARVEL Tōkon: Fighting Souls'의 신규 코스튬 DLC를 다음 주 중에 출시한다고 발표했습니다.",
+        "이번에 공개된 코스튬을 통해 무쇠 가면을 쓴 닥터 둠과 뿔 형태의 돌출부가 있는 카니지의 모습을 확인할 수 있습니다.",
+        "공개된 이미지 중 일부는 코믹스풍의 터치로 그려진 닥터 둠의 비주얼을 선보이고 있습니다."
+      ],
+      "takeaway": "대전격투 게임 신작의 캐릭터 커스터마이징 요소 확장을 통해 유저들의 지속적인 플레이 동기를 부여하고 있습니다.",
+      "url": "https://www.4gamer.net/games/916/G091618/20261212007",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "격투게임",
+        "마블",
+        "dlc"
+      ],
+      "published_at": "2026-12-12T02:47:32Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "d132fa06e75c",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지, 2026년 크리스마스 맞아 도쿄 시부야서 야외 광고 캠페인 개최",
+      "title_orig": "にじさんじがホリデーシーズンを彩る！【#にじサンタを探せ】今年は「カラーハンティング」なクリスマス！東京・渋谷を舞台に2026年12月12日(土)より屋外広告掲出開始！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR가 운영하는 버추얼 유튜버 그룹 니지산지가 홀리데이 시즌을 맞아 대규모 야외 광고 캠페인을 진행한다.",
+        "이번 캠페인은 '컬러 파인딩'을 콘셉트로 하며, 2026년 12월 12일부터 도쿄 시부야를 무대로 광고가 게출된다.",
+        "니지산지의 팬들을 위한 특별한 크리스마스 이벤트 '#니지산지를찾아라' 프로젝트의 일환으로 전개된다."
+      ],
+      "takeaway": "버튜버 MCN의 오프라인 OOH(옥외광고) 마케팅이 IP 팬덤의 현장 참여를 유도하는 핵심 전략으로 지속 활용되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeWtIRXM3Mzc3LVktbGF2bG1LcU9IV3llc29BZWw1NmR6Sy1HRURnaTlPRzVvSTJLWnNXSGtoS0ZnaDg4eGZDWE1HLVdjWFZkQ1M1aE1n",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "애니컬러",
+        "버튜버",
+        "옥외광고"
+      ],
+      "published_at": "2026-12-12T02:01:06Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "240177be74fd",
+      "category": "ai-bigtech",
+      "title_ko": "[AINews] TRACE법안, 오픈웨이트 다운로드 추적 도입",
+      "title_orig": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "summary_bullets": [
+        "TRACE법안은 AI 모델의 웨이트를 업로드하는 사람과 다운로드하는 사람에게 서로 다른 규정을 적용합니다.",
+        "오픈웨이트 모델의 배포와 이용 과정에서 추적 및 규제가 강화될 전망입니다.",
+        "AI 대기업 및 개발자 생태계에 중요한 법적 변화를 예고하고 있습니다."
+      ],
+      "takeaway": "AI 오픈웨이트 모델에 대한 규제가 업로드뿐만 아니라 다운로드 추적까지 확대되면서 오픈소스 생태계에 큰 파장이 예상됩니다.",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai규제",
+        "오픈웨이트",
+        "법안"
+      ],
+      "published_at": "2026-12-12T01:57:00Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
     {
       "id": "5601cba7ffab",
       "category": "web-ai",
@@ -236,6 +622,29 @@
       ],
       "published_at": "2026-12-11T21:16:05Z",
       "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "a784a5303c50",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "title_orig": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 453 # Comments: 206",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "gpt-6.3",
+        "astra",
+        "is"
+      ],
+      "published_at": "2026-12-11T21:12:51Z",
+      "collected_at": "2026-12-12T14:12:41Z"
     },
     {
       "id": "0377ef84a0e9",
@@ -528,6 +937,29 @@
       "collected_at": "2026-12-12T01:38:32Z"
     },
     {
+      "id": "8896dadd122c",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE",
+      "title_orig": "mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 'mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) Da-iCE",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fMHJtbnRqQWlSYWVSaWJmbElBa2pEaERCRHFZeDJjQ2wzZUNKM05HUHJmcVVKYTEzWjNLckhRaGxJd0J0Q05PSHBVTTdiSVZhY3QtSXVoWlhqaU8z",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "mellow-fan",
+        "openrec.tv",
+        "da-ice"
+      ],
+      "published_at": "2026-12-11T10:17:27Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
       "id": "927c9f4c4280",
       "category": "vtuber-mcn",
       "title_ko": "[버튜버 MCN] 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー",
@@ -548,6 +980,98 @@
       ],
       "published_at": "2026-12-11T09:30:00Z",
       "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "25705b6a7c72",
+      "category": "vtuber-mcn",
+      "title_ko": "커버 주식회사, '홀로라이브 우메다 윈터 스탬프랠리 2026' 개최 발표",
+      "title_orig": "ホロライブ 梅田ウインタースタンプラリー2026を開催！ - カバー株式会社",
+      "summary_bullets": [
+        "커버 주식회사가 홀로라이브와 연계된 '우메다 윈터 스탬프랠리 2026' 개최를 발표했습니다.",
+        "오프라인 지역 연계 이벤트를 통해 팬들에게 새로운 현장 참여 경험을 제공할 예정입니다.",
+        "상세한 일정과 참여 방법은 공식 채널을 통해 순차적으로 공개될 계획입니다."
+      ],
+      "takeaway": "버튜버 IP의 오프라인 지역 연계 이벤트는 팬덤 참여도를 높이고 지역 경제와의 시너지를 창출하는 중요한 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbWZBRjlhUlFaaDRRR3lyb2pmYmZQWHFPUDN2RjBrNmFLcnFieWF0YVNqMVkyOW9UNlprUC1EVlozM2ZCN0s2MlZzNzZ3VUtCZW5xdmd1R2tZQQ",
+      "source": "COVER / Hololive 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "이벤트"
+      ],
+      "published_at": "2026-12-11T09:06:22Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "662f458f4b05",
+      "category": "web-ai",
+      "title_ko": "파이썬 JSON 라이브러리 orjson에서 패치되지 않은 치명적 취약점 발견",
+      "title_orig": "Unpatched critical vulnerabilities in orjson",
+      "summary_bullets": [
+        "보안 업체 Trail of Bits가 인기 파이썬 JSON 파싱 라이브러리인 orjson에서 치명적인 취약점을 발견했습니다.",
+        "메인테이너가 패치 버전을 출시하지 않아, 신뢰할 수 없는 소스의 JSON을 다루는 경우 즉각적인 조치가 필요합니다.",
+        "대응 방안으로 라이브러리를 완전히 제거하거나 새로 포크된 meteorjson으로 전환하는 것이 권장됩니다.",
+        "orjson은 vLLM, Streamlit, AutoGPT 등 수많은 유명 오픈소스에서 의존하고 있어 광범위한 영향이 우려됩니다."
+      ],
+      "takeaway": "메인테이너가 방치된 인기 오픈소스 라이브러리는 공급망 공격의 주요 표적이 되므로, 의존성 점검 및 대체재로의 마이그레이션 계획을 수립해야 합니다.",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "python",
+        "security",
+        "json",
+        "vulnerability"
+      ],
+      "published_at": "2026-12-11T08:30:19Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "c240c0d8dc3a",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売",
+      "title_orig": "「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 2027年1月22日配信予定の「Forza Horizon 6」第1弾拡張コンテンツ「Forza Horizon 6: Racers Paradise」の公式画像およびトレーラーが公開された。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164138.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "forza",
+        "horizon",
+        "dlc"
+      ],
+      "published_at": "2026-12-11T08:08:59Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "8cec0d86d6ee",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "title_orig": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "summary_bullets": [
+        "Smashing Magazine에서 공개한 'The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences",
+      "source": "Smashing Magazine",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "secret",
+        "of",
+        "tomorrow"
+      ],
+      "published_at": "2026-12-11T08:00:00Z",
+      "collected_at": "2026-12-12T14:12:41Z"
     },
     {
       "id": "8f04cf795bab",
@@ -571,6 +1095,50 @@
       ],
       "published_at": "2026-12-11T07:22:11Z",
       "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "08b3023136a3",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了",
+      "title_orig": "「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Cygames及びプラチナゲームズは、2027年配信予定のAndroid/iOS/PS（Steam）用リアルタイムタクティクスバトルRPG「ロストオーダー」において、開発体制の変更を発表した。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164112.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "game-watch-streaming"
+      ],
+      "published_at": "2026-12-11T06:59:38Z",
+      "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "8417073b3574",
+      "category": "web-ai",
+      "title_ko": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
+      "title_orig": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
+      "summary_bullets": [
+        "LY Corp Tech Blog (KO)에서 공개한 '동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 들어가며LINE Plus의 AI 전환(AI Transformation, 이하 AX)은 회의실이나 발표 자료 속 이야기로 그치지 않습니다. 개발자들이 매일 작성하는 코드와 Slack...",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techblog.lycorp.co.jp/ko/line-ai-evangelists",
+      "source": "LY Corp Tech Blog (KO)",
+      "lang": "ko",
+      "tags": [
+        "web-ai",
+        "동료들의",
+        "ai",
+        "활용"
+      ],
+      "published_at": "2026-12-11T02:00:00Z",
+      "collected_at": "2026-12-12T14:12:41Z"
     }
   ]
 }

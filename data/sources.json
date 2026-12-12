@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:51:26Z",
+  "updated_at": "2026-12-12T14:12:41Z",
   "summary": {
     "total_categories": 4,
     "total_sources": 50,
@@ -101,10 +101,10 @@
           ],
           "exclude_keywords": [],
           "note": "한국 개발자 큐레이션 — 웹·AI·개발도구 키워드 필터 적용",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "hn-frontpage",
@@ -137,10 +137,10 @@
             "ask hn: who is hiring"
           ],
           "note": "HN 100pt 이상 인기 글 중 웹·AI·코딩 에이전트·테스트 관련만 선별",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 18,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "simon-willison",
@@ -153,10 +153,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "AI 엔지니어링·LLM 툴링·웹 개발 핵심 1차 소스",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "martin-fowler",
@@ -169,10 +169,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "아키텍처·리팩토링·유지보수·AI 지원 개발 아티클",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "vercel-blog",
@@ -185,10 +185,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "프론트엔드·Next.js·AI SDK·웹 인프라 공식 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "cloudflare-blog",
@@ -211,10 +211,10 @@
           ],
           "exclude_keywords": [],
           "note": "에지 웹 인프라·AI Gateway·Workers 관련 기사 필터",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "github-engineering",
@@ -238,10 +238,10 @@
           ],
           "exclude_keywords": [],
           "note": "Copilot·코딩 에이전트·개발자 워크플로우",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "web-dev",
@@ -254,10 +254,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "웹 표준·성능·브라우저 API·접근성",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "smashing-magazine",
@@ -282,10 +282,10 @@
             "desktop wallpaper"
           ],
           "note": "UI/UX 디자인·CSS·프론트엔드 모범 사례 (월페이퍼 기사 제외)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 40,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "playwright-releases",
@@ -302,10 +302,10 @@
             "next"
           ],
           "note": "E2E 테스트 자동화 공식 릴리스 동향",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "naver-d2",
@@ -318,10 +318,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "네이버 개발자 기술 블로그 (AI 에이전트·웹·인프라 실무 아티클)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "kakao-tech",
@@ -334,10 +334,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "카카오 공식 기술 블로그 (Kanana AI·플랫폼·엔지니어링)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "lycorp-tech-ko",
@@ -350,10 +350,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "라인야후(LY Corp) 한국어 기술 블로그 (AI 가드레일·검색·웹)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 50,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "toss-tech",
@@ -366,10 +366,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "토스 기술 블로그 (프론트엔드·디자인시스템·AI 시대 프로덕트)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "daangn-tech",
@@ -396,10 +396,10 @@
           ],
           "exclude_keywords": [],
           "note": "당근 기술 블로그 (AI·에이전트·프론트엔드·아키텍처 키워드 필터)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "zed-blog",
@@ -412,10 +412,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "차세대 AI 코드 에디터 Zed 공식 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 145,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         }
       ]
     },
@@ -477,10 +477,10 @@
           ],
           "exclude_keywords": [],
           "note": "YouTube Live·크리에이터 수익화·정책 공식 발표",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-twitch-global",
@@ -502,10 +502,10 @@
             "arrested"
           ],
           "note": "Twitch·Kick·YouTube Live 글로벌 플랫폼 정책/수익화 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "4gamer-streaming",
@@ -531,10 +531,10 @@
             "ガチャ"
           ],
           "note": "일본 게임·스트리밍 업계 기사 (플랫폼 키워드 필터)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "game-watch-streaming",
@@ -559,10 +559,10 @@
             "セール"
           ],
           "note": "일본 스트리밍 플랫폼 기능·정책·대형 행사 기사",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 29,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "itmedia-news-streaming",
@@ -586,10 +586,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본 IT 매체 — 도완고/니코니코/라이브 스트리밍 업계 보도",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 50,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-streaming-kr",
@@ -613,10 +613,10 @@
             "특징주"
           ],
           "note": "국내 치지직·SOOP·트위치 플랫폼 정책·실적·신기능 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-streaming-jp",
@@ -637,10 +637,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본 주요 라이브 스트리밍 플랫폼 보도자료 및 업계 뉴스",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "automaton-west-streaming",
@@ -663,10 +663,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본·글로벌 게임 및 스트리밍 업계 영문 매체 (플랫폼·스트리머 필터)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-prtimes-streaming",
@@ -688,10 +688,10 @@
           ],
           "exclude_keywords": [],
           "note": "도완고·트위캐스·OPENREC·SHOWROOM·17LIVE·Mildom PR TIMES 보도자료",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         }
       ]
     },
@@ -745,10 +745,10 @@
             "バースデーグッズ"
           ],
           "note": "일본 버튜버·XR·MCN 전문 1차 매체",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 12,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "mogulive-vtuber",
@@ -772,10 +772,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본 XR·VTuber 3D 스튜디오·메타버스·MCN 기술/산업 기사",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "kai-you-vtuber",
@@ -798,10 +798,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본 서브컬처·VTuber 업계 심층 보도",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-cover-hololive",
@@ -819,10 +819,10 @@
           ],
           "exclude_keywords": [],
           "note": "COVER 공식 뉴스·실적·IR 및 대형 프로젝트 발표",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 22,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-anycolor-nijisanji",
@@ -839,10 +839,10 @@
           ],
           "exclude_keywords": [],
           "note": "ANYCOLOR 공식 공시·실적·니지산지 신규 사업/기수 발표",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 21,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-brave-vspo-jp",
@@ -861,10 +861,10 @@
           ],
           "exclude_keywords": [],
           "note": "Brave group(VSPO!·RIOT MUSIC)·Neo-Porte·VShojo·774inc 동향",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-vtuber-kr",
@@ -884,10 +884,10 @@
           ],
           "exclude_keywords": [],
           "note": "국내 대형 버튜버 MCN·프로젝트 뉴스 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 9,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "siliconera-vtuber",
@@ -908,10 +908,10 @@
           ],
           "exclude_keywords": [],
           "note": "영어권 Hololive EN·NIJISANJI EN·VShojo 등 버튜버 소식 (키워드 필터)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 15,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-vtuber-en",
@@ -930,10 +930,10 @@
           ],
           "exclude_keywords": [],
           "note": "북미·영어권 버튜버 MCN 동향 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-prtimes-vtuber",
@@ -955,10 +955,10 @@
           ],
           "exclude_keywords": [],
           "note": "COVER·ANYCOLOR·Brave group 등 일본 버튜버 MCN PR TIMES 보도자료",
-          "last_status": "idle",
+          "last_status": "error",
           "last_count": 0,
-          "last_error": "",
-          "checked_at": ""
+          "last_error": "HTTP Error 429: Too Many Requests",
+          "checked_at": "2026-12-12T14:12:41Z"
         }
       ]
     },
@@ -1006,10 +1006,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "OpenAI 공식 모델·API·리서치·안전 발표",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 1459,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-anthropic",
@@ -1022,10 +1022,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Anthropic 공식 발표·엔지니어링·리서치 피드 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "deepmind-blog",
@@ -1038,10 +1038,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Gemini·DeepMind 프론티어 리서치 공식 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "google-ai-blog",
@@ -1054,10 +1054,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Google AI 제품·모델·플랫폼 공식 발표",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "meta-engineering",
@@ -1079,10 +1079,10 @@
           ],
           "exclude_keywords": [],
           "note": "Meta Llama·오픈웨이트·AI 인프라 엔지니어링",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 9,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "microsoft-ai-blog",
@@ -1095,10 +1095,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Microsoft AI 플랫폼·코파일럿·인프라 동향",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "nvidia-tech-blog",
@@ -1122,10 +1122,10 @@
           ],
           "exclude_keywords": [],
           "note": "NVIDIA AI 반도체·추론 최적화·대규모 인프라",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-xai",
@@ -1142,10 +1142,10 @@
           ],
           "exclude_keywords": [],
           "note": "xAI Grok 모델 및 인프라 발표 보강",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 4,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "the-verge-ai",
@@ -1171,10 +1171,10 @@
           ],
           "exclude_keywords": [],
           "note": "거시적 AI 빅테크 정책·경쟁·분석 기사 보완",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "techcrunch-ai",
@@ -1200,10 +1200,10 @@
           ],
           "exclude_keywords": [],
           "note": "AI 빅테크 투자·파트너십·신규 모델 분석 보완",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "huggingface-blog",
@@ -1216,10 +1216,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "오픈소스 AI 모델·추론·에이전트 생태계 공식 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 937,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "aws-ml-blog",
@@ -1232,10 +1232,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "AWS Bedrock·엔터프라이즈 AI 아키텍처 공식 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "latent-space",
@@ -1248,10 +1248,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "AI 엔지니어링·에이전트 심층 분석 및 AINews 다이제스트",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "ahead-of-ai",
@@ -1264,10 +1264,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "프론티어 LLM 논문·아키텍처 비교 해설 뉴스레터",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         },
         {
           "id": "gnews-aitimes-kr",
@@ -1292,10 +1292,10 @@
           ],
           "exclude_keywords": [],
           "note": "국내 AI 산업·빅테크·모델 동향 보강 (AI타임스)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-12T14:12:41Z"
         }
       ]
     }
