@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -269,6 +270,7 @@ def collect_from_sources_with_stats(
     collected: list[RawEntry] = []
     warnings: list[str] = []
     stats: dict[str, SourceRunStat] = {}
+    seen_google_news = False
 
     for cat_key, cat_cfg in config.categories.items():
         for src in cat_cfg.sources:
@@ -282,6 +284,10 @@ def collect_from_sources_with_stats(
                 )
                 continue
             try:
+                if fetcher is fetch_feed_bytes and "news.google.com" in src.url:
+                    if seen_google_news:
+                        time.sleep(1.0)
+                    seen_google_news = True
                 raw_bytes = fetcher(src.url, effective_timeout, user_agent)
                 entries = parse_feed_xml(raw_bytes, src, cat_key, now_utc=now_utc)
                 collected.extend(entries)
