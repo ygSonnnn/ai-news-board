@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "month": "2026-12",
+  "updated_at": "2026-12-12T01:38:32Z",
+  "counts": {
+    "total": 25,
+    "web-ai": 7,
+    "streaming": 6,
+    "vtuber-mcn": 6,
+    "ai-bigtech": 6
+  },
+  "items": [
+    {
+      "id": "5601cba7ffab",
+      "category": "web-ai",
+      "title_ko": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "title_orig": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정. And",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=38837",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "web-ai",
+        "unslop-anything",
+        "ai",
+        "티가"
+      ],
+      "published_at": "2026-12-12T00:30:02Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "aea2f4d36d46",
+      "category": "web-ai",
+      "title_ko": "보여주기식 정형 기법",
+      "title_orig": "보여주기식 정형 기법",
+      "summary_bullets": [
+        "GeekNews에서 공개한 '보여주기식 정형 기법' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: AI가 정형화 작업의 어렵고 지루한 부분을 맡으면서, 소프트웨어를 더 안전하게 만들지 못하는 보여주기식 검증 이 늘어나고 있음 정형 기법은 코드가 명세나 특정 속성을 만족하는지 만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함 AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고 만으로 코드의 올바름을 믿어서는 안 됨",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=38835",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "web-ai",
+        "보여주기식",
+        "정형",
+        "기법"
+      ],
+      "published_at": "2026-12-12T00:02:48Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "3767ebdca3f4",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "title_orig": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLi",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "adding",
+        "graphql",
+        "support"
+      ],
+      "published_at": "2026-12-11T23:52:35Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "bd3a6888fc0c",
+      "category": "web-ai",
+      "title_ko": "jank가 ClojureNative로 이름을 변경함",
+      "title_orig": "jank가 ClojureNative로 이름을 변경함",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'jank가 ClojureNative로 이름을 변경함' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Clojure 방언인 jank 가 ClojureNative 로 이름을 바꿈. 전환은 수주에 걸쳐 진행하며, 베타 출시 전에 마칠 예정임 Rich Hickey 가 Clojure Conj 2026에서 Clojure 이름 사용을 먼저 제안했으며, 이후 ClojureNative라는 이름에 동의함 패키지 이름은 clojurenative 로, 실행 파일과 소스 파일 확장자, 리더 조건부 식별자는 clj",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=38834",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "web-ai",
+        "jank가",
+        "clojurenative로",
+        "이름을"
+      ],
+      "published_at": "2026-12-11T23:35:16Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "bf81f85f80fb",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Google’s SynthID Detector is checking for C2PA metadata now",
+      "title_orig": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary_bullets": [
+        "The Verge AI에서 공개한 'Google’s SynthID Detector is checking for C2PA metadata now' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "google",
+        "synthid",
+        "detector"
+      ],
+      "published_at": "2026-12-11T23:13:05Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "63a34da243e8",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!?",
+      "title_orig": "待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!?",
+      "summary_bullets": [
+        "PANORA에서 공개한 '待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!?' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: アニメーション映画「超かぐや姫！」の世界観をモチーフにしたオンライン空間「VRツクヨミワールド」が12月12日0時にオープンする（ワールドのURL）。 ユーザーは無料で使えるメタバース「VRChat」にログインし、VRツ The post 待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!? first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166233",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vr",
+        "vrchat"
+      ],
+      "published_at": "2026-12-11T23:00:00Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "cfa0ae296747",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "title_orig": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "summary_bullets": [
+        "NVIDIA Technical Blog에서 공개한 'Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+      "source": "NVIDIA Technical Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "serve",
+        "more",
+        "shoppers"
+      ],
+      "published_at": "2026-12-11T22:36:00Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "7ffe01c610ec",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] GPT-6.3 Astra",
+      "title_orig": "GPT-6.3 Astra",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'GPT-6.3 Astra' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neo",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "gpt-6.3",
+        "astra"
+      ],
+      "published_at": "2026-12-11T22:30:41Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "bbc3f4568278",
+      "category": "web-ai",
+      "title_ko": "Pi용 모델 게이트웨이 Radius 정식 출시, 월 15달러부터",
+      "title_orig": "Pi용 모델 게이트웨이 Radius 정식 출시, 월 15달러부터",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'Pi용 모델 게이트웨이 Radius 정식 출시, 월 15달러부터' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함 Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음 월 15~195달러 멤버십",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=38830",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "web-ai",
+        "pi용",
+        "모델",
+        "게이트웨이"
+      ],
+      "published_at": "2026-12-11T21:42:46Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "da23a289cd11",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] datasette-graphql 3.2a0",
+      "title_orig": "datasette-graphql 3.2a0",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'datasette-graphql 3.2a0' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated i",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "datasette-graphql",
+        "3.2a0"
+      ],
+      "published_at": "2026-12-11T21:16:05Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "0377ef84a0e9",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "title_orig": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary_bullets": [
+        "The Verge AI에서 공개한 'OpenAI says GPT-6.3 Astra now natively understands video and audio' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "openai",
+        "says",
+        "gpt-6.3"
+      ],
+      "published_at": "2026-12-11T21:05:42Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "3f2cfc69d880",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups - Goal.com",
+      "title_orig": "Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups - Goal.com",
+      "summary_bullets": [
+        "Google News (Twitch / Kick / Live)에서 공개한 'Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups - Goal.com' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups Goal.com",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNDd1JoeTBpb1ZqWFVCYm05QUg1bmx2VHFXRVExMHVuZ3hleU54S2g2RHQySTJlNjJkd0h1UEVBQng4R3RJSy1kWlZSajVKQWJtcU9teDdSbUR6clFRdjljQkV3QXNMelVnZVk4RUJIMEZpMjV2eVg0dVRNbDd6dG1PQjZMZk50TVYtOG8xNVFPMFRqeXY1UEVxX0tXdG1PT0J2d0J4c3pjVGxoOVRVaGpnNWo5ZUVKRzVj",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "streaming",
+        "udinese",
+        "vs",
+        "frosinone"
+      ],
+      "published_at": "2026-12-11T19:59:20Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "c530ccf18939",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Introducing GPT‑6.3 Astra",
+      "title_orig": "Introducing GPT‑6.3 Astra",
+      "summary_bullets": [
+        "OpenAI News에서 공개한 'Introducing GPT‑6.3 Astra' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "introducing",
+        "gpt",
+        "6.3"
+      ],
+      "published_at": "2026-12-11T19:00:00Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "19d01a621706",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] Agent00 is taking his Twitch chat courtside for the NBA Cup final - Mashable",
+      "title_orig": "Agent00 is taking his Twitch chat courtside for the NBA Cup final - Mashable",
+      "summary_bullets": [
+        "Google News (Twitch / Kick / Live)에서 공개한 'Agent00 is taking his Twitch chat courtside for the NBA Cup final - Mashable' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Agent00 is taking his Twitch chat courtside for the NBA Cup final Mashable",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vaDhjbmVqS1Y2NVY3V2ZBSUVzdS0zb2Foc1Qzb0UzRVBSX0JsOWMxZGRMaVlNYTdOSDkxSGJNOFN2MHFJRmpwS2I4bTJBN2NXak1RUTdqSmdWRXhUaWJ6bWZTa1o2ZUFNN1p0SG1R",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "streaming",
+        "agent00",
+        "is",
+        "taking"
+      ],
+      "published_at": "2026-12-11T17:07:23Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "f2471b025da7",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes",
+      "title_orig": "8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes",
+      "summary_bullets": [
+        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 '8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ Dtimes",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55a0pscVNBakNsdmp4d0J4X1NKZTZkRFB3VUJNb0NjUlZUMjI3cFlzLXAxUTZEYWZnekFvZEdUU0xPS0J6WUE",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "dtimes"
+      ],
+      "published_at": "2026-12-11T16:07:16Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "60b4133a29b3",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「Hollow Knight: Silksong」，大型拡張「Sea of Sorrow」の無料配信をスタート。島々を巡って宝を探し，波の下に広がる洞窟へ",
+      "title_orig": "「Hollow Knight: Silksong」，大型拡張「Sea of Sorrow」の無料配信をスタート。島々を巡って宝を探し，波の下に広がる洞窟へ",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「Hollow Knight: Silksong」，大型拡張「Sea of Sorrow」の無料配信をスタート。島々を巡って宝を探し，波の下に広がる洞窟へ' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: TeamCherryは本日（2026年12月12日），探索型2Dアクション「HollowKnight:Silksong」の大型拡張「SeaofSorrow」を配信した。主人公ホーネットがファールームの海へ乗り出し，島々や海底の洞窟を探索する。本編を最新版に更新すれば，追加料金なしで遊べる。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/450/G045027/20261212004",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "hollow",
+        "knight",
+        "silksong"
+      ],
+      "published_at": "2026-12-11T16:02:59Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "efee1d4f8651",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話",
+      "title_orig": "採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: セガ フェイブが配信する、アーケード用ビデオゲームのコンテンツダウンロードシステム「ALL.Net P-ras MULTI バージョン3（オールネットプラスマルチ バージョン3）」(※以下「APM3」)の配信タイトルに、10月15日から新たに「M2ShotTriggers ARCADE（エムツーショットトリガーズ アーケード）」が加わった。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/interview/2160587.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "m2shottriggers",
+        "arcade",
+        "tiger"
+      ],
+      "published_at": "2026-12-11T15:00:00Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "7ca95df875c0",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Easing power grid congestion",
+      "title_orig": "Easing power grid congestion",
+      "summary_bullets": [
+        "Google DeepMind Blog에서 공개한 'Easing power grid congestion' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "easing",
+        "power",
+        "grid"
+      ],
+      "published_at": "2026-12-11T14:59:34Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "fe9b7f0c5832",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン",
+      "title_orig": "「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン",
+      "summary_bullets": [
+        "PANORA에서 공개한 '「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ツインエンジンは12月11日、映画「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」を12月12日(土)0時に正式オープンすることを発表（VRChatワールドページ）。あわせて、「ツクヨミ」ワ The post 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166545",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vr"
+      ],
+      "published_at": "2026-12-11T13:28:15Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "5f17a22cc169",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
+      "title_orig": "「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: HoYoverseは本日（2026年12月11日），「崩壊：スターレイル」のVer.4.8「フィルムから来た旅人」を12月23日に配信すると発表した。「ゼンレスゾーンゼロ」とのコラボではエレンとアストラ・ヤオが参戦する。アストラ・ヤオとその育成素材はログインするだけで受け取れる。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/599/G059954/20261211104",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "ver.4.8"
+      ],
+      "published_at": "2026-12-11T13:18:27Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "52a4592623f2",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】",
+      "title_orig": "スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 'スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: コトブキヤは、配信番組「アルカナディア5周年記念トークライブ」にてスマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」のプレイ映像を公開した。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164256.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "gleam",
+        "gatherers"
+      ],
+      "published_at": "2026-12-11T13:01:21Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "49557147eca3",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場",
+      "title_orig": "「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場",
+      "summary_bullets": [
+        "PANORA에서 공개한 '「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Helixes 小説家・西尾維新原作のアニメ「〈物語〉シリーズ」と、ホロライブ所属のVTuberユニット「秘密結社holoX」によるコラボレーション展示『X物語 -バツモノガタリ-』を、2027年1月3日（日）から1月 The post 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166539",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "holox"
+      ],
+      "published_at": "2026-12-11T10:27:37Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "604f20558741",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース",
+      "title_orig": "7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース",
+      "summary_bullets": [
+        "PANORA에서 공개한 '7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 株式会社GENKI 株式会社GENKI（本社：東京都港区、代表取締役社長：⼤井基⾏）は、新音楽レーベルJOI MUSIC（ヨミ：ジェイオーアイミュージック）から､7人組バーチャルアイドルグループ「FouRTe Proje The post 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166533",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "fourte",
+        "project",
+        "cd"
+      ],
+      "published_at": "2026-12-11T10:26:01Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "927c9f4c4280",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー",
+      "title_orig": "声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー",
+      "summary_bullets": [
+        "MoguLive에서 공개한 '声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 2026年12月18日、声優VTuberプロジェクト「Theatre Role」から新ユニットVelvetteがデビューします。メンバーは花野井リサと榊かすみの2名。プロジェクトを展開するのは、声と物語を軸に活動するクリ […] The post 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー appeared first on Mogura VR .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.moguravr.com/theatre-role-velvette-debut",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vtuber",
+        "velvette"
+      ],
+      "published_at": "2026-12-11T09:30:00Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    },
+    {
+      "id": "8f04cf795bab",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "title_orig": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "summary_bullets": [
+        "Anthropic News & Engineering (Google News)에서 공개한 'Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w",
+      "source": "Anthropic News & Engineering (Google News)",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "updating",
+        "alignment",
+        "ai"
+      ],
+      "published_at": "2026-12-11T07:22:11Z",
+      "collected_at": "2026-12-12T01:38:32Z"
+    }
+  ]
+}

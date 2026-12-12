@@ -2,178 +2,310 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>AI News Board — 핵심 기술·업계 뉴스 요약</title>
-    <link>https://example.github.io/ai-news-board/</link>
+    <link>https://ygsonnnn.github.io/ai-news-board/</link>
     <description>웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향의 한국어 핵심 요약 피드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:00:00 GMT</lastBuildDate>
-    <atom:link href="https://example.github.io/ai-news-board/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 01:38:32 GMT</lastBuildDate>
+    <atom:link href="https://ygsonnnn.github.io/ai-news-board/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[웹×AI] Playwright MCP로 E2E 테스트 자동 복구(Self-healing) 워크플로우 구축하기</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e501</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e501</guid>
+      <title>[웹×AI] unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-5601cba7ffab</link>
+      <guid isPermaLink="false">ai-news-board:5601cba7ffab</guid>
       <category>web-ai</category>
-      <pubDate>Fri, 11 Dec 2026 11:30:00 GMT</pubDate>
-      <description>• UI 마크업이나 셀렉터가 변경되어 깨진 E2E 테스트를 Playwright MCP가 접근성 트리(Accessibility Tree) 기반으로 재탐색해 자동 수정하는 아키텍처를 소개합니다.
-• 단순 DOM 경로 대신 ARIA role·label 중심 로케이터를 우선 추천하도록 프롬프트를 제약해 오탐과 깨지기 쉬운 셀렉터 생성을 60% 이상 줄였습니다.
-• CI에서 자동 생성된 패치는 바로 머지하지 않고 PR 코멘트와 트레이스 스크린샷을 첨부해 개발자가 1분 내에 승인하도록 설계했습니다.
-시사점: 프론트엔드 UI 변경이 잦은 팀에서 E2E 테스트 유지보수 병목을 줄이는 실전적인 휴먼-인-더-루프 패턴입니다.
-출처: GitHub Blog (Engineering) | 원문: https://github.blog/engineering/playwright-mcp-self-healing-e2e-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e501</description>
+      <pubDate>Sat, 12 Dec 2026 00:30:02 GMT</pubDate>
+      <description>• GeekNews에서 공개한 'unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정. And
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=38837 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5601cba7ffab</description>
     </item>
     <item>
-      <title>[AI 빅테크] Anthropic, 장기 실행 코딩 에이전트를 위한 컨텍스트 압축 및 툴 캐싱 가이드 공개</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e502</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e502</guid>
+      <title>[웹×AI] 보여주기식 정형 기법</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-aea2f4d36d46</link>
+      <guid isPermaLink="false">ai-news-board:aea2f4d36d46</guid>
+      <category>web-ai</category>
+      <pubDate>Sat, 12 Dec 2026 00:02:48 GMT</pubDate>
+      <description>• GeekNews에서 공개한 '보여주기식 정형 기법' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: AI가 정형화 작업의 어렵고 지루한 부분을 맡으면서, 소프트웨어를 더 안전하게 만들지 못하는 보여주기식 검증 이 늘어나고 있음 정형 기법은 코드가 명세나 특정 속성을 만족하는지 만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함 AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고 만으로 코드의 올바름을 믿어서는 안 됨
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=38835 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-aea2f4d36d46</description>
+    </item>
+    <item>
+      <title>[웹×AI] [웹개발 × AI] Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-3767ebdca3f4</link>
+      <guid isPermaLink="false">ai-news-board:3767ebdca3f4</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 23:52:35 GMT</pubDate>
+      <description>• Simon Willison's Weblog에서 공개한 'Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLi
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-3767ebdca3f4</description>
+    </item>
+    <item>
+      <title>[웹×AI] jank가 ClojureNative로 이름을 변경함</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-bd3a6888fc0c</link>
+      <guid isPermaLink="false">ai-news-board:bd3a6888fc0c</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 23:35:16 GMT</pubDate>
+      <description>• GeekNews에서 공개한 'jank가 ClojureNative로 이름을 변경함' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Clojure 방언인 jank 가 ClojureNative 로 이름을 바꿈. 전환은 수주에 걸쳐 진행하며, 베타 출시 전에 마칠 예정임 Rich Hickey 가 Clojure Conj 2026에서 Clojure 이름 사용을 먼저 제안했으며, 이후 ClojureNative라는 이름에 동의함 패키지 이름은 clojurenative 로, 실행 파일과 소스 파일 확장자, 리더 조건부 식별자는 clj
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=38834 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-bd3a6888fc0c</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] [AI 대기업] Google’s SynthID Detector is checking for C2PA metadata now</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-bf81f85f80fb</link>
+      <guid isPermaLink="false">ai-news-board:bf81f85f80fb</guid>
       <category>ai-bigtech</category>
-      <pubDate>Fri, 11 Dec 2026 09:15:00 GMT</pubDate>
-      <description>• 수십 회 이상의 툴 호출이 이어지는 코딩 에이전트에서 입력 토큰 비용과 지연 시간을 줄이기 위한 계층적 컨텍스트 요약 전략을 공개했습니다.
-• 도구 스키마와 시스템 프롬프트를 고정 접두사(prefix)로 분리하고, 탐색 로그만 주기적으로 압축하면 캐시 적중률을 85% 이상 유지할 수 있다고 설명합니다.
-• 파일 수정 전후의 핵심 diff와 테스트 결과만 장기 메모리에 남기는 패턴이 환각 감소에도 가장 효과적이었습니다.
-시사점: 장시간 작업하는 에이전트 시스템을 운영할 때 비용과 정확도를 동시에 잡는 핵심 프롬프트·캐싱 설계 기준을 제시합니다.
-출처: Anthropic Engineering | 원문: https://www.anthropic.com/engineering/context-compaction-coding-agents-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e502</description>
+      <pubDate>Fri, 11 Dec 2026 23:13:05 GMT</pubDate>
+      <description>• The Verge AI에서 공개한 'Google’s SynthID Detector is checking for C2PA metadata now' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: The Verge AI | 원문: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-bf81f85f80fb</description>
     </item>
     <item>
-      <title>[스트리밍] 치지직, 초저지연 스트리밍 확대 및 파트너 스트리머 수익 정산 리포트 개편</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e503</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e503</guid>
-      <category>streaming</category>
-      <pubDate>Fri, 11 Dec 2026 06:40:00 GMT</pubDate>
-      <description>• 네이버 치지직이 주요 게임·토크 카테고리를 중심으로 2초 내외 초저지연(Low-Latency) 송출 적용 대상을 일반 프로 등급까지 단계적으로 확대합니다.
-• 파트너 및 프로 스트리머 대시보드에 후원·구독·광고 수익을 방송 회차별로 비교할 수 있는 상세 정산 리포트가 추가되었습니다.
-• 클립 자동 추천 알고리즘도 개선해 방송 종료 후 10분 이내에 주요 하이라이트 구간을 숏폼으로 편집·게시할 수 있습니다.
-시사점: 국내 양강 체제(치지직 vs SOOP) 속에서 실시간 소통 지연 단축과 숏폼 클립 연계가 핵심 체류시간 경쟁 포인트로 자리잡고 있습니다.
-출처: Google News KR | 원문: https://news.naver.com/chzzk-low-latency-creator-report-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e503</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] COVER, 차세대 대형 모션캡처 스튜디오 증설 및 글로벌 머천다이징 물류 직영화 발표</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e504</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e504</guid>
+      <title>[버튜버 MCN] [버튜버 MCN] 待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!?</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-63a34da243e8</link>
+      <guid isPermaLink="false">ai-news-board:63a34da243e8</guid>
       <category>vtuber-mcn</category>
-      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
-      <description>• 홀로라이브 프로덕션 운영사 COVER가 동시 12명 풀트래킹과 실시간 카메라 트래킹을 지원하는 추가 3D 스튜디오 증설 계획을 공식 발표했습니다.
-• 북미·동남아 팬덤의 배송 지연 불만을 해소하기 위해 주요 거점 물류 파트너를 재편하고, 상설 오프라인 팝업 운영을 확대할 예정입니다.
-• IR 자료에 따르면 3D 라이브 제작 슬롯 확대가 연내 대형 프로젝트 및 기업 타이업 매출 성장의 핵심 병목 해소에 직결된다고 밝혔습니다.
-시사점: 대형 버튜버 MCN의 경쟁력이 탤런트 확보를 넘어 자체 3D 제작 캐파와 글로벌 커머스 인프라 내재화로 이동하고 있습니다.
-출처: COVER 공식 뉴스·IR | 원문: https://cover-corp.com/news/detail/studio-expansion-global-logistics-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e504</description>
+      <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+      <description>• PANORA에서 공개한 '待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!?' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: アニメーション映画「超かぐや姫！」の世界観をモチーフにしたオンライン空間「VRツクヨミワールド」が12月12日0時にオープンする（ワールドのURL）。 ユーザーは無料で使えるメタバース「VRChat」にログインし、VRツ The post 待望のVRツクヨミワールドが12/12オープン VRChatで再現の「超かぐや姫！」がそのまますぎて、無料でいいの!? first appeared on PANORA .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: PANORA | 원문: https://panora.tokyo/archives/166233 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-63a34da243e8</description>
     </item>
     <item>
-      <title>[웹×AI] 빌드 단계 없이 정적 웹 앱을 빠르게 유지보수하는 모던 Vanilla JS 설계 패턴</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e505</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e505</guid>
-      <category>web-ai</category>
-      <pubDate>Thu, 10 Dec 2026 22:10:00 GMT</pubDate>
-      <description>• 복잡한 번들러 없이 ES 모듈, CSS Custom Properties, 네이티브 URLSearchParams만으로 경량 대시보드를 구축하는 실무 사례를 정리합니다.
-• 상태 변경 지점을 단일 스토어 객체와 순수 렌더 함수로 모으면 프레임워크 없이도 예측 가능한 UI 업데이트와 쉬운 디버깅이 가능합니다.
-• 초기 로딩 크기를 30KB 이하로 유지할 수 있어 GitHub Pages·Cloudflare Pages 같은 정적 호스팅에서 체감 속도가 크게 향상됩니다.
-시사점: 읽기 중심 정보 게시판이나 개인 도구는 무거운 SPA 프레임워크보다 Zero-build 정적 구조가 장기 유지보수에 유리합니다.
-출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/10/zero-build-vanilla-js-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e505</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] Google DeepMind, 장문 추론과 멀티모달 에이전트 성능을 강화한 Gemini 차세대 업데이트 공개</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e506</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e506</guid>
+      <title>[AI 빅테크] [AI 대기업] Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-cfa0ae296747</link>
+      <guid isPermaLink="false">ai-news-board:cfa0ae296747</guid>
       <category>ai-bigtech</category>
-      <pubDate>Thu, 10 Dec 2026 16:30:00 GMT</pubDate>
-      <description>• Google DeepMind가 긴 문서·코드베이스·영상을 한 번에 처리하면서 다단계 도구 호출 정확도를 높인 차세대 추론 최적화 결과를 공개했습니다.
-• 구조화 JSON 출력 준수율과 비영어권(한국어·일본어 포함) 기술 문서 요약 충실도가 이전 세대 대비 눈에 띄게 개선되었습니다.
-• 저지연 Flash 계열 모델에도 경량 사고(thinking) 예산 조절 옵션이 도입되어 비용 대비 품질을 작업별로 세밀하게 제어할 수 있습니다.
-시사점: 다국어 뉴스 요약 및 배치 파이프라인처럼 비용 민감도가 높은 자동화 워크로드에서 경량 추론 모델의 실용성이 한층 높아졌습니다.
-출처: Google DeepMind Blog | 원문: https://deepmind.google/blog/gemini-long-horizon-reasoning-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e506</description>
+      <pubDate>Fri, 11 Dec 2026 22:36:00 GMT</pubDate>
+      <description>• NVIDIA Technical Blog에서 공개한 'Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: NVIDIA Technical Blog | 원문: https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-cfa0ae296747</description>
     </item>
     <item>
-      <title>[스트리밍] 도완고(DWANGO), 니코니코 생방송 채널 수익 배분 모델 개편 및 크리에이터 도구 업데이트</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e507</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e507</guid>
+      <title>[웹×AI] [웹개발 × AI] GPT-6.3 Astra</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-7ffe01c610ec</link>
+      <guid isPermaLink="false">ai-news-board:7ffe01c610ec</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 22:30:41 GMT</pubDate>
+      <description>• Simon Willison's Weblog에서 공개한 'GPT-6.3 Astra' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neo
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/11/gpt-63-astra | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-7ffe01c610ec</description>
+    </item>
+    <item>
+      <title>[웹×AI] Pi용 모델 게이트웨이 Radius 정식 출시, 월 15달러부터</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-bbc3f4568278</link>
+      <guid isPermaLink="false">ai-news-board:bbc3f4568278</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 21:42:46 GMT</pubDate>
+      <description>• GeekNews에서 공개한 'Pi용 모델 게이트웨이 Radius 정식 출시, 월 15달러부터' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함 Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음 월 15~195달러 멤버십
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=38830 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-bbc3f4568278</description>
+    </item>
+    <item>
+      <title>[웹×AI] [웹개발 × AI] datasette-graphql 3.2a0</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-da23a289cd11</link>
+      <guid isPermaLink="false">ai-news-board:da23a289cd11</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 21:16:05 GMT</pubDate>
+      <description>• Simon Willison's Weblog에서 공개한 'datasette-graphql 3.2a0' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated i
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/11/datasette-graphql | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-da23a289cd11</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] [AI 대기업] OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-0377ef84a0e9</link>
+      <guid isPermaLink="false">ai-news-board:0377ef84a0e9</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Fri, 11 Dec 2026 21:05:42 GMT</pubDate>
+      <description>• The Verge AI에서 공개한 'OpenAI says GPT-6.3 Astra now natively understands video and audio' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: The Verge AI | 원문: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-0377ef84a0e9</description>
+    </item>
+    <item>
+      <title>[스트리밍] [스트리밍 플랫폼] Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups - Goal.com</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-3f2cfc69d880</link>
+      <guid isPermaLink="false">ai-news-board:3f2cfc69d880</guid>
       <category>streaming</category>
-      <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
-      <description>• 도완고가 니코니코 생방송 유료 채널 및 기프트 정산 구조를 단순화하고, 신규·중견 스트리머 대상 초기 수수료 감면 프로그램을 도입합니다.
-• 외부 OBS 플러그인 연동 API와 댓글 오버레이 커스터마이징 기능을 확충해 유튜브·트위치 동시 송출 스트리머의 진입 장벽을 낮췄습니다.
-• 모바일 앱의 백그라운드 재생 안정성과 타임시프트 탐색 속도도 함께 개선되어 장기 아카이브 시청 편의성이 높아졌습니다.
-시사점: 일본 토종 스트리밍 플랫폼들이 유튜브·트위치 중심 시장에서 동시 송출 친화 정책과 팬 커뮤니티 수익화로 차별화를 꾀하고 있습니다.
-출처: ITmedia NEWS | 원문: https://www.itmedia.co.jp/news/articles/2612/10/niconico-creator-update-sample.html | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e507</description>
+      <pubDate>Fri, 11 Dec 2026 19:59:20 GMT</pubDate>
+      <description>• Google News (Twitch / Kick / Live)에서 공개한 'Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups - Goal.com' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Udinese vs Frosinone: TV channel, live stream, kick-off time and line-ups Goal.com
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Google News (Twitch / Kick / Live) | 원문: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlNDd1JoeTBpb1ZqWFVCYm05QUg1bmx2VHFXRVExMHVuZ3hleU54S2g2RHQySTJlNjJkd0h1UEVBQng4R3RJSy1kWlZSajVKQWJtcU9teDdSbUR6clFRdjljQkV3QXNMelVnZVk4RUJIMEZpMjV2eVg0dVRNbDd6dG1PQjZMZk50TVYtOG8xNVFPMFRqeXY1UEVxX0tXdG1PT0J2d0J4c3pjVGxoOVRVaGpnNWo5ZUVKRzVj | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-3f2cfc69d880</description>
     </item>
     <item>
-      <title>[버튜버 MCN] ANYCOLOR, 분기 실적 발표… 커머스·이벤트 매출 호조와 신규 유닛 육성 전략 강조</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e508</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e508</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Thu, 10 Dec 2026 07:45:00 GMT</pubDate>
-      <description>• 니지산지 운영사 ANYCOLOR가 발표한 분기 실적에서 대형 콘서트·페스티벌 티켓과 시즌 기획 커머스 부문이 영업이익률을 견인했습니다.
-• 영어권(NIJISANJI EN)은 무리한 외형 확장 대신 기존 핵심 IP의 이벤트·협업 수익성 개선에 집중하는 기조를 유지한다고 설명했습니다.
-• 신규 기수 데뷔 전 제작·매니지먼트 인력 비율을 보강해 데뷔 초기 6개월 안착률을 높이는 내부 프로세스를 정착시켰습니다.
-시사점: 버튜버 MCN 상장사들이 단순 데뷔 숫자 경쟁에서 IP당 생애가치(LTV)와 오프라인 이벤트 수익성 극대화 단계로 진입했습니다.
-출처: PANORA | 원문: https://panora.tokyo/archives/anycolor-quarterly-ir-summary-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e508</description>
-    </item>
-    <item>
-      <title>[웹×AI] AI 코딩 도구를 팀 레거시 코드 리팩토링에 안전하게 적용하는 5단계 체크리스트</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e509</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e509</guid>
-      <category>web-ai</category>
-      <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
-      <description>• 레거시 모듈을 AI에게 통째로 재작성시키기 전에 먼저 특성화 테스트(Characterization Test)로 현재 입출력 계약을 고정해야 한다고 강조합니다.
-• 한 번의 프롬프트에 구조 변경과 동작 변경을 섞지 말고, 작은 커밋 단위로 정적 분석·타입 검사·회귀 테스트를 자동 게이트로 엮는 방법을 제안합니다.
-• AI가 생성한 추상화가 불필요한 간접 계층을 늘리지 않도록 코드 리뷰 시 '삭제할 수 있는 코드' 관점을 우선 점검할 것을 권고합니다.
-시사점: AI가 코드 작성 속도를 높일수록 테스트 안전망과 작은 단계 분리 같은 고전적 리팩토링 규율의 중요성이 더 커집니다.
-출처: Martin Fowler | 원문: https://martinfowler.com/articles/ai-legacy-refactoring-checklist-sample.html | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e509</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] OpenAI, 에이전트 평가 벤치마크와 프로덕션 관측성(Observability) API 확장 발표</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e510</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e510</guid>
+      <title>[AI 빅테크] [AI 대기업] Introducing GPT‑6.3 Astra</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-c530ccf18939</link>
+      <guid isPermaLink="false">ai-news-board:c530ccf18939</guid>
       <category>ai-bigtech</category>
-      <pubDate>Wed, 09 Dec 2026 20:15:00 GMT</pubDate>
-      <description>• OpenAI가 다단계 에이전트 워크플로우의 툴 호출 성공률, 지연 분포, 비용 이상치를 자동 추적하는 평가·관측성 도구를 확장했습니다.
-• 개발자가 실제 프로덕션 트레이스 일부를 익명화해 회귀 평가 데이터셋으로 원클릭 변환하고 모델 교체 전 A/B 검증을 수행할 수 있습니다.
-• 구조화 출력(Structured Outputs) 스키마 검증 실패 원인 리포트가 세분화되어 파이프라인 디버깅 시간을 줄여줍니다.
-시사점: 프론티어 모델 경쟁이 벤치마크 점수를 넘어 프로덕션 에이전트의 평가·모니터링·안정성 생태계로 확장되고 있습니다.
-출처: OpenAI News | 원문: https://openai.com/news/agent-evals-observability-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e510</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <description>• OpenAI News에서 공개한 'Introducing GPT‑6.3 Astra' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: OpenAI News | 원문: https://openai.com/index/introducing-gpt-6-3-astra | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c530ccf18939</description>
     </item>
     <item>
-      <title>[스트리밍] YouTube Live, 세로형·가로형 동시 스트리밍 및 슈퍼챗·멤버십 통합 알림 개선</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e511</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e511</guid>
+      <title>[스트리밍] [스트리밍 플랫폼] Agent00 is taking his Twitch chat courtside for the NBA Cup final - Mashable</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-19d01a621706</link>
+      <guid isPermaLink="false">ai-news-board:19d01a621706</guid>
       <category>streaming</category>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-      <description>• YouTube Live가 단일 인코더 또는 멀티 트랙 입력으로 가로형 본방송과 세로형 쇼츠 피드 라이브를 동시 송출하는 기능을 본격 확대합니다.
-• 실시간 채팅 내 슈퍼챗·멤버십 가입·선물 멤버십 알림이 하나의 크리에이터 활동 피드로 통합되어 방송 중 놓침을 줄였습니다.
-• 쇼츠 피드를 통한 신규 시청자 유입이 일반 라이브 대비 평균 2배 이상 높아 중견 크리에이터의 신규 유입 창구로 주목받고 있습니다.
-시사점: 유튜브가 쇼츠 알고리즘과 라이브 스트리밍을 직접 결합하면서 타 플랫폼 대비 압도적인 신규 시청자 발견(Discovery) 우위를 강화하고 있습니다.
-출처: YouTube Official Blog | 원문: https://blog.youtube/news-and-events/dual-format-youtube-live-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e511</description>
+      <pubDate>Fri, 11 Dec 2026 17:07:23 GMT</pubDate>
+      <description>• Google News (Twitch / Kick / Live)에서 공개한 'Agent00 is taking his Twitch chat courtside for the NBA Cup final - Mashable' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Agent00 is taking his Twitch chat courtside for the NBA Cup final Mashable
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Google News (Twitch / Kick / Live) | 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9vaDhjbmVqS1Y2NVY3V2ZBSUVzdS0zb2Foc1Qzb0UzRVBSX0JsOWMxZGRMaVlNYTdOSDkxSGJNOFN2MHFJRmpwS2I4bTJBN2NXak1RUTdqSmdWRXhUaWJ6bWZTa1o2ZUFNN1p0SG1R | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-19d01a621706</description>
     </item>
     <item>
-      <title>[버튜버 MCN] Brave group, VSPO! 글로벌 확장과 유럽·아시아 현지 거점 협업 프로젝트 본격화</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e512</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e512</guid>
+      <title>[버튜버 MCN] [버튜버 MCN] 8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-f2471b025da7</link>
+      <guid isPermaLink="false">ai-news-board:f2471b025da7</guid>
       <category>vtuber-mcn</category>
-      <pubDate>Wed, 09 Dec 2026 09:50:00 GMT</pubDate>
-      <description>• e스포츠 특화 버튜버 프로젝트 'VSPO!(부이스포)'를 운영하는 Brave group이 해외 지사 네트워크를 활용한 다언어 대회·공동 이벤트를 확대합니다.
-• 일본 내 굿즈·오프라인 이벤트 성공 공식을 영어권 및 아시아권 팬덤에 현지화 적용하고, 게임 퍼블리셔와의 장기 스폰서십을 강화하고 있습니다.
-• 자체 기술 자회사를 통해 저지연 모션 트래킹과 멀티 앵글 e스포츠 관전 연출 도구를 그룹 산하 레이블 전반에 공유할 계획입니다.
-시사점: COVER·ANYCOLOR 양강 체제 속에서 Brave group이 'e스포츠+멀티 레이블+해외 현지화' 전략으로 제3극 입지를 굳히고 있습니다.
-출처: MoguLive | 원문: https://www.moguravr.com/brave-group-vspo-global-project-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e512</description>
+      <pubDate>Fri, 11 Dec 2026 16:07:16 GMT</pubDate>
+      <description>• Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 '8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ - Dtimes' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 8名の描き下ろし衣装が全2弾で登場！カプくじオンライン「ぶいすぽっ！」×『ストリートファイター6』コラボオンラインくじ Dtimes
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMiRkFVX3lxTE55a0pscVNBakNsdmp4d0J4X1NKZTZkRFB3VUJNb0NjUlZUMjI3cFlzLXAxUTZEYWZnekFvZEdUU0xPS0J6WUE | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-f2471b025da7</description>
     </item>
     <item>
-      <title>[웹×AI] 디자인 시스템 토큰과 AI 컴포넌트 생성을 연결해 UI 일관성을 지키는 방법</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e513</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e513</guid>
-      <category>web-ai</category>
-      <pubDate>Wed, 09 Dec 2026 05:20:00 GMT</pubDate>
-      <description>• AI에게 자유롭게 CSS를 생성시키면 브랜드 컬러·간격·타이포그래피가 쉽게 틀어지므로, 디자인 토큰 JSON과 컴포넌트 명세를 컨텍스트로 제공하는 기법을 소개합니다.
-• CSS 변수(--space-*, --color-*)만 사용하도록 린트 규칙을 걸면 AI가 만든 화면도 기존 제품 디자인 언어를 자연스럽게 따릅니다.
-• Storybook과 시각 회귀 테스트를 결합해 다크모드·모바일 뷰포트 깨짐을 PR 단계에서 자동으로 걸러내는 워크플로우를 공유합니다.
-시사점: AI 기반 프론트엔드 개발에서 디자인 시스템은 선택이 아니라 AI 출력 품질을 통제하는 가장 효과적인 가드레일입니다.
-출처: Smashing Magazine | 원문: https://www.smashingmagazine.com/2026/12/design-tokens-ai-ui-consistency-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e513</description>
+      <title>[스트리밍] [스트리밍 플랫폼] 「Hollow Knight: Silksong」，大型拡張「Sea of Sorrow」の無料配信をスタート。島々を巡って宝を探し，波の下に広がる洞窟へ</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-60b4133a29b3</link>
+      <guid isPermaLink="false">ai-news-board:60b4133a29b3</guid>
+      <category>streaming</category>
+      <pubDate>Fri, 11 Dec 2026 16:02:59 GMT</pubDate>
+      <description>• 4Gamer.net에서 공개한 '「Hollow Knight: Silksong」，大型拡張「Sea of Sorrow」の無料配信をスタート。島々を巡って宝を探し，波の下に広がる洞窟へ' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: TeamCherryは本日（2026年12月12日），探索型2Dアクション「HollowKnight:Silksong」の大型拡張「SeaofSorrow」を配信した。主人公ホーネットがファールームの海へ乗り出し，島々や海底の洞窟を探索する。本編を最新版に更新すれば，追加料金なしで遊べる。
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: 4Gamer.net | 원문: https://www.4gamer.net/games/450/G045027/20261212004 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-60b4133a29b3</description>
     </item>
     <item>
-      <title>[AI 빅테크] NVIDIA, 추론 전용 저정밀도(FP4) 서빙 최적화와 오픈웨이트 모델 처리량 벤치마크 공개</title>
-      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e514</link>
-      <guid isPermaLink="false">ai-news-board:a1b2c3d4e514</guid>
+      <title>[스트리밍] [스트리밍 플랫폼] 採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-efee1d4f8651</link>
+      <guid isPermaLink="false">ai-news-board:efee1d4f8651</guid>
+      <category>streaming</category>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description>• GAME Watch에서 공개한 '採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: セガ フェイブが配信する、アーケード用ビデオゲームのコンテンツダウンロードシステム「ALL.Net P-ras MULTI バージョン3（オールネットプラスマルチ バージョン3）」(※以下「APM3」)の配信タイトルに、10月15日から新たに「M2ShotTriggers ARCADE（エムツーショットトリガーズ アーケード）」が加わった。
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/interview/2160587.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-efee1d4f8651</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] [AI 대기업] Easing power grid congestion</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-7ca95df875c0</link>
+      <guid isPermaLink="false">ai-news-board:7ca95df875c0</guid>
       <category>ai-bigtech</category>
-      <pubDate>Wed, 09 Dec 2026 01:10:00 GMT</pubDate>
-      <description>• NVIDIA가 차세대 GPU 아키텍처에서 FP4 양자화와 TensorRT-LLM 커널 최적화를 결합해 대규모 오픈웨이트 LLM의 토큰당 추론 비용을 크게 낮춘 결과를 공개했습니다.
-• 긴 컨텍스트(128K+) 프리필(prefill)과 디코드(decode) 단계를 분리 배치하는 Disaggregated Serving 구성으로 지연 시간 편차를 줄였습니다.
-• vLLM 및 주요 오픈소스 추론 엔진에도 해당 커널이 통합되어 클라우드·온프레미스 환경 모두에서 즉시 적용 가능합니다.
-시사점: 추론 단가 하락이 가속화되면서 상시 실행되는 개인·기업용 AI 자동화 파이프라인의 경제성이 빠르게 개선되고 있습니다.
-출처: NVIDIA Technical Blog | 원문: https://developer.nvidia.com/blog/fp4-open-weight-serving-benchmarks-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e514</description>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
+      <description>• Google DeepMind Blog에서 공개한 'Easing power grid congestion' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Google DeepMind Blog | 원문: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-7ca95df875c0</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] [버튜버 MCN] 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-fe9b7f0c5832</link>
+      <guid isPermaLink="false">ai-news-board:fe9b7f0c5832</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Fri, 11 Dec 2026 13:28:15 GMT</pubDate>
+      <description>• PANORA에서 공개한 '「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: ツインエンジンは12月11日、映画「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」を12月12日(土)0時に正式オープンすることを発表（VRChatワールドページ）。あわせて、「ツクヨミ」ワ The post 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン first appeared on PANORA .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: PANORA | 원문: https://panora.tokyo/archives/166545 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-fe9b7f0c5832</description>
+    </item>
+    <item>
+      <title>[스트리밍] [스트리밍 플랫폼] 「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-5f17a22cc169</link>
+      <guid isPermaLink="false">ai-news-board:5f17a22cc169</guid>
+      <category>streaming</category>
+      <pubDate>Fri, 11 Dec 2026 13:18:27 GMT</pubDate>
+      <description>• 4Gamer.net에서 공개한 '「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: HoYoverseは本日（2026年12月11日），「崩壊：スターレイル」のVer.4.8「フィルムから来た旅人」を12月23日に配信すると発表した。「ゼンレスゾーンゼロ」とのコラボではエレンとアストラ・ヤオが参戦する。アストラ・ヤオとその育成素材はログインするだけで受け取れる。
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: 4Gamer.net | 원문: https://www.4gamer.net/games/599/G059954/20261211104 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5f17a22cc169</description>
+    </item>
+    <item>
+      <title>[스트리밍] [스트리밍 플랫폼] スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-52a4592623f2</link>
+      <guid isPermaLink="false">ai-news-board:52a4592623f2</guid>
+      <category>streaming</category>
+      <pubDate>Fri, 11 Dec 2026 13:01:21 GMT</pubDate>
+      <description>• GAME Watch에서 공개한 'スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: コトブキヤは、配信番組「アルカナディア5周年記念トークライブ」にてスマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」のプレイ映像を公開した。
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/news/2164256.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-52a4592623f2</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] [버튜버 MCN] 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-49557147eca3</link>
+      <guid isPermaLink="false">ai-news-board:49557147eca3</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Fri, 11 Dec 2026 10:27:37 GMT</pubDate>
+      <description>• PANORA에서 공개한 '「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Helixes 小説家・西尾維新原作のアニメ「〈物語〉シリーズ」と、ホロライブ所属のVTuberユニット「秘密結社holoX」によるコラボレーション展示『X物語 -バツモノガタリ-』を、2027年1月3日（日）から1月 The post 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場 first appeared on PANORA .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: PANORA | 원문: https://panora.tokyo/archives/166539 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-49557147eca3</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] [버튜버 MCN] 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-604f20558741</link>
+      <guid isPermaLink="false">ai-news-board:604f20558741</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Fri, 11 Dec 2026 10:26:01 GMT</pubDate>
+      <description>• PANORA에서 공개한 '7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 株式会社GENKI 株式会社GENKI（本社：東京都港区、代表取締役社長：⼤井基⾏）は、新音楽レーベルJOI MUSIC（ヨミ：ジェイオーアイミュージック）から､7人組バーチャルアイドルグループ「FouRTe Proje The post 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース first appeared on PANORA .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: PANORA | 원문: https://panora.tokyo/archives/166533 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-604f20558741</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] [버튜버 MCN] 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-927c9f4c4280</link>
+      <guid isPermaLink="false">ai-news-board:927c9f4c4280</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Fri, 11 Dec 2026 09:30:00 GMT</pubDate>
+      <description>• MoguLive에서 공개한 '声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 2026年12月18日、声優VTuberプロジェクト「Theatre Role」から新ユニットVelvetteがデビューします。メンバーは花野井リサと榊かすみの2名。プロジェクトを展開するのは、声と物語を軸に活動するクリ […] The post 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー appeared first on Mogura VR .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: MoguLive | 원문: https://www.moguravr.com/theatre-role-velvette-debut | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-927c9f4c4280</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] [AI 대기업] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report - Anthropic</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-8f04cf795bab</link>
+      <guid isPermaLink="false">ai-news-board:8f04cf795bab</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Fri, 11 Dec 2026 07:22:11 GMT</pubDate>
+      <description>• Anthropic News &amp; Engineering (Google News)에서 공개한 'Updating the alignment and AI R&amp;D risk assessments from our August Risk Report - Anthropic' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report Anthropic
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Anthropic News &amp; Engineering (Google News) | 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-8f04cf795bab</description>
     </item>
   </channel>
 </rss>
