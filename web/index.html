@@ -34,6 +34,22 @@
         <div class="header-meta">
           <span class="updated-at" id="updated-at" title="마지막 수집·요약 시각">불러오는 중…</span>
           <a
+            href="./sources.html"
+            class="icon-btn nav-link-btn"
+            title="카테고리별 등록 뉴스 공급원 목록 보기"
+          >
+            <span>공급원</span>
+          </a>
+          <button
+            type="button"
+            class="icon-btn admin-trigger-btn"
+            id="admin-open-btn"
+            aria-haspopup="dialog"
+            title="관리자 모드 열기"
+          >
+            <span id="admin-btn-label">관리자</span>
+          </button>
+          <a
             href="./feed.xml"
             class="icon-btn rss-link"
             target="_blank"
@@ -58,7 +74,7 @@
 
       <nav class="category-nav" aria-label="카테고리 필터">
         <div class="category-tabs" id="category-tabs" role="tablist">
-          <!-- JS로 렌더링 -->
+          <!-- data/sources.json 기준 동적 렌더링 -->
         </div>
       </nav>
     </div>
@@ -90,12 +106,100 @@
       <strong>샘플 데이터 표시 중</strong> — 실제 GitHub Actions 수집 실행 전 UI·RSS 검증용 목 데이터입니다.
     </div>
 
+    <div class="admin-active-banner" id="admin-active-banner" hidden>
+      <span><strong>관리자 모드 활성</strong> — 각 기사에서 <code>삭제</code> 버튼으로 즉시 숨김 처리할 수 있습니다.</span>
+      <button type="button" class="text-btn" id="admin-banner-manage-btn">관리자 패널</button>
+    </div>
+
     <div class="status-box" id="status-box" role="status" hidden></div>
 
     <section class="news-feed" id="news-feed" aria-label="뉴스 목록">
       <!-- 날짜 그룹 및 뉴스 리스트 렌더링 -->
     </section>
   </main>
+
+  <!-- 관리자 모드 모달 -->
+  <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="admin-modal-title">관리자 모드</h2>
+        <button type="button" class="icon-btn" id="admin-close-btn" aria-label="닫기">×</button>
+      </div>
+
+      <p class="modal-security-note">
+        공개 정적 페이지(GitHub Pages) 특성상 브라우저 비밀번호만으로는 공용 영구 삭제가 불가합니다.
+        기본 삭제는 현재 브라우저에 즉시 숨김 처리되며, 공용 영구 반영은 <code>data/hidden.json</code> 내보내기 또는 선택 GitHub PAT 연동으로 수행할 수 있습니다.
+      </p>
+
+      <!-- 로그인 폼 -->
+      <form id="admin-login-form" class="modal-section">
+        <label class="field-label" for="admin-password-input">관리자 비밀번호 (최초 기본값: <code>1234</code>)</label>
+        <div class="inline-form-row">
+          <input
+            type="password"
+            id="admin-password-input"
+            class="field-input"
+            placeholder="비밀번호 입력"
+            autocomplete="current-password"
+          />
+          <button type="submit" class="primary-btn">로그인</button>
+        </div>
+        <p class="form-msg" id="admin-login-msg" hidden></p>
+      </form>
+
+      <!-- 로그인 후 관리 패널 -->
+      <div id="admin-dashboard" hidden>
+        <div class="modal-section admin-status-row">
+          <span class="admin-badge-ok">로그인됨</span>
+          <button type="button" class="text-btn" id="admin-logout-btn">로그아웃</button>
+        </div>
+
+        <section class="modal-section">
+          <div class="section-head">
+            <h3>숨긴 기사 관리</h3>
+            <span class="muted-small" id="admin-hidden-summary"></span>
+          </div>
+          <div class="hidden-list" id="admin-hidden-list"></div>
+          <div class="button-row">
+            <button type="button" class="text-btn" id="admin-export-hidden-btn">hidden.json 다운로드</button>
+            <button type="button" class="text-btn" id="admin-copy-hidden-btn">hidden.json 복사</button>
+            <button type="button" class="text-btn subtle-btn" id="admin-restore-all-btn">로컬 숨김 전체 복구</button>
+          </div>
+        </section>
+
+        <section class="modal-section">
+          <h3>비밀번호 변경</h3>
+          <form id="admin-pw-change-form" class="stack-form">
+            <input type="password" id="admin-pw-current" class="field-input" placeholder="현재 비밀번호" autocomplete="current-password" />
+            <input type="password" id="admin-pw-next" class="field-input" placeholder="새 비밀번호 (4자 이상)" autocomplete="new-password" />
+            <input type="password" id="admin-pw-confirm" class="field-input" placeholder="새 비밀번호 확인" autocomplete="new-password" />
+            <div class="button-row">
+              <button type="submit" class="text-btn">비밀번호 변경</button>
+            </div>
+            <p class="form-msg" id="admin-pw-msg" hidden></p>
+          </form>
+        </section>
+
+        <section class="modal-section">
+          <h3>선택: GitHub PAT 공용 영구 삭제 연동 (옵션)</h3>
+          <p class="muted-small">
+            입력한 PAT는 현재 브라우저 <code>localStorage</code>에만 저장되며 코드·레포에 노출되지 않습니다. (권한: Fine-grained <code>Contents: Write</code>)
+          </p>
+          <form id="admin-gh-form" class="stack-form">
+            <input type="text" id="admin-gh-repo" class="field-input" placeholder="owner/repo (예: ygSonnnn/ai-news-board)" />
+            <input type="text" id="admin-gh-branch" class="field-input" placeholder="브랜치 (기본: main)" />
+            <input type="password" id="admin-gh-pat" class="field-input" placeholder="GitHub Fine-grained PAT (미설정 시 로컬 숨김만 사용)" autocomplete="off" />
+            <div class="button-row">
+              <button type="submit" class="text-btn">PAT 설정 저장</button>
+              <button type="button" class="text-btn" id="admin-gh-sync-btn">지금 hidden.json 커밋</button>
+              <button type="button" class="text-btn subtle-btn" id="admin-gh-clear-btn">PAT 삭제</button>
+            </div>
+            <p class="form-msg" id="admin-gh-msg" hidden></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">

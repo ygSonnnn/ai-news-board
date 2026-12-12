@@ -233,9 +233,15 @@ ai-news-board/
 │   └── sources.yaml                  # 4개 카테고리별 RSS/피드·키워드 필터·상한 설정
 ├── data/
 │   ├── latest.json                   # 최근 요약 항목 (웹 초기 로딩용)
-│   ├── seen.json                     # URL 해시 기반 중복 방지 인덱스
+│   ├── seen.json                     # URL 해시 기반 중복 방지 인덱스 (365일 TTL 정리)
+│   ├── sources.json                  # config/sources.yaml → 동적 카테고리·공급원 UI 카탈로그
+│   ├── hidden.json                   # 관리자 영구 숨김 기사 ID 목록 (파이프라인 자동 제외)
 │   └── items/
 │       └── YYYY-MM.json              # 월별 아카이브 데이터
+├── docs/
+│   ├── ADD_TOPIC.md                  # AI 에이전트용 새 주제 추가 절차서
+│   ├── ADD_SOURCE.md                 # AI 에이전트용 새 뉴스 공급원 추가·수정 절차서
+│   └── RATING_AND_TIER_PLAN.md       # 공용 별점(1~5점, Last-Write-Wins) & 티어 시스템 계획서
 ├── src/
 │   ├── __init__.py
 │   ├── config_loader.py              # sources.yaml 로드 및 스키마 검증
@@ -245,9 +251,11 @@ ai-news-board/
 │   ├── publisher.py                  # data/*.json 원자적 갱신 + web/feed.xml (RSS 2.0) 생성
 │   └── pipeline.py                   # CLI 진입점 (--dry-run, --mock-llm, --fixture, --limit, --site-url)
 ├── web/
-│   ├── index.html                    # GeekNews 스타일 메인 페이지 (noindex, RSS 링크 포함)
-│   ├── styles.css                    # 경량 반응형 + 다크모드 CSS
-│   ├── app.js                        # 필터·검색·펼침/접기·permalink(#item-id) 렌더링
+│   ├── index.html                    # GeekNews 스타일 메인 페이지 (noindex, 동적 탭, 관리자 모드)
+│   ├── sources.html                  # 카테고리별 등록 뉴스 공급원 정리 페이지
+│   ├── styles.css                    # 경량 반응형 + 다크모드 + 관리자/공급원 UI CSS
+│   ├── app.js                        # 동적 카테고리·검색·펼침/접기·permalink·관리자 모드
+│   ├── sources.js                    # data/sources.json 기반 공급원 페이지 렌더링
 │   ├── robots.txt                    # 검색엔진 크롤링 차단 (Disallow: /)
 │   └── feed.xml                      # 표준 RSS 2.0 피드 (파이프라인 자동 생성)
 └── tests/
@@ -299,5 +307,12 @@ ai-news-board/
   - GitHub Actions `collect-and-publish` 워크플로우 수동 실행(`workflow_dispatch`)으로 실데이터 첫 발행 트리거
   - 배포된 실제 웹 URL(데스크톱·모바일)에서 목록 가독성, 카테고리 필터, 검색, 요약 품질, `robots.txt`, `feed.xml`, `#item-<id>` 앵커 동작 최종 확인
 
-### 6단계: Phase 2 — 홈서버 로컬 RSS 구독 알림 연동 (공개 레포 외부)
-- 공개 레포 변경 없이 홈서버 로컬 별도 스크립트가 `https://<username>.github.io/ai-news-board/feed.xml`을 주기적으로 읽어 신규 `<guid>` 항목만 알림 전송하도록 별도 구성합니다.
+### 6단계: Phase 2 — 동적 주제/공급원 UI · 관리자 모드 · 외부 RSS 알림 분리
+- 🟢 **AI 단독** *(구현 완료)*:
+  - AI 에이전트 표준 절차서([docs/ADD_TOPIC.md](./docs/ADD_TOPIC.md), [docs/ADD_SOURCE.md](./docs/ADD_SOURCE.md)) 작성
+  - `data/sources.json` 자동 생성 + 동적 카테고리 탭 + 공급원 정리 페이지(`web/sources.html`) + `seen.json` 365일 TTL 정리
+  - 관리자 모드(초기 비밀번호 `1234`, 비밀번호 변경, 로컬 즉시 삭제·복구·`hidden.json` 내보내기·선택 GitHub PAT 영구 커밋) + `data/hidden.json` 파이프라인 제외 연동
+  - 공개 레포 외부의 별도 로컬 구독 스크립트가 `feed.xml`을 읽어 개인 알림을 처리하는 구조로 완전 분리
+
+### 7단계: Phase 3 — 공용 별점(1~5점, Last-Write-Wins) & 기사 티어 시스템(S/A/B/C)
+- 상세 아키텍처 대안 비교, 데이터 스키마, 단계별 계획은 [docs/RATING_AND_TIER_PLAN.md](./docs/RATING_AND_TIER_PLAN.md) 참조.

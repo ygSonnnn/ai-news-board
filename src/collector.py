@@ -37,6 +37,16 @@ class RawEntry:
     published_at: str  # ISO-8601 UTC string ending in 'Z'
 
 
+@dataclass(frozen=True)
+class SourceRunStat:
+    source_id: str
+    category: str
+    status: str  # "ok" | "error" | "disabled" | "idle"
+    fetched: int = 0
+    error: str = ""
+    checked_at: str = ""
+
+
 def strip_html(raw: str | None) -> str:
     """Remove HTML markup and normalize whitespace."""
     if not raw:
@@ -244,6 +254,68 @@ def fetch_feed_bytes(url: str, timeout_sec: float, user_agent: str) -> bytes:
         return resp.read()
 
 
+def collect_from_sources_with_stats(
+    config: SourcesConfig,
+    timeout_sec: float | None = None,
+    fetcher: Callable[[str, float, str], bytes] = fetch_feed_bytes,
+    now_utc: datetime | None = None,
+) -> tuple[list[RawEntry], list[str], dict[str, SourceRunStat]]:
+    """Collect entries across all enabled sources with soft-fail isolation and per-source stats."""
+    effective_timeout = timeout_sec if timeout_sec is not None else config.defaults.feed_timeout_sec
+    user_agent = config.defaults.user_agent
+    checked_at = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
+    collected: list[RawEntry] = []
+    warnings: list[str] = []
+    stats: dict[str, SourceRunStat] = {}
+
+    for cat_key, cat_cfg in config.categories.items():
+        for src in cat_cfg.sources:
+            if not src.enabled:
+                stats[src.id] = SourceRunStat(
+                    source_id=src.id,
+                    category=cat_key,
+                    status="disabled",
+                    fetched=0,
+                    checked_at=checked_at,
+                )
+                continue
+            try:
+                raw_bytes = fetcher(src.url, effective_timeout, user_agent)
+                entries = parse_feed_xml(raw_bytes, src, cat_key, now_utc=now_utc)
+                collected.extend(entries)
+                stats[src.id] = SourceRunStat(
+                    source_id=src.id,
+                    category=cat_key,
+                    status="ok",
+                    fetched=len(entries),
+                    checked_at=checked_at,
+                )
+            except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError, ValueError) as exc:
+                warnings.append(f"[{cat_key}/{src.id}] 수집 실패 (스킵): {exc}")
+                stats[src.id] = SourceRunStat(
+                    source_id=src.id,
+                    category=cat_key,
+                    status="error",
+                    fetched=0,
+                    error=str(exc)[:200],
+                    checked_at=checked_at,
+                )
+            except Exception as exc:  # pragma: no cover - defensive soft-fail
+                warnings.append(f"[{cat_key}/{src.id}] 예기치 않은 수집 오류 (스킵): {exc}")
+                stats[src.id] = SourceRunStat(
+                    source_id=src.id,
+                    category=cat_key,
+                    status="error",
+                    fetched=0,
+                    error=str(exc)[:200],
+                    checked_at=checked_at,
+                )
+
+    return collected, warnings, stats
+
+
 def collect_from_sources(
     config: SourcesConfig,
     timeout_sec: float | None = None,
@@ -251,24 +323,12 @@ def collect_from_sources(
     now_utc: datetime | None = None,
 ) -> tuple[list[RawEntry], list[str]]:
     """Collect entries across all enabled sources with per-source soft-fail isolation."""
-    effective_timeout = timeout_sec if timeout_sec is not None else config.defaults.feed_timeout_sec
-    user_agent = config.defaults.user_agent
-    collected: list[RawEntry] = []
-    warnings: list[str] = []
-
-    for cat_key, cat_cfg in config.categories.items():
-        for src in cat_cfg.sources:
-            if not src.enabled:
-                continue
-            try:
-                raw_bytes = fetcher(src.url, effective_timeout, user_agent)
-                entries = parse_feed_xml(raw_bytes, src, cat_key, now_utc=now_utc)
-                collected.extend(entries)
-            except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError, ValueError) as exc:
-                warnings.append(f"[{cat_key}/{src.id}] 수집 실패 (스킵): {exc}")
-            except Exception as exc:  # pragma: no cover - defensive soft-fail
-                warnings.append(f"[{cat_key}/{src.id}] 예기치 않은 수집 오류 (스킵): {exc}")
-
+    collected, warnings, _ = collect_from_sources_with_stats(
+        config,
+        timeout_sec=timeout_sec,
+        fetcher=fetcher,
+        now_utc=now_utc,
+    )
     return collected, warnings
 
 

@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Sequence
 
-from src.collector import collect_from_fixture, collect_from_sources
+from src.collector import SourceRunStat, collect_from_fixture, collect_from_sources_with_stats
 from src.config_loader import load_sources_config
 from src.dedup import filter_and_dedup
 from src.publisher import (
@@ -19,6 +19,7 @@ from src.publisher import (
     load_json_safe,
     publish_items,
     rebuild_feed_from_latest,
+    rebuild_sources_catalog,
 )
 from src.summarizer import BaseSummarizer, GeminiSummarizer, MockSummarizer, SummarizedItem
 
@@ -61,10 +62,13 @@ def run_pipeline(
 
     config = load_sources_config(config_path)
 
+    source_stats: dict[str, SourceRunStat] | None = None
     if fixture_path is not None:
         raw_entries, warnings = collect_from_fixture(fixture_path, config, now_utc=ref_now)
     else:
-        raw_entries, warnings = collect_from_sources(config, now_utc=ref_now)
+        raw_entries, warnings, source_stats = collect_from_sources_with_stats(
+            config, now_utc=ref_now
+        )
 
     seen_raw = load_json_safe(data_dir / "seen.json", {})
     seen_map = seen_raw if isinstance(seen_raw, dict) else {}
@@ -108,15 +112,23 @@ def run_pipeline(
                 feed_path=feed_path,
                 site_base_url=site_base_url,
                 now_utc=ref_now,
+                source_stats=source_stats,
             )
-        elif not feed_path.is_file() and (data_dir / "latest.json").is_file():
-            # Ensure feed.xml exists even on a zero-new-items run
-            rebuild_feed_from_latest(
-                data_dir / "latest.json",
-                feed_path,
-                site_base_url=site_base_url,
-                categories_meta=config.categories,
+        else:
+            # Keep sources.json catalog & feed.xml synced even on zero-new-items runs
+            rebuild_sources_catalog(
+                config,
+                data_dir=data_dir,
+                source_stats=source_stats,
+                now_utc=ref_now,
             )
+            if (data_dir / "latest.json").is_file():
+                rebuild_feed_from_latest(
+                    data_dir / "latest.json",
+                    feed_path,
+                    site_base_url=site_base_url,
+                    categories_meta=config.categories,
+                )
 
     return PipelineReport(
         raw_count=len(raw_entries),
@@ -206,13 +218,17 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     if args.rebuild_feed_only:
         config = load_sources_config(args.config)
+        sources_path = rebuild_sources_catalog(config, data_dir=args.data_dir)
         count = rebuild_feed_from_latest(
             args.data_dir / "latest.json",
             args.feed_out,
             site_base_url=site_url,
             categories_meta=config.categories,
         )
-        print(f"[OK] Rebuilt {args.feed_out} from {args.data_dir / 'latest.json'} ({count} items)")
+        print(
+            f"[OK] Rebuilt {sources_path} and {args.feed_out} from "
+            f"{args.data_dir / 'latest.json'} ({count} items)"
+        )
         return 0
 
     report = run_pipeline(

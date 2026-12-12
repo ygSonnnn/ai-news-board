@@ -1,23 +1,31 @@
-/* AI News Board — Zero-build Vanilla JS Frontend */
+/* AI News Board — Zero-build Vanilla JS Frontend (Dynamic Categories + Admin Mode) */
 (function () {
   "use strict";
 
-  const CATEGORIES = [
-    { key: "all", label: "전체", shortLabel: "전체" },
+  const FALLBACK_CATEGORIES = [
     { key: "web-ai", label: "웹개발 × AI", shortLabel: "웹×AI" },
     { key: "streaming", label: "스트리밍 플랫폼", shortLabel: "스트리밍" },
     { key: "vtuber-mcn", label: "버튜버 MCN", shortLabel: "버튜버 MCN" },
     { key: "ai-bigtech", label: "AI 대기업", shortLabel: "AI 빅테크" },
   ];
 
-  const CATEGORY_MAP = Object.fromEntries(CATEGORIES.map((c) => [c.key, c]));
-  const VALID_CAT_KEYS = new Set(CATEGORIES.map((c) => c.key));
+  const BUILTIN_BADGE_KEYS = new Set(["web-ai", "streaming", "vtuber-mcn", "ai-bigtech"]);
 
   const STORAGE_THEME = "ainews:theme";
   const STORAGE_READ = "ainews:read_ids";
   const STORAGE_EXPAND_ALL = "ainews:expand_all";
+  const STORAGE_ADMIN_PW_HASH = "ainews:admin_pw_hash";
+  const STORAGE_ADMIN_SESSION = "ainews:admin_session";
+  const STORAGE_ADMIN_HIDDEN = "ainews:admin_hidden_ids";
+  const STORAGE_ADMIN_GH_CFG = "ainews:admin_gh_cfg";
+
+  // SHA-256("1234")
+  const DEFAULT_ADMIN_PW_HASH =
+    "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4";
 
   const state = {
+    categories: [{ key: "all", label: "전체", shortLabel: "전체" }, ...FALLBACK_CATEGORIES],
+    categoryMap: {},
     items: [],
     isSample: false,
     updatedAt: null,
@@ -27,7 +35,16 @@
     expandedIds: new Set(),
     readIds: new Set(),
     highlightedId: null,
+    publicHiddenIds: new Set(),
+    localHiddenIds: new Set(),
+    adminLoggedIn: false,
+    adminGhCfg: { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" },
   };
+
+  function rebuildCategoryMap() {
+    state.categoryMap = Object.fromEntries(state.categories.map((c) => [c.key, c]));
+  }
+  rebuildCategoryMap();
 
   const els = {
     categoryTabs: document.getElementById("category-tabs"),
@@ -46,9 +63,123 @@
     themeLabel: document.getElementById("theme-label"),
     brandHome: document.getElementById("brand-home"),
     toast: document.getElementById("toast"),
+    // Admin elements
+    adminOpenBtn: document.getElementById("admin-open-btn"),
+    adminBtnLabel: document.getElementById("admin-btn-label"),
+    adminActiveBanner: document.getElementById("admin-active-banner"),
+    adminBannerManageBtn: document.getElementById("admin-banner-manage-btn"),
+    adminModal: document.getElementById("admin-modal"),
+    adminCloseBtn: document.getElementById("admin-close-btn"),
+    adminLoginForm: document.getElementById("admin-login-form"),
+    adminPasswordInput: document.getElementById("admin-password-input"),
+    adminLoginMsg: document.getElementById("admin-login-msg"),
+    adminDashboard: document.getElementById("admin-dashboard"),
+    adminLogoutBtn: document.getElementById("admin-logout-btn"),
+    adminHiddenSummary: document.getElementById("admin-hidden-summary"),
+    adminHiddenList: document.getElementById("admin-hidden-list"),
+    adminExportHiddenBtn: document.getElementById("admin-export-hidden-btn"),
+    adminCopyHiddenBtn: document.getElementById("admin-copy-hidden-btn"),
+    adminRestoreAllBtn: document.getElementById("admin-restore-all-btn"),
+    adminPwChangeForm: document.getElementById("admin-pw-change-form"),
+    adminPwCurrent: document.getElementById("admin-pw-current"),
+    adminPwNext: document.getElementById("admin-pw-next"),
+    adminPwConfirm: document.getElementById("admin-pw-confirm"),
+    adminPwMsg: document.getElementById("admin-pw-msg"),
+    adminGhForm: document.getElementById("admin-gh-form"),
+    adminGhRepo: document.getElementById("admin-gh-repo"),
+    adminGhBranch: document.getElementById("admin-gh-branch"),
+    adminGhPat: document.getElementById("admin-gh-pat"),
+    adminGhSyncBtn: document.getElementById("admin-gh-sync-btn"),
+    adminGhClearBtn: document.getElementById("admin-gh-clear-btn"),
+    adminGhMsg: document.getElementById("admin-gh-msg"),
   };
 
   let toastTimer = null;
+
+  /* --------------------------------------------------------------------------
+   * Pure-JS SHA-256 (works identically on HTTPS, http://localhost, and tests)
+   * ----------------------------------------------------------------------- */
+  function sha256Hex(input) {
+    const str = String(input || "");
+    const bytes = [];
+    for (let i = 0; i < str.length; i++) {
+      let c = str.charCodeAt(i);
+      if (c < 0x80) {
+        bytes.push(c);
+      } else if (c < 0x800) {
+        bytes.push(0xc0 | (c >> 6), 0x80 | (c & 0x3f));
+      } else if (c >= 0xd800 && c <= 0xdbff && i + 1 < str.length) {
+        const c2 = str.charCodeAt(++i);
+        const cp = 0x10000 + (((c & 0x3ff) << 10) | (c2 & 0x3ff));
+        bytes.push(
+          0xf0 | (cp >> 18),
+          0x80 | ((cp >> 12) & 0x3f),
+          0x80 | ((cp >> 6) & 0x3f),
+          0x80 | (cp & 0x3f)
+        );
+      } else {
+        bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 0x3f), 0x80 | (c & 0x3f));
+      }
+    }
+
+    const bitLen = bytes.length * 8;
+    bytes.push(0x80);
+    while ((bytes.length % 64) !== 56) bytes.push(0);
+    const hi = Math.floor(bitLen / 0x100000000);
+    const lo = bitLen >>> 0;
+    bytes.push(
+      (hi >>> 24) & 0xff, (hi >>> 16) & 0xff, (hi >>> 8) & 0xff, hi & 0xff,
+      (lo >>> 24) & 0xff, (lo >>> 16) & 0xff, (lo >>> 8) & 0xff, lo & 0xff
+    );
+
+    const K = [
+      0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+      0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+      0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+      0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+      0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+      0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+      0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+      0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
+    ];
+    let h0 = 0x6a09e667, h1 = 0xbb67ae85, h2 = 0x3c6ef372, h3 = 0xa54ff53a;
+    let h4 = 0x510e527f, h5 = 0x9b05688c, h6 = 0x1f83d9ab, h7 = 0x5be0cd19;
+
+    const w = new Array(64);
+    const rotr = (n, x) => (x >>> n) | (x << (32 - n));
+
+    for (let offset = 0; offset < bytes.length; offset += 64) {
+      for (let i = 0; i < 16; i++) {
+        w[i] =
+          (bytes[offset + i * 4] << 24) |
+          (bytes[offset + i * 4 + 1] << 16) |
+          (bytes[offset + i * 4 + 2] << 8) |
+          bytes[offset + i * 4 + 3];
+      }
+      for (let i = 16; i < 64; i++) {
+        const s0 = rotr(7, w[i - 15]) ^ rotr(18, w[i - 15]) ^ (w[i - 15] >>> 3);
+        const s1 = rotr(17, w[i - 2]) ^ rotr(19, w[i - 2]) ^ (w[i - 2] >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+      }
+      let a = h0, b = h1, c = h2, d = h3, e = h4, f = h5, g = h6, h = h7;
+      for (let i = 0; i < 64; i++) {
+        const S1 = rotr(6, e) ^ rotr(11, e) ^ rotr(25, e);
+        const ch = (e & f) ^ (~e & g);
+        const temp1 = (h + S1 + ch + K[i] + w[i]) | 0;
+        const S0 = rotr(2, a) ^ rotr(13, a) ^ rotr(22, a);
+        const maj = (a & b) ^ (a & c) ^ (b & c);
+        const temp2 = (S0 + maj) | 0;
+        h = g; g = f; f = e; e = (d + temp1) | 0;
+        d = c; c = b; b = a; a = (temp1 + temp2) | 0;
+      }
+      h0 = (h0 + a) | 0; h1 = (h1 + b) | 0; h2 = (h2 + c) | 0; h3 = (h3 + d) | 0;
+      h4 = (h4 + e) | 0; h5 = (h5 + f) | 0; h6 = (h6 + g) | 0; h7 = (h7 + h) | 0;
+    }
+
+    return [h0, h1, h2, h3, h4, h5, h6, h7]
+      .map((n) => (n >>> 0).toString(16).padStart(8, "0"))
+      .join("");
+  }
 
   /* --------------------------------------------------------------------------
    * Storage & Theme Helpers
@@ -63,18 +194,53 @@
         }
       }
       state.expandAll = localStorage.getItem(STORAGE_EXPAND_ALL) === "1";
+
+      const rawHidden = localStorage.getItem(STORAGE_ADMIN_HIDDEN);
+      if (rawHidden) {
+        const parsedH = JSON.parse(rawHidden);
+        if (Array.isArray(parsedH)) {
+          state.localHiddenIds = new Set(parsedH.filter((id) => typeof id === "string"));
+        }
+      }
+      state.adminLoggedIn = localStorage.getItem(STORAGE_ADMIN_SESSION) === "1";
+
+      const rawGh = localStorage.getItem(STORAGE_ADMIN_GH_CFG);
+      if (rawGh) {
+        const parsedGh = JSON.parse(rawGh);
+        if (parsedGh && typeof parsedGh === "object") {
+          state.adminGhCfg = {
+            repo: String(parsedGh.repo || "ygSonnnn/ai-news-board"),
+            branch: String(parsedGh.branch || "main"),
+            pat: String(parsedGh.pat || ""),
+          };
+        }
+      }
     } catch (_) {
-      // Ignore storage failures (private browsing etc.)
+      // Ignore storage failures
     }
   }
 
   function saveReadIds() {
     try {
-      const arr = Array.from(state.readIds).slice(-500);
-      localStorage.setItem(STORAGE_READ, JSON.stringify(arr));
-    } catch (_) {
-      // Ignore storage failures
-    }
+      localStorage.setItem(STORAGE_READ, JSON.stringify(Array.from(state.readIds).slice(-500)));
+    } catch (_) {}
+  }
+
+  function saveLocalHiddenIds() {
+    try {
+      localStorage.setItem(
+        STORAGE_ADMIN_HIDDEN,
+        JSON.stringify(Array.from(state.localHiddenIds))
+      );
+    } catch (_) {}
+  }
+
+  function getStoredAdminPwHash() {
+    try {
+      const h = localStorage.getItem(STORAGE_ADMIN_PW_HASH);
+      if (h && /^[a-f0-9]{64}$/.test(h)) return h;
+    } catch (_) {}
+    return DEFAULT_ADMIN_PW_HASH;
   }
 
   function syncThemeButton() {
@@ -89,9 +255,7 @@
     document.documentElement.dataset.theme = next;
     try {
       localStorage.setItem(STORAGE_THEME, next);
-    } catch (_) {
-      // Ignore storage failures
-    }
+    } catch (_) {}
     syncThemeButton();
   }
 
@@ -102,7 +266,7 @@
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       els.toast.hidden = true;
-    }, 2200);
+    }, 2400);
   }
 
   /* --------------------------------------------------------------------------
@@ -114,19 +278,27 @@
       if (parsed.protocol === "http:" || parsed.protocol === "https:") {
         return parsed.href;
       }
-    } catch (_) {
-      // Fall through
-    }
+    } catch (_) {}
     return "#";
   }
 
   function extractDomain(rawUrl) {
     try {
-      const hostname = new URL(String(rawUrl || "")).hostname;
-      return hostname.replace(/^www\./i, "");
+      return new URL(String(rawUrl || "")).hostname.replace(/^www\./i, "");
     } catch (_) {
       return "";
     }
+  }
+
+  function badgeClassForCategory(catKey) {
+    if (BUILTIN_BADGE_KEYS.has(catKey)) {
+      return `cat-badge cat-badge--${catKey}`;
+    }
+    let hash = 0;
+    for (let i = 0; i < catKey.length; i++) {
+      hash = (hash * 31 + catKey.charCodeAt(i)) >>> 0;
+    }
+    return `cat-badge cat-badge--palette-${hash % 6}`;
   }
 
   function toKstDateParts(isoString) {
@@ -134,7 +306,6 @@
     if (Number.isNaN(d.getTime())) {
       return { dateKey: "날짜 미상", timeText: "", weekday: "" };
     }
-    // Format explicitly in Asia/Seoul (KST)
     const fmt = new Intl.DateTimeFormat("ko-KR", {
       timeZone: "Asia/Seoul",
       year: "numeric",
@@ -146,49 +317,51 @@
       hour12: false,
     });
     const parts = Object.fromEntries(fmt.formatToParts(d).map((p) => [p.type, p.value]));
-    const dateKey = `${parts.year}-${parts.month}-${parts.day}`;
-    const timeText = `${parts.hour}:${parts.minute} KST`;
-    return { dateKey, timeText, weekday: parts.weekday || "" };
+    return {
+      dateKey: `${parts.year}-${parts.month}-${parts.day}`,
+      timeText: `${parts.hour}:${parts.minute} KST`,
+      weekday: parts.weekday || "",
+    };
   }
 
   function formatDateHeading(dateKey, weekday, referenceDateKey) {
     if (dateKey === "날짜 미상") return dateKey;
-    const todayKey = referenceDateKey;
-    if (dateKey === todayKey) {
-      return `오늘 · ${dateKey} (${weekday})`;
-    }
-    // Check yesterday relative to referenceDateKey
-    const ref = new Date(`${todayKey}T00:00:00+09:00`);
+    if (dateKey === referenceDateKey) return `오늘 · ${dateKey} (${weekday})`;
+    const ref = new Date(`${referenceDateKey}T00:00:00+09:00`);
     const target = new Date(`${dateKey}T00:00:00+09:00`);
     const diffDays = Math.round((ref.getTime() - target.getTime()) / 86400000);
-    if (diffDays === 1) {
-      return `어제 · ${dateKey} (${weekday})`;
-    }
+    if (diffDays === 1) return `어제 · ${dateKey} (${weekday})`;
     return `${dateKey} (${weekday})`;
   }
 
   function formatUpdatedAt(isoString) {
     if (!isoString) return "";
     const { dateKey, timeText } = toKstDateParts(isoString);
-    if (dateKey === "날짜 미상") return "";
-    return `갱신 ${dateKey} ${timeText}`;
+    return dateKey === "날짜 미상" ? "" : `갱신 ${dateKey} ${timeText}`;
   }
 
   /* --------------------------------------------------------------------------
-   * Data Fetching (Platform-Neutral: supports /web/ local dev & root deploy)
+   * Data Fetching (Platform-Neutral: supports /web/ local dev & _site/ root)
    * ----------------------------------------------------------------------- */
-  function getDataCandidatePaths() {
+  function getDataPrefix() {
     const path = window.location.pathname || "";
-    if (/\/web(\/|$)/.test(path)) {
-      return ["../data/latest.json", "./data/latest.json"];
-    }
-    return ["./data/latest.json", "../data/latest.json"];
+    return /\/web(\/|$)/.test(path) ? "../data/" : "./data/";
+  }
+
+  async function fetchJsonOptional(fileName) {
+    const primary = getDataPrefix() + fileName;
+    try {
+      const res = await fetch(primary, { cache: "no-store" });
+      if (res.ok) return await res.json();
+    } catch (_) {}
+    return null;
   }
 
   async function fetchLatestData() {
-    const candidates = getDataCandidatePaths();
+    const primary = getDataPrefix() + "latest.json";
+    const fallback = (primary.startsWith("../") ? "./data/" : "../data/") + "latest.json";
     let lastError = null;
-    for (const url of candidates) {
+    for (const url of [primary, fallback]) {
       try {
         const res = await fetch(url, { cache: "no-store" });
         if (!res.ok) {
@@ -207,13 +380,75 @@
     throw lastError || new Error("뉴스 데이터를 불러오지 못했습니다.");
   }
 
+  function applyDynamicCategories(sourcesJson, items) {
+    const dynamic = [{ key: "all", label: "전체", shortLabel: "전체" }];
+    const seen = new Set(["all"]);
+
+    if (sourcesJson && Array.isArray(sourcesJson.categories) && sourcesJson.categories.length > 0) {
+      for (const cat of sourcesJson.categories) {
+        if (!cat || !cat.key || seen.has(cat.key)) continue;
+        seen.add(cat.key);
+        dynamic.push({
+          key: String(cat.key),
+          label: String(cat.label_ko || cat.key),
+          shortLabel: String(cat.short_label || cat.label_ko || cat.key),
+        });
+      }
+    } else {
+      for (const fb of FALLBACK_CATEGORIES) {
+        seen.add(fb.key);
+        dynamic.push(fb);
+      }
+    }
+
+    // Ensure any category present in items is also represented
+    for (const it of items || []) {
+      const k = it && it.category ? String(it.category) : "";
+      if (k && !seen.has(k)) {
+        seen.add(k);
+        dynamic.push({ key: k, label: k, shortLabel: k });
+      }
+    }
+
+    state.categories = dynamic;
+    rebuildCategoryMap();
+  }
+
+  /* --------------------------------------------------------------------------
+   * Hidden Items & Filtering
+   * ----------------------------------------------------------------------- */
+  function isHiddenItem(itemId) {
+    return state.publicHiddenIds.has(itemId) || state.localHiddenIds.has(itemId);
+  }
+
+  function getVisibleItems() {
+    return state.items.filter((it) => !isHiddenItem(it.id));
+  }
+
+  function getMergedHiddenIds() {
+    return Array.from(new Set([...state.publicHiddenIds, ...state.localHiddenIds])).sort();
+  }
+
+  function buildHiddenJsonPayload() {
+    return (
+      JSON.stringify(
+        {
+          schema_version: 1,
+          updated_at: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
+          hidden_ids: getMergedHiddenIds(),
+        },
+        null,
+        2
+      ) + "\n"
+    );
+  }
+
   /* --------------------------------------------------------------------------
    * URL Query (?cat=) & Permalink (#item-<id>) Synchronization
    * ----------------------------------------------------------------------- */
   function readCategoryFromUrl() {
-    const params = new URLSearchParams(window.location.search);
-    const cat = params.get("cat");
-    return cat && VALID_CAT_KEYS.has(cat) ? cat : "all";
+    const cat = new URLSearchParams(window.location.search).get("cat");
+    return cat && Object.prototype.hasOwnProperty.call(state.categoryMap, cat) ? cat : "all";
   }
 
   function writeCategoryToUrl(catKey, replace) {
@@ -223,22 +458,19 @@
     } else {
       url.searchParams.set("cat", catKey);
     }
-    const method = replace ? "replaceState" : "pushState";
-    window.history[method]({ cat: catKey }, "", url.toString());
+    window.history[replace ? "replaceState" : "pushState"]({ cat: catKey }, "", url.toString());
   }
 
   function extractHashItemId() {
-    const hash = window.location.hash || "";
-    const match = /^#item-([a-zA-Z0-9_-]+)$/.exec(hash);
+    const match = /^#item-([a-zA-Z0-9_-]+)$/.exec(window.location.hash || "");
     return match ? match[1] : null;
   }
 
   function focusPermalinkItem(itemId, shouldScroll) {
     if (!itemId) return;
-    const targetItem = state.items.find((it) => it.id === itemId);
+    const targetItem = getVisibleItems().find((it) => it.id === itemId);
     if (!targetItem) return;
 
-    // Ensure target item is visible even if filtered out
     let stateChanged = false;
     if (state.activeCategory !== "all" && state.activeCategory !== targetItem.category) {
       state.activeCategory = "all";
@@ -264,22 +496,21 @@
     if (shouldScroll) {
       requestAnimationFrame(() => {
         const node = document.getElementById(`item-${itemId}`);
-        if (node) {
-          node.scrollIntoView({ behavior: "smooth", block: "center" });
-        }
+        if (node) node.scrollIntoView({ behavior: "smooth", block: "center" });
       });
     }
   }
 
   /* --------------------------------------------------------------------------
-   * Filtering & Grouping
+   * Filtering & Counts
    * ----------------------------------------------------------------------- */
   function getCategoryCounts() {
-    const counts = { all: state.items.length };
-    for (const cat of CATEGORIES) {
+    const visible = getVisibleItems();
+    const counts = { all: visible.length };
+    for (const cat of state.categories) {
       if (cat.key !== "all") counts[cat.key] = 0;
     }
-    for (const item of state.items) {
+    for (const item of visible) {
       if (Object.prototype.hasOwnProperty.call(counts, item.category)) {
         counts[item.category] += 1;
       }
@@ -289,7 +520,7 @@
 
   function getFilteredItems() {
     const q = state.query.trim().toLowerCase();
-    return state.items.filter((item) => {
+    return getVisibleItems().filter((item) => {
       if (state.activeCategory !== "all" && item.category !== state.activeCategory) {
         return false;
       }
@@ -309,13 +540,26 @@
   }
 
   /* --------------------------------------------------------------------------
-   * Rendering (DOM-safe, no untrusted innerHTML)
+   * Rendering (DOM-safe)
    * ----------------------------------------------------------------------- */
+  function syncAdminIndicators() {
+    if (!els.adminOpenBtn) return;
+    if (state.adminLoggedIn) {
+      els.adminOpenBtn.classList.add("is-admin-on");
+      els.adminBtnLabel.textContent = "관리자 ●";
+      if (els.adminActiveBanner) els.adminActiveBanner.hidden = false;
+    } else {
+      els.adminOpenBtn.classList.remove("is-admin-on");
+      els.adminBtnLabel.textContent = "관리자";
+      if (els.adminActiveBanner) els.adminActiveBanner.hidden = true;
+    }
+  }
+
   function renderCategoryTabs() {
     const counts = getCategoryCounts();
     const frag = document.createDocumentFragment();
 
-    for (const cat of CATEGORIES) {
+    for (const cat of state.categories) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "cat-tab";
@@ -347,22 +591,29 @@
   }
 
   function updateToolbarControls(filteredLength) {
+    const visible = getVisibleItems();
     const totalInCat =
       state.activeCategory === "all"
-        ? state.items.length
-        : state.items.filter((i) => i.category === state.activeCategory).length;
+        ? visible.length
+        : visible.filter((i) => i.category === state.activeCategory).length;
 
-    if (state.query.trim()) {
-      els.resultCount.textContent = `검색 ${filteredLength} / ${totalInCat}건`;
-    } else {
-      els.resultCount.textContent = `총 ${filteredLength}건`;
-    }
+    els.resultCount.textContent = state.query.trim()
+      ? `검색 ${filteredLength} / ${totalInCat}건`
+      : `총 ${filteredLength}건`;
 
     els.toggleAllBtn.textContent = state.expandAll ? "전체 접기" : "전체 펼치기";
     els.toggleAllBtn.setAttribute("aria-pressed", String(state.expandAll));
 
     els.clearReadBtn.hidden = state.readIds.size === 0;
     els.searchClear.hidden = state.query.length === 0;
+  }
+
+  function createMetaSep() {
+    const sep = document.createElement("span");
+    sep.className = "meta-sep";
+    sep.setAttribute("aria-hidden", "true");
+    sep.textContent = "·";
+    return sep;
   }
 
   function buildNewsItemElement(item, seqNumber) {
@@ -376,23 +627,20 @@
     if (isRead) article.classList.add("is-read");
     if (isHighlighted) article.classList.add("is-highlighted");
 
-    // 1. Sequence index
     const idxDiv = document.createElement("div");
     idxDiv.className = "item-index";
     idxDiv.textContent = `${seqNumber}.`;
     article.appendChild(idxDiv);
 
-    // 2. Main content column
     const bodyDiv = document.createElement("div");
     bodyDiv.className = "item-body";
 
-    // Row 1: Category badge + Title + Domain + Lang
     const headerDiv = document.createElement("div");
     headerDiv.className = "item-header";
 
-    const catInfo = CATEGORY_MAP[item.category] || { shortLabel: item.category };
+    const catInfo = state.categoryMap[item.category] || { shortLabel: item.category };
     const badge = document.createElement("span");
-    badge.className = `cat-badge cat-badge--${item.category}`;
+    badge.className = badgeClassForCategory(item.category);
     badge.textContent = catInfo.shortLabel;
     headerDiv.appendChild(badge);
 
@@ -403,9 +651,7 @@
     titleLink.target = "_blank";
     titleLink.rel = "noopener noreferrer";
     titleLink.textContent = item.title_ko || item.title_orig || "(제목 없음)";
-    titleLink.addEventListener("click", () => {
-      markRead(item.id, true);
-    });
+    titleLink.addEventListener("click", () => markRead(item.id, true));
     headerDiv.appendChild(titleLink);
 
     const domain = extractDomain(href);
@@ -425,7 +671,6 @@
 
     bodyDiv.appendChild(headerDiv);
 
-    // Row 2: Summary (collapsed preview vs expanded bullets + takeaway)
     const bullets = Array.isArray(item.summary_bullets) ? item.summary_bullets : [];
     if (bullets.length > 0 || item.takeaway) {
       const summaryWrap = document.createElement("div");
@@ -476,7 +721,6 @@
       bodyDiv.appendChild(summaryWrap);
     }
 
-    // Row 3: Metadata + Tags + Actions
     const metaDiv = document.createElement("div");
     metaDiv.className = "item-meta";
 
@@ -518,7 +762,6 @@
     const actionsWrap = document.createElement("span");
     actionsWrap.className = "meta-actions";
 
-    // Expand / Collapse button
     const toggleBtn = document.createElement("button");
     toggleBtn.type = "button";
     toggleBtn.className = "meta-action-btn";
@@ -528,7 +771,6 @@
     toggleBtn.addEventListener("click", () => toggleItemExpand(item.id));
     actionsWrap.appendChild(toggleBtn);
 
-    // Permalink button
     const permalinkBtn = document.createElement("button");
     permalinkBtn.type = "button";
     permalinkBtn.className = "meta-action-btn";
@@ -537,7 +779,6 @@
     permalinkBtn.addEventListener("click", () => handlePermalinkCopy(item.id));
     actionsWrap.appendChild(permalinkBtn);
 
-    // Read toggle button
     const readBtn = document.createElement("button");
     readBtn.type = "button";
     readBtn.className = "meta-action-btn";
@@ -545,7 +786,17 @@
     readBtn.addEventListener("click", () => markRead(item.id, !isRead));
     actionsWrap.appendChild(readBtn);
 
-    // External link
+    if (state.adminLoggedIn) {
+      const delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "meta-action-btn is-danger";
+      delBtn.dataset.adminDelete = item.id;
+      delBtn.textContent = "삭제";
+      delBtn.title = "관리자 모드: 기사 숨김 처리";
+      delBtn.addEventListener("click", () => handleAdminDeleteItem(item.id));
+      actionsWrap.appendChild(delBtn);
+    }
+
     const origLink = document.createElement("a");
     origLink.className = "meta-action-link";
     origLink.href = href;
@@ -560,14 +811,6 @@
     article.appendChild(bodyDiv);
 
     return article;
-  }
-
-  function createMetaSep() {
-    const sep = document.createElement("span");
-    sep.className = "meta-sep";
-    sep.setAttribute("aria-hidden", "true");
-    sep.textContent = "·";
-    return sep;
   }
 
   function renderFeed() {
@@ -604,7 +847,6 @@
 
     els.statusBox.hidden = true;
 
-    // Group by KST date (YYYY-MM-DD)
     const groups = new Map();
     for (const item of filtered) {
       const { dateKey, weekday } = toKstDateParts(item.published_at);
@@ -614,7 +856,6 @@
       groups.get(dateKey).items.push(item);
     }
 
-    // Reference date for "오늘 / 어제": use latest data's updated_at or current local KST date
     const refIso = state.updatedAt || new Date().toISOString();
     const referenceDateKey = toKstDateParts(refIso).dateKey;
 
@@ -651,8 +892,162 @@
   }
 
   function renderAll() {
+    syncAdminIndicators();
     renderCategoryTabs();
     renderFeed();
+    if (els.adminModal && !els.adminModal.hidden) {
+      renderAdminModalState();
+    }
+  }
+
+  /* --------------------------------------------------------------------------
+   * Admin Mode Logic
+   * ----------------------------------------------------------------------- */
+  function setFormMsg(el, text, isError) {
+    if (!el) return;
+    el.textContent = text;
+    el.hidden = !text;
+    if (isError) {
+      el.classList.add("is-error");
+    } else {
+      el.classList.remove("is-error");
+    }
+  }
+
+  function openAdminModal() {
+    if (!els.adminModal) return;
+    els.adminModal.hidden = false;
+    setFormMsg(els.adminLoginMsg, "", false);
+    setFormMsg(els.adminPwMsg, "", false);
+    setFormMsg(els.adminGhMsg, "", false);
+    renderAdminModalState();
+    if (!state.adminLoggedIn && els.adminPasswordInput) {
+      els.adminPasswordInput.value = "";
+      els.adminPasswordInput.focus();
+    }
+  }
+
+  function closeAdminModal() {
+    if (els.adminModal) els.adminModal.hidden = true;
+  }
+
+  function renderAdminModalState() {
+    if (!els.adminLoginForm || !els.adminDashboard) return;
+    els.adminLoginForm.hidden = state.adminLoggedIn;
+    els.adminDashboard.hidden = !state.adminLoggedIn;
+
+    if (!state.adminLoggedIn) return;
+
+    const pubCount = state.publicHiddenIds.size;
+    const locCount = state.localHiddenIds.size;
+    els.adminHiddenSummary.textContent = `공용 ${pubCount}건 · 로컬 ${locCount}건`;
+
+    const frag = document.createDocumentFragment();
+    const itemById = new Map(state.items.map((it) => [it.id, it]));
+    const localIds = Array.from(state.localHiddenIds);
+
+    if (localIds.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "muted-small";
+      empty.textContent = "이 브라우저에서 숨긴 기사가 없습니다.";
+      frag.appendChild(empty);
+    } else {
+      for (const id of localIds) {
+        const row = document.createElement("div");
+        row.className = "hidden-row";
+        const found = itemById.get(id);
+        const titleSpan = document.createElement("span");
+        titleSpan.className = "hidden-row-title";
+        titleSpan.textContent = found ? `${found.title_ko} (${id})` : `기사 ID: ${id}`;
+
+        const restoreBtn = document.createElement("button");
+        restoreBtn.type = "button";
+        restoreBtn.className = "text-btn";
+        restoreBtn.textContent = "복구";
+        restoreBtn.addEventListener("click", () => {
+          state.localHiddenIds.delete(id);
+          saveLocalHiddenIds();
+          renderAll();
+          showToast("기사를 복구했습니다.");
+        });
+
+        row.appendChild(titleSpan);
+        row.appendChild(restoreBtn);
+        frag.appendChild(row);
+      }
+    }
+    els.adminHiddenList.replaceChildren(frag);
+
+    els.adminGhRepo.value = state.adminGhCfg.repo || "";
+    els.adminGhBranch.value = state.adminGhCfg.branch || "main";
+    els.adminGhPat.value = state.adminGhCfg.pat || "";
+  }
+
+  async function syncHiddenJsonToGitHub() {
+    const repo = (state.adminGhCfg.repo || "").trim();
+    const branch = (state.adminGhCfg.branch || "main").trim();
+    const pat = (state.adminGhCfg.pat || "").trim();
+    if (!repo || !pat) {
+      setFormMsg(els.adminGhMsg, "repo와 PAT를 먼저 저장하세요.", true);
+      return false;
+    }
+
+    const apiUrl = `https://api.github.com/repos/${repo}/contents/data/hidden.json`;
+    const headers = {
+      Authorization: `Bearer ${pat}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+    };
+
+    try {
+      let existingSha = null;
+      const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+      if (getRes.ok) {
+        const meta = await getRes.json();
+        existingSha = meta.sha || null;
+      }
+
+      const contentText = buildHiddenJsonPayload();
+      const bytes = new TextEncoder().encode(contentText);
+      let bin = "";
+      for (const b of bytes) bin += String.fromCharCode(b);
+      const b64 = btoa(bin);
+
+      const body = {
+        message: "chore(data): update hidden.json via admin mode",
+        content: b64,
+        branch,
+      };
+      if (existingSha) body.sha = existingSha;
+
+      const putRes = await fetch(apiUrl, {
+        method: "PUT",
+        headers,
+        body: JSON.stringify(body),
+      });
+      if (!putRes.ok) {
+        throw new Error(`GitHub API HTTP ${putRes.status}`);
+      }
+      for (const id of state.localHiddenIds) state.publicHiddenIds.add(id);
+      setFormMsg(els.adminGhMsg, "data/hidden.json 커밋 완료 (Pages 재배포 후 공용 반영).", false);
+      showToast("data/hidden.json 원격 커밋 완료");
+      return true;
+    } catch (err) {
+      setFormMsg(els.adminGhMsg, `원격 커밋 실패 (로컬 숨김은 유지됨): ${err.message}`, true);
+      return false;
+    }
+  }
+
+  function handleAdminDeleteItem(itemId) {
+    state.localHiddenIds.add(itemId);
+    saveLocalHiddenIds();
+    renderAll();
+    if (state.adminGhCfg.pat && state.adminGhCfg.repo) {
+      showToast("기사를 숨겼습니다. GitHub 영구 반영 시도 중…");
+      syncHiddenJsonToGitHub();
+    } else {
+      showToast("기사를 숨겼습니다 (관리자 패널에서 복구·내보내기 가능).");
+    }
   }
 
   /* --------------------------------------------------------------------------
@@ -660,7 +1055,6 @@
    * ----------------------------------------------------------------------- */
   function toggleItemExpand(itemId) {
     if (state.expandAll) {
-      // Transition from expandAll to individual control keeping others expanded except clicked
       state.expandAll = false;
       try {
         localStorage.setItem(STORAGE_EXPAND_ALL, "0");
@@ -685,11 +1079,8 @@
   }
 
   function markRead(itemId, isRead) {
-    if (isRead) {
-      state.readIds.add(itemId);
-    } else {
-      state.readIds.delete(itemId);
-    }
+    if (isRead) state.readIds.add(itemId);
+    else state.readIds.delete(itemId);
     saveReadIds();
     renderFeed();
   }
@@ -747,6 +1138,141 @@
       showToast("읽음 표시를 초기화했습니다.");
     });
 
+    // Admin events
+    if (els.adminOpenBtn) els.adminOpenBtn.addEventListener("click", openAdminModal);
+    if (els.adminBannerManageBtn) els.adminBannerManageBtn.addEventListener("click", openAdminModal);
+    if (els.adminCloseBtn) els.adminCloseBtn.addEventListener("click", closeAdminModal);
+    if (els.adminModal) {
+      els.adminModal.addEventListener("click", (e) => {
+        if (e.target === els.adminModal) closeAdminModal();
+      });
+    }
+
+    if (els.adminLoginForm) {
+      els.adminLoginForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const entered = els.adminPasswordInput.value;
+        if (sha256Hex(entered) === getStoredAdminPwHash()) {
+          state.adminLoggedIn = true;
+          try {
+            localStorage.setItem(STORAGE_ADMIN_SESSION, "1");
+          } catch (_) {}
+          setFormMsg(els.adminLoginMsg, "", false);
+          renderAll();
+          showToast("관리자 모드로 로그인했습니다.");
+        } else {
+          setFormMsg(els.adminLoginMsg, "비밀번호가 일치하지 않습니다.", true);
+        }
+      });
+    }
+
+    if (els.adminLogoutBtn) {
+      els.adminLogoutBtn.addEventListener("click", () => {
+        state.adminLoggedIn = false;
+        try {
+          localStorage.setItem(STORAGE_ADMIN_SESSION, "0");
+        } catch (_) {}
+        renderAll();
+        showToast("관리자 모드에서 로그아웃했습니다.");
+      });
+    }
+
+    if (els.adminPwChangeForm) {
+      els.adminPwChangeForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const cur = els.adminPwCurrent.value;
+        const nxt = els.adminPwNext.value;
+        const cfm = els.adminPwConfirm.value;
+        if (sha256Hex(cur) !== getStoredAdminPwHash()) {
+          setFormMsg(els.adminPwMsg, "현재 비밀번호가 올바르지 않습니다.", true);
+          return;
+        }
+        if (nxt.length < 4) {
+          setFormMsg(els.adminPwMsg, "새 비밀번호는 4자 이상이어야 합니다.", true);
+          return;
+        }
+        if (nxt !== cfm) {
+          setFormMsg(els.adminPwMsg, "새 비밀번호 확인이 일치하지 않습니다.", true);
+          return;
+        }
+        try {
+          localStorage.setItem(STORAGE_ADMIN_PW_HASH, sha256Hex(nxt));
+        } catch (_) {}
+        els.adminPwCurrent.value = "";
+        els.adminPwNext.value = "";
+        els.adminPwConfirm.value = "";
+        setFormMsg(els.adminPwMsg, "비밀번호를 변경했습니다.", false);
+        showToast("관리자 비밀번호를 변경했습니다.");
+      });
+    }
+
+    if (els.adminExportHiddenBtn) {
+      els.adminExportHiddenBtn.addEventListener("click", () => {
+        const payload = buildHiddenJsonPayload();
+        const blob = new Blob([payload], { type: "application/json;charset=utf-8" });
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = blobUrl;
+        a.download = "hidden.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 500);
+        showToast("hidden.json 파일을 내보냈습니다.");
+      });
+    }
+
+    if (els.adminCopyHiddenBtn) {
+      els.adminCopyHiddenBtn.addEventListener("click", () => {
+        const payload = buildHiddenJsonPayload();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(payload)
+            .then(() => showToast("hidden.json 내용을 클립보드에 복사했습니다."))
+            .catch(() => showToast("클립보드 복사에 실패했습니다."));
+        }
+      });
+    }
+
+    if (els.adminRestoreAllBtn) {
+      els.adminRestoreAllBtn.addEventListener("click", () => {
+        state.localHiddenIds.clear();
+        saveLocalHiddenIds();
+        renderAll();
+        showToast("로컬 숨김 기사를 모두 복구했습니다.");
+      });
+    }
+
+    if (els.adminGhForm) {
+      els.adminGhForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        state.adminGhCfg = {
+          repo: els.adminGhRepo.value.trim(),
+          branch: els.adminGhBranch.value.trim() || "main",
+          pat: els.adminGhPat.value.trim(),
+        };
+        try {
+          localStorage.setItem(STORAGE_ADMIN_GH_CFG, JSON.stringify(state.adminGhCfg));
+        } catch (_) {}
+        setFormMsg(els.adminGhMsg, "GitHub PAT 설정을 현재 브라우저에 저장했습니다.", false);
+      });
+    }
+
+    if (els.adminGhSyncBtn) {
+      els.adminGhSyncBtn.addEventListener("click", () => {
+        syncHiddenJsonToGitHub();
+      });
+    }
+
+    if (els.adminGhClearBtn) {
+      els.adminGhClearBtn.addEventListener("click", () => {
+        state.adminGhCfg = { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" };
+        try {
+          localStorage.removeItem(STORAGE_ADMIN_GH_CFG);
+        } catch (_) {}
+        renderAdminModalState();
+        setFormMsg(els.adminGhMsg, "저장된 PAT 설정을 삭제했습니다.", false);
+      });
+    }
+
     window.addEventListener("popstate", () => {
       state.activeCategory = readCategoryFromUrl();
       renderAll();
@@ -765,7 +1291,17 @@
     });
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "/" && document.activeElement !== els.searchInput && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      if (e.key === "Escape" && els.adminModal && !els.adminModal.hidden) {
+        closeAdminModal();
+        return;
+      }
+      if (
+        e.key === "/" &&
+        document.activeElement !== els.searchInput &&
+        !e.metaKey &&
+        !e.ctrlKey &&
+        !e.altKey
+      ) {
         const tag = (document.activeElement && document.activeElement.tagName) || "";
         if (tag !== "INPUT" && tag !== "TEXTAREA") {
           e.preventDefault();
@@ -790,18 +1326,34 @@
     syncThemeButton();
     loadLocalPreferences();
     bindEvents();
-    state.activeCategory = readCategoryFromUrl();
 
     els.statusBox.hidden = false;
     els.statusBox.textContent = "뉴스 요약을 불러오는 중…";
 
     try {
-      const data = await fetchLatestData();
-      state.isSample = Boolean(data.is_sample);
-      state.updatedAt = data.updated_at || null;
-      state.items = data.items
+      const [latestData, sourcesData, hiddenData] = await Promise.all([
+        fetchLatestData(),
+        fetchJsonOptional("sources.json"),
+        fetchJsonOptional("hidden.json"),
+      ]);
+
+      state.isSample = Boolean(latestData.is_sample);
+      state.updatedAt = latestData.updated_at || null;
+      state.items = latestData.items
         .slice()
-        .sort((a, b) => new Date(b.published_at || 0).getTime() - new Date(a.published_at || 0).getTime());
+        .sort(
+          (a, b) => new Date(b.published_at || 0).getTime() - new Date(a.published_at || 0).getTime()
+        );
+
+      state.publicHiddenIds = new Set();
+      if (hiddenData && Array.isArray(hiddenData.hidden_ids)) {
+        for (const id of hiddenData.hidden_ids) {
+          if (typeof id === "string" && id.trim()) state.publicHiddenIds.add(id.trim());
+        }
+      }
+
+      applyDynamicCategories(sourcesData, state.items);
+      state.activeCategory = readCategoryFromUrl();
 
       els.updatedAt.textContent = formatUpdatedAt(state.updatedAt) || "갱신 시각 없음";
       els.sampleBadge.hidden = !state.isSample;
@@ -810,9 +1362,7 @@
       renderAll();
 
       const hashId = extractHashItemId();
-      if (hashId) {
-        focusPermalinkItem(hashId, true);
-      }
+      if (hashId) focusPermalinkItem(hashId, true);
     } catch (err) {
       els.statusBox.hidden = false;
       els.statusBox.replaceChildren();

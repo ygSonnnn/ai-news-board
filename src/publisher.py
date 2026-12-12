@@ -1,4 +1,4 @@
-"""Atomic publisher for data/latest.json, data/items/YYYY-MM.json, data/seen.json, and web/feed.xml."""
+"""Atomic publisher for data/latest.json, data/items/YYYY-MM.json, data/seen.json, data/sources.json, and web/feed.xml."""
 
 from __future__ import annotations
 
@@ -13,11 +13,13 @@ from email.utils import format_datetime
 from pathlib import Path
 from typing import Any
 
+from src.collector import SourceRunStat
 from src.config_loader import CategoryConfig, SourcesConfig
 from src.dedup import CandidateEntry
 from src.summarizer import SummarizedItem
 
 DEFAULT_SITE_BASE_URL = "https://example.github.io/ai-news-board"
+DEFAULT_SEEN_RETENTION_DAYS = 365
 ATOM_NS = "http://www.w3.org/2005/Atom"
 _XML_ILLEGAL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 
@@ -30,6 +32,8 @@ class PublishResult:
     latest_path: Path
     seen_path: Path
     feed_path: Path
+    sources_path: Path
+    hidden_excluded: int = 0
 
 
 def _clean_xml_text(value: str) -> str:
@@ -78,6 +82,25 @@ def load_json_safe(path: Path, default: Any) -> Any:
         return default
 
 
+def load_hidden_ids(data_dir: Path) -> set[str]:
+    """Load permanently hidden article IDs from data/hidden.json if present."""
+    raw = load_json_safe(data_dir / "hidden.json", {})
+    ids: set[str] = set()
+    if isinstance(raw, dict):
+        raw_list = raw.get("hidden_ids")
+        if isinstance(raw_list, list):
+            for entry in raw_list:
+                if isinstance(entry, str) and entry.strip():
+                    ids.add(entry.strip())
+                elif isinstance(entry, dict) and entry.get("id"):
+                    ids.add(str(entry["id"]).strip())
+    elif isinstance(raw, list):
+        for entry in raw:
+            if isinstance(entry, str) and entry.strip():
+                ids.add(entry.strip())
+    return ids
+
+
 def _compute_counts(items: list[dict[str, Any]], category_keys: list[str]) -> dict[str, int]:
     counts = {"total": len(items)}
     for key in category_keys:
@@ -87,6 +110,125 @@ def _compute_counts(items: list[dict[str, Any]], category_keys: list[str]) -> di
         if cat in counts:
             counts[cat] += 1
     return counts
+
+
+def build_sources_catalog(
+    config: SourcesConfig,
+    updated_at: str,
+    source_stats: dict[str, SourceRunStat] | None = None,
+    previous_catalog: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Build JSON-serializable catalog of categories, feeds, filter rules, and run statuses."""
+    prev_source_map: dict[str, dict[str, Any]] = {}
+    if isinstance(previous_catalog, dict) and isinstance(previous_catalog.get("categories"), list):
+        for cat_obj in previous_catalog["categories"]:
+            if isinstance(cat_obj, dict) and isinstance(cat_obj.get("sources"), list):
+                for src_obj in cat_obj["sources"]:
+                    if isinstance(src_obj, dict) and src_obj.get("id"):
+                        prev_source_map[str(src_obj["id"])] = src_obj
+
+    categories_out: list[dict[str, Any]] = []
+    total_sources = 0
+    enabled_sources = 0
+
+    for cat_key, cat_cfg in config.categories.items():
+        sources_out: list[dict[str, Any]] = []
+        for src in cat_cfg.sources:
+            total_sources += 1
+            if src.enabled:
+                enabled_sources += 1
+
+            stat = source_stats.get(src.id) if source_stats else None
+            prev = prev_source_map.get(src.id, {})
+
+            if stat is not None:
+                last_status = stat.status
+                last_count = stat.fetched
+                last_error = stat.error
+                checked_at = stat.checked_at
+            else:
+                last_status = (
+                    "disabled"
+                    if not src.enabled
+                    else str(prev.get("last_status") or "idle")
+                )
+                last_count = int(prev.get("last_count") or 0)
+                last_error = str(prev.get("last_error") or "")
+                checked_at = str(prev.get("checked_at") or "")
+
+            sources_out.append(
+                {
+                    "id": src.id,
+                    "name": src.name,
+                    "url": src.url,
+                    "type": src.type,
+                    "lang": src.lang,
+                    "enabled": src.enabled,
+                    "require_filter": src.require_filter,
+                    "include_keywords": list(src.include_keywords),
+                    "exclude_keywords": list(src.exclude_keywords),
+                    "note": src.note,
+                    "last_status": last_status,
+                    "last_count": last_count,
+                    "last_error": last_error,
+                    "checked_at": checked_at,
+                }
+            )
+
+        categories_out.append(
+            {
+                "key": cat_key,
+                "label_ko": cat_cfg.label_ko,
+                "short_label": cat_cfg.short_label,
+                "description": cat_cfg.description,
+                "max_items_per_run": cat_cfg.max_items_per_run,
+                "default_include_keywords": list(cat_cfg.default_include_keywords),
+                "default_exclude_keywords": list(cat_cfg.default_exclude_keywords),
+                "sources": sources_out,
+            }
+        )
+
+    return {
+        "schema_version": 1,
+        "updated_at": updated_at,
+        "summary": {
+            "total_categories": len(categories_out),
+            "total_sources": total_sources,
+            "enabled_sources": enabled_sources,
+        },
+        "defaults": {
+            "max_age_hours": config.defaults.max_age_hours,
+            "max_total_items_per_run": config.defaults.max_total_items_per_run,
+            "latest_window_days": config.defaults.latest_window_days,
+            "latest_max_items": config.defaults.latest_max_items,
+            "global_exclude_keywords": list(config.defaults.global_exclude_keywords),
+        },
+        "categories": categories_out,
+    }
+
+
+def rebuild_sources_catalog(
+    config: SourcesConfig,
+    data_dir: Path,
+    source_stats: dict[str, SourceRunStat] | None = None,
+    now_utc: datetime | None = None,
+) -> Path:
+    """Write data/sources.json atomically from config/sources.yaml and optional run stats."""
+    ref_now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    updated_at = ref_now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    sources_path = data_dir / "sources.json"
+    previous = load_json_safe(sources_path, None)
+    catalog = build_sources_catalog(
+        config,
+        updated_at=updated_at,
+        source_stats=source_stats,
+        previous_catalog=previous if isinstance(previous, dict) else None,
+    )
+    atomic_write_text(
+        sources_path,
+        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
+    )
+    return sources_path
 
 
 def build_rss_xml(
@@ -152,7 +294,15 @@ def build_rss_xml(
                 desc_lines.append(f"• {cleaned}")
         if takeaway:
             desc_lines.append(f"시사점: {takeaway}")
-        meta_parts = [p for p in [f"출처: {source}" if source else "", f"원문: {orig_url}" if orig_url else "", f"게시판: {board_url}"] if p]
+        meta_parts = [
+            p
+            for p in [
+                f"출처: {source}" if source else "",
+                f"원문: {orig_url}" if orig_url else "",
+                f"게시판: {board_url}",
+            ]
+            if p
+        ]
         if meta_parts:
             desc_lines.append(" | ".join(meta_parts))
 
@@ -181,15 +331,17 @@ def publish_items(
     feed_path: Path,
     site_base_url: str,
     now_utc: datetime | None = None,
-    seen_retention_days: int = 180,
+    seen_retention_days: int = DEFAULT_SEEN_RETENTION_DAYS,
+    source_stats: dict[str, SourceRunStat] | None = None,
 ) -> PublishResult:
-    """Atomically update latest.json, monthly archives, seen.json, and web/feed.xml."""
+    """Atomically update latest.json, monthly archives, seen.json (TTL), sources.json, and web/feed.xml."""
     ref_now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
     updated_at = ref_now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     latest_path = data_dir / "latest.json"
     seen_path = data_dir / "seen.json"
     items_dir = data_dir / "items"
+    hidden_ids = load_hidden_ids(data_dir)
 
     existing_latest = load_json_safe(latest_path, {})
     existing_items: list[dict[str, Any]] = []
@@ -206,13 +358,18 @@ def publish_items(
     for item in new_items:
         merged_by_id[item.id] = item.to_dict()
 
-    # Apply latest window days & max items cap
+    # Apply hidden.json exclusion, latest window days & max items cap
     window_cutoff = ref_now - timedelta(days=config.defaults.latest_window_days)
-    latest_items = [
-        it
-        for it in merged_by_id.values()
-        if _parse_iso_utc(it.get("published_at")) >= window_cutoff
-    ]
+    hidden_excluded = 0
+    latest_items: list[dict[str, Any]] = []
+    for it in merged_by_id.values():
+        item_id = str(it.get("id", ""))
+        if item_id in hidden_ids:
+            hidden_excluded += 1
+            continue
+        if _parse_iso_utc(it.get("published_at")) >= window_cutoff:
+            latest_items.append(it)
+
     latest_items.sort(key=lambda it: str(it.get("published_at", "")), reverse=True)
     latest_items = latest_items[: config.defaults.latest_max_items]
 
@@ -232,6 +389,8 @@ def publish_items(
     # Update monthly archives (data/items/YYYY-MM.json)
     by_month: dict[str, list[dict[str, Any]]] = {}
     for item in new_items:
+        if item.id in hidden_ids:
+            continue
         month_key = _parse_iso_utc(item.published_at).strftime("%Y-%m")
         by_month.setdefault(month_key, []).append(item.to_dict())
 
@@ -242,7 +401,7 @@ def publish_items(
         month_map: dict[str, dict[str, Any]] = {}
         if isinstance(existing_month, dict) and isinstance(existing_month.get("items"), list):
             for it in existing_month["items"]:
-                if isinstance(it, dict) and it.get("id"):
+                if isinstance(it, dict) and it.get("id") and str(it["id"]) not in hidden_ids:
                     month_map[str(it["id"])] = it
         for it in month_new:
             month_map[str(it["id"])] = it
@@ -264,15 +423,16 @@ def publish_items(
         )
         months_updated.append(month_key)
 
-    # Update seen.json (url_hash -> metadata) & prune expired entries
+    # Update seen.json (url_hash -> metadata) & prune expired entries using seen_retention_days TTL
     existing_seen = load_json_safe(seen_path, {})
     seen_map: dict[str, Any] = dict(existing_seen) if isinstance(existing_seen, dict) else {}
-    prune_cutoff = ref_now - timedelta(days=seen_retention_days)
-    for k in list(seen_map.keys()):
-        meta = seen_map[k]
-        if isinstance(meta, dict) and meta.get("first_seen"):
-            if _parse_iso_utc(meta["first_seen"]) < prune_cutoff:
-                del seen_map[k]
+    if seen_retention_days > 0:
+        prune_cutoff = ref_now - timedelta(days=seen_retention_days)
+        for k in list(seen_map.keys()):
+            meta = seen_map[k]
+            if isinstance(meta, dict) and meta.get("first_seen"):
+                if _parse_iso_utc(meta["first_seen"]) < prune_cutoff:
+                    del seen_map[k]
 
     cand_by_id = {c.item_id: c for c in candidates}
     for item in new_items:
@@ -289,7 +449,15 @@ def publish_items(
         json.dumps(seen_map, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
     )
 
-    # Generate RSS 2.0 web/feed.xml
+    # Update data/sources.json catalog
+    sources_path = rebuild_sources_catalog(
+        config,
+        data_dir=data_dir,
+        source_stats=source_stats,
+        now_utc=ref_now,
+    )
+
+    # Generate RSS 2.0 web/feed.xml (already excludes hidden_ids)
     rss_xml = build_rss_xml(
         latest_items,
         site_base_url=site_base_url,
@@ -305,6 +473,8 @@ def publish_items(
         latest_path=latest_path,
         seen_path=seen_path,
         feed_path=feed_path,
+        sources_path=sources_path,
+        hidden_excluded=hidden_excluded,
     )
 
 
@@ -314,12 +484,19 @@ def rebuild_feed_from_latest(
     site_base_url: str,
     categories_meta: dict[str, CategoryConfig] | None = None,
 ) -> int:
-    """Rebuild web/feed.xml directly from an existing data/latest.json file."""
+    """Rebuild web/feed.xml directly from an existing data/latest.json file (respecting hidden.json)."""
     data = load_json_safe(latest_path, None)
     if not isinstance(data, dict) or not isinstance(data.get("items"), list):
         raise ValueError(f"Invalid latest.json file: {latest_path}")
-    items = [it for it in data["items"] if isinstance(it, dict)]
-    updated_at = str(data.get("updated_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    hidden_ids = load_hidden_ids(latest_path.parent)
+    items = [
+        it
+        for it in data["items"]
+        if isinstance(it, dict) and str(it.get("id", "")) not in hidden_ids
+    ]
+    updated_at = str(
+        data.get("updated_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    )
     rss_xml = build_rss_xml(
         items,
         site_base_url=site_base_url,
