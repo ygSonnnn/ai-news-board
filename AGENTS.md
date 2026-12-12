@@ -22,8 +22,9 @@
 3. **보안 및 Git 안전 규칙**
    - `.env` 파일 및 실제 `GEMINI_API_KEY`는 절대 코드·로그·응답·커밋에 포함하지 않습니다.
    - 공개 레포이므로 개인 식별 정보·내부 호스트 경로·텔레그램 토큰/Chat ID 등을 커밋하지 않습니다.
-   - Git 커밋 시 전역 시크릿 점검 훅(`~/.config/git/hooks`, `gitleaks` 포함)을 `--no-verify`로 우회하지 않습니다.
-   - 원격 저장소 생성, `git push`, GitHub Secrets 등록 등 `⭕ 허가 필요` / `🔴 직접 수행` 항목은 사용자 명시 승인 없이 실행하지 않습니다.
+   - Git 커밋·푸시 시 전역 시크릿 점검 훅(`~/.config/git/hooks`, `gitleaks` 포함)을 `--no-verify`(`-n`)로 절대 우회하지 않습니다.
+   - **사전 승인된 자동 푸시 규칙 (2026-12-12 확정)**: 단위 테스트(`pytest`), 정적 검증 및 전역 `gitleaks` pre-commit/pre-push 훅을 모두 통과한 비민감 변경분은 별도 재승인 없이 `origin/main` 자동 `git push`를 허용합니다. (`--no-verify` 절대 금지, 시크릿·텔레그램 정보 0건 필수)
+   - GitHub Secrets 등록, 저장소 설정 변경, 파괴적 작업 등 `🔴 직접 수행` / 위험 작업은 사용자 명시 승인 없이 실행하지 않습니다.
 4. **오케스트레이터 협업 규약**
    - 오케스트레이터와 연계된 워커 세션에서는 `/home/sonbv/workspace/_shared/orchestrator/README.md`의 단일 작성자 원칙을 준수합니다.
    - 쓰기 허용 리포트는 `/home/sonbv/workspace/_shared/orchestrator/reports/ai-news-board.md`뿐이며, `orders/*`, `STATUS.md`, 타 프로젝트 리포트, 루트 `~/workspace/TODO.md`는 수정하지 않습니다.
