@@ -206,6 +206,19 @@ input {
   background-color: var(--bg-hover);
 }
 
+.rss-link {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+
+.rss-link:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
 /* Category Tabs */
 .category-nav {
   overflow-x: auto;

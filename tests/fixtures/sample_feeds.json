@@ -1,0 +1,29 @@
+{
+  "feeds": [
+    {
+      "category": "web-ai",
+      "source_id": "simon-willison",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"><title>Simon Willison</title><entry><title>MCP &amp; Playwright Browser Automation Patterns</title><link rel=\"alternate\" href=\"https://simonwillison.net/2026/Dec/12/mcp-playwright/?utm_source=rss&amp;fbclid=abc123#top\"/><summary>Practical notes on browser automation with MCP &lt;v2&gt;.</summary><published>2026-12-12T00:10:00Z</published></entry><entry><title>Duplicate MCP &amp; Playwright URL</title><link rel=\"alternate\" href=\"https://simonwillison.net/2026/Dec/12/mcp-playwright\"/><summary>Should be deduplicated in-batch.</summary><published>2026-12-12T00:05:00Z</published></entry><entry><title>Sponsored Promo Code for Web Tool</title><link rel=\"alternate\" href=\"https://simonwillison.net/2026/Dec/12/promo\"/><summary>Use this coupon today.</summary><published>2026-12-12T00:01:00Z</published></entry></feed>"
+    },
+    {
+      "category": "streaming",
+      "source_id": "gnews-streaming-kr",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"><channel><title>Google News KR</title><item><title>치지직, 4K 초저지연 스트리밍 베타 및 후원 정산 개편</title><link>https://news.example.kr/chzzk-4k-update?ref=news</link><description>네이버 치지직이 초저지연 스트리밍과 크리에이터 수익 정산 기능을 개편했다.</description><pubDate>Sat, 12 Dec 2026 00:20:00 GMT</pubDate></item><item><title>무관한 날씨 기사</title><link>https://news.example.kr/weather-today</link><description>전국 맑음.</description><pubDate>Sat, 12 Dec 2026 00:15:00 GMT</pubDate></item></channel></rss>"
+    },
+    {
+      "category": "vtuber-mcn",
+      "source_id": "panora-vtuber",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"><channel><title>PANORA</title><item><title>カバー、新3Dスタジオ稼働とホロライブ海外展開を発表</title><link>https://panora.tokyo/archives/cover-3d-studio-2026/?utm_medium=feed</link><description>ホロライブ運営のカバー株式会社が大型3Dスタジオ計画を発表した。</description><pubDate>Sat, 12 Dec 2026 00:30:00 GMT</pubDate></item></channel></rss>"
+    },
+    {
+      "category": "ai-bigtech",
+      "source_id": "deepmind-blog",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"><channel><title>Google DeepMind</title><item><title>Gemini 2.5 Flash Structured Reasoning &amp; Long Context Update</title><link>https://deepmind.google/blog/gemini-25-flash-update/?gclid=xyz999</link><description>Improved multilingual Korean &amp; Japanese summarization efficiency.</description><pubDate>Sat, 12 Dec 2026 00:40:00 GMT</pubDate></item></channel></rss>"
+    },
+    {
+      "category": "streaming",
+      "source_id": "game-watch-streaming",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns=\"http://purl.org/rss/1.0/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><item rdf:about=\"https://game.watch.impress.co.jp/docs/news/niconico-live.html\"><title>ニコニコ生放送、配信者向け新機能を発表</title><link>https://game.watch.impress.co.jp/docs/news/niconico-live.html</link><description>ドワンゴがライブ配信向けツールを拡充。</description><dc:date>2026-12-12T00:25:00+00:00</dc:date></item></rdf:RDF>"
+    }
+  ]
+}

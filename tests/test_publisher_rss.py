@@ -1,0 +1,180 @@
+"""Unit tests for JSON publishing and RSS 2.0 XML generation."""
+
+from __future__ import annotations
+
+import json
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+from src.collector import RawEntry
+from src.config_loader import load_sources_config
+from src.dedup import CandidateEntry, compute_url_hash
+from src.publisher import (
+    ATOM_NS,
+    build_rss_xml,
+    publish_items,
+    rebuild_feed_from_latest,
+)
+from src.summarizer import SummarizedItem
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+CONFIG_PATH = PROJECT_ROOT / "config" / "sources.yaml"
+
+
+def test_build_rss_xml_valid_schema_and_xml_escaping() -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    items = [
+        {
+            "id": "abcdef123456",
+            "category": "web-ai",
+            "title_ko": "MCP & Playwright <v2> \"실전\" 가이드",
+            "title_orig": "MCP & Playwright <v2>",
+            "summary_bullets": [
+                "핵심 1: A & B 통합",
+                "핵심 2: <script>alert(1)</script> 텍스트 이스케이프 검증",
+                "핵심 3: 3줄 요약 유지",
+            ],
+            "takeaway": "보안 & 안정성 확인.",
+            "url": "https://example.com/article?a=1&b=2",
+            "source": "GitHub Blog",
+            "lang": "en",
+            "tags": ["mcp", "playwright"],
+            "published_at": "2026-12-12T00:30:00Z",
+            "collected_at": "2026-12-12T01:00:00Z",
+        }
+    ]
+
+    xml_str = build_rss_xml(
+        items,
+        site_base_url="https://tester.github.io/ai-news-board/",
+        updated_at="2026-12-12T01:00:00Z",
+        categories_meta=cfg.categories,
+    )
+    assert xml_str.startswith('<?xml version="1.0" encoding="UTF-8"?>')
+
+    root = ET.fromstring(xml_str.encode("utf-8"))
+    assert root.tag == "rss"
+    assert root.attrib["version"] == "2.0"
+
+    channel = root.find("channel")
+    assert channel is not None
+    assert channel.findtext("language") == "ko"
+    assert channel.findtext("link") == "https://tester.github.io/ai-news-board/"
+    atom_link = channel.find(f"{{{ATOM_NS}}}link")
+    assert atom_link is not None
+    assert atom_link.attrib["href"] == "https://tester.github.io/ai-news-board/feed.xml"
+    assert atom_link.attrib["rel"] == "self"
+
+    # RFC 2822 lastBuildDate parses cleanly
+    last_build = parsedate_to_datetime(channel.findtext("lastBuildDate") or "")
+    assert last_build.year == 2026
+
+    rss_items = channel.findall("item")
+    assert len(rss_items) == 1
+    it = rss_items[0]
+    assert it.findtext("title") == '[웹×AI] MCP & Playwright <v2> "실전" 가이드'
+    assert it.findtext("link") == "https://tester.github.io/ai-news-board/#item-abcdef123456"
+    guid = it.find("guid")
+    assert guid is not None and guid.attrib["isPermaLink"] == "false"
+    assert guid.text == "ai-news-board:abcdef123456"
+    assert it.findtext("category") == "web-ai"
+    pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "")
+    assert pub_dt.hour == 0 and pub_dt.minute == 30
+    desc = it.findtext("description") or ""
+    assert "A & B 통합" in desc
+    assert "https://example.com/article?a=1&b=2" in desc
+    assert "https://tester.github.io/ai-news-board/#item-abcdef123456" in desc
+
+
+def test_publish_items_replaces_sample_and_writes_archives_atomically(tmp_path: Path) -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    feed_path = tmp_path / "web" / "feed.xml"
+
+    # Pre-seed a sample latest.json that should be replaced by real items
+    (data_dir / "latest.json").write_text(
+        json.dumps({"schema_version": 1, "is_sample": True, "items": [{"id": "sample000001"}]}),
+        encoding="utf-8",
+    )
+
+    norm_url = "https://deepmind.google/blog/test-article"
+    url_hash = compute_url_hash(norm_url)
+    item_id = url_hash[:12]
+
+    cand = CandidateEntry(
+        entry=RawEntry(
+            source_id="deepmind-blog",
+            source_name="Google DeepMind Blog",
+            category="ai-bigtech",
+            lang="en",
+            title="Test DeepMind Article",
+            url=norm_url,
+            summary="Summary text",
+            published_at="2026-12-12T00:15:00Z",
+        ),
+        normalized_url=norm_url,
+        url_hash=url_hash,
+        item_id=item_id,
+    )
+    item = SummarizedItem(
+        id=item_id,
+        category="ai-bigtech",
+        title_ko="딥마인드 테스트 아티클",
+        title_orig="Test DeepMind Article",
+        summary_bullets=["요약 1", "요약 2", "요약 3"],
+        takeaway="핵심 시사점",
+        url=norm_url,
+        source="Google DeepMind Blog",
+        lang="en",
+        tags=["deepmind", "ai"],
+        published_at="2026-12-12T00:15:00Z",
+        collected_at="2026-12-12T01:00:00Z",
+    )
+
+    res = publish_items(
+        new_items=[item],
+        candidates=[cand],
+        config=cfg,
+        data_dir=data_dir,
+        feed_path=feed_path,
+        site_base_url="https://tester.github.io/ai-news-board",
+        now_utc=datetime(2026, 12, 12, 1, 0, tzinfo=timezone.utc),
+    )
+
+    assert res.new_count == 1
+    assert res.total_latest == 1
+    assert res.months_updated == ("2026-12",)
+
+    latest = json.loads((data_dir / "latest.json").read_text(encoding="utf-8"))
+    assert latest["is_sample"] is False
+    assert latest["counts"]["total"] == 1
+    assert latest["counts"]["ai-bigtech"] == 1
+    assert [it["id"] for it in latest["items"]] == [item_id]
+
+    monthly = json.loads((data_dir / "items" / "2026-12.json").read_text(encoding="utf-8"))
+    assert monthly["month"] == "2026-12"
+    assert len(monthly["items"]) == 1
+
+    seen = json.loads((data_dir / "seen.json").read_text(encoding="utf-8"))
+    assert url_hash in seen
+    assert seen[url_hash]["id"] == item_id
+
+    rss_root = ET.fromstring(feed_path.read_bytes())
+    assert len(rss_root.findall("./channel/item")) == 1
+
+
+def test_rebuild_feed_from_existing_sample_latest(tmp_path: Path) -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    out_feed = tmp_path / "feed.xml"
+    count = rebuild_feed_from_latest(
+        PROJECT_ROOT / "data" / "latest.json",
+        out_feed,
+        site_base_url="https://tester.github.io/ai-news-board",
+        categories_meta=cfg.categories,
+    )
+    assert count == 14
+    root = ET.fromstring(out_feed.read_bytes())
+    assert len(root.findall("./channel/item")) == 14

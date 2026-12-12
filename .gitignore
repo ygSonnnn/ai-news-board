@@ -21,6 +21,7 @@ build/
 *.log
 tmp/
 .tmp/
+_site/
 .DS_Store
 Thumbs.db
 

@@ -1,13 +1,6 @@
 # Core pipeline dependencies (Python 3.9+ / GitHub Actions Python 3.12)
-feedparser>=6.0.11,<7.0.0
 PyYAML>=6.0.2,<7.0.0
-httpx>=0.27.0,<1.0.0
-beautifulsoup4>=4.12.3,<5.0.0
-python-dotenv>=1.0.1,<2.0.0
-
-# Optional LLM SDKs (실사용 공급자에 맞춰 설치/활성화)
-# google-genai>=1.0.0,<2.0.0
-# openai>=1.50.0,<2.0.0
+feedparser>=6.0.11,<7.0.0
 
 # Testing
 pytest>=8.3.0,<9.0.0

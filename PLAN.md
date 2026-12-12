@@ -2,7 +2,7 @@
 
 ## 1. 프로젝트 개요 및 벤치마크 (`news.hada.io` — GeekNews 스타일)
 
-- **목표**: 관심 있는 4개 핵심 분야의 최신 뉴스·기술 아티클·공식 발표를 주기적으로 자동 수집하고, AI가 핵심 내용을 **3~5줄 한국어 요약**으로 정리해 **GeekNews(`https://news.hada.io/`) 스타일의 초고속·고밀도 정적 웹 게시판**에 자동 게시하는 개인용 뉴스 큐레이션 시스템을 구축합니다. (Phase 2에서 텔레그램 봇 알림으로 확장)
+- **목표**: 관심 있는 4개 핵심 분야의 최신 뉴스·기술 아티클·공식 발표를 주기적으로 자동 수집하고, AI가 핵심 내용을 **3~5줄 한국어 요약**으로 정리해 **GeekNews(`https://news.hada.io/`) 스타일의 초고속·고밀도 정적 웹 게시판**과 **표준 RSS 2.0 피드(`web/feed.xml`)**로 자동 게시하는 개인용 뉴스 큐레이션 시스템을 구축합니다. (Phase 2에서는 홈서버 로컬 별도 스크립트가 `feed.xml`을 구독해 알림을 처리하며, 공개 레포에는 알림 코드·시크릿을 두지 않습니다.)
 - **핵심 가치**:
   - **읽기 속도 최우선**: 불필요한 카드 이미지·광고·복잡한 SPA 번들 없이, 텍스트 중심의 번호/제목/출처/요약 리스트로 3분 안에 하루 이슈를 파악
   - **다국어 장벽 해소**: 영어·일본어·한국어 원문을 일관된 한국어 제목·핵심 요약·태그로 통합 제공
@@ -129,10 +129,14 @@ Git 저장소에 수집·요약 데이터와 정적 웹 파일을 커밋하면 �
 | **Jekyll** | GitHub 자동 빌드 | 좋음 | 보통 | Ruby 기반, Markdown 블로그엔 편하나 JSON 대시보드/실시간 필터 UI엔 다소 불편 |
 | **Docsify** | 불필요 | 보통 | 낮음 | 문서 위키 용도에 특화, GeekNews 스타일 뉴스 리스트·필터 UI에는 부적합 |
 
-### 아키텍처 결론 (플랫폼 중립 설계)
+### 아키텍처 결론 (1단계 확정, 2026-12-12)
 
-- **초기 MVP는 `data/*.json` + 초경량 정적 웹(`web/index.html`, `styles.css`, `app.js` — 빌드리스 Vanilla)** 구조로 구현합니다. (추후 필요 시 Astro SSG로 무손실 전환 가능)
-- 결과물이 순수 정적 디렉토리이므로 **GitHub Pages(Public)**와 **Cloudflare Pages(Private)** 어느 쪽이든 **설정만 바꿔 5분 만에 전환 가능**한 플랫폼 중립 구조를 유지합니다.
+- **저장소 & 호스팅 확정**: **GitHub Public 저장소 + GitHub Pages (`$0`)** *(Cloudflare 미사용)*
+- **검색 노출 최소화**: `web/index.html`에 `<meta name="robots" content="noindex, nofollow">` 추가 + `web/robots.txt` (`User-agent: *` / `Disallow: /`) 배치
+- **프런트엔드 확정**: `data/*.json` + 초경량 정적 웹(`web/index.html`, `styles.css`, `app.js` — 빌드리스 Vanilla)
+- **요약 LLM 확정**: **Google Gemini API (`gemini-2.5-flash`)** — GitHub Actions Secret은 `GEMINI_API_KEY` 1개만 사용
+- **수집 주기 확정**: 하루 2회(KST 08:00 · 20:00, UTC `0 23 * * *` / `0 11 * * *`) + 수동 실행(`workflow_dispatch`)
+- **알림 완전 분리**: 공개 레포에서는 외부 알림 코드·토큰·Chat ID·Secrets를 일절 두지 않고 **표준 RSS 2.0 피드(`web/feed.xml`)**만 자동 발행합니다.
 
 ---
 
@@ -147,9 +151,9 @@ Git 저장소에 수집·요약 데이터와 정적 웹 파일을 커밋하면 �
       ↓
 [3. Summarizer] LLM 호출 (한국어 제목 + 3~5줄 핵심 요약 + 태그 2~4개 + 한 줄 시사점, JSON 구조화 출력)
       ↓
-[4. Publisher] data/items/YYYY-MM.json + data/latest.json + data/seen.json 원자적 갱신
+[4. Publisher] data/items/YYYY-MM.json + data/latest.json + data/seen.json + web/feed.xml (RSS 2.0) 원자적 갱신
       ↓
-[5. Deploy & Notify] Git 커밋 → 정적 사이트 자동 배포 → (Phase 2) 신규 건 텔레그램 알림 푸시
+[5. Deploy] Git 커밋 → GitHub Pages (_site/) 자동 배포 → (Phase 2) 홈서버 로컬 별도 스크립트가 feed.xml 구독
 ```
 
 ### 수집·중복제거 설계
@@ -198,19 +202,16 @@ Git 저장소에 수집·요약 데이터와 정적 웹 파일을 커밋하면 �
 
 ---
 
-## 5. 추후 확장 설계: 텔레그램 봇 알림 (Phase 2)
+## 5. 추후 확장 설계: RSS 2.0 기반 홈서버 로컬 알림 구독 (Phase 2)
 
-Phase 1 웹 게시판이 안정적으로 발행되면, 같은 파이프라인의 마지막 단계에 `src/notifier.py`를 연결해 텔레그램 알림을 추가합니다.
+공개 레포(`ai-news-board`)의 보안과 단순성을 유지하기 위해 **공개 레포에는 외부 알림 코드·토큰·Chat ID·Secrets를 일절 포함하지 않습니다.**
 
-- **전송 대상**: 이번 실행에서 새로 요약된 `new_items`만 전송 (`data/notified.json` 또는 실행 결과 컨텍스트로 중복 발송 방지)
-- **포맷**: Telegram Bot API `sendMessage` (`parse_mode: "HTML"`, `disable_web_page_preview: true`)
-  - 예시 메시지 구성: 카테고리 헤더 + 한국어 제목 + 핵심 2~3줄 요약 + `[게시판에서 보기](https://<site-url>/#item-<id>)` + `[원문]`
-- **발송 방식 옵션**:
-  - **일일/반일 다이제스트(권장)**: 수집 직후(예: KST 08:05, 20:05) 카테고리별 묶음 메시지로 발송해 알림 피로도 최소화
-  - **포럼 토픽 분기(선택)**: 필요 시 `TELEGRAM_THREAD_ID`를 지정해 전용 텔레그램 토픽으로 전송
-- **안정성 및 보안**:
-  - `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`는 GitHub Actions Secrets(또는 로컬 `.env`)로만 주입하고 절대 로그·레포에 노출하지 않음
-  - 텔레그램 API 일시 오류 시 웹 게시판 커밋·배포는 그대로 성공 처리(Soft-fail)하고 경고만 기록
+- **공개 레포 역할 (Phase 1 포함)**:
+  - 파이프라인(`src/publisher.py`)이 `data/latest.json` 갱신과 동시에 표준 **RSS 2.0 XML(`web/feed.xml`)**을 생성하고, GitHub Pages 배포 시 사이트 루트(`https://<username>.github.io/ai-news-board/feed.xml`)에 노출합니다.
+  - 각 `<item>`에는 한국어 제목, `<category>`, `<pubDate>`(RFC 2822), 고유 `<guid isPermaLink="false">`, 게시판 permalink(`<link>` → `#item-<id>`), 한국어 핵심 요약과 원문 링크가 포함됩니다.
+- **홈서버 로컬 역할 (Phase 2 별도 구성)**:
+  - 추후 알림이 필요할 때 홈서버 내부의 별도 로컬 스크립트/타이머가 공개 `feed.xml`을 주기적으로 읽어 신규 `<guid>` 항목만 개인 알림 채널로 전달합니다.
+  - 이를 통해 공개 저장소는 `GEMINI_API_KEY` 1개 시크릿만으로 완전히 독립 운영됩니다.
 
 ---
 
@@ -220,10 +221,11 @@ Phase 1 웹 게시판이 안정적으로 발행되면, 같은 파이프라인의
 ai-news-board/
 ├── .github/
 │   └── workflows/
-│       ├── collect-and-publish.yml   # 스케줄/수동 수집 → 요약 → data/ 커밋 (→ 알림)
-│       └── deploy-pages.yml          # GitHub Pages 정적 배포 (Cloudflare 사용 시 선택 비활성)
-├── .gitignore                        # .env, __pycache__, .venv 등 제외
-├── .env.example                      # 필요한 API 키·옵션 환경변수 템플릿
+│       ├── collect-and-publish.yml   # 하루 2회 수집 → Gemini 요약 → data/ & web/feed.xml 커밋
+│       └── deploy-pages.yml          # _site/ 조립(web/* + data/) → GitHub Pages 자동 배포
+├── .gitignore                        # .env, __pycache__, .venv, _site 등 제외
+├── .env.example                      # GEMINI_API_KEY 및 파이프라인 옵션 템플릿
+├── AGENTS.md                         # 프로젝트 에이전트 작업 지침
 ├── PLAN.md                           # 프로젝트 상세 계획서 (본 문서)
 ├── README.md                         # 구조·로컬 실행·배포·소스 추가 가이드
 ├── requirements.txt                  # 경량 Python 의존성 (feedparser, PyYAML 등)
@@ -236,21 +238,24 @@ ai-news-board/
 │       └── YYYY-MM.json              # 월별 아카이브 데이터
 ├── src/
 │   ├── __init__.py
-│   ├── config_loader.py              # sources.yaml 로드 및 검증
-│   ├── collector.py                  # RSS/Atom/Google News 피드 수집·정규화
-│   ├── dedup.py                      # URL 정규화·해시 중복 제거·키워드 필터링
-│   ├── summarizer.py                 # LLM 추상화 (Gemini / OpenAI / Mock) & JSON 검증
-│   ├── publisher.py                  # latest.json / items/YYYY-MM.json / seen.json 갱신
-│   ├── notifier.py                   # (Phase 2) 텔레그램 봇 알림 발송 모듈
-│   └── pipeline.py                   # CLI 진입점 (--dry-run, --mock-llm, --limit 지원)
+│   ├── config_loader.py              # sources.yaml 로드 및 스키마 검증
+│   ├── collector.py                  # RSS/Atom/RDF/Google News 수집·정규화 + Soft-fail 격리
+│   ├── dedup.py                      # URL 정규화·해시 중복 제거·키워드 필터링·상한
+│   ├── summarizer.py                 # Gemini 2.5 Flash HTTP 어댑터 + MockSummarizer
+│   ├── publisher.py                  # data/*.json 원자적 갱신 + web/feed.xml (RSS 2.0) 생성
+│   └── pipeline.py                   # CLI 진입점 (--dry-run, --mock-llm, --fixture, --limit, --site-url)
 ├── web/
-│   ├── index.html                    # GeekNews 스타일 메인 페이지 (빌드리스 정적)
+│   ├── index.html                    # GeekNews 스타일 메인 페이지 (noindex, RSS 링크 포함)
 │   ├── styles.css                    # 경량 반응형 + 다크모드 CSS
-│   └── app.js                        # 필터·검색·펼침/접기·permalink(#item-id) 렌더링
+│   ├── app.js                        # 필터·검색·펼침/접기·permalink(#item-id) 렌더링
+│   ├── robots.txt                    # 검색엔진 크롤링 차단 (Disallow: /)
+│   └── feed.xml                      # 표준 RSS 2.0 피드 (파이프라인 자동 생성)
 └── tests/
+    ├── fixtures/
+    │   └── sample_feeds.json         # 로컬 오프라인 E2E 검증용 픽스처
     ├── test_dedup.py                 # URL 정규화·중복 제거·키워드 필터 단위 테스트
-    ├── test_pipeline.py              # Mock 피드 + Mock LLM 엔드투엔드 파이프라인 테스트
-    └── test_notifier.py              # (Phase 2) 텔레그램 메시지 포맷·실패 격리 테스트
+    ├── test_publisher_rss.py         # JSON 발행·RSS 2.0 XML 생성/이스케이프 테스트
+    └── test_pipeline.py              # 로컬 픽스처 + Mock LLM 종단 파이프라인 테스트
 ```
 
 ---
@@ -259,12 +264,13 @@ ai-news-board/
 
 *(범례: 🟢 AI 단독 · 🟡 개입 가능 · ⭕ 허가 필요 · 🔴 직접 수행)*
 
-### 1단계: 사전 의사결정 및 정책 확정
-- 🟡 **개입 가능**: 아래 4개 운영 옵션을 사용자가 선택·확정
-  1. **저장소 공개 여부 & 호스팅**: `Public + GitHub Pages` (권장, $0) vs `Private + Cloudflare Pages` (비공개 유지, $0)
-  2. **요약 LLM**: `Gemini API (gemini-2.5-flash)` (권장) vs OpenAI/Anthropic API vs 홈서버 로컬 `agy`
-  3. **프런트엔드 구성**: `순수 정적 HTML/CSS/JS(빌드리스)` (권장) vs Astro SSG
-  4. **수집 주기 및 상한**: 기본 1일 2회(KST 08:00 · 20:00), 카테고리당 최대 5~8건(회당 최대 25건)
+### 1단계: 사전 의사결정 및 정책 확정 *(확정 완료 — 2026-12-12)*
+- ✅ **확정 사항**:
+  1. **저장소 공개 여부 & 호스팅**: **GitHub Public 저장소 + GitHub Pages (`$0`)** *(Cloudflare 미사용)* + `noindex`/`robots.txt` 적용
+  2. **요약 LLM**: **Gemini 2.5 Flash** (`gemini-2.5-flash`, `GEMINI_API_KEY` 1개만 사용)
+  3. **프런트엔드 구성**: **순수 정적 HTML/CSS/JS (빌드리스 Vanilla)** + 표준 RSS 2.0 (`web/feed.xml`)
+  4. **수집 주기 및 상한**: **1일 2회** (KST 08:00 · 20:00, UTC `0 23 * * *` / `0 11 * * *`) + 수동 실행, 카테고리당 6~7건(회당 최대 25건)
+  5. **알림 분리**: 공개 레포에서 외부 알림 연동·시크릿 전면 제외, `web/feed.xml` 발행으로 Phase 2 홈서버 로컬 구독 대비
 
 ### 2단계: 프로젝트 골격 생성 및 GeekNews 스타일 정적 UI MVP 구현
 - 🟢 **AI 단독**:
@@ -279,26 +285,19 @@ ai-news-board/
   - 로컬 `--dry-run` 및 `--mock-llm`으로 전체 파이프라인 종단 검증 후 로컬 커밋
 - 🟡 **개입 가능**: 초기 `config/sources.yaml`의 RSS 피드 중 접근 차단·형식 변경된 소스가 발견되면 대체 피드 또는 Google News RSS 키워드 방식으로 조정
 
-### 4단계: 원격 저장소 연동 및 정적 호스팅 자동 배포 파이프라인 구축
-- 🟢 **AI 단독**: `.github/workflows/collect-and-publish.yml` 및 선택된 호스팅용 배포 워크플로우/가이드 작성 (GitHub Pages Actions 또는 Cloudflare Pages 연결 가이드)
-- ⭕ **허가 필요**: GitHub 원격 저장소 생성(또는 기존 저장소 연결) 및 `main` 브랜치 최초 `git push`
+### 4단계: 원격 저장소 연동 및 GitHub Pages 자동 배포 파이프라인 구축
+- 🟢 **AI 단독**: `.github/workflows/collect-and-publish.yml` 및 `.github/workflows/deploy-pages.yml` 작성 (`_site/` 정적 조립 및 자동 배포)
+- ⭕ **허가 필요**: Public GitHub 원격 저장소 생성(또는 기존 저장소 연결) 및 `main` 브랜치 최초 `git push`
 - 🔴 **직접 수행**:
-  - 선택한 LLM의 API 키 발급 및 GitHub Repository Secrets 등록 (예: `GEMINI_API_KEY`)
-  - (GitHub Pages 선택 시) 저장소 `Settings → Pages → Source: GitHub Actions` 활성화
-  - (Cloudflare Pages 선택 시) Cloudflare 대시보드에서 Private GitHub 저장소 연결 및 출력 디렉터리 지정
-  - (`gh` 토큰에 저장소 생성 권한이 없을 경우) GitHub 웹에서 빈 저장소 생성
+  - `GEMINI_API_KEY` 발급 및 GitHub Repository Secrets 등록 (1개만 등록)
+  - 저장소 `Settings → Pages → Source: GitHub Actions` 활성화
+  - (`gh` 토큰에 저장소 생성 권한이 없을 경우) GitHub 웹에서 빈 Public 저장소 생성
 
-### 5단계: 실데이터 첫 수집·요약 발행 및 웹 게시판 검증
+### 5단계: 실데이터 첫 수집·요약 발행 및 웹 게시판·RSS 검증
 - 🟡 **개입 가능**: 첫 수집 결과의 카테고리별 노이즈·요약 톤(길이·전문용어)·피드 응답률 확인 후 `config/sources.yaml` 키워드 및 프롬프트 미세 조정
 - 🔴 **직접 수행**:
   - GitHub Actions `collect-and-publish` 워크플로우 수동 실행(`workflow_dispatch`)으로 실데이터 첫 발행 트리거
-  - 배포된 실제 웹 URL(데스크톱·모바일)에 접속해 목록 가독성, 카테고리 필터, 검색, 요약 품질, 원문 링크, `#item-<id>` 앵커 동작 최종 확인
+  - 배포된 실제 웹 URL(데스크톱·모바일)에서 목록 가독성, 카테고리 필터, 검색, 요약 품질, `robots.txt`, `feed.xml`, `#item-<id>` 앵커 동작 최종 확인
 
-### 6단계: Phase 2 — 텔레그램 알림 봇 연동
-- 🟢 **AI 단독**:
-  - `src/notifier.py` 구현(신규 요약 건만 HTML 포맷으로 묶음/다이제스트 발송, 웹 게시판 `#item-<id>` permalink 첨부, 실패 시 웹 배포 비차단) 및 `tests/test_notifier.py` 단위 테스트 작성
-  - `collect-and-publish.yml`에 알림 단계 조건부 연결(시크릿 미설정 시 자동 스킵)
-- ⭕ **허가 필요**: Phase 2 변경 사항 원격 저장소 `git push`
-- 🔴 **직접 수행**:
-  - `@BotFather`에서 알림용 봇 생성(또는 기존 봇/채널/토픽 결정) 및 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`(필요 시 `TELEGRAM_THREAD_ID`)를 GitHub Secrets에 등록
-  - 수동 실행 후 실제 텔레그램 채팅방에서 알림 수신 및 웹 게시판 permalink 이동 확인
+### 6단계: Phase 2 — 홈서버 로컬 RSS 구독 알림 연동 (공개 레포 외부)
+- 공개 레포 변경 없이 홈서버 로컬 별도 스크립트가 `https://<username>.github.io/ai-news-board/feed.xml`을 주기적으로 읽어 신규 `<guid>` 항목만 알림 전송하도록 별도 구성합니다.

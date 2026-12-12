@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="color-scheme" content="light dark" />
   <meta name="description" content="웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향을 한국어 핵심 요약으로 빠르게 읽는 GeekNews 스타일 정적 게시판" />
   <title>AI News Board — 핵심 기술·업계 뉴스 요약</title>
+  <link rel="alternate" type="application/rss+xml" title="AI News Board RSS" href="./feed.xml" />
   <script>
     (function () {
       try {
@@ -31,6 +33,16 @@
         <span class="sample-pill" id="sample-badge" hidden>샘플 목 데이터</span>
         <div class="header-meta">
           <span class="updated-at" id="updated-at" title="마지막 수집·요약 시각">불러오는 중…</span>
+          <a
+            href="./feed.xml"
+            class="icon-btn rss-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="표준 RSS 2.0 피드 (feed.xml)"
+            aria-label="RSS 2.0 피드 열기"
+          >
+            <span aria-hidden="true">RSS</span>
+          </a>
           <button
             type="button"
             class="icon-btn"
@@ -75,7 +87,7 @@
     </section>
 
     <div class="notice-banner" id="sample-banner" hidden>
-      <strong>2단계 MVP 샘플 데이터 표시 중</strong> — 실제 자동 수집 파이프라인(3단계) 및 호스팅 배포(4단계) 연동 전 UI 검증용 목 데이터입니다.
+      <strong>샘플 데이터 표시 중</strong> — 실제 GitHub Actions 수집 실행 전 UI·RSS 검증용 목 데이터입니다.
     </div>
 
     <div class="status-box" id="status-box" role="status" hidden></div>

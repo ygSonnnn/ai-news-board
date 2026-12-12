@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>AI News Board — 핵심 기술·업계 뉴스 요약</title>
+    <link>https://example.github.io/ai-news-board/</link>
+    <description>웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향의 한국어 핵심 요약 피드</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 11 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <atom:link href="https://example.github.io/ai-news-board/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[웹×AI] Playwright MCP로 E2E 테스트 자동 복구(Self-healing) 워크플로우 구축하기</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e501</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e501</guid>
+      <category>web-ai</category>
+      <pubDate>Fri, 11 Dec 2026 11:30:00 GMT</pubDate>
+      <description>• UI 마크업이나 셀렉터가 변경되어 깨진 E2E 테스트를 Playwright MCP가 접근성 트리(Accessibility Tree) 기반으로 재탐색해 자동 수정하는 아키텍처를 소개합니다.
+• 단순 DOM 경로 대신 ARIA role·label 중심 로케이터를 우선 추천하도록 프롬프트를 제약해 오탐과 깨지기 쉬운 셀렉터 생성을 60% 이상 줄였습니다.
+• CI에서 자동 생성된 패치는 바로 머지하지 않고 PR 코멘트와 트레이스 스크린샷을 첨부해 개발자가 1분 내에 승인하도록 설계했습니다.
+시사점: 프론트엔드 UI 변경이 잦은 팀에서 E2E 테스트 유지보수 병목을 줄이는 실전적인 휴먼-인-더-루프 패턴입니다.
+출처: GitHub Blog (Engineering) | 원문: https://github.blog/engineering/playwright-mcp-self-healing-e2e-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e501</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] Anthropic, 장기 실행 코딩 에이전트를 위한 컨텍스트 압축 및 툴 캐싱 가이드 공개</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e502</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e502</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Fri, 11 Dec 2026 09:15:00 GMT</pubDate>
+      <description>• 수십 회 이상의 툴 호출이 이어지는 코딩 에이전트에서 입력 토큰 비용과 지연 시간을 줄이기 위한 계층적 컨텍스트 요약 전략을 공개했습니다.
+• 도구 스키마와 시스템 프롬프트를 고정 접두사(prefix)로 분리하고, 탐색 로그만 주기적으로 압축하면 캐시 적중률을 85% 이상 유지할 수 있다고 설명합니다.
+• 파일 수정 전후의 핵심 diff와 테스트 결과만 장기 메모리에 남기는 패턴이 환각 감소에도 가장 효과적이었습니다.
+시사점: 장시간 작업하는 에이전트 시스템을 운영할 때 비용과 정확도를 동시에 잡는 핵심 프롬프트·캐싱 설계 기준을 제시합니다.
+출처: Anthropic Engineering | 원문: https://www.anthropic.com/engineering/context-compaction-coding-agents-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e502</description>
+    </item>
+    <item>
+      <title>[스트리밍] 치지직, 초저지연 스트리밍 확대 및 파트너 스트리머 수익 정산 리포트 개편</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e503</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e503</guid>
+      <category>streaming</category>
+      <pubDate>Fri, 11 Dec 2026 06:40:00 GMT</pubDate>
+      <description>• 네이버 치지직이 주요 게임·토크 카테고리를 중심으로 2초 내외 초저지연(Low-Latency) 송출 적용 대상을 일반 프로 등급까지 단계적으로 확대합니다.
+• 파트너 및 프로 스트리머 대시보드에 후원·구독·광고 수익을 방송 회차별로 비교할 수 있는 상세 정산 리포트가 추가되었습니다.
+• 클립 자동 추천 알고리즘도 개선해 방송 종료 후 10분 이내에 주요 하이라이트 구간을 숏폼으로 편집·게시할 수 있습니다.
+시사점: 국내 양강 체제(치지직 vs SOOP) 속에서 실시간 소통 지연 단축과 숏폼 클립 연계가 핵심 체류시간 경쟁 포인트로 자리잡고 있습니다.
+출처: Google News KR | 원문: https://news.naver.com/chzzk-low-latency-creator-report-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e503</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] COVER, 차세대 대형 모션캡처 스튜디오 증설 및 글로벌 머천다이징 물류 직영화 발표</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e504</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e504</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+      <description>• 홀로라이브 프로덕션 운영사 COVER가 동시 12명 풀트래킹과 실시간 카메라 트래킹을 지원하는 추가 3D 스튜디오 증설 계획을 공식 발표했습니다.
+• 북미·동남아 팬덤의 배송 지연 불만을 해소하기 위해 주요 거점 물류 파트너를 재편하고, 상설 오프라인 팝업 운영을 확대할 예정입니다.
+• IR 자료에 따르면 3D 라이브 제작 슬롯 확대가 연내 대형 프로젝트 및 기업 타이업 매출 성장의 핵심 병목 해소에 직결된다고 밝혔습니다.
+시사점: 대형 버튜버 MCN의 경쟁력이 탤런트 확보를 넘어 자체 3D 제작 캐파와 글로벌 커머스 인프라 내재화로 이동하고 있습니다.
+출처: COVER 공식 뉴스·IR | 원문: https://cover-corp.com/news/detail/studio-expansion-global-logistics-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e504</description>
+    </item>
+    <item>
+      <title>[웹×AI] 빌드 단계 없이 정적 웹 앱을 빠르게 유지보수하는 모던 Vanilla JS 설계 패턴</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e505</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e505</guid>
+      <category>web-ai</category>
+      <pubDate>Thu, 10 Dec 2026 22:10:00 GMT</pubDate>
+      <description>• 복잡한 번들러 없이 ES 모듈, CSS Custom Properties, 네이티브 URLSearchParams만으로 경량 대시보드를 구축하는 실무 사례를 정리합니다.
+• 상태 변경 지점을 단일 스토어 객체와 순수 렌더 함수로 모으면 프레임워크 없이도 예측 가능한 UI 업데이트와 쉬운 디버깅이 가능합니다.
+• 초기 로딩 크기를 30KB 이하로 유지할 수 있어 GitHub Pages·Cloudflare Pages 같은 정적 호스팅에서 체감 속도가 크게 향상됩니다.
+시사점: 읽기 중심 정보 게시판이나 개인 도구는 무거운 SPA 프레임워크보다 Zero-build 정적 구조가 장기 유지보수에 유리합니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/10/zero-build-vanilla-js-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e505</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] Google DeepMind, 장문 추론과 멀티모달 에이전트 성능을 강화한 Gemini 차세대 업데이트 공개</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e506</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e506</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 GMT</pubDate>
+      <description>• Google DeepMind가 긴 문서·코드베이스·영상을 한 번에 처리하면서 다단계 도구 호출 정확도를 높인 차세대 추론 최적화 결과를 공개했습니다.
+• 구조화 JSON 출력 준수율과 비영어권(한국어·일본어 포함) 기술 문서 요약 충실도가 이전 세대 대비 눈에 띄게 개선되었습니다.
+• 저지연 Flash 계열 모델에도 경량 사고(thinking) 예산 조절 옵션이 도입되어 비용 대비 품질을 작업별로 세밀하게 제어할 수 있습니다.
+시사점: 다국어 뉴스 요약 및 배치 파이프라인처럼 비용 민감도가 높은 자동화 워크로드에서 경량 추론 모델의 실용성이 한층 높아졌습니다.
+출처: Google DeepMind Blog | 원문: https://deepmind.google/blog/gemini-long-horizon-reasoning-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e506</description>
+    </item>
+    <item>
+      <title>[스트리밍] 도완고(DWANGO), 니코니코 생방송 채널 수익 배분 모델 개편 및 크리에이터 도구 업데이트</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e507</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e507</guid>
+      <category>streaming</category>
+      <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
+      <description>• 도완고가 니코니코 생방송 유료 채널 및 기프트 정산 구조를 단순화하고, 신규·중견 스트리머 대상 초기 수수료 감면 프로그램을 도입합니다.
+• 외부 OBS 플러그인 연동 API와 댓글 오버레이 커스터마이징 기능을 확충해 유튜브·트위치 동시 송출 스트리머의 진입 장벽을 낮췄습니다.
+• 모바일 앱의 백그라운드 재생 안정성과 타임시프트 탐색 속도도 함께 개선되어 장기 아카이브 시청 편의성이 높아졌습니다.
+시사점: 일본 토종 스트리밍 플랫폼들이 유튜브·트위치 중심 시장에서 동시 송출 친화 정책과 팬 커뮤니티 수익화로 차별화를 꾀하고 있습니다.
+출처: ITmedia NEWS | 원문: https://www.itmedia.co.jp/news/articles/2612/10/niconico-creator-update-sample.html | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e507</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] ANYCOLOR, 분기 실적 발표… 커머스·이벤트 매출 호조와 신규 유닛 육성 전략 강조</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e508</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e508</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Thu, 10 Dec 2026 07:45:00 GMT</pubDate>
+      <description>• 니지산지 운영사 ANYCOLOR가 발표한 분기 실적에서 대형 콘서트·페스티벌 티켓과 시즌 기획 커머스 부문이 영업이익률을 견인했습니다.
+• 영어권(NIJISANJI EN)은 무리한 외형 확장 대신 기존 핵심 IP의 이벤트·협업 수익성 개선에 집중하는 기조를 유지한다고 설명했습니다.
+• 신규 기수 데뷔 전 제작·매니지먼트 인력 비율을 보강해 데뷔 초기 6개월 안착률을 높이는 내부 프로세스를 정착시켰습니다.
+시사점: 버튜버 MCN 상장사들이 단순 데뷔 숫자 경쟁에서 IP당 생애가치(LTV)와 오프라인 이벤트 수익성 극대화 단계로 진입했습니다.
+출처: PANORA | 원문: https://panora.tokyo/archives/anycolor-quarterly-ir-summary-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e508</description>
+    </item>
+    <item>
+      <title>[웹×AI] AI 코딩 도구를 팀 레거시 코드 리팩토링에 안전하게 적용하는 5단계 체크리스트</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e509</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e509</guid>
+      <category>web-ai</category>
+      <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+      <description>• 레거시 모듈을 AI에게 통째로 재작성시키기 전에 먼저 특성화 테스트(Characterization Test)로 현재 입출력 계약을 고정해야 한다고 강조합니다.
+• 한 번의 프롬프트에 구조 변경과 동작 변경을 섞지 말고, 작은 커밋 단위로 정적 분석·타입 검사·회귀 테스트를 자동 게이트로 엮는 방법을 제안합니다.
+• AI가 생성한 추상화가 불필요한 간접 계층을 늘리지 않도록 코드 리뷰 시 '삭제할 수 있는 코드' 관점을 우선 점검할 것을 권고합니다.
+시사점: AI가 코드 작성 속도를 높일수록 테스트 안전망과 작은 단계 분리 같은 고전적 리팩토링 규율의 중요성이 더 커집니다.
+출처: Martin Fowler | 원문: https://martinfowler.com/articles/ai-legacy-refactoring-checklist-sample.html | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e509</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] OpenAI, 에이전트 평가 벤치마크와 프로덕션 관측성(Observability) API 확장 발표</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e510</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e510</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 09 Dec 2026 20:15:00 GMT</pubDate>
+      <description>• OpenAI가 다단계 에이전트 워크플로우의 툴 호출 성공률, 지연 분포, 비용 이상치를 자동 추적하는 평가·관측성 도구를 확장했습니다.
+• 개발자가 실제 프로덕션 트레이스 일부를 익명화해 회귀 평가 데이터셋으로 원클릭 변환하고 모델 교체 전 A/B 검증을 수행할 수 있습니다.
+• 구조화 출력(Structured Outputs) 스키마 검증 실패 원인 리포트가 세분화되어 파이프라인 디버깅 시간을 줄여줍니다.
+시사점: 프론티어 모델 경쟁이 벤치마크 점수를 넘어 프로덕션 에이전트의 평가·모니터링·안정성 생태계로 확장되고 있습니다.
+출처: OpenAI News | 원문: https://openai.com/news/agent-evals-observability-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e510</description>
+    </item>
+    <item>
+      <title>[스트리밍] YouTube Live, 세로형·가로형 동시 스트리밍 및 슈퍼챗·멤버십 통합 알림 개선</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e511</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e511</guid>
+      <category>streaming</category>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+      <description>• YouTube Live가 단일 인코더 또는 멀티 트랙 입력으로 가로형 본방송과 세로형 쇼츠 피드 라이브를 동시 송출하는 기능을 본격 확대합니다.
+• 실시간 채팅 내 슈퍼챗·멤버십 가입·선물 멤버십 알림이 하나의 크리에이터 활동 피드로 통합되어 방송 중 놓침을 줄였습니다.
+• 쇼츠 피드를 통한 신규 시청자 유입이 일반 라이브 대비 평균 2배 이상 높아 중견 크리에이터의 신규 유입 창구로 주목받고 있습니다.
+시사점: 유튜브가 쇼츠 알고리즘과 라이브 스트리밍을 직접 결합하면서 타 플랫폼 대비 압도적인 신규 시청자 발견(Discovery) 우위를 강화하고 있습니다.
+출처: YouTube Official Blog | 원문: https://blog.youtube/news-and-events/dual-format-youtube-live-sample | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e511</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] Brave group, VSPO! 글로벌 확장과 유럽·아시아 현지 거점 협업 프로젝트 본격화</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e512</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e512</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Wed, 09 Dec 2026 09:50:00 GMT</pubDate>
+      <description>• e스포츠 특화 버튜버 프로젝트 'VSPO!(부이스포)'를 운영하는 Brave group이 해외 지사 네트워크를 활용한 다언어 대회·공동 이벤트를 확대합니다.
+• 일본 내 굿즈·오프라인 이벤트 성공 공식을 영어권 및 아시아권 팬덤에 현지화 적용하고, 게임 퍼블리셔와의 장기 스폰서십을 강화하고 있습니다.
+• 자체 기술 자회사를 통해 저지연 모션 트래킹과 멀티 앵글 e스포츠 관전 연출 도구를 그룹 산하 레이블 전반에 공유할 계획입니다.
+시사점: COVER·ANYCOLOR 양강 체제 속에서 Brave group이 'e스포츠+멀티 레이블+해외 현지화' 전략으로 제3극 입지를 굳히고 있습니다.
+출처: MoguLive | 원문: https://www.moguravr.com/brave-group-vspo-global-project-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e512</description>
+    </item>
+    <item>
+      <title>[웹×AI] 디자인 시스템 토큰과 AI 컴포넌트 생성을 연결해 UI 일관성을 지키는 방법</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e513</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e513</guid>
+      <category>web-ai</category>
+      <pubDate>Wed, 09 Dec 2026 05:20:00 GMT</pubDate>
+      <description>• AI에게 자유롭게 CSS를 생성시키면 브랜드 컬러·간격·타이포그래피가 쉽게 틀어지므로, 디자인 토큰 JSON과 컴포넌트 명세를 컨텍스트로 제공하는 기법을 소개합니다.
+• CSS 변수(--space-*, --color-*)만 사용하도록 린트 규칙을 걸면 AI가 만든 화면도 기존 제품 디자인 언어를 자연스럽게 따릅니다.
+• Storybook과 시각 회귀 테스트를 결합해 다크모드·모바일 뷰포트 깨짐을 PR 단계에서 자동으로 걸러내는 워크플로우를 공유합니다.
+시사점: AI 기반 프론트엔드 개발에서 디자인 시스템은 선택이 아니라 AI 출력 품질을 통제하는 가장 효과적인 가드레일입니다.
+출처: Smashing Magazine | 원문: https://www.smashingmagazine.com/2026/12/design-tokens-ai-ui-consistency-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e513</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] NVIDIA, 추론 전용 저정밀도(FP4) 서빙 최적화와 오픈웨이트 모델 처리량 벤치마크 공개</title>
+      <link>https://example.github.io/ai-news-board/#item-a1b2c3d4e514</link>
+      <guid isPermaLink="false">ai-news-board:a1b2c3d4e514</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 09 Dec 2026 01:10:00 GMT</pubDate>
+      <description>• NVIDIA가 차세대 GPU 아키텍처에서 FP4 양자화와 TensorRT-LLM 커널 최적화를 결합해 대규모 오픈웨이트 LLM의 토큰당 추론 비용을 크게 낮춘 결과를 공개했습니다.
+• 긴 컨텍스트(128K+) 프리필(prefill)과 디코드(decode) 단계를 분리 배치하는 Disaggregated Serving 구성으로 지연 시간 편차를 줄였습니다.
+• vLLM 및 주요 오픈소스 추론 엔진에도 해당 커널이 통합되어 클라우드·온프레미스 환경 모두에서 즉시 적용 가능합니다.
+시사점: 추론 단가 하락이 가속화되면서 상시 실행되는 개인·기업용 AI 자동화 파이프라인의 경제성이 빠르게 개선되고 있습니다.
+출처: NVIDIA Technical Blog | 원문: https://developer.nvidia.com/blog/fp4-open-weight-serving-benchmarks-sample/ | 게시판: https://example.github.io/ai-news-board/#item-a1b2c3d4e514</description>
+    </item>
+  </channel>
+</rss>
