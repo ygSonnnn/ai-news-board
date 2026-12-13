@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:16:10Z",
+  "updated_at": "2026-12-13T02:37:15Z",
   "summary": {
     "total_categories": 4,
     "total_sources": 50,
@@ -104,7 +104,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "hn-frontpage",
@@ -138,9 +138,9 @@
           ],
           "note": "HN 100pt 이상 인기 글 중 웹·AI·코딩 에이전트·테스트 관련만 선별",
           "last_status": "ok",
-          "last_count": 17,
+          "last_count": 16,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "simon-willison",
@@ -156,7 +156,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "martin-fowler",
@@ -172,7 +172,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "vercel-blog",
@@ -188,7 +188,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "cloudflare-blog",
@@ -214,7 +214,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "github-engineering",
@@ -241,7 +241,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "web-dev",
@@ -257,7 +257,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "smashing-magazine",
@@ -285,7 +285,7 @@
           "last_status": "ok",
           "last_count": 40,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "playwright-releases",
@@ -305,7 +305,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "naver-d2",
@@ -321,7 +321,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "kakao-tech",
@@ -337,7 +337,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "lycorp-tech-ko",
@@ -353,7 +353,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "toss-tech",
@@ -369,7 +369,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "daangn-tech",
@@ -399,7 +399,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "zed-blog",
@@ -415,7 +415,7 @@
           "last_status": "ok",
           "last_count": 145,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         }
       ]
     },
@@ -480,7 +480,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-twitch-global",
@@ -502,10 +502,10 @@
             "arrested"
           ],
           "note": "Twitch·Kick·YouTube Live 글로벌 플랫폼 정책/수익화 보강",
-          "last_status": "error",
-          "last_count": 0,
-          "last_error": "HTTP Error 429: Too Many Requests",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "last_status": "ok",
+          "last_count": 100,
+          "last_error": "",
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "4gamer-streaming",
@@ -534,7 +534,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "game-watch-streaming",
@@ -562,7 +562,7 @@
           "last_status": "ok",
           "last_count": 29,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "itmedia-news-streaming",
@@ -589,7 +589,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-streaming-kr",
@@ -616,7 +616,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-streaming-jp",
@@ -640,7 +640,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "automaton-west-streaming",
@@ -666,7 +666,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-prtimes-streaming",
@@ -691,7 +691,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         }
       ]
     },
@@ -748,7 +748,7 @@
           "last_status": "ok",
           "last_count": 12,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "mogulive-vtuber",
@@ -775,7 +775,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "kai-you-vtuber",
@@ -801,7 +801,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-cover-hololive",
@@ -822,7 +822,7 @@
           "last_status": "ok",
           "last_count": 22,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-anycolor-nijisanji",
@@ -840,9 +840,9 @@
           "exclude_keywords": [],
           "note": "ANYCOLOR 공식 공시·실적·니지산지 신규 사업/기수 발표",
           "last_status": "ok",
-          "last_count": 21,
+          "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-brave-vspo-jp",
@@ -864,7 +864,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-vtuber-kr",
@@ -885,9 +885,9 @@
           "exclude_keywords": [],
           "note": "국내 대형 버튜버 MCN·프로젝트 뉴스 보강",
           "last_status": "ok",
-          "last_count": 9,
+          "last_count": 8,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "siliconera-vtuber",
@@ -911,7 +911,7 @@
           "last_status": "ok",
           "last_count": 15,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-vtuber-en",
@@ -933,7 +933,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-prtimes-vtuber",
@@ -958,7 +958,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         }
       ]
     },
@@ -1009,7 +1009,7 @@
           "last_status": "ok",
           "last_count": 1459,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-anthropic",
@@ -1025,7 +1025,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "deepmind-blog",
@@ -1041,7 +1041,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "google-ai-blog",
@@ -1057,7 +1057,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "meta-engineering",
@@ -1082,7 +1082,7 @@
           "last_status": "ok",
           "last_count": 9,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "microsoft-ai-blog",
@@ -1098,7 +1098,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "nvidia-tech-blog",
@@ -1125,7 +1125,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-xai",
@@ -1145,7 +1145,7 @@
           "last_status": "ok",
           "last_count": 4,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "the-verge-ai",
@@ -1174,7 +1174,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "techcrunch-ai",
@@ -1203,7 +1203,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "huggingface-blog",
@@ -1219,7 +1219,7 @@
           "last_status": "ok",
           "last_count": 937,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "aws-ml-blog",
@@ -1235,7 +1235,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "latent-space",
@@ -1251,7 +1251,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "ahead-of-ai",
@@ -1267,7 +1267,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         },
         {
           "id": "gnews-aitimes-kr",
@@ -1295,7 +1295,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-12T14:16:10Z"
+          "checked_at": "2026-12-13T02:37:15Z"
         }
       ]
     }
