@@ -1,15 +1,289 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-13T02:37:15Z",
+  "updated_at": "2026-12-13T09:52:16Z",
   "counts": {
-    "total": 98,
-    "web-ai": 27,
-    "streaming": 24,
-    "vtuber-mcn": 24,
-    "ai-bigtech": 23
+    "total": 115,
+    "web-ai": 31,
+    "streaming": 28,
+    "vtuber-mcn": 30,
+    "ai-bigtech": 26
   },
   "items": [
+    {
+      "id": "365acb3fd3fc",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始",
+      "title_orig": "にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始",
+      "summary_bullets": [
+        "PANORA에서 공개한 'にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ANYCOLOR株式会社 2026年12月14日(月)18時から「Cookie Palette」グッズの販売を開始！ VTuberグループ「にじさんじ」所属の、アルス・アルマル、魁星、弦月藤士郎、椎名唯華、健屋花那、夢追 The post にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166622",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "cookie",
+        "palette"
+      ],
+      "published_at": "2026-12-13T09:28:01Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "59dbf05a923e",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社",
+      "title_orig": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ ANYCOLOR株式会社",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vRFVmemVIU281d3VVekMySVU0OHV4bW02dXdUMW4xRl9kSmMxZHNyZS1ERFFNRTJDYmx6VnJNN3pyX3RBMzNiMEZvTmd3VTZCR1JfN0Z3",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "cookie",
+        "palette",
+        "anycolor"
+      ],
+      "published_at": "2026-12-13T09:11:31Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "cead85d87424",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES",
+      "title_orig": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES",
+      "summary_bullets": [
+        "PR TIMES JP (버튜버 MCN)에서 공개한 'にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ PR TIMES",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PbUFkTTJBMnhFZEZCVmxIdWhHVmVtZ1VxdjhNa2gteHNHX1NEbFZrOXZOa3U2WHd3eGRZMlJrRTN5MVp0THNENDVULTdKbnpzSUdBYjcxQVdZbkhKb05uZ3VFZ1JscmFlN3c",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "cookie",
+        "palette",
+        "pr"
+      ],
+      "published_at": "2026-12-13T09:10:02Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "e1dbb84c0573",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com",
+      "title_orig": "How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com",
+      "summary_bullets": [
+        "Google News (Twitch / Kick / Live)에서 공개한 'How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds news.bet365.com",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUk1zMk9HXzNnbTRLamtmelZ5RERVS2sxajV6TGtrQnVGSEZtZmdCMVIyZDlRdmFTY3lUa19LbGdpSm1rXzVMdHo0Q2lmTThrQURCU3pnUzdDVnB3a0NfUEYwaU9LendKR1RqV2ZRRWtJckxoREtFZXZENmpCTEpoRk5HNm1Xc0ZwSVVTLWJWSWM2c1pZdlNlQmFwSkRIYVFkMWJEMjM4Z3loNGFUWHozRjRINHVrVUVEbWM1TkdlUWZVcDhZcy1sa0ZHekdVUXppMWxN",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "streaming",
+        "to",
+        "watch",
+        "napoli"
+      ],
+      "published_at": "2026-12-13T08:14:47Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "f87944954bd7",
+      "category": "web-ai",
+      "title_ko": "No Slop UI: Claude Code 및 Codex용 무료 UI 디자인 스킬",
+      "title_orig": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+      "summary_bullets": [
+        "반복되는 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 제공한다.",
+        "사용자가 찾는 정보를 우선 파악하고 기존 기능을 유지하며 최소한의 변경으로 UI를 개선한다.",
+        "카드 목록에서 진행이 막힌 릴리스와 담당자를 한눈에 확인하거나 UI 초안 설계에도 활용할 수 있다.",
+        "별도의 설치 과정 없이 화면 검토와 디자인 작업에 사용할 수 있다."
+      ],
+      "takeaway": "AI 코딩 에이전트에게 재사용 가능한 UI 디자인 스킬을 부여함으로써, 반복적인 화면 수정 작업을 체계적이고 효율적으로 자동화할 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=38895",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ui",
+        "claude-code",
+        "codex",
+        "ai"
+      ],
+      "published_at": "2026-12-13T06:32:29Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "ce63672c17e2",
+      "category": "web-ai",
+      "title_ko": "a'log(에이로그): 정리되지 않은 생각을 AI가 다듬어주는 텍스트 기반 블로그",
+      "title_orig": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+      "summary_bullets": [
+        "정제된 글 작성의 피로감과 기존 소셜 미디어의 피로도를 해소하기 위해 개발된 텍스트 기반 블로그 서비스입니다.",
+        "사용자가 대략적으로 남긴 생각을 AI가 읽기 좋은 글 형태로 다듬어줍니다.",
+        "사람들이 생각을 공유할 때 발생하는 부가적인 비효율과 부담감을 최소화하는 것을 목표로 합니다."
+      ],
+      "takeaway": "AI를 활용한 글쓰기 보조 기능이 개인 블로그의 진입 장벽을 낮추고 텍스트 중심의 소셜 경험을 혁신할 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=38893",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "블로그",
+        "ai",
+        "글쓰기"
+      ],
+      "published_at": "2026-12-13T04:55:17Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "6894ae314801",
+      "category": "vtuber-mcn",
+      "title_ko": "게임 특화 버튜버 사무소 'Re:AcT Gaming', 12월 31일부로 운영 종료",
+      "title_orig": "ゲーム特化VTuber事務所「Re:AcT Gaming」が12/31をもって運営体制終了",
+      "summary_bullets": [
+        "버튜버 사무소 'Re:AcT'에서 파생된 게임 전문 'Re:AcT Gaming'이 운영 체제를 종료한다고 발표했다.",
+        "운영 종료 시점은 2026년 12월 31일로 예정되어 있다.",
+        "미카(mika)가 운영을 맡아왔던 게임 특화 버튜버 레이블이다."
+      ],
+      "takeaway": "버튜버 시장의 경쟁 심화와 세분화 속에서 전문 레이블의 구조조정 및 운영 종료 사례가 나타나고 있습니다.",
+      "url": "https://panora.tokyo/archives/166605",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "reactive",
+        "업계동향"
+      ],
+      "published_at": "2026-12-13T04:51:12Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "97d62194e36b",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 17LIVEとDAZN、ボクシングのラウンドガールオーディションで初協業 - Media Innovation",
+      "title_orig": "17LIVEとDAZN、ボクシングのラウンドガールオーディションで初協業 - Media Innovation",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '17LIVEとDAZN、ボクシングのラウンドガールオーディションで初協業 - Media Innovation' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 17LIVEとDAZN、ボクシングのラウンドガールオーディションで初協業 Media Innovation",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tNV9EVDFEejUwTGFWZTA4OG15NmhRLWhDcnIxTWxQbHFXYzNpZmRaVUd5eDNPMjI2NjNOaXJaenIwT0Zrc3d6RGtBWHBWemRyRnB3U1dvNXBiM25id2pobFB5cEw0N0Qwc2c",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "17live",
+        "dazn",
+        "media"
+      ],
+      "published_at": "2026-12-13T04:30:03Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "265c5afdbd7f",
+      "category": "vtuber-mcn",
+      "title_ko": "VCT Pacific Kickoff 일본 예선 결승 출전 선수 사용 장비 및 설정 총정리",
+      "title_orig": "ぶいすぽっ！フリーレン！ARTISAN！頂点を争った、個性派セットアップの集大成。VCT Pacific Kickoff Japan Qualifier Finals出場選手、使用デバイス・設定総まとめ！！！ - E-Sports_GG",
+      "summary_bullets": [
+        "VCT Pacific Kickoff 일본 예선 결승에 출전한 선수들의 사용 장비와 게임 설정을 총정리했습니다.",
+        "최정상을 다툰 선수들의 개성 넘치는 마우스패드와 게이밍 장비 조합이 주목받았습니다.",
+        "다양한 브랜드의 고성능 장비가 선수들의 경기력에 미친 영향과 세팅 트렌드를 엿볼 수 있습니다."
+      ],
+      "takeaway": "프로 선수의 하드웨어 및 게임 설정 데이터는 이스포츠 장비 트렌드를 파악하는 중요한 지표가 됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91U1BQdkladWJsdENKbzJaRFdkUFF3QXlFcmhQdEhFb1Q4d29FZi12cWt4dXBtTWVYZFVMZjlwNVYzWXR0QW1kVHJJamU",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "esports",
+        "valorant",
+        "gaminggear",
+        "vspo"
+      ],
+      "published_at": "2026-12-13T03:49:01Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "040129903357",
+      "category": "streaming",
+      "title_ko": "세가 VTuber 유닛 '하이하피!!', 첫 3D 라이브 '초행복제' 12월 19일 무료 생중계",
+      "title_orig": "セガのVTuberユニット「はいはぴ!!」，初の3Dライブ「超幸福祭」を12月19日に無料配信。声優の杉田智和さんが「幻獣の御使い様」役で出演",
+      "summary_bullets": [
+        "세가의 VTuber 유닛 '하이하피!!'가 첫 3D 라이브 '초행복제'를 12월 19일 유튜브에서 무료로 생중계한다.",
+        "법피를 착용한 4인조의 퍼포먼스와 함께 다양한 버라이어티 기획이 진행될 예정이다.",
+        "성우 스기타 토모카즈가 '환주의 사자(幻獣の御使い様)' 역할로 출연한다."
+      ],
+      "takeaway": "게임 기업의 IP 확장 전략으로서 VTuber 라이브에 유명 성우를 기용한 콜라보레이션 사례",
+      "url": "https://www.4gamer.net/games/991/G999108/20261211077",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "세가",
+        "라이브스트리밍",
+        "유튜브"
+      ],
+      "published_at": "2026-12-13T03:00:00Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "678bfbe9f191",
+      "category": "ai-bigtech",
+      "title_ko": "메타 AI, 인간 뇌 활동을 읽어 30초 분량 영상·소리·대사 복원",
+      "title_orig": "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원 - AI타임스",
+      "summary_bullets": [
+        "메타 AI 연구진이 인간의 뇌 활동 데이터를 분석해 30초 분량의 영상, 소리, 대사를 복원하는 기술을 공개했습니다.",
+        "비侵襲적인 방법으로 측정된 뇌 활동 신호를 바탕으로 시청각적 콘텐츠를 재구성하는 성과를 거두었습니다.",
+        "향후 뇌-컴퓨터 인터페이스(BCI) 및 인간의 인지 과정 이해를 위한 핵심 기술로 주목받고 있습니다."
+      ],
+      "takeaway": "비침습적 뇌파 분석을 통한 멀티모달 콘텐츠 복원 기술은 향후 BCI 및 차세대 미디어 인터페이스 개발에 중요한 이정표가 될 것입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ldjhjX2pHa0NPMHhZYUg3WGI4YkxPYjBYalhRRGYyWHU4a2ZiLVczTTZaU2o4YzVZeWZCMk4tWVRjZWRQT2p2MS1uUWNWMVFYUW9WREYyUjZDa2lETGZKY2RDS1JFVFBnb0E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "메타",
+        "인공지능",
+        "뇌공학",
+        "bci"
+      ],
+      "published_at": "2026-12-13T02:00:46Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "a0bd9305e565",
+      "category": "ai-bigtech",
+      "title_ko": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" - AI타임스",
+      "title_orig": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" - AI타임스",
+      "summary_bullets": [
+        "AI타임스 (Google News)에서 공개한 '오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" - AI타임스' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" AI타임스",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SmtYUkstUWs4c3JvM3JmNjFVTUptWTdtMndlQmFmOGhuWGo4a3VNVk1Bdkk0XzIxT1VLekRncndQV3hsalphNWIxWXRhbjhJaHdFN1E3V3R5ekh6UGpSZXByYmg4c1hEeFE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai-bigtech",
+        "오픈ai",
+        "ai",
+        "기기"
+      ],
+      "published_at": "2026-12-13T01:24:17Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
     {
       "id": "41d7d66cf1f0",
       "category": "vtuber-mcn",
@@ -32,6 +306,29 @@
       ],
       "published_at": "2026-12-13T00:26:14Z",
       "collected_at": "2026-12-13T02:37:15Z"
+    },
+    {
+      "id": "7fce61871e61",
+      "category": "web-ai",
+      "title_ko": "프로그레시브 웹 앱(PWA) 설치 과정이 훨씬 간소화됨",
+      "title_orig": "Installing PWA just became way easier",
+      "summary_bullets": [
+        "마이크로소프트는 윈도우 엣지 개발자 블로그를 통해 PWA 설치 경험을 대폭 개선했다고 발표했습니다.",
+        "웹 앱의 발견과 설치 과정이 간소화되면서 사용자 접근성이 한층 높아졌습니다.",
+        "이번 업데이트는 웹과 네이티브 앱 간의 경계를 허물고 웹 생태계를 활성화하는 데 기여할 것으로 기대됩니다."
+      ],
+      "takeaway": "PWA 설치 장벽이 낮아짐에 따라 웹 기반 애플리케이션의 활용도와 사용자 경험이 더욱 향상될 것입니다.",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "pwa",
+        "웹개발",
+        "마이크로소프트",
+        "엣지"
+      ],
+      "published_at": "2026-12-13T00:21:40Z",
+      "collected_at": "2026-12-13T09:52:16Z"
     },
     {
       "id": "8677b08effa6",
@@ -309,6 +606,29 @@
       "collected_at": "2026-12-13T02:37:15Z"
     },
     {
+      "id": "90ea77f72bdc",
+      "category": "ai-bigtech",
+      "title_ko": "OpenAI, 11월 매출 목표 대거 달성 실패하며 성장세 둔화 직면",
+      "title_orig": "OpenAI reportedly sees major revenue slowdown",
+      "summary_bullets": [
+        "OpenAI가 최근 주요 매출 목표 달성에 실패한 것으로 보도되었습니다.",
+        "이러한 부진은 11월 실적을 중심으로 나타났으며 매출 성장세의 둔화를 시사합니다.",
+        "AI 대기업들의 가파른 성장세가 변곡점을 맞이하고 있는지 주목되고 있습니다."
+      ],
+      "takeaway": "폭발적인 성장세를 이어가던 주요 AI 기업들도 수익성 및 매출 목표 달성에 있어 현실적인 성장 둔화 압박을 받기 시작했습니다.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "openai",
+        "ai",
+        "빅테크",
+        "매출"
+      ],
+      "published_at": "2026-12-12T17:27:55Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
       "id": "145f5dd3b2f3",
       "category": "ai-bigtech",
       "title_ko": "OpenAI의 새로운 에너지·수자원 사용량 공개가 가리는 본질적 문제",
@@ -330,6 +650,52 @@
       ],
       "published_at": "2026-12-12T17:24:57Z",
       "collected_at": "2026-12-13T02:37:15Z"
+    },
+    {
+      "id": "72d5967fd8bb",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Critical security update in Home Assistant 2026.12.2",
+      "title_orig": "Critical security update in Home Assistant 2026.12.2",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'Critical security update in Home Assistant 2026.12.2' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 230 # Comments: 157",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "critical",
+        "security",
+        "update"
+      ],
+      "published_at": "2026-12-12T17:04:55Z",
+      "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "7be0c12c8f25",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] #Switch #ARK #ASE #ツイキャス配信 今日もARK まったり遊んでいきます♪今日はヘキサゴン稼ぎつつ色々作業していきます。よかったら見に来てね！ / 気ままにゲーム配信(switchARK-その他) - Howl.Link",
+      "title_orig": "#Switch #ARK #ASE #ツイキャス配信 今日もARK まったり遊んでいきます♪今日はヘキサゴン稼ぎつつ色々作業していきます。よかったら見に来てね！ / 気ままにゲーム配信(switchARK-その他) - Howl.Link",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '#Switch #ARK #ASE #ツイキャス配信 今日もARK まったり遊んでいきます♪今日はヘキサゴン稼ぎつつ色々作業していきます。よかったら見に来てね！ / 気ままにゲーム配信(switchARK-その他) - Howl.Link' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: #Switch #ARK #ASE #ツイキャス配信 今日もARK まったり遊んでいきます♪今日はヘキサゴン稼ぎつつ色々作業していきます。よかったら見に来てね！ / 気ままにゲーム配信(switchARK-その他) Howl.Link",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BUDJBNEJkcE5ZYXZUemk4RU1PLU5FVFdVQk9SOWJSVUF0QjFZeFJwVXlvWmVaNHRtN1RR",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "switch",
+        "ark",
+        "ase"
+      ],
+      "published_at": "2026-12-12T15:31:51Z",
+      "collected_at": "2026-12-13T09:52:16Z"
     },
     {
       "id": "755f4d1c9058",
@@ -554,6 +920,28 @@
       ],
       "published_at": "2026-12-12T08:22:02Z",
       "collected_at": "2026-12-12T14:12:41Z"
+    },
+    {
+      "id": "aaa31d409e2e",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 - Infoseek",
+      "title_orig": "VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 - Infoseek",
+      "summary_bullets": [
+        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 'VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 - Infoseek' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: VTuber事務所ネオポルテ、所属タレント・柊ツルギの“未成年飲酒同席”疑惑を否定 Infoseek",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yNlUtV2tqQ0xUaU9IUHFlNkdwR25CYU9wUTN5b0REVjBrNXNUWEJoS2dQdlNCZXZYcVpVUFZORFhQR0Q3a0Y2ZkltdXFaT3A1bW1xX0owSllNM3lpRC1PbzA4cWstQXdsMXJMaNIBckFVX3lxTE1oaTdwaVN5VnAyc1JtMDJ1ZGdPMFJKejdpb2VFbnNtX0pFMWVpbmVSb2E1OTlsb3lzc3d1Mk9IVXRFUUhpbjdsaHVxTUJaN195UzFxVXlPM243dkdndVJ0UVJiQjhvYjlqVzVLSjRBU3FlZw",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vtuber",
+        "infoseek"
+      ],
+      "published_at": "2026-12-12T08:22:02Z",
+      "collected_at": "2026-12-13T09:52:16Z"
     },
     {
       "id": "aeca74314456",
