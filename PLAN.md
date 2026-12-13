@@ -307,12 +307,32 @@ ai-news-board/
   - GitHub Actions `collect-and-publish` 워크플로우 수동 실행(`workflow_dispatch`)으로 실데이터 첫 발행 트리거
   - 배포된 실제 웹 URL(데스크톱·모바일)에서 목록 가독성, 카테고리 필터, 검색, 요약 품질, `robots.txt`, `feed.xml`, `#item-<id>` 앵커 동작 최종 확인
 
-### 6단계: Phase 2 — 동적 주제/공급원 UI · 관리자 모드 · 외부 RSS 알림 분리
+### 6단계: Phase 2 — 동적 주제/공급원 UI · 관리자 모드 · 국내 기술 주제 확장 · 외부 RSS 알림 분리
 - 🟢 **AI 단독** *(구현 완료)*:
   - AI 에이전트 표준 절차서([docs/ADD_TOPIC.md](./docs/ADD_TOPIC.md), [docs/ADD_SOURCE.md](./docs/ADD_SOURCE.md)) 작성
   - `data/sources.json` 자동 생성 + 동적 카테고리 탭 + 공급원 정리 페이지(`web/sources.html`) + `seen.json` 365일 TTL 정리
   - 관리자 모드(초기 비밀번호 `1234`, 비밀번호 변경, 로컬 즉시 삭제·복구·`hidden.json` 내보내기·선택 GitHub PAT 영구 커밋) + `data/hidden.json` 파이프라인 제외 연동
+  - **5번째 주제 탭 `kr-tech` (`국내 기술`) 신설** — 국내 빅테크 기술 블로그 7곳(토스 테크·우아한형제들·카카오 테크·네이버 D2·LY Corp·당근·컬리) 실측 검증 후 등록
   - 공개 레포 외부의 별도 로컬 구독 스크립트가 `feed.xml`을 읽어 개인 알림을 처리하는 구조로 완전 분리
 
-### 7단계: Phase 3 — 공용 별점(1~5점, Last-Write-Wins) & 기사 티어 시스템(S/A/B/C)
-- 상세 아키텍처 대안 비교, 데이터 스키마, 단계별 계획은 [docs/RATING_AND_TIER_PLAN.md](./docs/RATING_AND_TIER_PLAN.md) 참조.
+### 7단계: Phase 2.5 — Gemini API 사용량 모니터링 (`data/usage.json` + 웹 표시)
+
+*(범례: 🟢 AI 단독 · 🟡 개입 가능 · ⭕ 허가 필요 · 🔴 직접 수행)*
+
+무료 티어 RPM/RPD 한도와 429 폴백 발생 추이를 한눈에 추적하기 위해, 파이프라인 실행 시 Gemini API 응답의 `usageMetadata`와 요약 성공/실패 통계를 `data/usage.json`에 누적 기록하고 정적 웹에 노출합니다.
+
+- **수집 지표 (`data/usage.json` 스키마 초안)**:
+  - 최근 실행 요약: `run_at`, `model`, `attempted`, `gemini_ok`, `fallback_429`, `fallback_other`, `prompt_tokens`, `candidates_tokens`, `total_tokens`
+  - 일별/최근 30일 누적 배열(`daily[]`): 일자별 요청 수·실요약 성공률·429 발생 횟수·총 토큰량(추정 무료 티어 대비 사용률 포함)
+- **단계별 구현 계획**:
+  1. **1단계 — 파이프라인 메트릭 수집·저장 (`src/summarizer.py`, `src/publisher.py`, `src/pipeline.py`)**
+     - 🟢 **AI 단독**: `GeminiSummarizer`가 응답 JSON의 `usageMetadata`(`promptTokenCount`, `candidatesTokenCount`, `totalTokenCount`)와 429/오류 폴백 건수를 집계해 `RunUsageStats` 반환 → `publisher.py`가 `data/usage.json`에 최근 30일 롤링 윈도우로 원자적 갱신 + 단위 테스트 작성
+  2. **2단계 — 정적 웹 사용량 패널 표시 (`web/sources.html` 또는 헤더 상태 모달)**
+     - 🟢 **AI 단독**: `data/usage.json`을 읽어 최근 실행 실요약 성공률, 429 폴백 건수, 오늘/최근 7일 누적 토큰량을 컴팩트 배지·요약 테이블로 표시(파일 부재 시 graceful skip) + `_site/` 검증
+     - 🟡 **개입 가능**: 일일 RPD 임계치 경고 기준(예: 80% 도달 시 주의 표시) 또는 노출 위치(공급원 페이지 상단 vs 관리자 패널) 조정
+  3. **3단계 — 배포 및 실측 검증**
+     - 🟢 **AI 단독**: `pytest`·정적 검증·`gitleaks` 통과 후 `AGENTS.md` 사전 승인 규칙에 따라 `origin/main` 자동 푸시
+     - 🔴 **직접 수행**: 다음 Actions 수집 실행 후 웹 화면에서 실제 토큰량·429 건수 정상 집계 확인
+
+### 8단계: Phase 3 — 공용 별점(1~5점, Last-Write-Wins) & 기사 티어 시스템(S/A/B/C)
+- 상세 아키텍처 대안 비교(홈서버 API / Cloudflare Workers / **GitHub Discussions·Giscus 3가지 방안**), 데이터 스키마, 단계별 계획은 [docs/RATING_AND_TIER_PLAN.md](./docs/RATING_AND_TIER_PLAN.md) 참조.

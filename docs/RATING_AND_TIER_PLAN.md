@@ -41,6 +41,27 @@
 
 ---
 
+## 3.5 GitHub Discussions / Giscus 활용 별점 관리 3가지 방안 비교
+
+별도 DB 인프라 없이 **GitHub Public 저장소의 Discussions 기능 + Giscus 위젯**을 활용하거나 결합하는 3가지 세부 방안을 추가 검토했습니다.
+
+| 비교 항목 | **방안 A: Giscus + 마지막 `/rate N` 댓글 Actions 집계** | **방안 B: Discussions 저장 + 얇은 익명 1클릭 프록시** | **방안 C: Giscus 토론(댓글) + 별도 경량 별점 저장소 분리** |
+| :--- | :--- | :--- | :--- |
+| **동작 방식** | 기사별 Giscus 토론 스레드에 `/rate 5` 댓글 작성 → GitHub Actions(스케줄/웹훅)가 마지막 `/rate N`을 파싱해 `data/ratings.json` 커밋 | 웹에서 비로그인 1클릭 별점 → 얇은 프록시(Cloudflare Worker 또는 홈서버 API)가 서버 토큰으로 GitHub Discussions GraphQL API에 기록 | 기사별 의견·메모는 Giscus(GitHub Discussions)에 위임하고, 1~5점 별점과 관리자 영구 삭제는 홈서버 FastAPI+SQLite(또는 Cloudflare D1)에서 즉시 처리 |
+| **운영 비용** | **$0** (GitHub 무료, 추가 서버 0대) | **$0** (Worker/홈서버 무료 + Discussions 저장) | **$0** (Giscus 무료 + 경량 DB 무료) |
+| **비로그인 1클릭 UX** | **불가** (GitHub 로그인 + 댓글 입력 필요) | **가능** (브라우저에서 즉시 1클릭) | **최상** (즉시 1클릭 + 낙관적 UI 반영) |
+| **Last-Write-Wins 반영 속도** | **느림** (Actions 집계 + Pages 재배포까지 1~5분 지연) | **보통** (GraphQL 호출 0.5~1.5초, API 레이트 리밋 주의) | **즉시** (SQLite/D1 수십 ms 내 즉시 반영) |
+| **변경 이력 & 토론 활용** | 댓글 히스토리 자동 보존 + 기사 토론 자연 결합 | Discussions 본문/댓글에 기록되나 구조화 SQL 분석 불편 | 토론·메모는 Giscus로 풍부하게, 정량 분석(티어 학습)은 SQL로 깔끔하게 분리 |
+| **관리자 모드 통합** | 별도 불가 (클라이언트 PAT 의존 유지) | 프록시에 관리자 검증 추가 가능하나 저장소가 Discussions로 비정규화됨 | **최상** — 경량 API가 별점 + 서버 측 관리자 인증 + 공용 삭제를 일괄 담당 |
+| **유지보수 난이도** | 낮음 (단, Actions 커밋 노이즈 증가) | 중간 (GraphQL 토큰 관리 + Discussion 생성/조회 매핑 필요) | 낮음~중간 (역할이 명확히 분리되어 확장성 최상) |
+
+### Discussions / Giscus 3방안 선택 가이드
+- **추가 서버를 절대 띄우기 싫고 본인(GitHub 로그인)만 가끔 별점을 남긴다면** → **방안 A** (가장 단순, `$0`)
+- **데이터 저장을 GitHub 한 곳에 모으되 1클릭 비로그인 UX가 꼭 필요하다면** → **방안 B** (단, GraphQL 레이트 리밋·쓰기 지연 감수)
+- **비로그인 1클릭 Last-Write-Wins + 빠른 반영 + 추후 티어 분석 + 관리자 영구 삭제까지 깔끔하게 쓰고 싶다면** → **방안 C (최종 권장)** *(별점·관리자는 경량 API/SQLite, 기사 코멘트·메모가 필요할 때만 Giscus를 선택 부착)*
+
+---
+
 ## 4. 데이터 스키마 설계
 
 ### 4.1 API 엔드포인트 (안 1 / 안 2 공통 인터페이스)
@@ -120,7 +141,7 @@ CREATE TABLE hidden_items (
 ## 6. 단계별 구현 계획
 
 ### 1단계: 백엔드 방식 확정
-- 🟡 **개입 가능**: 사용자가 **안 1 (홈서버 FastAPI + SQLite + Cloudflare Tunnel)** vs **안 2 (Cloudflare Workers + D1)** 중 선택 확정
+- 🟡 **개입 가능**: 사용자가 **안 1 / 방안 C (홈서버 FastAPI + SQLite + Cloudflare Tunnel, 선택 Giscus 토론)** vs **안 2 (Cloudflare Workers + D1)** vs **방안 A (순수 Giscus + Actions 집계)** 중 선택 확정
 
 ### 2단계: 별점·관리자 통합 경량 API 구현 및 로컬 테스트
 - 🟢 **AI 단독**:

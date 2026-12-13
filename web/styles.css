@@ -27,6 +27,8 @@
   --cat-vtuber-fg: #be185d;
   --cat-bigtech-bg: #e8f7ee;
   --cat-bigtech-fg: #15803d;
+  --cat-krtech-bg: #fef3c7;
+  --cat-krtech-fg: #b45309;
 
   /* 동적 추가 주제용 자동 팔레트 (light) */
   --pal-0-bg: #e9f2ff;
@@ -80,6 +82,8 @@
   --cat-vtuber-fg: #f48fb8;
   --cat-bigtech-bg: #152d20;
   --cat-bigtech-fg: #6ee09b;
+  --cat-krtech-bg: #382811;
+  --cat-krtech-fg: #fbbf24;
 
   /* 동적 추가 주제용 자동 팔레트 (dark) */
   --pal-0-bg: #17253d;
@@ -552,6 +556,11 @@ input {
 .cat-badge--ai-bigtech {
   background-color: var(--cat-bigtech-bg);
   color: var(--cat-bigtech-fg);
+}
+
+.cat-badge--kr-tech {
+  background-color: var(--cat-krtech-bg);
+  color: var(--cat-krtech-fg);
 }
 
 .cat-badge--palette-0 { background-color: var(--pal-0-bg); color: var(--pal-0-fg); }

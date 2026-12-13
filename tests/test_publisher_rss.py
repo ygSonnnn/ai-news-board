@@ -180,7 +180,7 @@ def test_rebuild_feed_from_existing_sample_latest(tmp_path: Path) -> None:
     )
     assert count == expected_count
     root = ET.fromstring(out_feed.read_bytes())
-    assert len(root.findall("./channel/item")) == expected_count
+    assert len(root.findall("./channel/item")) == min(expected_count, 50)
 
 
 def test_hidden_json_excludes_items_from_latest_and_rss(tmp_path: Path) -> None:
@@ -287,8 +287,12 @@ def test_seen_json_365_day_ttl_and_sources_json_catalog(tmp_path: Path) -> None:
     assert url_hash in seen
 
     catalog = json.loads(res.sources_path.read_text(encoding="utf-8"))
-    assert catalog["summary"]["total_categories"] == 4
-    assert catalog["summary"]["total_sources"] >= 30
+    assert catalog["summary"]["total_categories"] == len(cfg.categories)
+    assert catalog["summary"]["total_sources"] >= 50
+    cat_keys = {c["key"] for c in catalog["categories"]}
+    assert "kr-tech" in cat_keys
+    kr_cat = next(c for c in catalog["categories"] if c["key"] == "kr-tech")
+    assert len(kr_cat["sources"]) == 7
     ai_cat = next(c for c in catalog["categories"] if c["key"] == "ai-bigtech")
     dm_src = next(s for s in ai_cat["sources"] if s["id"] == "deepmind-blog")
     oa_src = next(s for s in ai_cat["sources"] if s["id"] == "openai-news")

@@ -15,7 +15,7 @@
 | **수집 주기** | GitHub Actions 하루 2회 (KST 08:00 · 20:00, UTC `0 23 * * *` / `0 11 * * *`) + 수동 실행 |
 | **외부 알림 연동 (Phase 2)** | 공개 레포에 알림 코드/시크릿을 두지 않고 **`web/feed.xml` (RSS 2.0)**만 발행 → 홈서버 로컬 별도 스크립트가 RSS 구독 |
 
-## 다루는 4개 카테고리
+## 다루는 5개 카테고리
 
 | 코드 | 카테고리명 | 주요 범위 |
 | :--- | :--- | :--- |
@@ -23,6 +23,7 @@
 | `streaming` | 스트리밍 플랫폼 | 치지직, SOOP, YouTube Live, Twitch, Kick, 니코니코, TwitCasting, OPENREC 등 국내·해외·일본 플랫폼 동향 |
 | `vtuber-mcn` | 버튜버 MCN | COVER(홀로라이브), ANYCOLOR(니지산지), Brave group(VSPO!), 스텔라이브, 왁타버스/이세계아이돌 등 대형 MCN·IR·프로젝트 동향 |
 | `ai-bigtech` | AI 대기업 | OpenAI, Anthropic, Google DeepMind, Meta AI, xAI, Microsoft, NVIDIA 등 프론티어 모델·인프라·거시 동향 |
+| `kr-tech` | 국내 기술 | 토스 테크, 우아한형제들, 카카오 테크, 네이버 D2, LY Corp, 당근, 컬리 등 국내 빅테크 기술 블로그 실무 동향 |
 
 ## 디렉터리 구조
 
