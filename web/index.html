@@ -33,6 +33,7 @@
         <span class="sample-pill" id="sample-badge" hidden>샘플 목 데이터</span>
         <div class="header-meta">
           <span class="updated-at" id="updated-at" title="마지막 수집·요약 시각">불러오는 중…</span>
+          <span class="gh-user-pill" id="gh-user-badge" hidden></span>
           <a
             href="./sources.html"
             class="icon-btn nav-link-btn"
@@ -40,12 +41,19 @@
           >
             <span>공급원</span>
           </a>
+          <a
+            href="./usage.html"
+            class="icon-btn nav-link-btn"
+            title="Gemini API 사용량·성공률·429 폴백 모니터링"
+          >
+            <span>사용량</span>
+          </a>
           <button
             type="button"
             class="icon-btn admin-trigger-btn"
             id="admin-open-btn"
             aria-haspopup="dialog"
-            title="관리자 모드 열기"
+            title="관리자 및 GitHub 별점 연동 설정"
           >
             <span id="admin-btn-label">관리자</span>
           </button>
@@ -176,16 +184,18 @@
         </section>
 
         <section class="modal-section">
-          <h3>선택: GitHub PAT 공용 영구 삭제 연동 (옵션)</h3>
+          <h3>GitHub PAT 연동 (별점 쓰기 · 공용 영구 삭제 공용)</h3>
           <p class="muted-small">
-            입력한 PAT는 현재 브라우저 <code>localStorage</code>에만 저장되며 코드·레포에 노출되지 않습니다. (권한: Fine-grained <code>Contents: Write</code>)
+            입력한 PAT는 현재 브라우저 <code>localStorage</code>에만 저장되며 코드·레포에 노출되지 않습니다.
+            권장 Fine-grained 권한: <code>Discussions: Read and write</code> (별점 1클릭 기록) + <code>Contents: Read and write</code> (기사 영구 숨김)
           </p>
+          <p class="muted-small" id="admin-gh-user-status">GitHub 계정 미연동 (별점 읽기 전용)</p>
           <form id="admin-gh-form" class="stack-form">
             <input type="text" id="admin-gh-repo" class="field-input" placeholder="owner/repo (예: ygSonnnn/ai-news-board)" />
             <input type="text" id="admin-gh-branch" class="field-input" placeholder="브랜치 (기본: main)" />
-            <input type="password" id="admin-gh-pat" class="field-input" placeholder="GitHub Fine-grained PAT (미설정 시 로컬 숨김만 사용)" autocomplete="off" />
+            <input type="password" id="admin-gh-pat" class="field-input" placeholder="GitHub Fine-grained PAT (Discussions/Contents Write)" autocomplete="off" />
             <div class="button-row">
-              <button type="submit" class="text-btn">PAT 설정 저장</button>
+              <button type="submit" class="text-btn">PAT 저장 및 계정 확인</button>
               <button type="button" class="text-btn" id="admin-gh-sync-btn">지금 hidden.json 커밋</button>
               <button type="button" class="text-btn subtle-btn" id="admin-gh-clear-btn">PAT 삭제</button>
             </div>

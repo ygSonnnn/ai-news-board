@@ -40,6 +40,14 @@
     localHiddenIds: new Set(),
     adminLoggedIn: false,
     adminGhCfg: { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" },
+    // A-2 Public Ratings & GitHub User State
+    ratingsMap: {},
+    ratingAllowedAuthors: ["ygSonnnn"],
+    ratingDiscussionCategory: "Ratings",
+    ratingFallbackCategory: "General",
+    savingRatingIds: new Set(),
+    ghUser: null, // { login: string, whitelisted: boolean } | null
+    ghRepoCache: null, // { repoKey, repoId, categoryId, categoryName, discussionsByItemId }
   };
 
   function rebuildCategoryMap() {
@@ -64,6 +72,7 @@
     themeLabel: document.getElementById("theme-label"),
     brandHome: document.getElementById("brand-home"),
     toast: document.getElementById("toast"),
+    ghUserBadge: document.getElementById("gh-user-badge"),
     // Admin elements
     adminOpenBtn: document.getElementById("admin-open-btn"),
     adminBtnLabel: document.getElementById("admin-btn-label"),
@@ -85,6 +94,7 @@
     adminPwConfirm: document.getElementById("admin-pw-confirm"),
     adminPwMsg: document.getElementById("admin-pw-msg"),
     adminGhForm: document.getElementById("admin-gh-form"),
+    adminGhUserStatus: document.getElementById("admin-gh-user-status"),
     adminGhRepo: document.getElementById("admin-gh-repo"),
     adminGhBranch: document.getElementById("admin-gh-branch"),
     adminGhPat: document.getElementById("admin-gh-pat"),
@@ -541,7 +551,340 @@
   /* --------------------------------------------------------------------------
    * Rendering (DOM-safe)
    * ----------------------------------------------------------------------- */
+  function isWhitelistedLogin(login) {
+    if (!login) return false;
+    const lower = String(login).trim().toLowerCase();
+    return state.ratingAllowedAuthors.some((a) => String(a).trim().toLowerCase() === lower);
+  }
+
+  function syncGhUserBadge() {
+    if (els.ghUserBadge) {
+      if (state.ghUser && state.ghUser.login) {
+        els.ghUserBadge.hidden = false;
+        els.ghUserBadge.textContent = state.ghUser.whitelisted
+          ? `@${state.ghUser.login} ★`
+          : `@${state.ghUser.login}`;
+        els.ghUserBadge.title = state.ghUser.whitelisted
+          ? `GitHub @${state.ghUser.login} 연동됨 (별점 쓰기 허용)`
+          : `GitHub @${state.ghUser.login} 연동됨 (화이트리스트 미포함 — 읽기 전용)`;
+        if (state.ghUser.whitelisted) {
+          els.ghUserBadge.classList.add("is-whitelisted");
+        } else {
+          els.ghUserBadge.classList.remove("is-whitelisted");
+        }
+      } else {
+        els.ghUserBadge.hidden = true;
+        els.ghUserBadge.classList.remove("is-whitelisted");
+      }
+    }
+    if (els.adminGhUserStatus) {
+      if (state.ghUser && state.ghUser.login) {
+        els.adminGhUserStatus.textContent = state.ghUser.whitelisted
+          ? `연동 계정: @${state.ghUser.login} (별점 쓰기 화이트리스트 허용)`
+          : `연동 계정: @${state.ghUser.login} (화이트리스트 미포함 — 별점 읽기 전용)`;
+      } else if (state.adminGhCfg.pat) {
+        els.adminGhUserStatus.textContent = "PAT가 저장되어 있으나 계정 확인에 실패했습니다.";
+      } else {
+        els.adminGhUserStatus.textContent = "GitHub 계정 미연동 (별점 읽기 전용)";
+      }
+    }
+  }
+
+  async function verifyGitHubPatUser(showFeedback) {
+    const pat = (state.adminGhCfg.pat || "").trim();
+    if (!pat) {
+      state.ghUser = null;
+      state.ghRepoCache = null;
+      syncGhUserBadge();
+      return null;
+    }
+    try {
+      const res = await fetch("https://api.github.com/user", {
+        headers: {
+          Authorization: `Bearer ${pat}`,
+          Accept: "application/vnd.github+json",
+        },
+      });
+      if (!res.ok) {
+        throw new Error(`GitHub 인증 실패 (HTTP ${res.status})`);
+      }
+      const user = await res.json();
+      const login = String((user && user.login) || "").trim();
+      if (!login) throw new Error("GitHub 사용자 login을 확인할 수 없습니다.");
+      state.ghUser = { login, whitelisted: isWhitelistedLogin(login) };
+      state.ghRepoCache = null;
+      syncGhUserBadge();
+      if (showFeedback) {
+        setFormMsg(
+          els.adminGhMsg,
+          state.ghUser.whitelisted
+            ? `@${login} 연동 완료 (별점 1클릭 기록 및 영구 삭제 활성)`
+            : `@${login} 확인됨 (화이트리스트 미포함으로 별점은 읽기 전용)`,
+          false
+        );
+      }
+      renderFeed();
+      return state.ghUser;
+    } catch (err) {
+      state.ghUser = null;
+      state.ghRepoCache = null;
+      syncGhUserBadge();
+      if (showFeedback) {
+        setFormMsg(els.adminGhMsg, `PAT 계정 확인 실패: ${err.message}`, true);
+      }
+      renderFeed();
+      return null;
+    }
+  }
+
+  async function callGitHubGraphql(pat, query, variables) {
+    const res = await fetch("https://api.github.com/graphql", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${pat}`,
+        "Content-Type": "application/json",
+        Accept: "application/vnd.github+json",
+      },
+      body: JSON.stringify({ query, variables }),
+    });
+    if (!res.ok) {
+      throw new Error(`GraphQL HTTP ${res.status}`);
+    }
+    const body = await res.json();
+    if (Array.isArray(body.errors) && body.errors.length > 0) {
+      const msg = body.errors.map((e) => e.message || String(e)).join("; ");
+      throw new Error(msg);
+    }
+    return body.data;
+  }
+
+  async function resolveRepoDiscussionsContext(pat, repoStr) {
+    if (state.ghRepoCache && state.ghRepoCache.repoKey === `${repoStr}:${pat.slice(-6)}`) {
+      return state.ghRepoCache;
+    }
+    const parts = repoStr.split("/");
+    if (parts.length !== 2 || !parts[0] || !parts[1]) {
+      throw new Error("저장소 형식이 올바르지 않습니다 (owner/repo).");
+    }
+    const [owner, name] = parts;
+    const query = `
+      query($owner: String!, $name: String!) {
+        repository(owner: $owner, name: $name) {
+          id
+          hasDiscussionsEnabled
+          discussionCategories(first: 25) {
+            nodes { id name }
+          }
+          discussions(first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
+            nodes { id number url title }
+          }
+        }
+      }
+    `;
+    const data = await callGitHubGraphql(pat, query, { owner, name });
+    const repo = data && data.repository;
+    if (!repo || !repo.id) {
+      throw new Error("저장소 정보를 조회할 수 없습니다.");
+    }
+    if (repo.hasDiscussionsEnabled === false) {
+      throw new Error("저장소에서 GitHub Discussions가 비활성화되어 있습니다.");
+    }
+    const catNodes = (repo.discussionCategories && repo.discussionCategories.nodes) || [];
+    const wanted = state.ratingDiscussionCategory.toLowerCase();
+    const fallback = state.ratingFallbackCategory.toLowerCase();
+    const chosenCat =
+      catNodes.find((c) => c && String(c.name).toLowerCase() === wanted) ||
+      catNodes.find((c) => c && String(c.name).toLowerCase() === fallback) ||
+      catNodes[0];
+    if (!chosenCat || !chosenCat.id) {
+      throw new Error("사용 가능한 Discussion 카테고리를 찾을 수 없습니다.");
+    }
+
+    const discMap = new Map();
+    const discNodes = (repo.discussions && repo.discussions.nodes) || [];
+    for (const d of discNodes) {
+      if (!d || !d.title) continue;
+      const m = /^\[rate:([a-zA-Z0-9_-]{6,32})\]/.exec(String(d.title).trim());
+      if (m && !discMap.has(m[1])) {
+        discMap.set(m[1], { id: d.id, number: d.number, url: d.url });
+      }
+    }
+
+    state.ghRepoCache = {
+      repoKey: `${repoStr}:${pat.slice(-6)}`,
+      repoId: repo.id,
+      categoryId: chosenCat.id,
+      categoryName: chosenCat.name,
+      discussionsByItemId: discMap,
+    };
+    return state.ghRepoCache;
+  }
+
+  async function handleRateItem(item, score) {
+    if (!state.ghUser || !state.ghUser.whitelisted) {
+      showToast("별점 입력은 화이트리스트 GitHub 계정(PAT) 연동이 필요합니다 (헤더 '관리자' 패널).");
+      return;
+    }
+    const pat = (state.adminGhCfg.pat || "").trim();
+    const repoStr = (state.adminGhCfg.repo || "ygSonnnn/ai-news-board").trim();
+    if (!pat) {
+      showToast("GitHub PAT가 설정되어 있지 않습니다.");
+      return;
+    }
+    if (state.savingRatingIds.has(item.id)) return;
+
+    const prevRecord = state.ratingsMap[item.id] ? { ...state.ratingsMap[item.id] } : null;
+    const nowIso = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
+    // Optimistic UI update
+    state.ratingsMap[item.id] = {
+      ...(prevRecord || {}),
+      rating: score,
+      updated_by: state.ghUser.login,
+      updated_at: nowIso,
+      category: item.category || "",
+      source: item.source || "",
+    };
+    state.savingRatingIds.add(item.id);
+    renderFeed();
+
+    try {
+      const ctx = await resolveRepoDiscussionsContext(pat, repoStr);
+      const existing = ctx.discussionsByItemId.get(item.id);
+      if (!existing) {
+        const metaBlock = JSON.stringify(
+          {
+            id: item.id,
+            category: item.category || "",
+            source: item.source || "",
+            url: item.url || "",
+            title_ko: item.title_ko || "",
+          },
+          null,
+          2
+        );
+        const titleSnippet = String(item.title_ko || item.title_orig || item.id).slice(0, 80);
+        const discTitle = `[rate:${item.id}] ${titleSnippet}`;
+        const discBody =
+          `### AI News Board Rating\n\n\`\`\`json\n${metaBlock}\n\`\`\`\n\n/rate ${score}\n`;
+        const createMutation = `
+          mutation($repositoryId: ID!, $categoryId: ID!, $title: String!, $body: String!) {
+            createDiscussion(input: {repositoryId: $repositoryId, categoryId: $categoryId, title: $title, body: $body}) {
+              discussion { id number url }
+            }
+          }
+        `;
+        const res = await callGitHubGraphql(pat, createMutation, {
+          repositoryId: ctx.repoId,
+          categoryId: ctx.categoryId,
+          title: discTitle,
+          body: discBody,
+        });
+        const created = res && res.createDiscussion && res.createDiscussion.discussion;
+        if (!created || !created.id) {
+          throw new Error("Discussion 생성 응답이 비어 있습니다.");
+        }
+        ctx.discussionsByItemId.set(item.id, {
+          id: created.id,
+          number: created.number,
+          url: created.url,
+        });
+        state.ratingsMap[item.id].discussion_number = created.number;
+        state.ratingsMap[item.id].discussion_url = created.url;
+      } else {
+        const commentMutation = `
+          mutation($discussionId: ID!, $body: String!) {
+            addDiscussionComment(input: {discussionId: $discussionId, body: $body}) {
+              comment { id }
+            }
+          }
+        `;
+        await callGitHubGraphql(pat, commentMutation, {
+          discussionId: existing.id,
+          body: `/rate ${score}`,
+        });
+        state.ratingsMap[item.id].discussion_number = existing.number;
+        state.ratingsMap[item.id].discussion_url = existing.url;
+      }
+      showToast(`별점 ${score}점을 저장했습니다.`);
+    } catch (err) {
+      // Roll back optimistic state on failure
+      if (prevRecord) {
+        state.ratingsMap[item.id] = prevRecord;
+      } else {
+        delete state.ratingsMap[item.id];
+      }
+      state.ghRepoCache = null;
+      showToast(`별점 저장 실패: ${err.message}`);
+    } finally {
+      state.savingRatingIds.delete(item.id);
+      renderFeed();
+    }
+  }
+
+  function buildStarRatingElement(item) {
+    const canWrite = Boolean(state.ghUser && state.ghUser.whitelisted);
+    const rec = state.ratingsMap[item.id];
+    const currentScore = rec && Number.isInteger(rec.rating) ? rec.rating : 0;
+    const isSaving = state.savingRatingIds.has(item.id);
+
+    const wrap = document.createElement("span");
+    wrap.className = "star-rating";
+    wrap.dataset.itemRating = item.id;
+    if (!canWrite) wrap.classList.add("is-readonly");
+    if (isSaving) wrap.classList.add("is-saving");
+
+    const starButtons = [];
+    for (let n = 1; n <= 5; n++) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "star-btn";
+      if (n <= currentScore) btn.classList.add("is-filled");
+      btn.dataset.star = String(n);
+      btn.setAttribute("aria-label", `${n}점`);
+      btn.title = canWrite
+        ? `${n}점으로 별점 설정`
+        : currentScore > 0
+          ? `현재 별점 ${currentScore}점 (화이트리스트 PAT 연동 시 수정 가능)`
+          : "별점 읽기 전용 (화이트리스트 PAT 연동 시 입력 가능)";
+      btn.textContent = n <= currentScore ? "★" : "☆";
+
+      btn.addEventListener("mouseenter", () => {
+        if (!canWrite) return;
+        for (let i = 0; i < starButtons.length; i++) {
+          if (i < n) {
+            starButtons[i].classList.add("is-preview");
+            starButtons[i].textContent = "★";
+          } else {
+            starButtons[i].classList.remove("is-preview");
+            starButtons[i].textContent = i < currentScore ? "★" : "☆";
+          }
+        }
+      });
+
+      btn.addEventListener("click", () => handleRateItem(item, n));
+      starButtons.push(btn);
+      wrap.appendChild(btn);
+    }
+
+    wrap.addEventListener("mouseleave", () => {
+      for (let i = 0; i < starButtons.length; i++) {
+        starButtons[i].classList.remove("is-preview");
+        starButtons[i].textContent = i < currentScore ? "★" : "☆";
+      }
+    });
+
+    if (currentScore > 0) {
+      const scoreLbl = document.createElement("span");
+      scoreLbl.className = "star-score-label";
+      scoreLbl.textContent = `${currentScore}/5`;
+      wrap.appendChild(scoreLbl);
+    }
+
+    return wrap;
+  }
+
   function syncAdminIndicators() {
+    syncGhUserBadge();
     if (!els.adminOpenBtn) return;
     if (state.adminLoggedIn) {
       els.adminOpenBtn.classList.add("is-admin-on");
@@ -760,6 +1103,8 @@
 
     const actionsWrap = document.createElement("span");
     actionsWrap.className = "meta-actions";
+
+    actionsWrap.appendChild(buildStarRatingElement(item));
 
     const toggleBtn = document.createElement("button");
     toggleBtn.type = "button";
@@ -1243,14 +1588,23 @@
       els.adminGhForm.addEventListener("submit", (e) => {
         e.preventDefault();
         state.adminGhCfg = {
-          repo: els.adminGhRepo.value.trim(),
+          repo: els.adminGhRepo.value.trim() || "ygSonnnn/ai-news-board",
           branch: els.adminGhBranch.value.trim() || "main",
           pat: els.adminGhPat.value.trim(),
         };
         try {
           localStorage.setItem(STORAGE_ADMIN_GH_CFG, JSON.stringify(state.adminGhCfg));
         } catch (_) {}
-        setFormMsg(els.adminGhMsg, "GitHub PAT 설정을 현재 브라우저에 저장했습니다.", false);
+        if (state.adminGhCfg.pat) {
+          setFormMsg(els.adminGhMsg, "GitHub 계정 확인 중…", false);
+          verifyGitHubPatUser(true);
+        } else {
+          state.ghUser = null;
+          state.ghRepoCache = null;
+          syncGhUserBadge();
+          setFormMsg(els.adminGhMsg, "PAT가 비어 있어 계정을 해제했습니다.", false);
+          renderFeed();
+        }
       });
     }
 
@@ -1263,10 +1617,14 @@
     if (els.adminGhClearBtn) {
       els.adminGhClearBtn.addEventListener("click", () => {
         state.adminGhCfg = { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" };
+        state.ghUser = null;
+        state.ghRepoCache = null;
         try {
           localStorage.removeItem(STORAGE_ADMIN_GH_CFG);
         } catch (_) {}
+        syncGhUserBadge();
         renderAdminModalState();
+        renderFeed();
         setFormMsg(els.adminGhMsg, "저장된 PAT 설정을 삭제했습니다.", false);
       });
     }
@@ -1329,10 +1687,11 @@
     els.statusBox.textContent = "뉴스 요약을 불러오는 중…";
 
     try {
-      const [latestData, sourcesData, hiddenData] = await Promise.all([
+      const [latestData, sourcesData, hiddenData, ratingsData] = await Promise.all([
         fetchLatestData(),
         fetchJsonOptional("sources.json"),
         fetchJsonOptional("hidden.json"),
+        fetchJsonOptional("ratings.json"),
       ]);
 
       state.isSample = Boolean(latestData.is_sample);
@@ -1350,6 +1709,18 @@
         }
       }
 
+      if (ratingsData && typeof ratingsData === "object") {
+        if (Array.isArray(ratingsData.allowed_authors) && ratingsData.allowed_authors.length > 0) {
+          state.ratingAllowedAuthors = ratingsData.allowed_authors.map(String);
+        }
+        if (ratingsData.discussion_category) {
+          state.ratingDiscussionCategory = String(ratingsData.discussion_category);
+        }
+        if (ratingsData.ratings && typeof ratingsData.ratings === "object") {
+          state.ratingsMap = { ...ratingsData.ratings };
+        }
+      }
+
       applyDynamicCategories(sourcesData, state.items);
       state.activeCategory = readCategoryFromUrl();
 
@@ -1358,6 +1729,10 @@
       els.sampleBanner.hidden = !state.isSample;
 
       renderAll();
+
+      if (state.adminGhCfg.pat) {
+        verifyGitHubPatUser(false);
+      }
 
       const hashId = extractHashItemId();
       if (hashId) focusPermalinkItem(hashId, true);

@@ -16,10 +16,13 @@ from typing import Any
 from src.collector import SourceRunStat
 from src.config_loader import CategoryConfig, SourcesConfig
 from src.dedup import CandidateEntry
-from src.summarizer import SummarizedItem
+from src.summarizer import SummarizedItem, UsageRunStat
 
 DEFAULT_SITE_BASE_URL = "https://example.github.io/ai-news-board"
 DEFAULT_SEEN_RETENTION_DAYS = 365
+DEFAULT_USAGE_RETENTION_DAYS = 90
+DEFAULT_USAGE_MAX_RECENT_RUNS = 30
+KST_TZ = timezone(timedelta(hours=9))
 ATOM_NS = "http://www.w3.org/2005/Atom"
 _XML_ILLEGAL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 
@@ -505,3 +508,110 @@ def rebuild_feed_from_latest(
     )
     atomic_write_text(feed_path, rss_xml)
     return len(items)
+
+
+def record_usage_run(
+    data_dir: Path,
+    run_stat: UsageRunStat,
+    now_utc: datetime | None = None,
+    retention_days: int = DEFAULT_USAGE_RETENTION_DAYS,
+    max_recent_runs: int = DEFAULT_USAGE_MAX_RECENT_RUNS,
+) -> Path:
+    """Persist Gemini API token & success/429-fallback usage stats atomically into data/usage.json."""
+    ref_now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    run_at = ref_now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    day_key = ref_now.astimezone(KST_TZ).strftime("%Y-%m-%d")
+
+    usage_path = data_dir / "usage.json"
+    existing = load_json_safe(usage_path, {})
+    if not isinstance(existing, dict):
+        existing = {}
+
+    # 1. Load & update daily map (KST date keys, rolling retention_days)
+    daily_map: dict[str, dict[str, Any]] = {}
+    raw_daily = existing.get("daily")
+    if isinstance(raw_daily, list):
+        for row in raw_daily:
+            if isinstance(row, dict) and row.get("date"):
+                daily_map[str(row["date"])] = dict(row)
+
+    cur = daily_map.get(
+        day_key,
+        {
+            "date": day_key,
+            "runs": 0,
+            "attempted": 0,
+            "gemini_success": 0,
+            "fallback_429": 0,
+            "fallback_other": 0,
+            "prompt_tokens": 0,
+            "candidates_tokens": 0,
+            "total_tokens": 0,
+        },
+    )
+    cur["runs"] = int(cur.get("runs", 0)) + 1
+    cur["attempted"] = int(cur.get("attempted", 0)) + run_stat.attempted
+    cur["gemini_success"] = int(cur.get("gemini_success", 0)) + run_stat.gemini_success
+    cur["fallback_429"] = int(cur.get("fallback_429", 0)) + run_stat.fallback_429
+    cur["fallback_other"] = int(cur.get("fallback_other", 0)) + run_stat.fallback_other
+    cur["prompt_tokens"] = int(cur.get("prompt_tokens", 0)) + run_stat.prompt_tokens
+    cur["candidates_tokens"] = int(cur.get("candidates_tokens", 0)) + run_stat.candidates_tokens
+    cur["total_tokens"] = int(cur.get("total_tokens", 0)) + run_stat.total_tokens
+    daily_map[day_key] = cur
+
+    cutoff_day = (ref_now.astimezone(KST_TZ) - timedelta(days=max(0, retention_days - 1))).strftime(
+        "%Y-%m-%d"
+    )
+    retained_daily = [
+        daily_map[k] for k in sorted(daily_map.keys(), reverse=True) if k >= cutoff_day
+    ]
+
+    # 2. Recompute monthly totals from retained daily records
+    monthly_map: dict[str, dict[str, Any]] = {}
+    for row in retained_daily:
+        mkey = str(row["date"])[:7]
+        m = monthly_map.setdefault(
+            mkey,
+            {
+                "month": mkey,
+                "runs": 0,
+                "attempted": 0,
+                "gemini_success": 0,
+                "fallback_429": 0,
+                "fallback_other": 0,
+                "prompt_tokens": 0,
+                "candidates_tokens": 0,
+                "total_tokens": 0,
+            },
+        )
+        for field in (
+            "runs",
+            "attempted",
+            "gemini_success",
+            "fallback_429",
+            "fallback_other",
+            "prompt_tokens",
+            "candidates_tokens",
+            "total_tokens",
+        ):
+            m[field] += int(row.get(field, 0))
+    monthly_list = [monthly_map[k] for k in sorted(monthly_map.keys(), reverse=True)]
+
+    # 3. Prepend recent run log (newest first, capped at max_recent_runs)
+    raw_runs = existing.get("recent_runs")
+    recent_runs = [r for r in raw_runs if isinstance(r, dict)] if isinstance(raw_runs, list) else []
+    recent_runs.insert(0, run_stat.to_run_dict(run_at))
+    recent_runs = recent_runs[:max_recent_runs]
+
+    payload = {
+        "schema_version": 1,
+        "updated_at": run_at,
+        "timezone": "Asia/Seoul",
+        "retention_days": retention_days,
+        "model": run_stat.model,
+        "daily": retained_daily,
+        "monthly": monthly_list,
+        "recent_runs": recent_runs,
+    }
+    atomic_write_text(usage_path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+    return usage_path

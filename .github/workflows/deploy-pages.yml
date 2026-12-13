@@ -9,7 +9,7 @@ on:
       - "data/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_run:
-    workflows: ["Collect and Publish News"]
+    workflows: ["Collect and Publish News", "Sync Ratings"]
     types: [completed]
   workflow_dispatch:
 
@@ -49,14 +49,18 @@ jobs:
           # Verify required static assets at Pages root
           test -f _site/index.html
           test -f _site/sources.html
+          test -f _site/usage.html
           test -f _site/styles.css
           test -f _site/app.js
           test -f _site/sources.js
+          test -f _site/usage.js
           test -f _site/robots.txt
           test -f _site/feed.xml
           test -f _site/data/latest.json
           test -f _site/data/sources.json
           test -f _site/data/hidden.json
+          test -f _site/data/ratings.json
+          test -f _site/data/usage.json
           ls -la _site _site/data
 
       - name: Upload Pages artifact

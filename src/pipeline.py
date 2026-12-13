@@ -20,6 +20,7 @@ from src.publisher import (
     publish_items,
     rebuild_feed_from_latest,
     rebuild_sources_catalog,
+    record_usage_run,
 )
 from src.summarizer import (
     AgyCliSummarizer,
@@ -137,6 +138,9 @@ def run_pipeline(
                     site_base_url=site_base_url,
                     categories_meta=config.categories,
                 )
+
+    if not dry_run and isinstance(active_summarizer, GeminiSummarizer) and active_summarizer.usage.attempted > 0:
+        record_usage_run(data_dir, active_summarizer.usage, now_utc=ref_now)
 
     return PipelineReport(
         raw_count=len(raw_entries),

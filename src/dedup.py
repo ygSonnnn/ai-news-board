@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import difflib
 import hashlib
+import re
+import unicodedata
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -84,9 +87,40 @@ def compute_url_hash(normalized_url: str) -> str:
     return hashlib.sha256(normalized_url.encode("utf-8")).hexdigest()
 
 
+_TRAILING_MEDIA_RE = re.compile(r"\s+[-–—|]\s+[^-–—|]{2,45}$")
+_BRACKET_PREFIX_RE = re.compile(r"^(?:[\[\(【（][^\]\)】）]{1,20}[\]\)】）]\s*)+")
+_NON_WORD_RE = re.compile(r"[^\w가-힣ぁ-んァ-ヶ一-龯]+", re.UNICODE)
+
+
 def compute_item_id(normalized_url: str) -> str:
     """Return deterministic 12-char ID derived from normalized URL hash."""
     return compute_url_hash(normalized_url)[:12]
+
+
+def normalize_title(title: str) -> str:
+    """Normalize article title for cross-URL duplicate detection (strip media suffix & punctuation)."""
+    if not title or not isinstance(title, str):
+        return ""
+    text = unicodedata.normalize("NFKC", title).strip()
+    text = _BRACKET_PREFIX_RE.sub("", text).strip()
+    stripped = _TRAILING_MEDIA_RE.sub("", text).strip()
+    if len(stripped) >= 12:
+        text = stripped
+    return _NON_WORD_RE.sub("", text.lower())
+
+
+def are_titles_duplicate(norm_a: str, norm_b: str, threshold: float = 0.85) -> bool:
+    """Return True if two normalized titles represent the same article/press release."""
+    if not norm_a or not norm_b:
+        return False
+    if norm_a == norm_b:
+        return True
+    shorter, longer = (norm_a, norm_b) if len(norm_a) <= len(norm_b) else (norm_b, norm_a)
+    if len(shorter) >= 14 and shorter in longer and (len(shorter) / len(longer)) >= 0.80:
+        return True
+    if len(shorter) >= 10:
+        return difflib.SequenceMatcher(None, norm_a, norm_b).ratio() >= threshold
+    return False
 
 
 def matches_keywords(
@@ -171,6 +205,7 @@ def filter_and_dedup(
         "keyword_filtered": 0,
         "seen_duplicate": 0,
         "batch_duplicate": 0,
+        "title_duplicate": 0,
         "capped": 0,
         "selected": 0,
     }
@@ -181,9 +216,18 @@ def filter_and_dedup(
         if isinstance(val, dict) and val.get("id")
     }
     batch_hashes: set[str] = set()
+    batch_titles: list[str] = []
     by_category: dict[str, list[CandidateEntry]] = {k: [] for k in config.categories}
 
-    for entry in entries:
+    # Prefer direct 1st-party feeds over Google News aggregators (newest-first within each tier)
+    ordered_entries = sorted(entries, key=lambda e: e.published_at, reverse=True)
+    ordered_entries.sort(
+        key=lambda e: 1
+        if ((src := config.get_source(e.source_id)) is not None and src.type == "google_news_rss")
+        else 0
+    )
+
+    for entry in ordered_entries:
         cat_cfg = config.categories.get(entry.category)
         if cat_cfg is None:
             stats["unknown_category"] += 1
@@ -218,7 +262,15 @@ def filter_and_dedup(
         if url_hash in batch_hashes:
             stats["batch_duplicate"] += 1
             continue
+
+        norm_title = normalize_title(entry.title)
+        if norm_title and any(are_titles_duplicate(norm_title, prev) for prev in batch_titles):
+            stats["title_duplicate"] += 1
+            continue
+
         batch_hashes.add(url_hash)
+        if norm_title:
+            batch_titles.append(norm_title)
 
         by_category[entry.category].append(
             CandidateEntry(

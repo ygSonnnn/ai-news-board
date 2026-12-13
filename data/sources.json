@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:33:25Z",
+  "updated_at": "2026-12-13T14:53:16Z",
   "summary": {
     "total_categories": 5,
     "total_sources": 52,
@@ -360,7 +360,22 @@
         "쿠폰",
         "아이템 지급",
         "プレゼントキャンペーン",
-        "攻略"
+        "攻略",
+        "how to watch",
+        "live stream",
+        "premier league",
+        "serie a",
+        "champions league",
+        "bundesliga",
+        "la liga",
+        "nba",
+        "nfl",
+        "mlb",
+        "napoli",
+        "milan",
+        "ufc",
+        "boxing",
+        "kickoff"
       ],
       "sources": [
         {

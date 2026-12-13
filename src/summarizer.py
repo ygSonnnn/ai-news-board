@@ -59,6 +59,33 @@ _STOPWORDS = frozenset(
 )
 
 
+@dataclass
+class UsageRunStat:
+    provider: str
+    model: str
+    attempted: int = 0
+    gemini_success: int = 0
+    fallback_429: int = 0
+    fallback_other: int = 0
+    prompt_tokens: int = 0
+    candidates_tokens: int = 0
+    total_tokens: int = 0
+
+    def to_run_dict(self, run_at: str) -> dict[str, Any]:
+        return {
+            "run_at": run_at,
+            "provider": self.provider,
+            "model": self.model,
+            "attempted": self.attempted,
+            "gemini_success": self.gemini_success,
+            "fallback_429": self.fallback_429,
+            "fallback_other": self.fallback_other,
+            "prompt_tokens": self.prompt_tokens,
+            "candidates_tokens": self.candidates_tokens,
+            "total_tokens": self.total_tokens,
+        }
+
+
 @dataclass(frozen=True)
 class SummarizedItem:
     id: str
@@ -273,6 +300,8 @@ class GeminiSummarizer(BaseSummarizer):
         )
         self._fallback = MockSummarizer()
         self._last_call_ts = 0.0
+        self._last_usage_meta: dict[str, int] = {}
+        self.usage = UsageRunStat(provider="gemini", model=self.model)
         self.warnings: list[str] = []
 
     def _build_prompt(self, candidate: CandidateEntry, category_label: str) -> str:
@@ -315,6 +344,17 @@ class GeminiSummarizer(BaseSummarizer):
                 raise
         assert raw is not None
 
+        usage_meta = raw.get("usageMetadata") or {}
+        if isinstance(usage_meta, dict):
+            p_tok = int(usage_meta.get("promptTokenCount") or 0)
+            c_tok = int(usage_meta.get("candidatesTokenCount") or 0)
+            t_tok = int(usage_meta.get("totalTokenCount") or (p_tok + c_tok))
+            self._last_usage_meta = {
+                "prompt_tokens": p_tok,
+                "candidates_tokens": c_tok,
+                "total_tokens": t_tok,
+            }
+
         candidates = raw.get("candidates") or []
         if not candidates:
             raise ValueError("Gemini API returned no candidates.")
@@ -334,11 +374,22 @@ class GeminiSummarizer(BaseSummarizer):
         collected_at: str,
     ) -> SummarizedItem:
         fallback_item = self._fallback.summarize(candidate, category_label, collected_at)
+        self._last_usage_meta = {}
+        self.usage.attempted += 1
         try:
             prompt = self._build_prompt(candidate, category_label)
             data = self._call_api(prompt)
-            return _validate_summary_payload(data, fallback_item)
+            item = _validate_summary_payload(data, fallback_item)
+            self.usage.gemini_success += 1
+            self.usage.prompt_tokens += self._last_usage_meta.get("prompt_tokens", 0)
+            self.usage.candidates_tokens += self._last_usage_meta.get("candidates_tokens", 0)
+            self.usage.total_tokens += self._last_usage_meta.get("total_tokens", 0)
+            return item
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
+            if (isinstance(exc, urllib.error.HTTPError) and exc.code == 429) or "429" in str(exc):
+                self.usage.fallback_429 += 1
+            else:
+                self.usage.fallback_other += 1
             self.warnings.append(
                 f"[{candidate.item_id}] Gemini 요약 실패, 폴백 요약 적용: {exc}"
             )

@@ -8,10 +8,12 @@ from pathlib import Path
 from src.collector import RawEntry
 from src.config_loader import load_sources_config
 from src.dedup import (
+    are_titles_duplicate,
     compute_item_id,
     compute_url_hash,
     filter_and_dedup,
     is_within_max_age,
+    normalize_title,
     normalize_url,
 )
 
@@ -121,11 +123,28 @@ def test_age_filter_and_balanced_total_limit() -> None:
 def test_per_source_limit_prevents_single_source_monopoly() -> None:
     cfg = load_sources_config(CONFIG_PATH)
     now = datetime(2026, 12, 12, 1, 0, tzinfo=timezone.utc)
+    unique_titles = [
+        "Building Reliable MCP Servers with TypeScript",
+        "Browser Sandbox Architecture for Coding Agents",
+        "Zero-Overhead SQLite Full-Text Search Patterns",
+        "Practical Prompt Caching Benchmarks in Production",
+        "Evaluating Structured Output Reliability Across LLMs",
+    ]
     entries = [
-        _make_entry(url=f"https://example.com/sw-{i}", category="web-ai", source_id="simon-willison")
+        _make_entry(
+            url=f"https://example.com/sw-{i}",
+            title=unique_titles[i],
+            category="web-ai",
+            source_id="simon-willison",
+        )
         for i in range(5)
     ] + [
-        _make_entry(url="https://example.com/toss-1", category="web-ai", source_id="toss-tech")
+        _make_entry(
+            url="https://example.com/toss-1",
+            title="토스 프론트엔드 디자인 시스템 아키텍처 개편기",
+            category="web-ai",
+            source_id="toss-tech",
+        )
     ]
 
     candidates, stats = filter_and_dedup(entries, cfg, {}, max_age_hours=48, total_limit=10, now_utc=now)
@@ -133,3 +152,65 @@ def test_per_source_limit_prevents_single_source_monopoly() -> None:
     assert sw_count == cfg.defaults.per_source_limit
     assert any(c.entry.source_id == "toss-tech" for c in candidates)
     assert stats["capped"] >= 3
+
+
+def test_cross_url_title_dedup_prefers_first_party_over_google_news() -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    now = datetime(2026, 12, 12, 1, 0, tzinfo=timezone.utc)
+
+    t_direct = "カバー株式会社、ホロライブ新規3Dスタジオ稼働を発表"
+    t_gnews = "カバー株式会社、ホロライブ新規3Dスタジオ稼働を発表 - PR TIMES"
+    assert are_titles_duplicate(normalize_title(t_direct), normalize_title(t_gnews)) is True
+
+    entries = [
+        # Aggregator comes first in raw input and has slightly newer timestamp
+        _make_entry(
+            url="https://news.google.com/rss/articles/CBMi12345",
+            title=t_gnews,
+            summary="ホロライブ カバー 新規3Dスタジオ",
+            category="vtuber-mcn",
+            source_id="gnews-cover-hololive",
+            published_at="2026-12-12T00:30:00Z",
+        ),
+        # 1st-party PANORA direct feed MUST win over Google News aggregator
+        _make_entry(
+            url="https://panora.tokyo/archives/99999",
+            title=t_direct,
+            summary="ホロライブ カバー 新規3Dスタジオ",
+            category="vtuber-mcn",
+            source_id="panora-vtuber",
+            published_at="2026-12-12T00:00:00Z",
+        ),
+    ]
+
+    candidates, stats = filter_and_dedup(entries, cfg, {}, max_age_hours=48, now_utc=now)
+    assert len(candidates) == 1
+    assert candidates[0].entry.source_id == "panora-vtuber"
+    assert candidates[0].normalized_url == "https://panora.tokyo/archives/99999"
+    assert stats["title_duplicate"] == 1
+
+
+def test_streaming_excludes_sports_live_stream_noise() -> None:
+    cfg = load_sources_config(CONFIG_PATH)
+    now = datetime(2026, 12, 12, 1, 0, tzinfo=timezone.utc)
+
+    entries = [
+        _make_entry(
+            url="https://example.com/napoli-milan",
+            title="How to watch Napoli v AC Milan live stream on YouTube TV",
+            summary="Serie A match broadcast guide",
+            category="streaming",
+            source_id="automaton-west-streaming",
+        ),
+        _make_entry(
+            url="https://example.com/twitch-update",
+            title="Twitch rolls out updated creator monetization policy for streamers",
+            summary="Twitch streaming platform revenue share changes",
+            category="streaming",
+            source_id="automaton-west-streaming",
+        ),
+    ]
+
+    candidates, stats = filter_and_dedup(entries, cfg, {}, max_age_hours=48, now_utc=now)
+    assert [c.normalized_url for c in candidates] == ["https://example.com/twitch-update"]
+    assert stats["keyword_filtered"] == 1
