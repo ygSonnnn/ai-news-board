@@ -1,15 +1,84 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-13T09:52:16Z",
+  "updated_at": "2026-12-13T15:07:10Z",
   "counts": {
-    "total": 115,
-    "web-ai": 31,
-    "streaming": 28,
+    "total": 121,
+    "web-ai": 34,
+    "streaming": 29,
     "vtuber-mcn": 30,
-    "ai-bigtech": 26
+    "ai-bigtech": 28,
+    "kr-tech": 0
   },
   "items": [
+    {
+      "id": "8d08722a932c",
+      "category": "web-ai",
+      "title_ko": "컴파일 시점에 메모리 안전성을 검사하는 Safe C와 Safe C++",
+      "title_orig": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
+      "summary_bullets": [
+        "Safe C와 Safe C++는 Clang에 내장된 정적 분석기로 C와 C++의 메모리 안전성을 검증합니다.",
+        "포인터 연산과 검사 없는 형 변환 등을 금지하며 안전성을 증명할 수 없는 코드는 오류로 처리합니다.",
+        "수명, 이동, 스레드 검사를 컴파일 시점에 수행하고 런타임에는 최소한의 트랩만 남깁니다.",
+        "실제 CVE 21건을 모두 차단하고 NIST Juliet 테스트 8,330건을 통과하는 등 효과가 검증되었습니다."
+      ],
+      "takeaway": "C/C++에서도 런타임 오버헤드를 최소화하면서 컴파일 시점의 정적 분석으로 메모리 안전성을 확보할 수 있는 길이 열리고 있습니다.",
+      "url": "https://news.hada.io/topic?id=38906",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "c++",
+        "메모리안전성",
+        "정적분석",
+        "컴파일러"
+      ],
+      "published_at": "2026-12-13T11:32:37Z",
+      "collected_at": "2026-12-13T15:07:10Z"
+    },
+    {
+      "id": "0c1e31dd09c7",
+      "category": "streaming",
+      "title_ko": "ZIGGY의 '연말 ROCK SHOW', 12월 29일 니코니코 생방송에서 독점 생중계 결정",
+      "title_orig": "ZIGGY「年忘れROCK SHOW」12月29日(火)ニコニコ生放送にて独占生中継が決定！前半は無料配信！ - PR TIMES",
+      "summary_bullets": [
+        "락밴드 ZIGGY의 '연말 ROCK SHOW' 공연이 니코니코 생방송을 통해 독점 생중계된다.",
+        "공연 일자는 12월 29일 화요일로 예정되어 있다.",
+        "시청 편의를 위해 공연 전반부는 무료로 생방송될 예정이다."
+      ],
+      "takeaway": "아티스트의 연말 공연이 온라인 스트리밍 플랫폼을 통해 독점 중계되며 초기 세션을 무료로 개방해 팬들의 접근성을 높였다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yVkpMLUNsQ2JwaElWUENKWmpTMW10T1BrYV9FYkVjLUluRWdWSGllUXU2dDhmVVFxMFdrbDVuMVh0TTdqXzdJTGk2Si1HLUlNZGttMFdGb2UyMm1SYWlvMFdGcUJtUkRuNVE",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "니코니코",
+        "스트리밍",
+        "공연"
+      ],
+      "published_at": "2026-12-13T10:00:02Z",
+      "collected_at": "2026-12-13T15:07:10Z"
+    },
+    {
+      "id": "4e04c6d4c692",
+      "category": "web-ai",
+      "title_ko": "OpenAI의 11월 매출 성장률 3%로 둔화, 주요 고객 지출도 대폭 감소",
+      "title_orig": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
+      "summary_bullets": [
+        "OpenAI의 11월 매출은 전월 대비 3% 증가하는 데 그쳤으며, 기업 매출은 1%, 소비자 매출은 6% 증가했습니다.",
+        "주요 고객 3사의 신규 모델 지출액은 전작 출시 초기 대비 95% 감소한 것으로 나타났습니다.",
+        "Google의 신규 모델 출시 이후 OpenAI가 여름에 확보했던 시장 점유율 일부를 상실했습니다."
+      ],
+      "takeaway": "AI 모델 시장에서 고객의 전환 비용이 낮아 경쟁사의 신제품 출시가 기존 점유율과 매출 성장에 즉각적인 타격을 줄 수 있음을 시사합니다.",
+      "url": "https://news.hada.io/topic?id=38902",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "openai",
+        "ai시장",
+        "매출둔화"
+      ],
+      "published_at": "2026-12-13T09:32:53Z",
+      "collected_at": "2026-12-13T15:07:10Z"
+    },
     {
       "id": "365acb3fd3fc",
       "category": "vtuber-mcn",
@@ -31,6 +100,29 @@
       ],
       "published_at": "2026-12-13T09:28:01Z",
       "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "34bf705ee7b1",
+      "category": "ai-bigtech",
+      "title_ko": "12시간 만에 3D 게임 제작... GPT-6.3 아스트라에 쏟아지는 호평",
+      "title_orig": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평 - AI타임스",
+      "summary_bullets": [
+        "단 12시간 만에 3D 게임을 제작할 수 있는 GPT-6.3 아스트라가 공개되며 업계의 큰 호평을 받고 있습니다.",
+        "AI 기술의 발전으로 복잡한 3D 게임 개발 과정이 대폭 단축되고 있습니다.",
+        "고도화된 AI 모델이 콘텐츠 제작 및 게임 개발 영역에서 실질적인 생산성 혁신을 보여주고 있습니다."
+      ],
+      "takeaway": "AI 모델의 발전 속도가 빨라지면서 게임 제작과 같은 복잡한 창작 영역에서도 개발 기간과 비용이 혁신적으로 단축될 전망입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CT0hYaVdLVlFtWVptTDhud3FFc1V6bmcxdE1Ic0p6X3lhMVV4WVdveHFSYmIxUlRUOUJud2VWdkpTc3ZRZ2RrWGVlcUg5bG1oZFFXRW1FYlhpOWlVOHpMVko4cWFLY3oyWUE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "gpt",
+        "게임개발",
+        "인공지능"
+      ],
+      "published_at": "2026-12-13T09:20:00Z",
+      "collected_at": "2026-12-13T15:07:10Z"
     },
     {
       "id": "59dbf05a923e",
@@ -102,6 +194,29 @@
       "collected_at": "2026-12-13T09:52:16Z"
     },
     {
+      "id": "a2739c83f1e1",
+      "category": "ai-bigtech",
+      "title_ko": "구글, 최신 모델 적용으로 '제미나이 노트북' 환각 현상 93% 감소",
+      "title_orig": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\" - AI타임스",
+      "summary_bullets": [
+        "구글이 '제미나이 노트북'에 최신 AI 모델을 적용했다고 발표했습니다.",
+        "업데이트를 통해 모델의 환각(할루시네이션) 현상이 93% 감소했습니다.",
+        "정확도가 대폭 향상되면서 문서 기반 작업의 신뢰성이 높아졌습니다."
+      ],
+      "takeaway": "최신 모델 도입을 통한 환각 현상 대폭 개선은 AI 노트 서비스의 실무 활용도를 한층 높일 것입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Db0otOHRfY3dKMWhRYXBnQ0lobmFnWVBQbVBaMUR4cV9GWVV2ZTdwVURZUndFeks1ZkItU1RKX001LUg1ZzVKVkdHTHRMVV9WM1ZGZlBlQzJXRUgtOWhZNExwd2JxVGIzZ1E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "구글",
+        "제미나이",
+        "ai",
+        "환각현상"
+      ],
+      "published_at": "2026-12-13T07:12:13Z",
+      "collected_at": "2026-12-13T15:07:10Z"
+    },
+    {
       "id": "f87944954bd7",
       "category": "web-ai",
       "title_ko": "No Slop UI: Claude Code 및 Codex용 무료 UI 디자인 스킬",
@@ -168,6 +283,29 @@
       ],
       "published_at": "2026-12-13T04:51:12Z",
       "collected_at": "2026-12-13T09:52:16Z"
+    },
+    {
+      "id": "75858d3bd02f",
+      "category": "web-ai",
+      "title_ko": "전자기 결함 주입(EMFI)을 이용한 스마트 홈 기기 펌웨어 추출",
+      "title_orig": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "summary_bullets": [
+        "전자기 결함 주입(EMFI) 기법을 활용하여 스마트 홈 기기의 펌웨어를 추출하는 과정을 다룹니다.",
+        "보쉬(Bosch) 스마트 홈 기기를 대상으로 한 보안 분석 및 리버스 엔지니어링 사례를 공유합니다.",
+        "하드웨어 보안 취약점 분석 과정과 실제 펌웨어 추출 방법을 상세히 설명합니다."
+      ],
+      "takeaway": "하드웨어 보안 분석에서 전자기 결함 주입(EMFI)이 물리적 펌웨어 추출에 어떻게 활용되는지 보여주는 실무 사례입니다.",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "firmware",
+        "security",
+        "hardware",
+        "iot"
+      ],
+      "published_at": "2026-12-13T04:34:55Z",
+      "collected_at": "2026-12-13T15:07:10Z"
     },
     {
       "id": "97d62194e36b",

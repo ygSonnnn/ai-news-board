@@ -29,6 +29,12 @@
     "id": "08b3023136a3",
     "source": "GAME Watch"
   },
+  "0c1e31dd09c795e0a677631cb8021b77ed41c37d70ff803e8827e6c79608d6f4": {
+    "category": "streaming",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "0c1e31dd09c7",
+    "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)"
+  },
   "0c4d5ac7b58ef87312e713491e30720d92d7abc16dc8c2c9f53a72ccc7e0f5f8": {
     "category": "ai-bigtech",
     "first_seen": "2026-12-12T14:16:10Z",
@@ -131,6 +137,12 @@
     "id": "33218e770a8f",
     "source": "Google News KR (치지직·SOOP·트위치)"
   },
+  "34bf705ee7b157f06aa04f1764e3ea9bb60cbe115fda5632cb461e70859380df": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "34bf705ee7b1",
+    "source": "AI타임스 (Google News)"
+  },
   "365acb3fd3fcd7858b65060a07d5f19cd21ff77b3cf6b609be1444e0ec2ada9c": {
     "category": "vtuber-mcn",
     "first_seen": "2026-12-13T09:52:16Z",
@@ -202,6 +214,12 @@
     "first_seen": "2026-12-12T01:38:32Z",
     "id": "49557147eca3",
     "source": "PANORA"
+  },
+  "4e04c6d4c692b36c9b09cb79723298178388668c43f892409ad8de1b7a4798e6": {
+    "category": "web-ai",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "4e04c6d4c692",
+    "source": "GeekNews"
   },
   "4f1ed4e7db7bfd1e87eb657c3e634e8dac20a4dcfd7e3f71a8abe3359a9d314d": {
     "category": "ai-bigtech",
@@ -335,6 +353,12 @@
     "id": "755f4d1c9058",
     "source": "Google News (Twitch / Kick / Live)"
   },
+  "75858d3bd02f85dd8196b93be5d5d9ba1330165d14fd4dbb55ba5892979c5d2c": {
+    "category": "web-ai",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "75858d3bd02f",
+    "source": "Hacker News (100+)"
+  },
   "781227bf65710768c4dfb4d370b7add0e0e65af772d932580da52c58da13770d": {
     "category": "web-ai",
     "first_seen": "2026-12-12T14:16:10Z",
@@ -443,6 +467,12 @@
     "id": "8cec0d86d6ee",
     "source": "Smashing Magazine"
   },
+  "8d08722a932c2ae4dd047c20725f5719c35d1864d21b068042d981a49646c755": {
+    "category": "web-ai",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "8d08722a932c",
+    "source": "GeekNews"
+  },
   "8d24a5109dd80934c1b154746e6847e799c11d5a82915201c23fd057c221197e": {
     "category": "streaming",
     "first_seen": "2026-12-13T02:37:15Z",
@@ -490,6 +520,12 @@
     "first_seen": "2026-12-13T02:37:15Z",
     "id": "a1f8227daf2c",
     "source": "PANORA"
+  },
+  "a2739c83f1e1bccfa389b7137445eb6217a149a80ec561193744eb8b5ef844b6": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-13T15:07:10Z",
+    "id": "a2739c83f1e1",
+    "source": "AI타임스 (Google News)"
   },
   "a2f378dd200833f0c9c9fb20efe5dd98c6b762055f5296f1ddcc7266f0333d32": {
     "category": "web-ai",
