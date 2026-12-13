@@ -1,9 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:50:00Z",
+  "updated_at": "2026-12-13T15:25:36Z",
   "discussion_category": "Ratings",
   "allowed_authors": [
     "ygSonnnn"
   ],
-  "ratings": {}
+  "ratings": {
+    "25705b6a7c72": {
+      "rating": 3,
+      "updated_by": "ygSonnnn",
+      "updated_at": "2026-12-13T15:25:20Z",
+      "discussion_number": 1,
+      "discussion_url": "https://github.com/ygSonnnn/ai-news-board/discussions/1",
+      "category": "vtuber-mcn",
+      "source": "COVER / Hololive 공식·IR (Google News)"
+    }
+  }
 }
