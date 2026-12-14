@@ -15,14 +15,11 @@
   const STORAGE_THEME = "ainews:theme";
   const STORAGE_READ = "ainews:read_ids";
   const STORAGE_EXPAND_ALL = "ainews:expand_all";
-  const STORAGE_ADMIN_PW_HASH = "ainews:admin_pw_hash";
-  const STORAGE_ADMIN_SESSION = "ainews:admin_session";
   const STORAGE_ADMIN_HIDDEN = "ainews:admin_hidden_ids";
   const STORAGE_ADMIN_GH_CFG = "ainews:admin_gh_cfg";
-
-  // SHA-256("1234")
-  const DEFAULT_ADMIN_PW_HASH =
-    "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4";
+  const LEGACY_STORAGE_KEYS = ["ainews:admin_pw_hash", "ainews:admin_session"];
+  const DEFAULT_GH_REPO = "ygSonnnn/ai-news-board";
+  const DEFAULT_GH_BRANCH = "main";
 
   const state = {
     categories: [{ key: "all", label: "전체", shortLabel: "전체" }, ...FALLBACK_CATEGORIES],
@@ -39,14 +36,15 @@
     publicHiddenIds: new Set(),
     localHiddenIds: new Set(),
     adminLoggedIn: false,
-    adminGhCfg: { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" },
+    adminRemember: true,
+    adminGhCfg: { repo: DEFAULT_GH_REPO, branch: DEFAULT_GH_BRANCH, pat: "" },
     // A-2 Public Ratings & GitHub User State
     ratingsMap: {},
     ratingAllowedAuthors: ["ygSonnnn"],
     ratingDiscussionCategory: "Ratings",
     ratingFallbackCategory: "General",
     savingRatingIds: new Set(),
-    ghUser: null, // { login: string, whitelisted: boolean } | null
+    ghUser: null, // { login: string, whitelisted: boolean, canPush: boolean } | null
     ghRepoCache: null, // { repoKey, repoId, categoryId, categoryName, discussionsByItemId }
   };
 
@@ -73,128 +71,65 @@
     brandHome: document.getElementById("brand-home"),
     toast: document.getElementById("toast"),
     ghUserBadge: document.getElementById("gh-user-badge"),
-    // Admin elements
+    // Admin elements (PAT-only authentication)
     adminOpenBtn: document.getElementById("admin-open-btn"),
     adminBtnLabel: document.getElementById("admin-btn-label"),
     adminModal: document.getElementById("admin-modal"),
     adminCloseBtn: document.getElementById("admin-close-btn"),
     adminLoginForm: document.getElementById("admin-login-form"),
-    adminPasswordInput: document.getElementById("admin-password-input"),
+    adminPatInput: document.getElementById("admin-pat-input"),
+    adminLoginSubmitBtn: document.getElementById("admin-login-submit-btn"),
+    adminRememberPat: document.getElementById("admin-remember-pat"),
+    adminGhRepo: document.getElementById("admin-gh-repo"),
+    adminGhBranch: document.getElementById("admin-gh-branch"),
     adminLoginMsg: document.getElementById("admin-login-msg"),
     adminDashboard: document.getElementById("admin-dashboard"),
+    adminAuthBadge: document.getElementById("admin-auth-badge"),
+    adminStorageHint: document.getElementById("admin-storage-hint"),
     adminLogoutBtn: document.getElementById("admin-logout-btn"),
+    adminGhUserStatus: document.getElementById("admin-gh-user-status"),
     adminHiddenSummary: document.getElementById("admin-hidden-summary"),
     adminHiddenList: document.getElementById("admin-hidden-list"),
+    adminGhSyncBtn: document.getElementById("admin-gh-sync-btn"),
     adminExportHiddenBtn: document.getElementById("admin-export-hidden-btn"),
     adminCopyHiddenBtn: document.getElementById("admin-copy-hidden-btn"),
     adminRestoreAllBtn: document.getElementById("admin-restore-all-btn"),
-    adminPwChangeForm: document.getElementById("admin-pw-change-form"),
-    adminPwCurrent: document.getElementById("admin-pw-current"),
-    adminPwNext: document.getElementById("admin-pw-next"),
-    adminPwConfirm: document.getElementById("admin-pw-confirm"),
-    adminPwMsg: document.getElementById("admin-pw-msg"),
-    adminGhForm: document.getElementById("admin-gh-form"),
-    adminGhUserStatus: document.getElementById("admin-gh-user-status"),
-    adminGhRepo: document.getElementById("admin-gh-repo"),
-    adminGhBranch: document.getElementById("admin-gh-branch"),
-    adminGhPat: document.getElementById("admin-gh-pat"),
-    adminGhSyncBtn: document.getElementById("admin-gh-sync-btn"),
-    adminGhClearBtn: document.getElementById("admin-gh-clear-btn"),
     adminGhMsg: document.getElementById("admin-gh-msg"),
   };
 
   let toastTimer = null;
 
   /* --------------------------------------------------------------------------
-   * Pure-JS SHA-256 (works identically on HTTPS, http://localhost, and tests)
-   * ----------------------------------------------------------------------- */
-  function sha256Hex(input) {
-    const str = String(input || "");
-    const bytes = [];
-    for (let i = 0; i < str.length; i++) {
-      let c = str.charCodeAt(i);
-      if (c < 0x80) {
-        bytes.push(c);
-      } else if (c < 0x800) {
-        bytes.push(0xc0 | (c >> 6), 0x80 | (c & 0x3f));
-      } else if (c >= 0xd800 && c <= 0xdbff && i + 1 < str.length) {
-        const c2 = str.charCodeAt(++i);
-        const cp = 0x10000 + (((c & 0x3ff) << 10) | (c2 & 0x3ff));
-        bytes.push(
-          0xf0 | (cp >> 18),
-          0x80 | ((cp >> 12) & 0x3f),
-          0x80 | ((cp >> 6) & 0x3f),
-          0x80 | (cp & 0x3f)
-        );
-      } else {
-        bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 0x3f), 0x80 | (c & 0x3f));
-      }
-    }
-
-    const bitLen = bytes.length * 8;
-    bytes.push(0x80);
-    while ((bytes.length % 64) !== 56) bytes.push(0);
-    const hi = Math.floor(bitLen / 0x100000000);
-    const lo = bitLen >>> 0;
-    bytes.push(
-      (hi >>> 24) & 0xff, (hi >>> 16) & 0xff, (hi >>> 8) & 0xff, hi & 0xff,
-      (lo >>> 24) & 0xff, (lo >>> 16) & 0xff, (lo >>> 8) & 0xff, lo & 0xff
-    );
-
-    const K = [
-      0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
-      0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
-      0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
-      0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
-      0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
-      0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
-      0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
-      0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
-    ];
-    let h0 = 0x6a09e667, h1 = 0xbb67ae85, h2 = 0x3c6ef372, h3 = 0xa54ff53a;
-    let h4 = 0x510e527f, h5 = 0x9b05688c, h6 = 0x1f83d9ab, h7 = 0x5be0cd19;
-
-    const w = new Array(64);
-    const rotr = (n, x) => (x >>> n) | (x << (32 - n));
-
-    for (let offset = 0; offset < bytes.length; offset += 64) {
-      for (let i = 0; i < 16; i++) {
-        w[i] =
-          (bytes[offset + i * 4] << 24) |
-          (bytes[offset + i * 4 + 1] << 16) |
-          (bytes[offset + i * 4 + 2] << 8) |
-          bytes[offset + i * 4 + 3];
-      }
-      for (let i = 16; i < 64; i++) {
-        const s0 = rotr(7, w[i - 15]) ^ rotr(18, w[i - 15]) ^ (w[i - 15] >>> 3);
-        const s1 = rotr(17, w[i - 2]) ^ rotr(19, w[i - 2]) ^ (w[i - 2] >>> 10);
-        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
-      }
-      let a = h0, b = h1, c = h2, d = h3, e = h4, f = h5, g = h6, h = h7;
-      for (let i = 0; i < 64; i++) {
-        const S1 = rotr(6, e) ^ rotr(11, e) ^ rotr(25, e);
-        const ch = (e & f) ^ (~e & g);
-        const temp1 = (h + S1 + ch + K[i] + w[i]) | 0;
-        const S0 = rotr(2, a) ^ rotr(13, a) ^ rotr(22, a);
-        const maj = (a & b) ^ (a & c) ^ (b & c);
-        const temp2 = (S0 + maj) | 0;
-        h = g; g = f; f = e; e = (d + temp1) | 0;
-        d = c; c = b; b = a; a = (temp1 + temp2) | 0;
-      }
-      h0 = (h0 + a) | 0; h1 = (h1 + b) | 0; h2 = (h2 + c) | 0; h3 = (h3 + d) | 0;
-      h4 = (h4 + e) | 0; h5 = (h5 + f) | 0; h6 = (h6 + g) | 0; h7 = (h7 + h) | 0;
-    }
-
-    return [h0, h1, h2, h3, h4, h5, h6, h7]
-      .map((n) => (n >>> 0).toString(16).padStart(8, "0"))
-      .join("");
-  }
-
-  /* --------------------------------------------------------------------------
    * Storage & Theme Helpers
    * ----------------------------------------------------------------------- */
+  function saveAdminGhCfg(cfg, remember) {
+    try {
+      const serialized = JSON.stringify(cfg);
+      if (remember) {
+        localStorage.setItem(STORAGE_ADMIN_GH_CFG, serialized);
+        sessionStorage.removeItem(STORAGE_ADMIN_GH_CFG);
+      } else {
+        sessionStorage.setItem(STORAGE_ADMIN_GH_CFG, serialized);
+        localStorage.removeItem(STORAGE_ADMIN_GH_CFG);
+      }
+    } catch (_) {}
+  }
+
+  function clearAdminGhCfg() {
+    try {
+      localStorage.removeItem(STORAGE_ADMIN_GH_CFG);
+      sessionStorage.removeItem(STORAGE_ADMIN_GH_CFG);
+      for (const k of LEGACY_STORAGE_KEYS) localStorage.removeItem(k);
+    } catch (_) {}
+  }
+
   function loadLocalPreferences() {
     try {
+      // Clean up legacy password-based admin keys
+      for (const k of LEGACY_STORAGE_KEYS) {
+        localStorage.removeItem(k);
+      }
+
       const rawRead = localStorage.getItem(STORAGE_READ);
       if (rawRead) {
         const parsed = JSON.parse(rawRead);
@@ -211,15 +146,17 @@
           state.localHiddenIds = new Set(parsedH.filter((id) => typeof id === "string"));
         }
       }
-      state.adminLoggedIn = localStorage.getItem(STORAGE_ADMIN_SESSION) === "1";
 
-      const rawGh = localStorage.getItem(STORAGE_ADMIN_GH_CFG);
+      const rawSessionGh = sessionStorage.getItem(STORAGE_ADMIN_GH_CFG);
+      const rawLocalGh = localStorage.getItem(STORAGE_ADMIN_GH_CFG);
+      const rawGh = rawSessionGh || rawLocalGh;
+      state.adminRemember = !rawSessionGh;
       if (rawGh) {
         const parsedGh = JSON.parse(rawGh);
         if (parsedGh && typeof parsedGh === "object") {
           state.adminGhCfg = {
-            repo: String(parsedGh.repo || "ygSonnnn/ai-news-board"),
-            branch: String(parsedGh.branch || "main"),
+            repo: String(parsedGh.repo || DEFAULT_GH_REPO),
+            branch: String(parsedGh.branch || DEFAULT_GH_BRANCH),
             pat: String(parsedGh.pat || ""),
           };
         }
@@ -242,14 +179,6 @@
         JSON.stringify(Array.from(state.localHiddenIds))
       );
     } catch (_) {}
-  }
-
-  function getStoredAdminPwHash() {
-    try {
-      const h = localStorage.getItem(STORAGE_ADMIN_PW_HASH);
-      if (h && /^[a-f0-9]{64}$/.test(h)) return h;
-    } catch (_) {}
-    return DEFAULT_ADMIN_PW_HASH;
   }
 
   function syncThemeButton() {
@@ -559,80 +488,126 @@
 
   function syncGhUserBadge() {
     if (els.ghUserBadge) {
-      if (state.ghUser && state.ghUser.login) {
+      if (state.ghUser && state.ghUser.login && state.adminLoggedIn) {
         els.ghUserBadge.hidden = false;
-        els.ghUserBadge.textContent = state.ghUser.whitelisted
-          ? `@${state.ghUser.login} ★`
-          : `@${state.ghUser.login}`;
-        els.ghUserBadge.title = state.ghUser.whitelisted
-          ? `GitHub @${state.ghUser.login} 연동됨 (별점 쓰기 허용)`
-          : `GitHub @${state.ghUser.login} 연동됨 (화이트리스트 미포함 — 읽기 전용)`;
-        if (state.ghUser.whitelisted) {
-          els.ghUserBadge.classList.add("is-whitelisted");
-        } else {
-          els.ghUserBadge.classList.remove("is-whitelisted");
-        }
+        els.ghUserBadge.textContent = `@${state.ghUser.login} ★`;
+        els.ghUserBadge.title = state.ghUser.canPush
+          ? `관리자 @${state.ghUser.login} 인증됨 (별점 쓰기 · 영구 숨김 커밋 가능)`
+          : `관리자 @${state.ghUser.login} 인증됨 (별점 쓰기 가능 · 저장소 Contents 쓰기 권한 확인 필요)`;
+        els.ghUserBadge.classList.add("is-whitelisted");
       } else {
         els.ghUserBadge.hidden = true;
         els.ghUserBadge.classList.remove("is-whitelisted");
       }
     }
+    if (els.adminAuthBadge) {
+      els.adminAuthBadge.textContent =
+        state.ghUser && state.ghUser.login ? `@${state.ghUser.login} 인증됨` : "인증됨";
+    }
+    if (els.adminStorageHint) {
+      els.adminStorageHint.textContent = state.adminRemember
+        ? "이 브라우저에 유지됨"
+        : "현재 탭에서만 유지";
+    }
     if (els.adminGhUserStatus) {
-      if (state.ghUser && state.ghUser.login) {
-        els.adminGhUserStatus.textContent = state.ghUser.whitelisted
-          ? `연동 계정: @${state.ghUser.login} (별점 쓰기 화이트리스트 허용)`
-          : `연동 계정: @${state.ghUser.login} (화이트리스트 미포함 — 별점 읽기 전용)`;
-      } else if (state.adminGhCfg.pat) {
-        els.adminGhUserStatus.textContent = "PAT가 저장되어 있으나 계정 확인에 실패했습니다.";
+      if (state.ghUser && state.ghUser.login && state.adminLoggedIn) {
+        const repoLabel = `${state.adminGhCfg.repo}@${state.adminGhCfg.branch}`;
+        els.adminGhUserStatus.textContent = state.ghUser.canPush
+          ? `대상 저장소: ${repoLabel} · 별점 쓰기 및 hidden.json 원격 커밋 가능`
+          : `대상 저장소: ${repoLabel} · 별점 쓰기 가능 (Contents 쓰기 권한 미포함 시 원격 커밋 불가)`;
       } else {
-        els.adminGhUserStatus.textContent = "GitHub 계정 미연동 (별점 읽기 전용)";
+        els.adminGhUserStatus.textContent = "GitHub PAT 미인증 (읽기 전용)";
       }
     }
   }
 
-  async function verifyGitHubPatUser(showFeedback) {
-    const pat = (state.adminGhCfg.pat || "").trim();
+  async function verifyGitHubPatUser(options) {
+    const opts = options && typeof options === "object" ? options : {};
+    const showFeedback = Boolean(opts.showFeedback);
+    const candidate = opts.candidate || null;
+    const remember = typeof opts.remember === "boolean" ? opts.remember : state.adminRemember;
+
+    const repo = String((candidate ? candidate.repo : state.adminGhCfg.repo) || DEFAULT_GH_REPO).trim();
+    const branch = String((candidate ? candidate.branch : state.adminGhCfg.branch) || DEFAULT_GH_BRANCH).trim();
+    const pat = String((candidate ? candidate.pat : state.adminGhCfg.pat) || "").trim();
+
     if (!pat) {
       state.ghUser = null;
       state.ghRepoCache = null;
-      syncGhUserBadge();
+      state.adminLoggedIn = false;
+      syncAdminIndicators();
+      if (showFeedback) {
+        setFormMsg(els.adminLoginMsg, "GitHub PAT를 입력하세요.", true);
+      }
       return null;
     }
-    try {
-      const res = await fetch("https://api.github.com/user", {
-        headers: {
-          Authorization: `Bearer ${pat}`,
-          Accept: "application/vnd.github+json",
-        },
-      });
-      if (!res.ok) {
-        throw new Error(`GitHub 인증 실패 (HTTP ${res.status})`);
-      }
-      const user = await res.json();
-      const login = String((user && user.login) || "").trim();
-      if (!login) throw new Error("GitHub 사용자 login을 확인할 수 없습니다.");
-      state.ghUser = { login, whitelisted: isWhitelistedLogin(login) };
-      state.ghRepoCache = null;
-      syncGhUserBadge();
+
+    if (!/^[^/\s]+\/[^/\s]+$/.test(repo)) {
       if (showFeedback) {
-        setFormMsg(
-          els.adminGhMsg,
-          state.ghUser.whitelisted
-            ? `@${login} 연동 완료 (별점 1클릭 기록 및 영구 삭제 활성)`
-            : `@${login} 확인됨 (화이트리스트 미포함으로 별점은 읽기 전용)`,
-          false
+        setFormMsg(els.adminLoginMsg, "저장소 형식이 올바르지 않습니다 (owner/repo).", true);
+      }
+      return null;
+    }
+
+    const headers = {
+      Authorization: `Bearer ${pat}`,
+      Accept: "application/vnd.github+json",
+    };
+
+    try {
+      const userRes = await fetch("https://api.github.com/user", { headers });
+      if (!userRes.ok) {
+        throw new Error(
+          userRes.status === 401
+            ? "유효하지 않거나 만료된 GitHub PAT입니다 (HTTP 401)."
+            : `GitHub 계정 확인 실패 (HTTP ${userRes.status})`
         );
       }
-      renderFeed();
+      const user = await userRes.json();
+      const login = String((user && user.login) || "").trim();
+      if (!login) throw new Error("GitHub 사용자 계정을 확인할 수 없습니다.");
+
+      if (!isWhitelistedLogin(login)) {
+        throw new Error(`@${login} 계정은 관리자 화이트리스트에 포함되어 있지 않습니다.`);
+      }
+
+      let canPush = false;
+      try {
+        const repoRes = await fetch(`https://api.github.com/repos/${repo}`, { headers });
+        if (!repoRes.ok) {
+          throw new Error(`저장소(${repo}) 조회 실패 (HTTP ${repoRes.status})`);
+        }
+        const repoInfo = await repoRes.json();
+        const perms = (repoInfo && repoInfo.permissions) || {};
+        canPush = Boolean(perms.push || perms.admin || perms.maintain);
+      } catch (repoErr) {
+        if (candidate) throw repoErr;
+      }
+
+      state.adminGhCfg = { repo, branch, pat };
+      state.adminRemember = remember;
+      state.ghUser = { login, whitelisted: true, canPush };
+      state.adminLoggedIn = true;
+      state.ghRepoCache = null;
+
+      if (candidate) {
+        saveAdminGhCfg(state.adminGhCfg, remember);
+      }
+
+      if (showFeedback) {
+        setFormMsg(els.adminLoginMsg, "", false);
+        showToast(`@${login} 관리자 모드로 로그인했습니다.`);
+      }
+      renderAll();
       return state.ghUser;
     } catch (err) {
       state.ghUser = null;
       state.ghRepoCache = null;
-      syncGhUserBadge();
+      state.adminLoggedIn = false;
       if (showFeedback) {
-        setFormMsg(els.adminGhMsg, `PAT 계정 확인 실패: ${err.message}`, true);
+        setFormMsg(els.adminLoginMsg, err.message || "PAT 인증에 실패했습니다.", true);
       }
-      renderFeed();
+      renderAll();
       return null;
     }
   }
@@ -1262,12 +1237,11 @@
     if (!els.adminModal) return;
     els.adminModal.hidden = false;
     setFormMsg(els.adminLoginMsg, "", false);
-    setFormMsg(els.adminPwMsg, "", false);
     setFormMsg(els.adminGhMsg, "", false);
     renderAdminModalState();
-    if (!state.adminLoggedIn && els.adminPasswordInput) {
-      els.adminPasswordInput.value = "";
-      els.adminPasswordInput.focus();
+    if (!state.adminLoggedIn && els.adminPatInput) {
+      els.adminPatInput.value = "";
+      els.adminPatInput.focus();
     }
   }
 
@@ -1279,8 +1253,14 @@
     if (!els.adminLoginForm || !els.adminDashboard) return;
     els.adminLoginForm.hidden = state.adminLoggedIn;
     els.adminDashboard.hidden = !state.adminLoggedIn;
+    syncGhUserBadge();
 
-    if (!state.adminLoggedIn) return;
+    if (!state.adminLoggedIn) {
+      if (els.adminGhRepo) els.adminGhRepo.value = state.adminGhCfg.repo || DEFAULT_GH_REPO;
+      if (els.adminGhBranch) els.adminGhBranch.value = state.adminGhCfg.branch || DEFAULT_GH_BRANCH;
+      if (els.adminRememberPat) els.adminRememberPat.checked = Boolean(state.adminRemember);
+      return;
+    }
 
     const pubCount = state.publicHiddenIds.size;
     const locCount = state.localHiddenIds.size;
@@ -1321,10 +1301,6 @@
       }
     }
     els.adminHiddenList.replaceChildren(frag);
-
-    els.adminGhRepo.value = state.adminGhCfg.repo || "";
-    els.adminGhBranch.value = state.adminGhCfg.branch || "main";
-    els.adminGhPat.value = state.adminGhCfg.pat || "";
   }
 
   async function syncHiddenJsonToGitHub() {
@@ -1492,19 +1468,38 @@
     }
 
     if (els.adminLoginForm) {
-      els.adminLoginForm.addEventListener("submit", (e) => {
+      els.adminLoginForm.addEventListener("submit", async (e) => {
         e.preventDefault();
-        const entered = els.adminPasswordInput.value;
-        if (sha256Hex(entered) === getStoredAdminPwHash()) {
-          state.adminLoggedIn = true;
-          try {
-            localStorage.setItem(STORAGE_ADMIN_SESSION, "1");
-          } catch (_) {}
-          setFormMsg(els.adminLoginMsg, "", false);
-          renderAll();
-          showToast("관리자 모드로 로그인했습니다.");
-        } else {
-          setFormMsg(els.adminLoginMsg, "비밀번호가 일치하지 않습니다.", true);
+        const pat = (els.adminPatInput ? els.adminPatInput.value : "").trim();
+        const repo = (els.adminGhRepo ? els.adminGhRepo.value : "").trim() || DEFAULT_GH_REPO;
+        const branch = (els.adminGhBranch ? els.adminGhBranch.value : "").trim() || DEFAULT_GH_BRANCH;
+        const remember = els.adminRememberPat ? Boolean(els.adminRememberPat.checked) : true;
+
+        if (!pat) {
+          setFormMsg(els.adminLoginMsg, "GitHub PAT를 입력하세요.", true);
+          return;
+        }
+
+        if (els.adminLoginSubmitBtn) {
+          els.adminLoginSubmitBtn.disabled = true;
+          els.adminLoginSubmitBtn.textContent = "확인 중…";
+        }
+        setFormMsg(els.adminLoginMsg, "GitHub 계정 및 화이트리스트 확인 중…", false);
+
+        try {
+          const verified = await verifyGitHubPatUser({
+            showFeedback: true,
+            candidate: { repo, branch, pat },
+            remember,
+          });
+          if (verified && els.adminPatInput) {
+            els.adminPatInput.value = "";
+          }
+        } finally {
+          if (els.adminLoginSubmitBtn) {
+            els.adminLoginSubmitBtn.disabled = false;
+            els.adminLoginSubmitBtn.textContent = "로그인";
+          }
         }
       });
     }
@@ -1512,40 +1507,17 @@
     if (els.adminLogoutBtn) {
       els.adminLogoutBtn.addEventListener("click", () => {
         state.adminLoggedIn = false;
-        try {
-          localStorage.setItem(STORAGE_ADMIN_SESSION, "0");
-        } catch (_) {}
+        state.ghUser = null;
+        state.ghRepoCache = null;
+        state.adminGhCfg = {
+          repo: state.adminGhCfg.repo || DEFAULT_GH_REPO,
+          branch: state.adminGhCfg.branch || DEFAULT_GH_BRANCH,
+          pat: "",
+        };
+        clearAdminGhCfg();
+        setFormMsg(els.adminGhMsg, "", false);
         renderAll();
-        showToast("관리자 모드에서 로그아웃했습니다.");
-      });
-    }
-
-    if (els.adminPwChangeForm) {
-      els.adminPwChangeForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const cur = els.adminPwCurrent.value;
-        const nxt = els.adminPwNext.value;
-        const cfm = els.adminPwConfirm.value;
-        if (sha256Hex(cur) !== getStoredAdminPwHash()) {
-          setFormMsg(els.adminPwMsg, "현재 비밀번호가 올바르지 않습니다.", true);
-          return;
-        }
-        if (nxt.length < 4) {
-          setFormMsg(els.adminPwMsg, "새 비밀번호는 4자 이상이어야 합니다.", true);
-          return;
-        }
-        if (nxt !== cfm) {
-          setFormMsg(els.adminPwMsg, "새 비밀번호 확인이 일치하지 않습니다.", true);
-          return;
-        }
-        try {
-          localStorage.setItem(STORAGE_ADMIN_PW_HASH, sha256Hex(nxt));
-        } catch (_) {}
-        els.adminPwCurrent.value = "";
-        els.adminPwNext.value = "";
-        els.adminPwConfirm.value = "";
-        setFormMsg(els.adminPwMsg, "비밀번호를 변경했습니다.", false);
-        showToast("관리자 비밀번호를 변경했습니다.");
+        showToast("관리자 모드에서 로그아웃하고 PAT를 삭제했습니다.");
       });
     }
 
@@ -1584,48 +1556,9 @@
       });
     }
 
-    if (els.adminGhForm) {
-      els.adminGhForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        state.adminGhCfg = {
-          repo: els.adminGhRepo.value.trim() || "ygSonnnn/ai-news-board",
-          branch: els.adminGhBranch.value.trim() || "main",
-          pat: els.adminGhPat.value.trim(),
-        };
-        try {
-          localStorage.setItem(STORAGE_ADMIN_GH_CFG, JSON.stringify(state.adminGhCfg));
-        } catch (_) {}
-        if (state.adminGhCfg.pat) {
-          setFormMsg(els.adminGhMsg, "GitHub 계정 확인 중…", false);
-          verifyGitHubPatUser(true);
-        } else {
-          state.ghUser = null;
-          state.ghRepoCache = null;
-          syncGhUserBadge();
-          setFormMsg(els.adminGhMsg, "PAT가 비어 있어 계정을 해제했습니다.", false);
-          renderFeed();
-        }
-      });
-    }
-
     if (els.adminGhSyncBtn) {
       els.adminGhSyncBtn.addEventListener("click", () => {
         syncHiddenJsonToGitHub();
-      });
-    }
-
-    if (els.adminGhClearBtn) {
-      els.adminGhClearBtn.addEventListener("click", () => {
-        state.adminGhCfg = { repo: "ygSonnnn/ai-news-board", branch: "main", pat: "" };
-        state.ghUser = null;
-        state.ghRepoCache = null;
-        try {
-          localStorage.removeItem(STORAGE_ADMIN_GH_CFG);
-        } catch (_) {}
-        syncGhUserBadge();
-        renderAdminModalState();
-        renderFeed();
-        setFormMsg(els.adminGhMsg, "저장된 PAT 설정을 삭제했습니다.", false);
       });
     }
 
@@ -1731,7 +1664,7 @@
       renderAll();
 
       if (state.adminGhCfg.pat) {
-        verifyGitHubPatUser(false);
+        verifyGitHubPatUser({ showFeedback: false });
       }
 
       const hashId = extractHashItemId();

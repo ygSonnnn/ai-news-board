@@ -125,37 +125,55 @@
   <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title" hidden>
     <div class="modal-panel">
       <div class="modal-header">
-        <h2 id="admin-modal-title">관리자 모드</h2>
+        <h2 id="admin-modal-title">관리자 모드 (GitHub PAT 인증)</h2>
         <button type="button" class="icon-btn" id="admin-close-btn" aria-label="닫기">×</button>
       </div>
 
       <p class="modal-security-note">
-        공개 정적 페이지(GitHub Pages) 특성상 브라우저 비밀번호만으로는 공용 영구 삭제가 불가합니다.
-        기본 삭제는 현재 브라우저에 즉시 숨김 처리되며, 공용 영구 반영은 <code>data/hidden.json</code> 내보내기 또는 선택 GitHub PAT 연동으로 수행할 수 있습니다.
+        화이트리스트에 등록된 GitHub 계정의 <strong>Fine-grained PAT</strong>로만 관리자 모드를 활성화할 수 있습니다.
+        입력한 PAT는 현재 브라우저에만 저장되며 코드·저장소에 노출되지 않습니다.<br />
+        권장 권한 (대상: <code>ygSonnnn/ai-news-board</code> 단일 저장소):
+        <code>Discussions: Read and write</code> (별점 기록) + <code>Contents: Read and write</code> (기사 영구 숨김)
       </p>
 
-      <!-- 로그인 폼 -->
-      <form id="admin-login-form" class="modal-section">
-        <label class="field-label" for="admin-password-input">관리자 비밀번호 (최초 기본값: <code>1234</code>)</label>
+      <!-- GitHub PAT 로그인 폼 -->
+      <form id="admin-login-form" class="modal-section stack-form">
+        <label class="field-label" for="admin-pat-input">GitHub Personal Access Token (PAT)</label>
         <div class="inline-form-row">
           <input
             type="password"
-            id="admin-password-input"
+            id="admin-pat-input"
             class="field-input"
-            placeholder="비밀번호 입력"
-            autocomplete="current-password"
+            placeholder="github_pat_... 또는 ghp_..."
+            autocomplete="off"
+            spellcheck="false"
           />
-          <button type="submit" class="primary-btn">로그인</button>
+          <button type="submit" class="primary-btn" id="admin-login-submit-btn">로그인</button>
         </div>
+        <label class="checkbox-row" for="admin-remember-pat">
+          <input type="checkbox" id="admin-remember-pat" checked />
+          <span>이 브라우저에 로그인 유지 (공용 PC에서는 체크 해제 — 탭 닫으면 자동 삭제)</span>
+        </label>
+        <details class="advanced-details">
+          <summary>저장소 고급 설정 (기본: ygSonnnn/ai-news-board · main)</summary>
+          <div class="stack-form advanced-fields">
+            <input type="text" id="admin-gh-repo" class="field-input" placeholder="owner/repo (예: ygSonnnn/ai-news-board)" />
+            <input type="text" id="admin-gh-branch" class="field-input" placeholder="브랜치 (기본: main)" />
+          </div>
+        </details>
         <p class="form-msg" id="admin-login-msg" hidden></p>
       </form>
 
       <!-- 로그인 후 관리 패널 -->
       <div id="admin-dashboard" hidden>
         <div class="modal-section admin-status-row">
-          <span class="admin-badge-ok">로그인됨</span>
-          <button type="button" class="text-btn" id="admin-logout-btn">로그아웃</button>
+          <div class="admin-status-info">
+            <span class="admin-badge-ok" id="admin-auth-badge">인증됨</span>
+            <span class="muted-small admin-storage-hint" id="admin-storage-hint"></span>
+          </div>
+          <button type="button" class="text-btn subtle-btn" id="admin-logout-btn">로그아웃 (PAT 삭제)</button>
         </div>
+        <p class="muted-small" id="admin-gh-user-status"></p>
 
         <section class="modal-section">
           <div class="section-head">
@@ -164,43 +182,12 @@
           </div>
           <div class="hidden-list" id="admin-hidden-list"></div>
           <div class="button-row">
+            <button type="button" class="primary-btn" id="admin-gh-sync-btn">지금 hidden.json 커밋</button>
             <button type="button" class="text-btn" id="admin-export-hidden-btn">hidden.json 다운로드</button>
             <button type="button" class="text-btn" id="admin-copy-hidden-btn">hidden.json 복사</button>
             <button type="button" class="text-btn subtle-btn" id="admin-restore-all-btn">로컬 숨김 전체 복구</button>
           </div>
-        </section>
-
-        <section class="modal-section">
-          <h3>비밀번호 변경</h3>
-          <form id="admin-pw-change-form" class="stack-form">
-            <input type="password" id="admin-pw-current" class="field-input" placeholder="현재 비밀번호" autocomplete="current-password" />
-            <input type="password" id="admin-pw-next" class="field-input" placeholder="새 비밀번호 (4자 이상)" autocomplete="new-password" />
-            <input type="password" id="admin-pw-confirm" class="field-input" placeholder="새 비밀번호 확인" autocomplete="new-password" />
-            <div class="button-row">
-              <button type="submit" class="text-btn">비밀번호 변경</button>
-            </div>
-            <p class="form-msg" id="admin-pw-msg" hidden></p>
-          </form>
-        </section>
-
-        <section class="modal-section">
-          <h3>GitHub PAT 연동 (별점 쓰기 · 공용 영구 삭제 공용)</h3>
-          <p class="muted-small">
-            입력한 PAT는 현재 브라우저 <code>localStorage</code>에만 저장되며 코드·레포에 노출되지 않습니다.
-            권장 Fine-grained 권한: <code>Discussions: Read and write</code> (별점 1클릭 기록) + <code>Contents: Read and write</code> (기사 영구 숨김)
-          </p>
-          <p class="muted-small" id="admin-gh-user-status">GitHub 계정 미연동 (별점 읽기 전용)</p>
-          <form id="admin-gh-form" class="stack-form">
-            <input type="text" id="admin-gh-repo" class="field-input" placeholder="owner/repo (예: ygSonnnn/ai-news-board)" />
-            <input type="text" id="admin-gh-branch" class="field-input" placeholder="브랜치 (기본: main)" />
-            <input type="password" id="admin-gh-pat" class="field-input" placeholder="GitHub Fine-grained PAT (Discussions/Contents Write)" autocomplete="off" />
-            <div class="button-row">
-              <button type="submit" class="text-btn">PAT 저장 및 계정 확인</button>
-              <button type="button" class="text-btn" id="admin-gh-sync-btn">지금 hidden.json 커밋</button>
-              <button type="button" class="text-btn subtle-btn" id="admin-gh-clear-btn">PAT 삭제</button>
-            </div>
-            <p class="form-msg" id="admin-gh-msg" hidden></p>
-          </form>
+          <p class="form-msg" id="admin-gh-msg" hidden></p>
         </section>
       </div>
     </div>

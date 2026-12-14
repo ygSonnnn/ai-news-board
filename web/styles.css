@@ -955,6 +955,47 @@ kbd {
   background-color: var(--accent-hover);
 }
 
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.admin-status-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-storage-hint {
+  margin: 0;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.advanced-details {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.advanced-details summary {
+  cursor: pointer;
+  user-select: none;
+  padding: 2px 0;
+}
+
+.advanced-fields {
+  margin-top: 6px;
+}
+
 .form-msg {
   margin: 6px 0 0;
   font-size: 0.79rem;

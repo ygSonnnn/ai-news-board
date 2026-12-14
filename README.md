@@ -82,7 +82,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 > `web/app.js`와 `web/sources.js`는 로컬 `/web/` 경로에서는 `../data/`를, GitHub Pages `_site/` 배포 루트에서는 `./data/`를 자동 선택합니다.
 >
-> **관리자 모드**: 상단 `관리자` 버튼(최초 비밀번호 `1234`, 변경 가능)으로 로그인하면 기사별 `삭제` 버튼이 표시됩니다. 정적 호스팅 특성상 기본 삭제는 현재 브라우저(`localStorage`)에 즉시 반영되며, 공용 영구 반영은 `hidden.json` 내보내기 또는 선택 GitHub PAT 연동으로 처리할 수 있습니다.
+> **관리자 모드**: 상단 `관리자` 버튼에서 화이트리스트(`config/rating_whitelist.json`)에 등록된 GitHub 계정의 Fine-grained PAT로 로그인하면 별점 1클릭 기록(`Discussions: R/W`) 및 기사 삭제·`data/hidden.json` 원격 커밋(`Contents: R/W`) 기능이 활성화됩니다. 입력한 PAT는 현재 브라우저(`localStorage` 또는 공용 PC용 `sessionStorage`)에만 저장되며 로그아웃 시 즉시 삭제됩니다.
 
 ### 2) 수집·요약·RSS 파이프라인 실행
 
