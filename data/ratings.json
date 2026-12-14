@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T04:31:44Z",
+  "updated_at": "2026-12-14T04:32:01Z",
   "discussion_category": "Ratings",
   "allowed_authors": [
     "ygSonnnn"
@@ -23,6 +23,15 @@
       "discussion_url": "https://github.com/ygSonnnn/ai-news-board/discussions/1",
       "category": "vtuber-mcn",
       "source": "COVER / Hololive 공식·IR (Google News)"
+    },
+    "85dbfcb0f4a8": {
+      "rating": 4,
+      "updated_by": "ygSonnnn",
+      "updated_at": "2026-12-14T04:31:44Z",
+      "discussion_number": 4,
+      "discussion_url": "https://github.com/ygSonnnn/ai-news-board/discussions/4",
+      "category": "web-ai",
+      "source": "Hacker News (100+)"
     },
     "caef79540627": {
       "rating": 4,
