@@ -1,16 +1,311 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-14T02:23:14Z",
+  "updated_at": "2026-12-14T10:23:12Z",
   "counts": {
-    "total": 142,
-    "web-ai": 40,
-    "streaming": 35,
-    "vtuber-mcn": 34,
-    "ai-bigtech": 31,
-    "kr-tech": 2
+    "total": 158,
+    "web-ai": 44,
+    "streaming": 38,
+    "vtuber-mcn": 40,
+    "ai-bigtech": 33,
+    "kr-tech": 3
   },
   "items": [
+    {
+      "id": "a2d5dedde7c3",
+      "category": "streaming",
+      "title_ko": "코에이 테크모, '삼국지' 시리즈 40주년 기념 BGM 음원 스트리밍 서비스 전격 공개",
+      "title_orig": "「三國志」シリーズのBGMがSpotifyやApple Musicなど各種音楽配信サービスに登場",
+      "summary_bullets": [
+        "코에이 테크모 게임스가 역사 시뮬레이션 '삼국지' 시리즈 출시 40주년을 기념하여 BGM 음원을 전격 공개했습니다.",
+        "Spotify와 Apple Music 등 주요 음악 스트리밍 서비스를 통해 음원을 감상할 수 있습니다.",
+        "초대 '삼국지'부터 '삼국지 패도'까지 총 18개 작품의 BGM이 라인업에 포함되었습니다."
+      ],
+      "takeaway": "게임 지식재산권(IP)의 가치를 높이기 위해 추억의 OST를 디지털 스트리밍으로 확장하는 레트로 팬 공략 전략입니다.",
+      "url": "https://www.4gamer.net/games/991/G999109/20261214030",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "삼국지",
+        "ost",
+        "스트리밍",
+        "게임음악"
+      ],
+      "published_at": "2026-12-14T09:58:06Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "ad3f3166e95d",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 MCN ぶいすぽっ！(VSPO!), 스투리트 파이터 6 콜라보 온라인 복권 제1탄 출시",
+      "title_orig": "「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 - Saiga NAK",
+      "summary_bullets": [
+        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 '「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 - Saiga NAK' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 Saiga NAK",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 IP와 대세 격투게임 간의 콜라보레이션을 통해 팬덤을 타겟으로 한 굿즈 및 마케팅 활동이 활발히 전개되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeE5YMFBjbzNxcGVWU3RrQ1g0aThsdjJhOWs4QWp1TG10NlFqQmYwRTVsZHV4alluV0ZqY2RTT0ladUZnWE9sYlVQUDNuZy1EZ3dXbXhUdlMzcE9lVWlKU0Nza01mX0otNE1lNXc4dUhndkRjZVpCOUV0UVlVTXR1SF9hY0p4T3VSOUI1ONIBkgFBVV95cUxQdGtTWF9PdTZtMmFONE00dGNCczh5OENGbzZ5VVAtWEtXZU5uN2R0RWxDTHNTZGhmczE5NVZ1YlN5VFNjd2dpbUU4WTRqVk44bnZZYWRJMjhDZUcyOFBtQkd0bE9nMzhiY2Q5aHlyV1dDeEdBVUZNNC1LelRQTXFBZ1FWa0ZyWnlfSThIQ1h4OEdXQQ",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vspo",
+        "스트리트파이터6",
+        "콜라보"
+      ],
+      "published_at": "2026-12-14T09:56:31Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "ac48122c9cf9",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 주오후테이 라덴, 페리 여행 중 에도 시대 기타마에센과 해상 물류 역사 다뤄",
+      "title_orig": "ホロライブ儒烏風亭らでん、フェリーで船旅へ 配信で江戸時代からの北前船や海上物流の歴史を語る - KAI-YOU",
+      "summary_bullets": [
+        "홀로라이브 소속 버츄얼 유튜버 주오후테이 라덴이 페리를 이용한 선박 여행을 진행했습니다.",
+        "라이브 방송을 통해 에도 시대부터 이어져 온 기타마에센과 해상 물류의 역사에 대해 깊이 있는 이야기를 전했습니다.",
+        "문화 예술과 역사에 조명이 깊은 그녀의 특유의 매력을 살린 콘텐츠로 팬들의 주목을 받았습니다."
+      ],
+      "takeaway": "버츄얼 유튜버의 일상적 경험과 인문학적 지식이 결합된 방송 콘텐츠가 팬들에게 독특한 지적 즐거움을 제공합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTc1ZjVTB2T3ViR3FPM2FRM1BVTE1taXRfaEtxZ056eGFpVm5KOXVJY2RaNWp0MEliTzljT3g1OEp5Rm43VjFzQQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "홀로라이브",
+        "주오후테이 라덴",
+        "해상물류"
+      ],
+      "published_at": "2026-12-14T09:56:00Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "bd57355d9803",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演",
+      "title_orig": "メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演",
+      "summary_bullets": [
+        "PANORA에서 공개한 'メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 横須賀市 ～VR空間で物語の世界に入り込む、新感覚の演劇が開幕！～ 横須賀市では、メタバースを活用した都市魅力の発信や観光PRを目的としたプロジェクト「メタバースヨコスカ」を推進しています。 この度、メタバースヨコスカ3 The post メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166709",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vr",
+        "bloom",
+        "rebel"
+      ],
+      "published_at": "2026-12-14T09:22:04Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "837b4bcfe23e",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber '히비 유토리'와 토야마현 후나하시촌이 협업, 디지털 탕찰 '오시유후다' 출시",
+      "title_orig": "VTuber「日々ゆとり」と舟橋村がコラボ 入浴券つきデジタル湯札「推し湯札」がTOKKENで販売開始",
+      "summary_bullets": [
+        "아루야무가 운영하는 NFT 판매 플랫폼 'TOKKEN'을 통해 VTuber 콜라보 상품이 판매를 시작했습니다.",
+        "이번 협업은 토야마현 후나하시촌과의 제휴로 이루어졌습니다.",
+        "입욕권이 포함된 디지털 탕찰인 '오시유후다'가 주요 상품으로 제공됩니다."
+      ],
+      "takeaway": "지자체와 VTuber의 협업을 통한 디지털 자산 및 로컬 관광 상품 연계 사례가 확대되고 있습니다.",
+      "url": "https://panora.tokyo/archives/166704",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "nft",
+        "지자체협업"
+      ],
+      "published_at": "2026-12-14T09:20:22Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "fdc3b71050c7",
+      "category": "vtuber-mcn",
+      "title_ko": "Brave group, 대만 대형 애니메이션 행사 '2027 타이베이 국제동만절' 최초 참가",
+      "title_orig": "Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+      "summary_bullets": [
+        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 'Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN의 글로벌 영토 확장과 해외 대형 이벤트 진출이 활발해지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BSFJvcnNVZUk2dmhQejMwUU1XRkUtTkdJZUpwMVpUenpHMkt1Q3JsMjF3Vk9nVEswSzR0Qm1YRkpSOTdSWEZB",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "bravegroup",
+        "vtuber",
+        "대만"
+      ],
+      "published_at": "2026-12-14T08:12:28Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "5a74c5bd1f92",
+      "category": "streaming",
+      "title_ko": "미연시 게임 '바니 가든', 12월 17일 긴급 생방송 실시 및 신정보 공개 예고",
+      "title_orig": "「バニーガーデン」の緊急生放送を12月17日20：00に配信。花奈役の星谷美緒さん，英梨紗役の首藤志奈さんが出演し，新情報を発表",
+      "summary_bullets": [
+        "qureate사가 연애 어드벤처 게임 '바니 가든'의 공식 긴급 생방송을 12월 17일 20시에 진행한다고 발표했습니다.",
+        "방송에는 카나 역의 호시야 미오와 엘리사 역의 슈토 시나가 출연할 예정입니다.",
+        "이번 방송을 통해 게임과 관련된 특별한 신정보가 발표될 계획입니다."
+      ],
+      "takeaway": "인기 어드벤처 게임의 후속 정보 공개를 통해 팬들의 지속적인 참여와 커뮤니티 관심을 유지하는 마케팅 전략입니다.",
+      "url": "https://www.4gamer.net/games/767/G076707/20261214019",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "바니가든",
+        "게임",
+        "스트리밍",
+        "qureate"
+      ],
+      "published_at": "2026-12-14T07:25:23Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "ed0e1b22ec44",
+      "category": "web-ai",
+      "title_ko": "에이전트 26개로 1인 회사를 운영하며 작성한 Claude Code 한국어 가이드",
+      "title_orig": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+      "summary_bullets": [
+        "사람 1명이 결재만 담당하고, 26개의 Claude Code 서브에이전트가 기획·코드·배포·스토어 제출을 분담하는 1인 앱 스튜디오 운영 사례입니다.",
+        "실제 운영 과정에서 겪은 권한 제어, 보안 플러그인 충돌, 스크립트 오류 등 생생한 트러블슈팅 경험을 담고 있습니다.",
+        "설치, 권한 모드, hooks, 서브에이전트 등 Claude Code 활용법을 공식 문서와 대조하며 7편의 한국어 가이드로 정리했습니다."
+      ],
+      "takeaway": "AI 에이전트를 실무 개발과 운영의 주력으로 투입할 때 발생하는 권한 관리 및 보안 제약의 현실적인 인사이트를 얻을 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=38974",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "claudecode",
+        "ai에이전트",
+        "1인개발",
+        "개발도구"
+      ],
+      "published_at": "2026-12-14T07:02:44Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "1a4760a4cbf6",
+      "category": "web-ai",
+      "title_ko": "변호사 없는 민사소송 당사자를 위한 리티갠트 포털 개발",
+      "title_orig": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+      "summary_bullets": [
+        "Free Law Project가 미국 4개 주 법원과 협력하여 변호사 없는 소송 당사자를 돕는 'Litigant Portal'을 개발 중이다.",
+        "미국 주 법원 민사사건의 75% 이상에서 적어도 한쪽 당사자에게 변호사가 없는 것으로 나타났다.",
+        "포털은 법원 소속 전문가가 검토한 정보를 기반으로 사건 파악부터 서류 준비, 기한 관리 등을 안내한다.",
+        "사용자는 단계별 가이드를 따르거나 AI 도우미를 통해 자신의 상황에 맞는 절차를 도움받을 수 있다."
+      ],
+      "takeaway": "법률 사각지대에 놓인 민사소송 당사자들을 위해 공신력 있는 정보와 AI 기술을 결합한 실효성 있는 접근법이다.",
+      "url": "https://news.hada.io/topic?id=38973",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "legaltech",
+        "ai",
+        "법률서비스"
+      ],
+      "published_at": "2026-12-14T06:33:08Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "20280839bb04",
+      "category": "ai-bigtech",
+      "title_ko": "'모두의 AI' 서비스 15일 정식 출시",
+      "title_orig": "보편적 AI 서비스의 시대, '모두의 AI' 15일 정식 출격 - AI타임스",
+      "summary_bullets": [
+        "보편적 AI 서비스 시대를 맞아 '모두의 AI'가 15일 정식 출격한다.",
+        "일반 대중과 실무에서 쉽게 활용할 수 있는 AI 서비스 제공을 목표로 한다.",
+        "이번 정식 출시를 통해 다양한 사용자층의 AI 접근성이 한층 높아질 것으로 기대된다."
+      ],
+      "takeaway": "보편적 AI 서비스의 확산은 대중의 기술 접근성을 높이고 다양한 산업군으로의 AI 활용을 가속화할 것입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ieWdQbjE3SmE3NjlSNTNRdUJKU1Zabkw1QTY0X211OFRhWHJXQTJWaWc4V2lsRzc2R252MmRjbzF5d2Z6NzJHaHRIdGFZMUp4NnBvVmxIR0JDX09XS3Z4OVFtWm5wOW9SMGc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "인공지능",
+        "ai서비스",
+        "모두의ai"
+      ],
+      "published_at": "2026-12-14T06:03:14Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "03a809c65a1a",
+      "category": "vtuber-mcn",
+      "title_ko": "중고등학생의 '좋아하는 것'을 진로로 잇는 겨울 오픈캠퍼스 개최",
+      "title_orig": "中学生・高校生の「好き」を進路につなげる冬のオープンキャンパス VTuber2名がオンラインライブ参加、全6種類の体験授業を開催 - PR TIMES",
+      "summary_bullets": [
+        "중고등학생을 대상으로 한 겨울 오픈캠퍼스가 개최되어 진로 탐색 기회를 제공합니다.",
+        "2명의 VTuber가 온라인 라이브에 참여하여 행사의 흥미를 더합니다.",
+        "총 6가지 종류의 다양한 체험 수업이 진행됩니다."
+      ],
+      "takeaway": "서브컬처와 엔터테인먼트 요소를 결합한 진로 체험 프로그램이 학생들의 참여를 이끌어내는 효과적인 접근이 되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QYWptN1ktR0hoREh3WWhFc3RCMzJLekh1X18yRE5jVmFpR0lzdHVGMFBFbDFpWHF2R1hrX3V5dG0zZ3pid3FxUUNRaXFtTENvVjlrbW9YZEdGQWItcjFRQk5fUTlTcW9NblE",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "교육",
+        "오픈캠퍼스"
+      ],
+      "published_at": "2026-12-14T05:00:01Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "ea07f10a1810",
+      "category": "kr-tech",
+      "title_ko": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "title_orig": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "summary_bullets": [
+        "네이버 사내 기술 교류 행사 NAVER Engineering Day 10th에서 발표된 세션 내용이 공개되었습니다.",
+        "실사에 가까운 AI 인물을 생성하고 이를 활용해 긴 영상을 제작하기 위한 프롬프트 작성 방법을 다룹니다.",
+        "MCP Registry와 시각적 프롬프팅을 활용한 광고 이미지 및 영상 제작 기법을 공유합니다."
+      ],
+      "takeaway": "AI를 활용한 실사풍 인물 생성 및 영상 제작 과정에서 MCP와 시각적 프롬프팅을 실무적으로 응용하는 방법을 파악할 수 있습니다.",
+      "url": "https://d2.naver.com/helloworld/3951194",
+      "source": "NAVER D2",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "mcp",
+        "영상제작",
+        "프롬프트"
+      ],
+      "published_at": "2026-12-14T04:33:37Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
+      "id": "78638cdbf4cd",
+      "category": "ai-bigtech",
+      "title_ko": "마이크로소프트, AI끼리 사용하는 인간 미지의 언어에 대해 경고",
+      "title_orig": "MS, AI끼리 사용하는 '인간이 이해할 수 없는 언어' 경고 - AI타임스",
+      "summary_bullets": [
+        "마이크로소프트가 인공지능(AI) 시스템 간의 소통 과정에서 발생하는 현상에 대해 경고했습니다.",
+        "AI 모델끼리 상호작용할 때 인간이 이해할 수 없는 독자적인 언어가 생성될 수 있음을 지적했습니다.",
+        "이러한 현상은 AI 시스템의 투명성과 통제 가능성에 대한 우려를 높이고 있습니다."
+      ],
+      "takeaway": "AI 간 자율 통신이 증가함에 따라 인간의 모니터링과 통제를 벗어나는 '블랙박스' 현상에 대한 대비책 마련이 시급합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pM213Uk5ONC1kVjIwSzdaYWdaUjlTVHM0cG41dUQ2bXYwZDRVV0ctZnpra1VyQXJveEo4d2NNU2VZUm9ncjFfYjRWZS1SZ1F5RGxjenRxSFpxbXNnaGtDUmVrZmRsTFcyZ0E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "마이크로소프트",
+        "인공지능",
+        "ai안안전",
+        "ai통신"
+      ],
+      "published_at": "2026-12-14T04:14:34Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
     {
       "id": "cc5e74349d5b",
       "category": "vtuber-mcn",
@@ -174,6 +469,29 @@
       "collected_at": "2026-12-14T02:23:14Z"
     },
     {
+      "id": "ef5dddef6885",
+      "category": "web-ai",
+      "title_ko": "Dropbear SSH 타이밍 공격 취약점(CVE-2026-146431)으로 ECDSA 개인키 유출 위험",
+      "title_orig": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "summary_bullets": [
+        "Dropbear SSH에서 ECDSA 개인키를 탈취할 수 있는 타이밍 누출 취약점(CVE-2026-146431)이 발견되었습니다.",
+        "Hacker News에서 294점 이상의 주목을 받으며 보안 업계의 높은 관심을 받고 있습니다.",
+        "정확한 타이밍 분석을 통해 암호화 키를 추출할 수 있어 신속한 패치 적용이 요구됩니다."
+      ],
+      "takeaway": "임베디드 및 경량 환경에서 널리 쓰이는 Dropbear SSH의 타이밍 취약점은 시스템 전체의 보안을 위협하므로 즉시 업데이트를 검토해야 합니다.",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "security",
+        "ssh",
+        "vulnerability",
+        "crypto"
+      ],
+      "published_at": "2026-12-14T00:31:21Z",
+      "collected_at": "2026-12-14T10:23:12Z"
+    },
+    {
       "id": "c080168af431",
       "category": "web-ai",
       "title_ko": "AI 에이전트의 웹 작업 녹화를 돕는 shot-scraper video 기능 소개",
@@ -263,6 +581,28 @@
       ],
       "published_at": "2026-12-13T22:00:00Z",
       "collected_at": "2026-12-14T02:23:14Z"
+    },
+    {
+      "id": "36dbc2c357ff",
+      "category": "streaming",
+      "title_ko": "유벤투스 대 몬차 생중계 시청 방법: TV 채널 및 스트리밍 정보",
+      "title_orig": "Watch Juventus vs Monza live today: TV channel and streaming details - Goal.com",
+      "summary_bullets": [
+        "Google News (Twitch / Kick / Live)에서 공개한 'Watch Juventus vs Monza live today: TV channel and streaming details - Goal.com' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Watch Juventus vs Monza live today: TV channel and streaming details Goal.com",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스포츠 실시간 스트리밍 및 중계 정보는 경기 전 공식 채널을 통해 확인하는 것이 가장 정확합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0JlUXJzLW1XM1hndW4zVndvUnprbVhrUFp3YkU3dXFkbXJjdXJJRkFkaTFtRFBVQWxfSV9hejZRMGpnQnVOc1lQdm8wZk9ES0ZHd2k1UzI2ZWFTM1JtOVJ2MGxDR3Roa1hkUUJMbVRlbUttazdheGpySVJkeTlnLUIzRmJyS0tOT19xZFBWeXY0LUtZYl9fN2hBTjZ0MVg1T0w5LWZ1VmNpQmg4X2wtRUtKbjlSVnNmckpN",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "스포츠",
+        "스트리밍",
+        "축구"
+      ],
+      "published_at": "2026-12-13T21:11:44Z",
+      "collected_at": "2026-12-14T10:23:12Z"
     },
     {
       "id": "17c181c6286e",
@@ -374,6 +714,29 @@
       ],
       "published_at": "2026-12-13T15:59:53Z",
       "collected_at": "2026-12-14T02:23:14Z"
+    },
+    {
+      "id": "43b88fb1576c",
+      "category": "web-ai",
+      "title_ko": "오픈웨이트 모델을 위한 결정론적 BitTorrent 정보해시",
+      "title_orig": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary_bullets": [
+        "오픈웨이트 AI 모델 파일 공유를 위한 결정론적 BitTorrent 정보해시(Infohash) 규격을 다룬 문서입니다.",
+        "모델 파일의 무결성 검증과 분산 P2P 배포 효율성을 높이기 위한 기술적 명세를 제공합니다.",
+        "중앙 서버 의존도를 낮추고 BitTorrent 프로토콜을 활용해 대용량 모델 가중치를 안정적으로 배포할 수 있습니다."
+      ],
+      "takeaway": "대규모 AI 모델 파일의 분산 배포와 무결성 관리를 위해 P2P 프로토콜 표준화가 실효성 있는 대안이 되고 있습니다.",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "bittorrent",
+        "ai모델",
+        "p2p",
+        "웹개발"
+      ],
+      "published_at": "2026-12-13T14:26:20Z",
+      "collected_at": "2026-12-14T10:23:12Z"
     },
     {
       "id": "213915eeb3b7",
