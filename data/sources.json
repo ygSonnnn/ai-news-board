@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T01:00:01Z",
+  "updated_at": "2026-12-15T01:08:17Z",
   "summary": {
     "total_categories": 6,
     "total_sources": 75,
@@ -104,7 +104,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "hn-frontpage",
@@ -138,9 +138,9 @@
           ],
           "note": "HN 100pt 이상 인기 글 중 웹·AI·코딩 에이전트·테스트 관련만 선별",
           "last_status": "ok",
-          "last_count": 18,
+          "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "simon-willison",
@@ -156,7 +156,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "martin-fowler",
@@ -172,7 +172,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "vercel-blog",
@@ -188,7 +188,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "cloudflare-blog",
@@ -214,7 +214,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "github-engineering",
@@ -241,7 +241,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "web-dev",
@@ -257,7 +257,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "smashing-magazine",
@@ -285,7 +285,7 @@
           "last_status": "ok",
           "last_count": 40,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "playwright-releases",
@@ -305,7 +305,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "zed-blog",
@@ -321,7 +321,7 @@
           "last_status": "ok",
           "last_count": 145,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     },
@@ -401,7 +401,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-twitch-global",
@@ -426,7 +426,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "4gamer-streaming",
@@ -455,7 +455,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "game-watch-streaming",
@@ -483,7 +483,7 @@
           "last_status": "ok",
           "last_count": 29,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "itmedia-news-streaming",
@@ -510,7 +510,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-streaming-kr",
@@ -537,7 +537,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-streaming-jp",
@@ -558,10 +558,10 @@
           ],
           "exclude_keywords": [],
           "note": "일본 주요 라이브 스트리밍 플랫폼 보도자료 및 업계 뉴스",
-          "last_status": "error",
-          "last_count": 0,
-          "last_error": "HTTP Error 429: Too Many Requests",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "last_status": "ok",
+          "last_count": 100,
+          "last_error": "",
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "automaton-west-streaming",
@@ -587,7 +587,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-prtimes-streaming",
@@ -612,7 +612,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     },
@@ -669,7 +669,7 @@
           "last_status": "ok",
           "last_count": 12,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "mogulive-vtuber",
@@ -696,7 +696,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "kai-you-vtuber",
@@ -722,7 +722,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-cover-hololive",
@@ -741,9 +741,9 @@
           "exclude_keywords": [],
           "note": "COVER 공식 뉴스·실적·IR 및 대형 프로젝트 발표",
           "last_status": "ok",
-          "last_count": 22,
+          "last_count": 25,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-anycolor-nijisanji",
@@ -761,9 +761,9 @@
           "exclude_keywords": [],
           "note": "ANYCOLOR 공식 공시·실적·니지산지 신규 사업/기수 발표",
           "last_status": "ok",
-          "last_count": 26,
+          "last_count": 27,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-brave-vspo-jp",
@@ -785,7 +785,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-vtuber-kr",
@@ -808,7 +808,7 @@
           "last_status": "ok",
           "last_count": 9,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "siliconera-vtuber",
@@ -832,7 +832,7 @@
           "last_status": "ok",
           "last_count": 15,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-vtuber-en",
@@ -854,7 +854,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-prtimes-vtuber",
@@ -879,7 +879,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     },
@@ -928,9 +928,9 @@
           "exclude_keywords": [],
           "note": "OpenAI 공식 모델·API·리서치·안전 발표",
           "last_status": "ok",
-          "last_count": 1459,
+          "last_count": 1466,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-anthropic",
@@ -946,7 +946,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "deepmind-blog",
@@ -962,7 +962,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "google-ai-blog",
@@ -978,7 +978,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "meta-engineering",
@@ -1003,7 +1003,7 @@
           "last_status": "ok",
           "last_count": 9,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "microsoft-ai-blog",
@@ -1019,7 +1019,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "nvidia-tech-blog",
@@ -1046,7 +1046,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-xai",
@@ -1066,7 +1066,7 @@
           "last_status": "ok",
           "last_count": 3,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "the-verge-ai",
@@ -1095,7 +1095,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "techcrunch-ai",
@@ -1124,7 +1124,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "huggingface-blog",
@@ -1140,7 +1140,7 @@
           "last_status": "ok",
           "last_count": 937,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "aws-ml-blog",
@@ -1156,7 +1156,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "latent-space",
@@ -1172,7 +1172,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "ahead-of-ai",
@@ -1188,7 +1188,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gnews-aitimes-kr",
@@ -1216,7 +1216,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     },
@@ -1247,7 +1247,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "woowahan-tech",
@@ -1263,7 +1263,7 @@
           "last_status": "error",
           "last_count": 0,
           "last_error": "HTTP Error 403: Forbidden",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "kakao-tech",
@@ -1279,7 +1279,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "naver-d2",
@@ -1295,7 +1295,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "lycorp-tech-ko",
@@ -1311,7 +1311,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "daangn-tech",
@@ -1327,7 +1327,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "kurly-tech",
@@ -1343,7 +1343,7 @@
           "last_status": "ok",
           "last_count": 123,
           "last_error": "",
-          "checked_at": "2026-12-14T10:23:12Z"
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     },
@@ -1372,10 +1372,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "LY Corporation(구 야후재팬+LINE) 일본어 공식 기술 블로그",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 50,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "cyberagent-dev",
@@ -1388,10 +1388,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "사이버에이전트 공식 기술 블로그 (ABEMA 스트리밍·게임·광고·일본어 LLM)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 6,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "mercari-eng",
@@ -1404,10 +1404,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "메르카리 공식 엔지니어링 블로그 (MSA·Go·Kubernetes·생성형 AI)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 100,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "dena-eng",
@@ -1420,10 +1420,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "DeNA 공식 엔지니어링 블로그 (라이브 스트리밍·게임·AI·백엔드)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "cybozu-insideout",
@@ -1436,10 +1436,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "사이보즈 공식 기술 블로그 (프론트엔드·보안·테스트·개발 생산성)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "layerx-tech",
@@ -1452,10 +1452,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "LayerX 공식 기술 블로그 (LLM·AI 에이전트 실무 도입 사례)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "smarthr-tech",
@@ -1468,10 +1468,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "SmartHR 공식 기술 블로그 (프론트엔드·디자인시스템·TypeScript/Ruby)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "hatena-dev",
@@ -1484,10 +1484,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "하테나 공식 개발자 블로그 (웹·클라우드·모니터링·인프라)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "zozo-tech",
@@ -1500,10 +1500,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "ZOZO 공식 기술 블로그 (패션 커머스·모바일·AI·추천·인프라)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "moneyforward-dev",
@@ -1516,10 +1516,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "머니포워드 공식 기술 블로그 (핀테크·SaaS·SRE·AI 활용)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "freee-dev",
@@ -1532,10 +1532,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "freee 공식 개발자 블로그 (클라우드 SaaS·E2E·생산성·AI 개발)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "sansan-buildersbox",
@@ -1548,10 +1548,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Sansan 공식 기술 블로그 (데이터·AI·OCR·업무 자동화)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "findy-tech",
@@ -1564,10 +1564,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Findy 공식 기술 블로그 (개발 생산성·AI 코딩 도구 실무)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "pixiv-inside",
@@ -1580,10 +1580,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "픽시브 공식 기술 블로그 (서브컬처 플랫폼·대규모 웹·이미지·추천)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "dwango-nnn",
@@ -1596,10 +1596,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "도완고 교육·플랫폼 기술 블로그 (스트리밍·클라우드 네이티브)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "gree-tech",
@@ -1612,10 +1612,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "GREE 공식 기술 블로그 (게임·DB·실시간 백엔드)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "cover-corp-note",
@@ -1628,10 +1628,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "커버(홀로라이브) 공식 note (테크·프로덕트·3D/스튜디오 개발)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 50,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "classmethod-devio",
@@ -1644,10 +1644,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "클래스메소드 DevelopersIO (일본 최대 AWS·클라우드·생성형 AI 실무 블로그)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "sakura-knowledge",
@@ -1660,10 +1660,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "사쿠라 인터넷 기술 미디어 (일본 클라우드·GPU·인프라)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "ubie-tech",
@@ -1676,10 +1676,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "Ubie 공식 Zenn 기술 블로그 (헬스케어 AI·LLM·데이터 엔지니어링)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 10,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "zenn-trending",
@@ -1692,10 +1692,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "일본 개발자 플랫폼 Zenn 실시간 트렌드 피드",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 20,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "hatena-bookmark-it",
@@ -1708,10 +1708,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "하테나 북마크 IT 핫엔트리 (일본 IT 업계 실시간 화제 기사)",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 30,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         },
         {
           "id": "yamadashy-jp-tech",
@@ -1724,10 +1724,10 @@
           "include_keywords": [],
           "exclude_keywords": [],
           "note": "일본 주요 IT 기업 약 500개 테크 블로그 통합 RSS 피드",
-          "last_status": "idle",
-          "last_count": 0,
+          "last_status": "ok",
+          "last_count": 861,
           "last_error": "",
-          "checked_at": ""
+          "checked_at": "2026-12-15T01:08:17Z"
         }
       ]
     }
