@@ -31,6 +31,8 @@
   --cat-krtech-fg: #b45309;
   --cat-jptech-bg: #e0f2fe;
   --cat-jptech-fg: #0369a1;
+  --cat-geeknews-bg: #ccfbf1;
+  --cat-geeknews-fg: #0f766e;
 
   /* 동적 추가 주제용 자동 팔레트 (light) */
   --pal-0-bg: #e9f2ff;
@@ -88,6 +90,8 @@
   --cat-krtech-fg: #fbbf24;
   --cat-jptech-bg: #122b3d;
   --cat-jptech-fg: #7dd3fc;
+  --cat-geeknews-bg: #133330;
+  --cat-geeknews-fg: #5eead4;
 
   /* 동적 추가 주제용 자동 팔레트 (dark) */
   --pal-0-bg: #17253d;
@@ -570,6 +574,11 @@ input {
 .cat-badge--jp-tech {
   background-color: var(--cat-jptech-bg);
   color: var(--cat-jptech-fg);
+}
+
+.cat-badge--geeknews {
+  background-color: var(--cat-geeknews-bg);
+  color: var(--cat-geeknews-fg);
 }
 
 .cat-badge--palette-0 { background-color: var(--pal-0-bg); color: var(--pal-0-fg); }

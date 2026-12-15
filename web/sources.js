@@ -3,7 +3,7 @@
   "use strict";
 
   const STORAGE_THEME = "ainews:theme";
-  const BUILTIN_BADGE_KEYS = new Set(["web-ai", "streaming", "vtuber-mcn", "ai-bigtech", "kr-tech", "jp-tech"]);
+  const BUILTIN_BADGE_KEYS = new Set(["web-ai", "streaming", "vtuber-mcn", "ai-bigtech", "kr-tech", "jp-tech", "geeknews"]);
 
   const TYPE_LABELS = {
     rss: "RSS",

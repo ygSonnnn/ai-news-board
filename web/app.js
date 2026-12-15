@@ -9,9 +9,10 @@
     { key: "ai-bigtech", label: "AI 대기업", shortLabel: "AI 빅테크" },
     { key: "kr-tech", label: "국내 기술", shortLabel: "국내기술" },
     { key: "jp-tech", label: "일본 기술", shortLabel: "일본기술" },
+    { key: "geeknews", label: "긱뉴스", shortLabel: "긱뉴스" },
   ];
 
-  const BUILTIN_BADGE_KEYS = new Set(["web-ai", "streaming", "vtuber-mcn", "ai-bigtech", "kr-tech", "jp-tech"]);
+  const BUILTIN_BADGE_KEYS = new Set(["web-ai", "streaming", "vtuber-mcn", "ai-bigtech", "kr-tech", "jp-tech", "geeknews"]);
 
   const STORAGE_THEME = "ainews:theme";
   const STORAGE_READ = "ainews:read_ids";

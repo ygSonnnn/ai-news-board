@@ -25,6 +25,7 @@
 | `ai-bigtech` | AI 대기업 | OpenAI, Anthropic, Google DeepMind, Meta AI, xAI, Microsoft, NVIDIA 등 프론티어 모델·인프라·거시 동향 |
 | `kr-tech` | 국내 기술 | 토스 테크, 우아한형제들, 카카오 테크, 네이버 D2, LY Corp, 당근, 컬리 등 국내 빅테크 기술 블로그 실무 동향 |
 | `jp-tech` | 일본 기술 | LY Corp, CyberAgent, Mercari, DeNA, LayerX, ZOZO, Classmethod, Zenn 등 일본 IT 기업 테크 블로그 및 개발자 트렌드 |
+| `geeknews` | 긱뉴스 | GeekNews 중 QA·테스트·CI/CD·개발방법론·AI 활용 개발 키워드 엄선 토픽 |
 
 ## 디렉터리 구조
 
