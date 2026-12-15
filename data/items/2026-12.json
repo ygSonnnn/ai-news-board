@@ -1,17 +1,429 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-15T01:08:17Z",
+  "updated_at": "2026-12-15T08:22:19Z",
   "counts": {
-    "total": 183,
-    "web-ai": 49,
-    "streaming": 43,
-    "vtuber-mcn": 45,
-    "ai-bigtech": 38,
-    "kr-tech": 3,
-    "jp-tech": 5
+    "total": 208,
+    "web-ai": 53,
+    "streaming": 47,
+    "vtuber-mcn": 49,
+    "ai-bigtech": 42,
+    "kr-tech": 7,
+    "jp-tech": 8,
+    "geeknews": 2
   },
   "items": [
+    {
+      "id": "1f61e924bcc1",
+      "category": "kr-tech",
+      "title_ko": "네이버가 양자내성암호(PQC)로 선제 전환해 온 과정",
+      "title_orig": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+      "summary_bullets": [
+        "미국 정부와 빅테크가 양자컴퓨터 및 AI의 위협에 대응하여 공개키 암호를 양자내성암호(PQC)로 조속히 전환할 것을 촉구하고 있습니다.",
+        "네이버는 이미 2026년 1월부터 주요 서비스의 HTTPS 연결에 공통 플랫폼인 nFront를 통해 하이브리드 양자내성암호 키 교환을 적용해 오고 있습니다.",
+        "현재 네이버 트래픽의 상당수가 양자내성암호 키 교환을 사용 중이며, 서비스 코드 수정 없이 지연 없이 안정적으로 운영되고 있습니다."
+      ],
+      "takeaway": "공통 인프라 플랫폼을 활용한 사전 아키텍처 설계가 급변하는 보안 위협과 표준 변화에 대한 신속한 대응을 가능하게 합니다.",
+      "url": "https://d2.naver.com/helloworld/8385956",
+      "source": "NAVER D2",
+      "lang": "ko",
+      "tags": [
+        "pqc",
+        "security",
+        "naver",
+        "crypto"
+      ],
+      "published_at": "2026-12-15T07:49:16Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "4affc49a35cf",
+      "category": "streaming",
+      "title_ko": "PS5 시스템 소프트웨어 업데이트 버전 26.08-14.42.00 배포 시작",
+      "title_orig": "PS5本体アプデ「バージョン：26.08-14.42.00」が配信開始システムソフトウェアのセキュリティー修正",
+      "summary_bullets": [
+        "소니인터랙티브엔터테인먼트가 PS5 시스템 소프트웨어 업데이트를 배포하기 시작했습니다.",
+        "이번 업데이트의 버전은 26.08-14.42.00입니다.",
+        "주요 내용은 시스템 소프트웨어의 보안 수정입니다."
+      ],
+      "takeaway": "보안 안정성 강화를 위해 PS5 시스템 소프트웨어의 최신 업데이트 적용이 필요합니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164996.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "ps5",
+        "소니",
+        "업데이트",
+        "보안"
+      ],
+      "published_at": "2026-12-15T07:44:22Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "face9abe6b60",
+      "category": "jp-tech",
+      "title_ko": "COVESA VISS와 MongoDB를 활용한 트럭 플릿 모니터링 구현",
+      "title_orig": "COVESA VISSとMongoDBを使ったトラックのフリートモニタリングを試してみる",
+      "summary_bullets": [
+        "VISS(Vehicle Information Service Specification) 표준을 활용한 차량 데이터 수집을 실습했습니다.",
+        "MongoDB를 데이터베이스로 사용하여 여러 대의 트럭 상태를 모니터링하는 샘플 애플리케이션을 로컬 환경에서 구동했습니다.",
+        "커넥티드 카 및 물류 차량 관제 시스템 구축을 위한 아키텍처 구성 방법을 확인했습니다."
+      ],
+      "takeaway": "VISS 표준과 NoSQL DB를 결합하면 커넥티드 차량의 대규모 텔레메트리 데이터를 유연하게 수집하고 모니터링할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/viss-fleet-monitoring-sample",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "covesa",
+        "viss",
+        "mongodb",
+        "모니터링"
+      ],
+      "published_at": "2026-12-15T07:36:28Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "2c48df5db965",
+      "category": "jp-tech",
+      "title_ko": "올해 개발합숙: 생성형 AI가 당연해진 풍경",
+      "title_orig": "今年の開発合宿。生成AIが当たり前になっていました。 | URUMO開発ブログのフィード",
+      "summary_bullets": [
+        "URUMO Inc. 어드벤트 캘린더 2026의 15일 차 포스트입니다.",
+        "지난해 참가자에 이어 올해는 운영위원으로 개발합숙에 참여했습니다.",
+        "올해 개발합숙에서는 생성형 AI가 개발 과정에서 자연스럽고 당연하게 활용되었습니다."
+      ],
+      "takeaway": "개발합숙과 같은 집중 환경에서 생성형 AI의 활용이 이제 선택이 아닌 기본 워크플로우로 정착되었습니다.",
+      "url": "https://zenn.dev/urumo_tech/articles/dadfee56a274cd",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "개발합숙",
+        "생성형ai",
+        "urumo"
+      ],
+      "published_at": "2026-12-15T07:11:14Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "bfa939b7875d",
+      "category": "ai-bigtech",
+      "title_ko": "OpenAI의 Skydive, 실시간 컴퓨터 사용 속도를 10배~26배 향상",
+      "title_orig": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "summary_bullets": [
+        "Latent Space에서 공개한 '[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI의 컴퓨터 직접 제어 및 멀티태스킹 속도가 크게 향상됨에 따라 실무 자동화의 활용 범위가 한층 넓어질 것입니다.",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "openai",
+        "ai",
+        "컴퓨터사용",
+        "자동화"
+      ],
+      "published_at": "2026-12-15T07:03:53Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "d90c6a04c15a",
+      "category": "jp-tech",
+      "title_ko": "Stripe 에러 메시지 문자열 비교로 인해 'jpy'가 'JPY'로 바뀌어 발생한 장애 회고",
+      "title_orig": "Stripe のエラーをメッセージの文字列で判定していたら、\"jpy\" が \"JPY\" に変わって壊れた話 | Linc'well, inc.のフィード",
+      "summary_bullets": [
+        "Stripe 결제 연동 시스템에서 에러 메시지의 문자열을 직접 비교하여 에러를 판정하고 있었다.",
+        "Stripe 내부 스펙 변경으로 인해 소문자 'jpy'가 대문자 'JPY'로 변경되면서 기존 에러 판정 로직이 오작동했다.",
+        "문자열 매칭 방식의 취약성을 확인하고, 예외 코드나 객체 기반의 안전한 판정 방식으로 개선이 필요하다는 교훈을 얻었다."
+      ],
+      "takeaway": "API 연동 시 가변적인 에러 메시지 문자열을 직접 비교하는 것은 취약하므로, 안정적인 에러 코드나 상태 기반의 판정 로직을 구축해야 합니다.",
+      "url": "https://zenn.dev/lincwell_inc/articles/58f7473d9ef996",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "stripe",
+        "backend",
+        "errorhandling"
+      ],
+      "published_at": "2026-12-15T07:03:50Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "67f2270a51dc",
+      "category": "vtuber-mcn",
+      "title_ko": "Avivi 소속 버튜버 '유메쿠이 제로'와 '가로', Avvy 11월 월간랭킹서 각 부문 1위 달성",
+      "title_orig": "Avvy提携コミュニティ型事務所「Avivi」所属VTuberが「2026年11月Avvy月間ランキング」にて「夢喰ゼロ」が月間エールポイント1位「我狼」が月間コアサポーター数1位を獲得 - PR TIMES",
+      "summary_bullets": [
+        "Avvy 제휴 커뮤니티형 사무소 'Avivi' 소속 버튜버들이 월간 랭킹에서 우수한 성과를 거뒀다.",
+        "'유메쿠이 제로'가 2026년 11월 Avvy 월간 랭킹에서 월간 에어 포인트 1위를 기록했다.",
+        "'가로'가 같은 랭킹에서 월간 코어 서포터 수 부문 1위를 차지했다."
+      ],
+      "takeaway": "커뮤니티 기반 버튜버 사무소 소속 크리에이터들이 팬덤 지표에서 두각을 나타내며 플랫폼 내 영향력을 입증하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1McVBwdEk0MWlmVnpWcEMwT2p1SWRaTVRkUHZWZmdzZzh6czhfTHJKd3JvWUxha1pFMDJNcm9adlZMYUU0VHd3Z0ZvcmxtVlk3TURhZEY1Y3gyR0FTRTZhSlRYbV9XWkxhTEE",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "mcn",
+        "avivi",
+        "버튜버"
+      ],
+      "published_at": "2026-12-15T07:00:01Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "5e70148d13ac",
+      "category": "vtuber-mcn",
+      "title_ko": "음원 사이트 mora, 연간 랭킹에 VTuber 부문 신설… 호시마치 스이세이가 곡 TOP3 독점",
+      "title_orig": "音楽配信サービスmora、年間ランキングにVTuber部門を新設 星街すいせいが楽曲TOP3を独占 - KAI-YOU",
+      "summary_bullets": [
+        "일본 음악 스트리밍 서비스 mora가 연간 랭킹에 새롭게 'VTuber 부문'을 신설함.",
+        "호시마치 스이세이가 해당 부문의 곡 TOP3를 모두 독점하는 기력을 과시함.",
+        "VTuber 음악 콘텐츠의 시장 영향력과 인기가 주요 음원 플랫폼 집계에서도 입증됨."
+      ],
+      "takeaway": "VTuber 음악 시장이 주류 음원 플랫폼에서 독자적인 카테고리로 자리 잡을 만큼 성장했음을 보여주는 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpQ1pKWjVkdFRLUzNLcUpNamhTOHlqUjBMaTJKOGtCZ1prOUJYcS1ZUEtqTXJkVWZlZ2dINTdZNElfeEtucWRIbw",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "mora",
+        "호시마치스이세이",
+        "음원차트"
+      ],
+      "published_at": "2026-12-15T06:43:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "9e53cfe6927e",
+      "category": "geeknews",
+      "title_ko": "마이크로소프트, WinUI 홍보에 애플 앱 활용… 자사는 여전히 웹 기반 앱 주력",
+      "title_orig": "Microsoft, “Windows는 WinUI로 구동된다”며 Apple 앱 선보여",
+      "summary_bullets": [
+        "마이크로소프트가 WinUI 기반 네이티브 앱의 속도와 디자인을 홍보하는 영상에서 Apple Music, Apple TV, iCloud를 전면에 내세웠습니다.",
+        "반면 Outlook, Teams, Weather, OneDrive, Clipchamp 등 자사의 주요 앱들은 여전히 WebView2 등 웹 기술에 의존하고 있습니다.",
+        "새로운 Outlook과 Weather 앱은 기존 WinUI 기반 앱보다 훨씬 많은 RAM을 사용하는 것으로 나타났습니다.",
+        "또한 Copilot은 기존 WinUI 네이티브 앱에서 Edge 전체 패키지가 포함된 웹 기반 버전으로 교체되었습니다."
+      ],
+      "takeaway": "네이티브 앱의 우수성을 홍보하는 마이크로소프트가 실제 자사 핵심 주력 앱에서는 개발 편의성과 크로스플랫폼을 이유로 웹 기술(WebView2)을 채택하며 리소스 사용량이 증가하는 아이러니를 보이고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39039",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "microsoft",
+        "winui",
+        "webview2",
+        "windows"
+      ],
+      "published_at": "2026-12-15T06:41:54Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "c1f5947ac716",
+      "category": "geeknews",
+      "title_ko": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+      "title_orig": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+      "summary_bullets": [
+        "LLM으로 코드 작성 비용이 낮아졌음에도 많은 기업이 엉킨 코드에 저품질 코드를 더하고 있습니다.",
+        "기술 부채 관리와 양보다 질을 중시하던 50년 넘은 소프트웨어 공학의 원칙들이 흔들리고 있습니다.",
+        "무조건적인 속도와 보여주기식 생산성을 앞세우는 현재의 개발 관행이 문제로 지적됩니다.",
+        "사람이 책임지고 방향을 잡아주지 않으면 AI 도입은 오히려 시스템 복잡성을 가중시킵니다."
+      ],
+      "takeaway": "AI 시대에도 지속 가능한 소프트웨어 개발을 위해서는 50년간 축적된 공학적 원칙과 인간의 깊이 있는 판단이 필수적입니다.",
+      "url": "https://news.hada.io/topic?id=39038",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "소프트웨어공학",
+        "생성형ai",
+        "기술부채",
+        "개발문화"
+      ],
+      "published_at": "2026-12-15T06:38:54Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "02f2e74ed3a3",
+      "category": "streaming",
+      "title_ko": "라이브 스트리밍 플랫폼 17LIVE, 게스트 출연 이벤트 생중계 실시",
+      "title_orig": "バッテリィズ＆二瓶有加がゲスト出演するイベントの模様を「17LIVE」でライブ配信…ライバーが日本初のピックルボール・メジャーリーガーと対決 - WEBザテレビジョン",
+      "summary_bullets": [
+        "밧테리즈와 니헤이 유카가 게스트로 출연하는 이벤트가 '17LIVE'를 통해 생중계됩니다.",
+        "이번 라이브 방송에서는 라이버와 일본 최초의 피클볼 메이저리거 간의 대결이 진행됩니다.",
+        "WEBザテレビジョン을 통해 관련 이벤트 소식이 보도되었습니다."
+      ],
+      "takeaway": "인플루언서와 이색 스포츠를 결합한 콘텐츠가 라이브 스트리밍 플랫폼의 시청자 참여를 이끌어내는 주요 요소로 활용되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBseURpN2pIa1JpSlAyQTctaGx2OUl1cW9pcDNWYmJzalRGdmJ3UTdKTjE1eVRJeW1ndW9TNkM0X015dlRkVXZ4eTdQYUd6Zw",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "17live",
+        "라이브스트리밍",
+        "이벤트"
+      ],
+      "published_at": "2026-12-15T06:23:49Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "d25d084bd00d",
+      "category": "vtuber-mcn",
+      "title_ko": "XREAL AURA 탑재 Android XR 업데이트, Google Photos 3D 감상 지원",
+      "title_orig": "ARグラス「XREAL AURA」搭載の「Android XR」がアップデート、Google Photosの3D閲覧に対応",
+      "summary_bullets": [
+        "XREAL은 공식 계정을 통해 AR 글래스 'XREAL AURA'에 탑재된 Android XR의 소프트웨어 업데이트를 발표했습니다.",
+        "이번 업데이트는 일상적인 사용성 개선을 중심으로 이루어집니다.",
+        "새롭게 Google Photos의 3D 사진 및 영상 열람 기능을 지원합니다."
+      ],
+      "takeaway": "AR 글래스 생태계에서 XR 플랫폼의 공간 컴퓨팅 및 3D 콘텐츠 접근성이 점차 확대되고 있습니다.",
+      "url": "https://www.moguravr.com/xreal-aura-android-xr-software-update",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "xreal",
+        "android xr",
+        "ar글래스",
+        "스마트기기"
+      ],
+      "published_at": "2026-12-15T06:00:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "b1798951de8d",
+      "category": "vtuber-mcn",
+      "title_ko": "Meta Quest용 VR 액션 RPG 'Marrowdeep: Extraction Hunt' 발표",
+      "title_orig": "【Meta Quest】敵の心臓を奪って強くなるVRアクションRPG『Marrowdeep』発表",
+      "summary_bullets": [
+        "폴란드 인디게임 스튜디오 Deep Marrow Games가 Meta Quest용 신작 VR 게임 'Marrowdeep: Extraction Hunt'를 발표했다.",
+        "이 게임은 적의 심장을 빼앗아 강해지는 요소를 담은 VR 액션 RPG 장르이다.",
+        "얼리 액세스 출시 등이 예정되어 있으며 관련 정보가 공개되고 있다."
+      ],
+      "takeaway": "Meta Quest 플랫폼을 타깃으로 하는 독창적인 콘셉트의 인디 VR 액션 RPG 개발이 활발히 진행 중입니다.",
+      "url": "https://www.moguravr.com/deep-marrow-games-marrowdeep-extraction-hunt-quest",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "meta quest",
+        "vr",
+        "gamedev"
+      ],
+      "published_at": "2026-12-15T06:00:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "676d53edacc5",
+      "category": "streaming",
+      "title_ko": "도시 생존 게임 'Frostpunk 2', 마지막 대형 DLC '사ージ' 배포 개시",
+      "title_orig": "人類はついに猛吹雪をエネルギー源に。都市サバイバル「Frostpunk 2」の最後の大型DLC「サージ」が配信開始",
+      "summary_bullets": [
+        "11비트 스튜디오가 도시 건설 생존 시뮬레이션 'Frostpunk 2'의 마지막 대형 DLC '사ージ(Surge)'를 출시했다.",
+        "얼어붙은 북아메리카 대륙을 배경으로 발명가 니콜라 테슬라의 기술을 활용해 송전망을 구축하는 내용을 담고 있다.",
+        "인류를 위협해 온 맹렬한 눈보라를 새로운 에너지원으로 전환하여 활용하는 플레이가 핵심이다."
+      ],
+      "takeaway": "인기 생존 시뮬레이터의 최종 대형 DLC를 통해 새로운 에너지 메커니즘과 서사적 완결성을 제공합니다.",
+      "url": "https://www.4gamer.net/games/589/G058901/20261215016",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "frostpunk2",
+        "게임",
+        "dlc"
+      ],
+      "published_at": "2026-12-15T05:34:35Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "22b73140a97a",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に",
+      "title_orig": "「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ポケットペアは、モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld / パルワールド」のv1.1アップデート「Side by Side」の配信を開始した。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164900.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "v1.1",
+        "side",
+        "by"
+      ],
+      "published_at": "2026-12-15T05:25:35Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "50e4eb0e9d76",
+      "category": "ai-bigtech",
+      "title_ko": "'모두의 AI' 서비스 첫날 접속 오류 딛고 정상화... 사용자 반응은 엇갈려",
+      "title_orig": "'모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려 - AI타임스",
+      "summary_bullets": [
+        "정부 및 관련 기관이 추진하는 '모두의 AI' 서비스가 출시 첫날 접속 오류를 겪었습니다.",
+        "이후 시스템이 정상화되며 현재는 원활한 이용이 가능한 상태입니다.",
+        "서비스 이용을 경험한 사용자들 사이에서는 기대와 우려가 섞인 다양한 의견이 나오고 있습니다."
+      ],
+      "takeaway": "초기 대규모 트래픽 대응과 안정성 확보가 공공 AI 서비스 성공의 핵심 과제임을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzc3Jmalg1aDI1T0lzcVZ3eVFTMmRpbkxfdHk3a1FvRmVjNDF4QVUtbmphalQ5czE3cTY2dE1zZUtCVW9YWExZRlo3N3hRbzczejVFM195bGctdTJ2aWVIY2ZfMWNlc0ZxY0E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "공공서비스",
+        "인공지능",
+        "이슈"
+      ],
+      "published_at": "2026-12-15T05:23:53Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "36a0ecc1a77d",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽, 한국과 일본에 첫 리셀러 도입… 국내 IT 3사 및 메가존 클로드 판매",
+      "title_orig": "앤트로픽, 한·일서 리셀러 첫 도입…IT서비스 3사·메가존 '클로드' 판매 - AI타임스",
+      "summary_bullets": [
+        "앤트로픽이 한국과 일본 시장에 최초로 리셀러 파트너십을 도입했습니다.",
+        "국내 주요 IT 서비스 3사와 메가존이 AI 모델 '클로드'의 판매를 맡게 됩니다.",
+        "이번 조치를 통해 한·일 지역의 기업 고객들이 클로드 서비스를 보다 원활하게 도입할 수 있게 되었습니다."
+      ],
+      "takeaway": "글로벌 AI 기업들이 아시아 주요 거점인 한·일 시장에서 현지 파트너를 통한 B2B 영업망 구축에 속도를 내고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HVFFVVWpidjVJbWVFVnpQUmgzc0I5TFAwR28xengzY05GOFdtM3hoVm95aFF5eTRyVUlibHBFQkpVSDVmMjg3LWIwbVcya29DN25MVDRrdkVORzNwUVRrUXlyTURMNkhNRFE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "anthropic",
+        "claude",
+        "인공지능",
+        "리셀러"
+      ],
+      "published_at": "2026-12-15T02:43:03Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "61414758e9cf",
+      "category": "kr-tech",
+      "title_ko": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+      "title_orig": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+      "summary_bullets": [
+        "리눅스 커널과 NAS가 파일의 열림 상태를 다르게 기억하여 발생한 2년묵은 NFS 타임아웃 문제를 추적하고 해결했습니다.",
+        "밀리초(ms) 단위의 미세한 차이로 파일을 열고 닫을 때 발생하는 동기화 이슈를 분석했습니다.",
+        "단 하나의 락(Lock) 메커니즘 도입을 통해 NFS 타임아웃 발생 건수를 0건으로 줄였습니다."
+      ],
+      "takeaway": "분산 파일 시스템 환경에서의 미묘한 타이밍 이슈는 철저한 커널 및 네트워크 동작 분석을 통해 해결할 수 있습니다.",
+      "url": "https://toss.tech/article/nfs-open-close-timeout",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "nfs",
+        "linux",
+        "toss",
+        "backend"
+      ],
+      "published_at": "2026-12-15T01:57:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
     {
       "id": "8fd89b64699a",
       "category": "jp-tech",
@@ -285,6 +697,30 @@
       "collected_at": "2026-12-15T01:08:17Z"
     },
     {
+      "id": "a40257016a32",
+      "category": "web-ai",
+      "title_ko": "sqlite-utils 4.4 릴리스: before_swap 콜백 기능 추가",
+      "title_orig": "sqlite-utils 4.4",
+      "summary_bullets": [
+        "sqlite-utils 4.4 버전이 릴리스되었습니다.",
+        "table.transform()과 table.extract() 함수에 before_swap 콜백 기능이 새롭게 추가되었습니다.",
+        "해당 기능은 데이터가 복사된 후 원본 테이블을 대체하기 전에 교체될 테이블을 검사하거나 수정할 수 있게 해줍니다.",
+        "이 기능은 Datasette의 컬럼 추출 구현 중 엣지 케이스를 해결하기 위해 GPT-6.3 Astra의 제안으로 개발되었습니다."
+      ],
+      "takeaway": "AI가 제안한 아이디어가 실제 오픈소스 데이터베이스 도구의 핵심 기능 개선으로 이어진 흥미로운 사례입니다.",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "sqlite",
+        "python",
+        "database",
+        "ai"
+      ],
+      "published_at": "2026-12-14T22:41:58Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
       "id": "9451667f0a85",
       "category": "ai-bigtech",
       "title_ko": "\"인간은 더 이상 지성의 중심이 아니다\"...세계 최고 수학자의 지난 1년",
@@ -376,6 +812,29 @@
       "collected_at": "2026-12-15T01:08:17Z"
     },
     {
+      "id": "109231b963fc",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Small AI models sharpen video on Windows PCs, even with limited bandwidth",
+      "title_orig": "Small AI models sharpen video on Windows PCs, even with limited bandwidth",
+      "summary_bullets": [
+        "Microsoft AI Blog에서 공개한 'Small AI models sharpen video on Windows PCs, even with limited bandwidth' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source .",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs",
+      "source": "Microsoft AI Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "small",
+        "ai",
+        "models"
+      ],
+      "published_at": "2026-12-14T20:35:04Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
       "id": "5d332c6cf601",
       "category": "streaming",
       "title_ko": "[스트리밍 플랫폼] Stake.us Halts New Registrations: What It Means for Kick Streamers - WIN.GG",
@@ -399,6 +858,51 @@
       "collected_at": "2026-12-15T01:08:17Z"
     },
     {
+      "id": "db0dc8bb8f48",
+      "category": "web-ai",
+      "title_ko": "OpenAI, 신규 프로젝트 'Skydive' 공개",
+      "title_orig": "Skydive",
+      "summary_bullets": [
+        "OpenAI가 공식 블로그를 통해 'Skydive'라는 이름의 신규 프로젝트를 발표했습니다.",
+        "해당 발표는 개발자 및 업계 관계자들로부터 큰 주목을 받으며 높은 포인트를 기록했습니다.",
+        "상세한 기술적 내용과 기능에 대해서는 지속적인 후속 논의가 이어지고 있습니다."
+      ],
+      "takeaway": "OpenAI의 신규 행보는 향후 AI 생태계와 개발 도구 시장에 새로운 변화를 가져올 수 있으므로 주목할 필요가 있습니다.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "openai",
+        "skydive",
+        "ai"
+      ],
+      "published_at": "2026-12-14T19:02:44Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "68dc811e5623",
+      "category": "web-ai",
+      "title_ko": "AI가 인문학과 사회과학 논문 연구에 미칠 영향에 대한 주목",
+      "title_orig": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "summary_bullets": [
+        "폴 그레이엄이 인문학과 사회과학 분야 논문들을 향한 AI의 영향력에 주목해야 한다고 언급했습니다.",
+        "기술 및 AI 분야의 커뮤니티인 해커 뉴스에서 해당 발언을 두고 다양한 논의가 진행되었습니다.",
+        "이 트윗은 학계 전반, 특히 비이공계 연구 방법론과 학술 생태계에 AI가 가져올 변화를 시사합니다."
+      ],
+      "takeaway": "AI의 적용 범위가 이공계를 넘어 인문·사회과학 분야의 논문과 연구 방법론 혁신으로 확장될 가능성을 대비해야 합니다.",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "연구",
+        "인문사회",
+        "학술논문"
+      ],
+      "published_at": "2026-12-14T18:25:33Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
       "id": "6c2e4ad3655e",
       "category": "web-ai",
       "title_ko": "Show HN: Grad – 개발자를 위한 오픈소스 포스트 트레이닝 스택",
@@ -419,6 +923,29 @@
       ],
       "published_at": "2026-12-14T17:25:06Z",
       "collected_at": "2026-12-15T01:08:17Z"
+    },
+    {
+      "id": "11c19467314d",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Vercel Agent can now clean up Vercel Flags",
+      "title_orig": "Vercel Agent can now clean up Vercel Flags",
+      "summary_bullets": [
+        "Vercel Blog에서 공개한 'Vercel Agent can now clean up Vercel Flags' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whet",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "vercel",
+        "agent",
+        "can"
+      ],
+      "published_at": "2026-12-14T17:18:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
     },
     {
       "id": "f68f40d174dd",
@@ -487,6 +1014,52 @@
       ],
       "published_at": "2026-12-14T15:00:00Z",
       "collected_at": "2026-12-15T01:08:17Z"
+    },
+    {
+      "id": "562aa207696a",
+      "category": "kr-tech",
+      "title_ko": "AI Native 조직으로 가는 길: 오늘의 문서가 내일 AI의 지식이 되기까지",
+      "title_orig": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+      "summary_bullets": [
+        "카카오 테크에서 AI Native 조직으로 나아가기 위한 업무 프로세스 변경과 Knowledge Base 구축 과정을 소개합니다.",
+        "Knowledge Base 구축은 일반적인 시스템 구축과는 다른 고민과 접근 방식이 필요함을 설명합니다.",
+        "조직 내에서 생성되는 문서들이 향후 AI의 핵심 지식으로 활용될 수 있는 기반을 다지는 로드맵을 공유합니다."
+      ],
+      "takeaway": "AI Native 조직으로의 전환은 단순히 기술 도입을 넘어, 일상적인 문서화와 지식 관리 프로세스의 체계화에서 시작됩니다.",
+      "url": "https://tech.kakao.com/posts/855",
+      "source": "Kakao Tech",
+      "lang": "ko",
+      "tags": [
+        "kakao",
+        "ai",
+        "knowledgebase",
+        "devops"
+      ],
+      "published_at": "2026-12-14T15:00:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "7213455a54d0",
+      "category": "kr-tech",
+      "title_ko": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+      "title_orig": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+      "summary_bullets": [
+        "Kakao Tech에서 공개한 'AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분",
+        "카테고리 '국내 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "국내 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://tech.kakao.com/posts/854",
+      "source": "Kakao Tech",
+      "lang": "ko",
+      "tags": [
+        "kr-tech",
+        "ai",
+        "native",
+        "조직으로"
+      ],
+      "published_at": "2026-12-14T15:00:00Z",
+      "collected_at": "2026-12-15T08:22:19Z"
     },
     {
       "id": "c66494a85cb9",

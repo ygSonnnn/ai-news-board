@@ -5,8 +5,226 @@
     <link>https://ygsonnnn.github.io/ai-news-board/</link>
     <description>웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향의 한국어 핵심 요약 피드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:08:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:22:19 GMT</lastBuildDate>
     <atom:link href="https://ygsonnnn.github.io/ai-news-board/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[국내기술] 네이버가 양자내성암호(PQC)로 선제 전환해 온 과정</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-1f61e924bcc1</link>
+      <guid isPermaLink="false">ai-news-board:1f61e924bcc1</guid>
+      <category>kr-tech</category>
+      <pubDate>Tue, 15 Dec 2026 07:49:16 GMT</pubDate>
+      <description>• 미국 정부와 빅테크가 양자컴퓨터 및 AI의 위협에 대응하여 공개키 암호를 양자내성암호(PQC)로 조속히 전환할 것을 촉구하고 있습니다.
+• 네이버는 이미 2026년 1월부터 주요 서비스의 HTTPS 연결에 공통 플랫폼인 nFront를 통해 하이브리드 양자내성암호 키 교환을 적용해 오고 있습니다.
+• 현재 네이버 트래픽의 상당수가 양자내성암호 키 교환을 사용 중이며, 서비스 코드 수정 없이 지연 없이 안정적으로 운영되고 있습니다.
+시사점: 공통 인프라 플랫폼을 활용한 사전 아키텍처 설계가 급변하는 보안 위협과 표준 변화에 대한 신속한 대응을 가능하게 합니다.
+출처: NAVER D2 | 원문: https://d2.naver.com/helloworld/8385956 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-1f61e924bcc1</description>
+    </item>
+    <item>
+      <title>[스트리밍] PS5 시스템 소프트웨어 업데이트 버전 26.08-14.42.00 배포 시작</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-4affc49a35cf</link>
+      <guid isPermaLink="false">ai-news-board:4affc49a35cf</guid>
+      <category>streaming</category>
+      <pubDate>Tue, 15 Dec 2026 07:44:22 GMT</pubDate>
+      <description>• 소니인터랙티브엔터테인먼트가 PS5 시스템 소프트웨어 업데이트를 배포하기 시작했습니다.
+• 이번 업데이트의 버전은 26.08-14.42.00입니다.
+• 주요 내용은 시스템 소프트웨어의 보안 수정입니다.
+시사점: 보안 안정성 강화를 위해 PS5 시스템 소프트웨어의 최신 업데이트 적용이 필요합니다.
+출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/news/2164996.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-4affc49a35cf</description>
+    </item>
+    <item>
+      <title>[일본기술] COVESA VISS와 MongoDB를 활용한 트럭 플릿 모니터링 구현</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-face9abe6b60</link>
+      <guid isPermaLink="false">ai-news-board:face9abe6b60</guid>
+      <category>jp-tech</category>
+      <pubDate>Tue, 15 Dec 2026 07:36:28 GMT</pubDate>
+      <description>• VISS(Vehicle Information Service Specification) 표준을 활용한 차량 데이터 수집을 실습했습니다.
+• MongoDB를 데이터베이스로 사용하여 여러 대의 트럭 상태를 모니터링하는 샘플 애플리케이션을 로컬 환경에서 구동했습니다.
+• 커넥티드 카 및 물류 차량 관제 시스템 구축을 위한 아키텍처 구성 방법을 확인했습니다.
+시사점: VISS 표준과 NoSQL DB를 결합하면 커넥티드 차량의 대규모 텔레메트리 데이터를 유연하게 수집하고 모니터링할 수 있습니다.
+출처: Classmethod DevelopersIO | 원문: https://dev.classmethod.jp/articles/viss-fleet-monitoring-sample | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-face9abe6b60</description>
+    </item>
+    <item>
+      <title>[일본기술] 올해 개발합숙: 생성형 AI가 당연해진 풍경</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-2c48df5db965</link>
+      <guid isPermaLink="false">ai-news-board:2c48df5db965</guid>
+      <category>jp-tech</category>
+      <pubDate>Tue, 15 Dec 2026 07:11:14 GMT</pubDate>
+      <description>• URUMO Inc. 어드벤트 캘린더 2026의 15일 차 포스트입니다.
+• 지난해 참가자에 이어 올해는 운영위원으로 개발합숙에 참여했습니다.
+• 올해 개발합숙에서는 생성형 AI가 개발 과정에서 자연스럽고 당연하게 활용되었습니다.
+시사점: 개발합숙과 같은 집중 환경에서 생성형 AI의 활용이 이제 선택이 아닌 기본 워크플로우로 정착되었습니다.
+출처: 企業テックブログRSS (yamadashy) | 원문: https://zenn.dev/urumo_tech/articles/dadfee56a274cd | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-2c48df5db965</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] OpenAI의 Skydive, 실시간 컴퓨터 사용 속도를 10배~26배 향상</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-bfa939b7875d</link>
+      <guid isPermaLink="false">ai-news-board:bfa939b7875d</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Tue, 15 Dec 2026 07:03:53 GMT</pubDate>
+      <description>• Latent Space에서 공개한 '[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: December 14, 2026 — What changes when you and the model can use the same Mac at the same time?
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI의 컴퓨터 직접 제어 및 멀티태스킹 속도가 크게 향상됨에 따라 실무 자동화의 활용 범위가 한층 넓어질 것입니다.
+출처: Latent Space | 원문: https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-bfa939b7875d</description>
+    </item>
+    <item>
+      <title>[일본기술] Stripe 에러 메시지 문자열 비교로 인해 'jpy'가 'JPY'로 바뀌어 발생한 장애 회고</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-d90c6a04c15a</link>
+      <guid isPermaLink="false">ai-news-board:d90c6a04c15a</guid>
+      <category>jp-tech</category>
+      <pubDate>Tue, 15 Dec 2026 07:03:50 GMT</pubDate>
+      <description>• Stripe 결제 연동 시스템에서 에러 메시지의 문자열을 직접 비교하여 에러를 판정하고 있었다.
+• Stripe 내부 스펙 변경으로 인해 소문자 'jpy'가 대문자 'JPY'로 변경되면서 기존 에러 판정 로직이 오작동했다.
+• 문자열 매칭 방식의 취약성을 확인하고, 예외 코드나 객체 기반의 안전한 판정 방식으로 개선이 필요하다는 교훈을 얻었다.
+시사점: API 연동 시 가변적인 에러 메시지 문자열을 직접 비교하는 것은 취약하므로, 안정적인 에러 코드나 상태 기반의 판정 로직을 구축해야 합니다.
+출처: 企業テックブログRSS (yamadashy) | 원문: https://zenn.dev/lincwell_inc/articles/58f7473d9ef996 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-d90c6a04c15a</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] Avivi 소속 버튜버 '유메쿠이 제로'와 '가로', Avvy 11월 월간랭킹서 각 부문 1위 달성</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-67f2270a51dc</link>
+      <guid isPermaLink="false">ai-news-board:67f2270a51dc</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Tue, 15 Dec 2026 07:00:01 GMT</pubDate>
+      <description>• Avvy 제휴 커뮤니티형 사무소 'Avivi' 소속 버튜버들이 월간 랭킹에서 우수한 성과를 거뒀다.
+• '유메쿠이 제로'가 2026년 11월 Avvy 월간 랭킹에서 월간 에어 포인트 1위를 기록했다.
+• '가로'가 같은 랭킹에서 월간 코어 서포터 수 부문 1위를 차지했다.
+시사점: 커뮤니티 기반 버튜버 사무소 소속 크리에이터들이 팬덤 지표에서 두각을 나타내며 플랫폼 내 영향력을 입증하고 있습니다.
+출처: PR TIMES JP (버튜버 MCN) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE1McVBwdEk0MWlmVnpWcEMwT2p1SWRaTVRkUHZWZmdzZzh6czhfTHJKd3JvWUxha1pFMDJNcm9adlZMYUU0VHd3Z0ZvcmxtVlk3TURhZEY1Y3gyR0FTRTZhSlRYbV9XWkxhTEE | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-67f2270a51dc</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] 음원 사이트 mora, 연간 랭킹에 VTuber 부문 신설… 호시마치 스이세이가 곡 TOP3 독점</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-5e70148d13ac</link>
+      <guid isPermaLink="false">ai-news-board:5e70148d13ac</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Tue, 15 Dec 2026 06:43:00 GMT</pubDate>
+      <description>• 일본 음악 스트리밍 서비스 mora가 연간 랭킹에 새롭게 'VTuber 부문'을 신설함.
+• 호시마치 스이세이가 해당 부문의 곡 TOP3를 모두 독점하는 기력을 과시함.
+• VTuber 음악 콘텐츠의 시장 영향력과 인기가 주요 음원 플랫폼 집계에서도 입증됨.
+시사점: VTuber 음악 시장이 주류 음원 플랫폼에서 독자적인 카테고리로 자리 잡을 만큼 성장했음을 보여주는 사례입니다.
+출처: KAI-YOU (Google News) | 원문: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpQ1pKWjVkdFRLUzNLcUpNamhTOHlqUjBMaTJKOGtCZ1prOUJYcS1ZUEtqTXJkVWZlZ2dINTdZNElfeEtucWRIbw | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5e70148d13ac</description>
+    </item>
+    <item>
+      <title>[긱뉴스] 마이크로소프트, WinUI 홍보에 애플 앱 활용… 자사는 여전히 웹 기반 앱 주력</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-9e53cfe6927e</link>
+      <guid isPermaLink="false">ai-news-board:9e53cfe6927e</guid>
+      <category>geeknews</category>
+      <pubDate>Tue, 15 Dec 2026 06:41:54 GMT</pubDate>
+      <description>• 마이크로소프트가 WinUI 기반 네이티브 앱의 속도와 디자인을 홍보하는 영상에서 Apple Music, Apple TV, iCloud를 전면에 내세웠습니다.
+• 반면 Outlook, Teams, Weather, OneDrive, Clipchamp 등 자사의 주요 앱들은 여전히 WebView2 등 웹 기술에 의존하고 있습니다.
+• 새로운 Outlook과 Weather 앱은 기존 WinUI 기반 앱보다 훨씬 많은 RAM을 사용하는 것으로 나타났습니다.
+• 또한 Copilot은 기존 WinUI 네이티브 앱에서 Edge 전체 패키지가 포함된 웹 기반 버전으로 교체되었습니다.
+시사점: 네이티브 앱의 우수성을 홍보하는 마이크로소프트가 실제 자사 핵심 주력 앱에서는 개발 편의성과 크로스플랫폼을 이유로 웹 기술(WebView2)을 채택하며 리소스 사용량이 증가하는 아이러니를 보이고 있습니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=39039 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-9e53cfe6927e</description>
+    </item>
+    <item>
+      <title>[긱뉴스] 기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-c1f5947ac716</link>
+      <guid isPermaLink="false">ai-news-board:c1f5947ac716</guid>
+      <category>geeknews</category>
+      <pubDate>Tue, 15 Dec 2026 06:38:54 GMT</pubDate>
+      <description>• LLM으로 코드 작성 비용이 낮아졌음에도 많은 기업이 엉킨 코드에 저품질 코드를 더하고 있습니다.
+• 기술 부채 관리와 양보다 질을 중시하던 50년 넘은 소프트웨어 공학의 원칙들이 흔들리고 있습니다.
+• 무조건적인 속도와 보여주기식 생산성을 앞세우는 현재의 개발 관행이 문제로 지적됩니다.
+• 사람이 책임지고 방향을 잡아주지 않으면 AI 도입은 오히려 시스템 복잡성을 가중시킵니다.
+시사점: AI 시대에도 지속 가능한 소프트웨어 개발을 위해서는 50년간 축적된 공학적 원칙과 인간의 깊이 있는 판단이 필수적입니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=39038 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c1f5947ac716</description>
+    </item>
+    <item>
+      <title>[스트리밍] 라이브 스트리밍 플랫폼 17LIVE, 게스트 출연 이벤트 생중계 실시</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-02f2e74ed3a3</link>
+      <guid isPermaLink="false">ai-news-board:02f2e74ed3a3</guid>
+      <category>streaming</category>
+      <pubDate>Tue, 15 Dec 2026 06:23:49 GMT</pubDate>
+      <description>• 밧테리즈와 니헤이 유카가 게스트로 출연하는 이벤트가 '17LIVE'를 통해 생중계됩니다.
+• 이번 라이브 방송에서는 라이버와 일본 최초의 피클볼 메이저리거 간의 대결이 진행됩니다.
+• WEBザテレビジョン을 통해 관련 이벤트 소식이 보도되었습니다.
+시사점: 인플루언서와 이색 스포츠를 결합한 콘텐츠가 라이브 스트리밍 플랫폼의 시청자 참여를 이끌어내는 주요 요소로 활용되고 있습니다.
+출처: Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM) | 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBseURpN2pIa1JpSlAyQTctaGx2OUl1cW9pcDNWYmJzalRGdmJ3UTdKTjE1eVRJeW1ndW9TNkM0X015dlRkVXZ4eTdQYUd6Zw | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-02f2e74ed3a3</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] XREAL AURA 탑재 Android XR 업데이트, Google Photos 3D 감상 지원</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-d25d084bd00d</link>
+      <guid isPermaLink="false">ai-news-board:d25d084bd00d</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <description>• XREAL은 공식 계정을 통해 AR 글래스 'XREAL AURA'에 탑재된 Android XR의 소프트웨어 업데이트를 발표했습니다.
+• 이번 업데이트는 일상적인 사용성 개선을 중심으로 이루어집니다.
+• 새롭게 Google Photos의 3D 사진 및 영상 열람 기능을 지원합니다.
+시사점: AR 글래스 생태계에서 XR 플랫폼의 공간 컴퓨팅 및 3D 콘텐츠 접근성이 점차 확대되고 있습니다.
+출처: MoguLive | 원문: https://www.moguravr.com/xreal-aura-android-xr-software-update | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-d25d084bd00d</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] Meta Quest용 VR 액션 RPG 'Marrowdeep: Extraction Hunt' 발표</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-b1798951de8d</link>
+      <guid isPermaLink="false">ai-news-board:b1798951de8d</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <description>• 폴란드 인디게임 스튜디오 Deep Marrow Games가 Meta Quest용 신작 VR 게임 'Marrowdeep: Extraction Hunt'를 발표했다.
+• 이 게임은 적의 심장을 빼앗아 강해지는 요소를 담은 VR 액션 RPG 장르이다.
+• 얼리 액세스 출시 등이 예정되어 있으며 관련 정보가 공개되고 있다.
+시사점: Meta Quest 플랫폼을 타깃으로 하는 독창적인 콘셉트의 인디 VR 액션 RPG 개발이 활발히 진행 중입니다.
+출처: MoguLive | 원문: https://www.moguravr.com/deep-marrow-games-marrowdeep-extraction-hunt-quest | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-b1798951de8d</description>
+    </item>
+    <item>
+      <title>[스트리밍] 도시 생존 게임 'Frostpunk 2', 마지막 대형 DLC '사ージ' 배포 개시</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-676d53edacc5</link>
+      <guid isPermaLink="false">ai-news-board:676d53edacc5</guid>
+      <category>streaming</category>
+      <pubDate>Tue, 15 Dec 2026 05:34:35 GMT</pubDate>
+      <description>• 11비트 스튜디오가 도시 건설 생존 시뮬레이션 'Frostpunk 2'의 마지막 대형 DLC '사ージ(Surge)'를 출시했다.
+• 얼어붙은 북아메리카 대륙을 배경으로 발명가 니콜라 테슬라의 기술을 활용해 송전망을 구축하는 내용을 담고 있다.
+• 인류를 위협해 온 맹렬한 눈보라를 새로운 에너지원으로 전환하여 활용하는 플레이가 핵심이다.
+시사점: 인기 생존 시뮬레이터의 최종 대형 DLC를 통해 새로운 에너지 메커니즘과 서사적 완결성을 제공합니다.
+출처: 4Gamer.net | 원문: https://www.4gamer.net/games/589/G058901/20261215016 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-676d53edacc5</description>
+    </item>
+    <item>
+      <title>[스트리밍] [스트리밍 플랫폼] 「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-22b73140a97a</link>
+      <guid isPermaLink="false">ai-news-board:22b73140a97a</guid>
+      <category>streaming</category>
+      <pubDate>Tue, 15 Dec 2026 05:25:35 GMT</pubDate>
+      <description>• GAME Watch에서 공개한 '「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: ポケットペアは、モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld / パルワールド」のv1.1アップデート「Side by Side」の配信を開始した。
+• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/news/2164900.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-22b73140a97a</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] '모두의 AI' 서비스 첫날 접속 오류 딛고 정상화... 사용자 반응은 엇갈려</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-50e4eb0e9d76</link>
+      <guid isPermaLink="false">ai-news-board:50e4eb0e9d76</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Tue, 15 Dec 2026 05:23:53 GMT</pubDate>
+      <description>• 정부 및 관련 기관이 추진하는 '모두의 AI' 서비스가 출시 첫날 접속 오류를 겪었습니다.
+• 이후 시스템이 정상화되며 현재는 원활한 이용이 가능한 상태입니다.
+• 서비스 이용을 경험한 사용자들 사이에서는 기대와 우려가 섞인 다양한 의견이 나오고 있습니다.
+시사점: 초기 대규모 트래픽 대응과 안정성 확보가 공공 AI 서비스 성공의 핵심 과제임을 보여줍니다.
+출처: AI타임스 (Google News) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFBzc3Jmalg1aDI1T0lzcVZ3eVFTMmRpbkxfdHk3a1FvRmVjNDF4QVUtbmphalQ5czE3cTY2dE1zZUtCVW9YWExZRlo3N3hRbzczejVFM195bGctdTJ2aWVIY2ZfMWNlc0ZxY0E | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-50e4eb0e9d76</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] 앤트로픽, 한국과 일본에 첫 리셀러 도입… 국내 IT 3사 및 메가존 클로드 판매</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-36a0ecc1a77d</link>
+      <guid isPermaLink="false">ai-news-board:36a0ecc1a77d</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Tue, 15 Dec 2026 02:43:03 GMT</pubDate>
+      <description>• 앤트로픽이 한국과 일본 시장에 최초로 리셀러 파트너십을 도입했습니다.
+• 국내 주요 IT 서비스 3사와 메가존이 AI 모델 '클로드'의 판매를 맡게 됩니다.
+• 이번 조치를 통해 한·일 지역의 기업 고객들이 클로드 서비스를 보다 원활하게 도입할 수 있게 되었습니다.
+시사점: 글로벌 AI 기업들이 아시아 주요 거점인 한·일 시장에서 현지 파트너를 통한 B2B 영업망 구축에 속도를 내고 있습니다.
+출처: AI타임스 (Google News) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE9HVFFVVWpidjVJbWVFVnpQUmgzc0I5TFAwR28xengzY05GOFdtM3hoVm95aFF5eTRyVUlibHBFQkpVSDVmMjg3LWIwbVcya29DN25MVDRrdkVORzNwUVRrUXlyTURMNkhNRFE | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-36a0ecc1a77d</description>
+    </item>
+    <item>
+      <title>[국내기술] 같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-61414758e9cf</link>
+      <guid isPermaLink="false">ai-news-board:61414758e9cf</guid>
+      <category>kr-tech</category>
+      <pubDate>Tue, 15 Dec 2026 01:57:00 GMT</pubDate>
+      <description>• 리눅스 커널과 NAS가 파일의 열림 상태를 다르게 기억하여 발생한 2년묵은 NFS 타임아웃 문제를 추적하고 해결했습니다.
+• 밀리초(ms) 단위의 미세한 차이로 파일을 열고 닫을 때 발생하는 동기화 이슈를 분석했습니다.
+• 단 하나의 락(Lock) 메커니즘 도입을 통해 NFS 타임아웃 발생 건수를 0건으로 줄였습니다.
+시사점: 분산 파일 시스템 환경에서의 미묘한 타이밍 이슈는 철저한 커널 및 네트워크 동작 분석을 통해 해결할 수 있습니다.
+출처: Toss Tech | 원문: https://toss.tech/article/nfs-open-close-timeout | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-61414758e9cf</description>
+    </item>
     <item>
       <title>[일본기술] 보안을 강화하려다 오히려 운용이 막힌 이야기: 의존성 공급망 대책의 실패 록</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-8fd89b64699a</link>
@@ -152,6 +370,19 @@
 출처: 4Gamer.net | 원문: https://www.4gamer.net/games/421/G042182/20261214031 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-f9fd13ba9724</description>
     </item>
     <item>
+      <title>[웹×AI] sqlite-utils 4.4 릴리스: before_swap 콜백 기능 추가</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-a40257016a32</link>
+      <guid isPermaLink="false">ai-news-board:a40257016a32</guid>
+      <category>web-ai</category>
+      <pubDate>Mon, 14 Dec 2026 22:41:58 GMT</pubDate>
+      <description>• sqlite-utils 4.4 버전이 릴리스되었습니다.
+• table.transform()과 table.extract() 함수에 before_swap 콜백 기능이 새롭게 추가되었습니다.
+• 해당 기능은 데이터가 복사된 후 원본 테이블을 대체하기 전에 교체될 테이블을 검사하거나 수정할 수 있게 해줍니다.
+• 이 기능은 Datasette의 컬럼 추출 구현 중 엣지 케이스를 해결하기 위해 GPT-6.3 Astra의 제안으로 개발되었습니다.
+시사점: AI가 제안한 아이디어가 실제 오픈소스 데이터베이스 도구의 핵심 기능 개선으로 이어진 흥미로운 사례입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/14/sqlite-utils | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a40257016a32</description>
+    </item>
+    <item>
       <title>[AI 빅테크] "인간은 더 이상 지성의 중심이 아니다"...세계 최고 수학자의 지난 1년</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-9451667f0a85</link>
       <guid isPermaLink="false">ai-news-board:9451667f0a85</guid>
@@ -200,6 +431,18 @@
 출처: TechCrunch AI | 원문: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-3d2aa9220e1a</description>
     </item>
     <item>
+      <title>[AI 빅테크] [AI 대기업] Small AI models sharpen video on Windows PCs, even with limited bandwidth</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-109231b963fc</link>
+      <guid isPermaLink="false">ai-news-board:109231b963fc</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Mon, 14 Dec 2026 20:35:04 GMT</pubDate>
+      <description>• Microsoft AI Blog에서 공개한 'Small AI models sharpen video on Windows PCs, even with limited bandwidth' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source .
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Microsoft AI Blog | 원문: https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-109231b963fc</description>
+    </item>
+    <item>
       <title>[스트리밍] [스트리밍 플랫폼] Stake.us Halts New Registrations: What It Means for Kick Streamers - WIN.GG</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-5d332c6cf601</link>
       <guid isPermaLink="false">ai-news-board:5d332c6cf601</guid>
@@ -212,6 +455,30 @@
 출처: Google News (Twitch / Kick / Live) | 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE56T0Q1UHJ0MllxYnFBNC1ncFdyNDJXQzdGNnJObzJZN0drZDR5NnRZYmxxdGtvalAwNDhKRElLOGptY3VMVjZ1VFlaYldRMnczdE0zRnhVY2NmTHFBLUdMRWo0VkttdVowMm9TRXNFczE1QQ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5d332c6cf601</description>
     </item>
     <item>
+      <title>[웹×AI] OpenAI, 신규 프로젝트 'Skydive' 공개</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-db0dc8bb8f48</link>
+      <guid isPermaLink="false">ai-news-board:db0dc8bb8f48</guid>
+      <category>web-ai</category>
+      <pubDate>Mon, 14 Dec 2026 19:02:44 GMT</pubDate>
+      <description>• OpenAI가 공식 블로그를 통해 'Skydive'라는 이름의 신규 프로젝트를 발표했습니다.
+• 해당 발표는 개발자 및 업계 관계자들로부터 큰 주목을 받으며 높은 포인트를 기록했습니다.
+• 상세한 기술적 내용과 기능에 대해서는 지속적인 후속 논의가 이어지고 있습니다.
+시사점: OpenAI의 신규 행보는 향후 AI 생태계와 개발 도구 시장에 새로운 변화를 가져올 수 있으므로 주목할 필요가 있습니다.
+출처: Hacker News (100+) | 원문: https://openai.com/index/meet-skydive | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-db0dc8bb8f48</description>
+    </item>
+    <item>
+      <title>[웹×AI] AI가 인문학과 사회과학 논문 연구에 미칠 영향에 대한 주목</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-68dc811e5623</link>
+      <guid isPermaLink="false">ai-news-board:68dc811e5623</guid>
+      <category>web-ai</category>
+      <pubDate>Mon, 14 Dec 2026 18:25:33 GMT</pubDate>
+      <description>• 폴 그레이엄이 인문학과 사회과학 분야 논문들을 향한 AI의 영향력에 주목해야 한다고 언급했습니다.
+• 기술 및 AI 분야의 커뮤니티인 해커 뉴스에서 해당 발언을 두고 다양한 논의가 진행되었습니다.
+• 이 트윗은 학계 전반, 특히 비이공계 연구 방법론과 학술 생태계에 AI가 가져올 변화를 시사합니다.
+시사점: AI의 적용 범위가 이공계를 넘어 인문·사회과학 분야의 논문과 연구 방법론 혁신으로 확장될 가능성을 대비해야 합니다.
+출처: Hacker News (100+) | 원문: https://twitter.com/paulg/status/2132515722815316160 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-68dc811e5623</description>
+    </item>
+    <item>
       <title>[웹×AI] Show HN: Grad – 개발자를 위한 오픈소스 포스트 트레이닝 스택</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-6c2e4ad3655e</link>
       <guid isPermaLink="false">ai-news-board:6c2e4ad3655e</guid>
@@ -222,6 +489,18 @@
 • 프론티어 랩으로 전송되는 데이터를 줄이고 자체 데이터 기반으로 소형 모델의 성능을 최적화하는 것을 목표로 합니다.
 시사점: 프로덕션 데이터를 활용한 파인튜닝과 포스트 트레이닝을 자체 구축하려는 개발자에게 유용한 오픈소스 대안입니다.
 출처: Hacker News (100+) | 원문: https://github.com/gradiated/grad | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-6c2e4ad3655e</description>
+    </item>
+    <item>
+      <title>[웹×AI] [웹개발 × AI] Vercel Agent can now clean up Vercel Flags</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-11c19467314d</link>
+      <guid isPermaLink="false">ai-news-board:11c19467314d</guid>
+      <category>web-ai</category>
+      <pubDate>Mon, 14 Dec 2026 17:18:00 GMT</pubDate>
+      <description>• Vercel Blog에서 공개한 'Vercel Agent can now clean up Vercel Flags' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whet
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Vercel Blog | 원문: https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-11c19467314d</description>
     </item>
     <item>
       <title>[버튜버 MCN] 니지산지, '사건부 ~영하의 자장가~' 굿즈 및 낭독 보이스 판매 개시</title>
@@ -258,6 +537,30 @@
 • 행사는 2026년 12월 19일 토요일부터 포트나이트 내 전용 맵에서 진행된다.
 시사점: 인기 아티스트와 메타버스 플랫폼의 협업을 통한 가상 콘서트가 IP 확장과 글로벌 팬 접점 확대의 주요 수단으로 자리 잡고 있습니다.
 출처: PANORA | 원문: https://panora.tokyo/archives/166634 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-d2bb781eec0d</description>
+    </item>
+    <item>
+      <title>[국내기술] AI Native 조직으로 가는 길: 오늘의 문서가 내일 AI의 지식이 되기까지</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-562aa207696a</link>
+      <guid isPermaLink="false">ai-news-board:562aa207696a</guid>
+      <category>kr-tech</category>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description>• 카카오 테크에서 AI Native 조직으로 나아가기 위한 업무 프로세스 변경과 Knowledge Base 구축 과정을 소개합니다.
+• Knowledge Base 구축은 일반적인 시스템 구축과는 다른 고민과 접근 방식이 필요함을 설명합니다.
+• 조직 내에서 생성되는 문서들이 향후 AI의 핵심 지식으로 활용될 수 있는 기반을 다지는 로드맵을 공유합니다.
+시사점: AI Native 조직으로의 전환은 단순히 기술 도입을 넘어, 일상적인 문서화와 지식 관리 프로세스의 체계화에서 시작됩니다.
+출처: Kakao Tech | 원문: https://tech.kakao.com/posts/855 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-562aa207696a</description>
+    </item>
+    <item>
+      <title>[국내기술] AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-7213455a54d0</link>
+      <guid isPermaLink="false">ai-news-board:7213455a54d0</guid>
+      <category>kr-tech</category>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description>• Kakao Tech에서 공개한 'AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분
+• 카테고리 '국내 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 국내 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Kakao Tech | 원문: https://tech.kakao.com/posts/854 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-7213455a54d0</description>
     </item>
     <item>
       <title>[스트리밍] 80종 이상의 물고기가 등장하는 스킨다이빙 어업 SLG 'Spear Dive', Steam 출시</title>
@@ -306,309 +609,6 @@
 • 버추얼 콘텐츠 트렌드와 창작자들의 최신 제작 경향을 엿볼 수 있습니다.
 시사점: 다양한 버추얼 크리에이터들의 개성 있는 콘텐츠와 기술적 시도를 한눈에 파악할 수 있는 큐레이션입니다.
 출처: MoguLive | 원문: https://www.moguravr.com/vtuber-weekly-2026-12-14 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-0d4ceee2e74d</description>
-    </item>
-    <item>
-      <title>[스트리밍] 코에이 테크모, '삼국지' 시리즈 40주년 기념 BGM 음원 스트리밍 서비스 전격 공개</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-a2d5dedde7c3</link>
-      <guid isPermaLink="false">ai-news-board:a2d5dedde7c3</guid>
-      <category>streaming</category>
-      <pubDate>Mon, 14 Dec 2026 09:58:06 GMT</pubDate>
-      <description>• 코에이 테크모 게임스가 역사 시뮬레이션 '삼국지' 시리즈 출시 40주년을 기념하여 BGM 음원을 전격 공개했습니다.
-• Spotify와 Apple Music 등 주요 음악 스트리밍 서비스를 통해 음원을 감상할 수 있습니다.
-• 초대 '삼국지'부터 '삼국지 패도'까지 총 18개 작품의 BGM이 라인업에 포함되었습니다.
-시사점: 게임 지식재산권(IP)의 가치를 높이기 위해 추억의 OST를 디지털 스트리밍으로 확장하는 레트로 팬 공략 전략입니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/991/G999109/20261214030 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a2d5dedde7c3</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 버튜버 MCN ぶいすぽっ！(VSPO!), 스투리트 파이터 6 콜라보 온라인 복권 제1탄 출시</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ad3f3166e95d</link>
-      <guid isPermaLink="false">ai-news-board:ad3f3166e95d</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 09:56:31 GMT</pubDate>
-      <description>• Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 '「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 - Saiga NAK' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: 「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 Saiga NAK
-• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 버튜버 IP와 대세 격투게임 간의 콜라보레이션을 통해 팬덤을 타겟으로 한 굿즈 및 마케팅 활동이 활발히 전개되고 있습니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMijAFBVV95cUxQeE5YMFBjbzNxcGVWU3RrQ1g0aThsdjJhOWs4QWp1TG10NlFqQmYwRTVsZHV4alluV0ZqY2RTT0ladUZnWE9sYlVQUDNuZy1EZ3dXbXhUdlMzcE9lVWlKU0Nza01mX0otNE1lNXc4dUhndkRjZVpCOUV0UVlVTXR1SF9hY0p4T3VSOUI1ONIBkgFBVV95cUxQdGtTWF9PdTZtMmFONE00dGNCczh5OENGbzZ5VVAtWEtXZU5uN2R0RWxDTHNTZGhmczE5NVZ1YlN5VFNjd2dpbUU4WTRqVk44bnZZYWRJMjhDZUcyOFBtQkd0bE9nMzhiY2Q5aHlyV1dDeEdBVUZNNC1LelRQTXFBZ1FWa0ZyWnlfSThIQ1h4OEdXQQ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ad3f3166e95d</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 홀로라이브 주오후테이 라덴, 페리 여행 중 에도 시대 기타마에센과 해상 물류 역사 다뤄</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ac48122c9cf9</link>
-      <guid isPermaLink="false">ai-news-board:ac48122c9cf9</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 09:56:00 GMT</pubDate>
-      <description>• 홀로라이브 소속 버츄얼 유튜버 주오후테이 라덴이 페리를 이용한 선박 여행을 진행했습니다.
-• 라이브 방송을 통해 에도 시대부터 이어져 온 기타마에센과 해상 물류의 역사에 대해 깊이 있는 이야기를 전했습니다.
-• 문화 예술과 역사에 조명이 깊은 그녀의 특유의 매력을 살린 콘텐츠로 팬들의 주목을 받았습니다.
-시사점: 버츄얼 유튜버의 일상적 경험과 인문학적 지식이 결합된 방송 콘텐츠가 팬들에게 독특한 지적 즐거움을 제공합니다.
-출처: KAI-YOU (Google News) | 원문: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTc1ZjVTB2T3ViR3FPM2FRM1BVTE1taXRfaEtxZ056eGFpVm5KOXVJY2RaNWp0MEliTzljT3g1OEp5Rm43VjFzQQ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ac48122c9cf9</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] [버튜버 MCN] メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-bd57355d9803</link>
-      <guid isPermaLink="false">ai-news-board:bd57355d9803</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 09:22:04 GMT</pubDate>
-      <description>• PANORA에서 공개한 'メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: 横須賀市 ～VR空間で物語の世界に入り込む、新感覚の演劇が開幕！～ 横須賀市では、メタバースを活用した都市魅力の発信や観光PRを目的としたプロジェクト「メタバースヨコスカ」を推進しています。 この度、メタバースヨコスカ3 The post メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演 first appeared on PANORA .
-• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: PANORA | 원문: https://panora.tokyo/archives/166709 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-bd57355d9803</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] VTuber '히비 유토리'와 토야마현 후나하시촌이 협업, 디지털 탕찰 '오시유후다' 출시</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-837b4bcfe23e</link>
-      <guid isPermaLink="false">ai-news-board:837b4bcfe23e</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 09:20:22 GMT</pubDate>
-      <description>• 아루야무가 운영하는 NFT 판매 플랫폼 'TOKKEN'을 통해 VTuber 콜라보 상품이 판매를 시작했습니다.
-• 이번 협업은 토야마현 후나하시촌과의 제휴로 이루어졌습니다.
-• 입욕권이 포함된 디지털 탕찰인 '오시유후다'가 주요 상품으로 제공됩니다.
-시사점: 지자체와 VTuber의 협업을 통한 디지털 자산 및 로컬 관광 상품 연계 사례가 확대되고 있습니다.
-출처: PANORA | 원문: https://panora.tokyo/archives/166704 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-837b4bcfe23e</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] Brave group, 대만 대형 애니메이션 행사 '2027 타이베이 국제동만절' 최초 참가</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-fdc3b71050c7</link>
-      <guid isPermaLink="false">ai-news-board:fdc3b71050c7</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 08:12:28 GMT</pubDate>
-      <description>• Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 'Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI
-• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 버튜버 MCN의 글로벌 영토 확장과 해외 대형 이벤트 진출이 활발해지고 있습니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BSFJvcnNVZUk2dmhQejMwUU1XRkUtTkdJZUpwMVpUenpHMkt1Q3JsMjF3Vk9nVEswSzR0Qm1YRkpSOTdSWEZB | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-fdc3b71050c7</description>
-    </item>
-    <item>
-      <title>[스트리밍] 미연시 게임 '바니 가든', 12월 17일 긴급 생방송 실시 및 신정보 공개 예고</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-5a74c5bd1f92</link>
-      <guid isPermaLink="false">ai-news-board:5a74c5bd1f92</guid>
-      <category>streaming</category>
-      <pubDate>Mon, 14 Dec 2026 07:25:23 GMT</pubDate>
-      <description>• qureate사가 연애 어드벤처 게임 '바니 가든'의 공식 긴급 생방송을 12월 17일 20시에 진행한다고 발표했습니다.
-• 방송에는 카나 역의 호시야 미오와 엘리사 역의 슈토 시나가 출연할 예정입니다.
-• 이번 방송을 통해 게임과 관련된 특별한 신정보가 발표될 계획입니다.
-시사점: 인기 어드벤처 게임의 후속 정보 공개를 통해 팬들의 지속적인 참여와 커뮤니티 관심을 유지하는 마케팅 전략입니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/767/G076707/20261214019 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5a74c5bd1f92</description>
-    </item>
-    <item>
-      <title>[웹×AI] 에이전트 26개로 1인 회사를 운영하며 작성한 Claude Code 한국어 가이드</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ed0e1b22ec44</link>
-      <guid isPermaLink="false">ai-news-board:ed0e1b22ec44</guid>
-      <category>web-ai</category>
-      <pubDate>Mon, 14 Dec 2026 07:02:44 GMT</pubDate>
-      <description>• 사람 1명이 결재만 담당하고, 26개의 Claude Code 서브에이전트가 기획·코드·배포·스토어 제출을 분담하는 1인 앱 스튜디오 운영 사례입니다.
-• 실제 운영 과정에서 겪은 권한 제어, 보안 플러그인 충돌, 스크립트 오류 등 생생한 트러블슈팅 경험을 담고 있습니다.
-• 설치, 권한 모드, hooks, 서브에이전트 등 Claude Code 활용법을 공식 문서와 대조하며 7편의 한국어 가이드로 정리했습니다.
-시사점: AI 에이전트를 실무 개발과 운영의 주력으로 투입할 때 발생하는 권한 관리 및 보안 제약의 현실적인 인사이트를 얻을 수 있습니다.
-출처: GeekNews | 원문: https://news.hada.io/topic?id=38974 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ed0e1b22ec44</description>
-    </item>
-    <item>
-      <title>[웹×AI] 변호사 없는 민사소송 당사자를 위한 리티갠트 포털 개발</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-1a4760a4cbf6</link>
-      <guid isPermaLink="false">ai-news-board:1a4760a4cbf6</guid>
-      <category>web-ai</category>
-      <pubDate>Mon, 14 Dec 2026 06:33:08 GMT</pubDate>
-      <description>• Free Law Project가 미국 4개 주 법원과 협력하여 변호사 없는 소송 당사자를 돕는 'Litigant Portal'을 개발 중이다.
-• 미국 주 법원 민사사건의 75% 이상에서 적어도 한쪽 당사자에게 변호사가 없는 것으로 나타났다.
-• 포털은 법원 소속 전문가가 검토한 정보를 기반으로 사건 파악부터 서류 준비, 기한 관리 등을 안내한다.
-• 사용자는 단계별 가이드를 따르거나 AI 도우미를 통해 자신의 상황에 맞는 절차를 도움받을 수 있다.
-시사점: 법률 사각지대에 놓인 민사소송 당사자들을 위해 공신력 있는 정보와 AI 기술을 결합한 실효성 있는 접근법이다.
-출처: GeekNews | 원문: https://news.hada.io/topic?id=38973 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-1a4760a4cbf6</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] '모두의 AI' 서비스 15일 정식 출시</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-20280839bb04</link>
-      <guid isPermaLink="false">ai-news-board:20280839bb04</guid>
-      <category>ai-bigtech</category>
-      <pubDate>Mon, 14 Dec 2026 06:03:14 GMT</pubDate>
-      <description>• 보편적 AI 서비스 시대를 맞아 '모두의 AI'가 15일 정식 출격한다.
-• 일반 대중과 실무에서 쉽게 활용할 수 있는 AI 서비스 제공을 목표로 한다.
-• 이번 정식 출시를 통해 다양한 사용자층의 AI 접근성이 한층 높아질 것으로 기대된다.
-시사점: 보편적 AI 서비스의 확산은 대중의 기술 접근성을 높이고 다양한 산업군으로의 AI 활용을 가속화할 것입니다.
-출처: AI타임스 (Google News) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5ieWdQbjE3SmE3NjlSNTNRdUJKU1Zabkw1QTY0X211OFRhWHJXQTJWaWc4V2lsRzc2R252MmRjbzF5d2Z6NzJHaHRIdGFZMUp4NnBvVmxIR0JDX09XS3Z4OVFtWm5wOW9SMGc | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-20280839bb04</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 중고등학생의 '좋아하는 것'을 진로로 잇는 겨울 오픈캠퍼스 개최</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-03a809c65a1a</link>
-      <guid isPermaLink="false">ai-news-board:03a809c65a1a</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 05:00:01 GMT</pubDate>
-      <description>• 중고등학생을 대상으로 한 겨울 오픈캠퍼스가 개최되어 진로 탐색 기회를 제공합니다.
-• 2명의 VTuber가 온라인 라이브에 참여하여 행사의 흥미를 더합니다.
-• 총 6가지 종류의 다양한 체험 수업이 진행됩니다.
-시사점: 서브컬처와 엔터테인먼트 요소를 결합한 진로 체험 프로그램이 학생들의 참여를 이끌어내는 효과적인 접근이 되고 있습니다.
-출처: PR TIMES JP (버튜버 MCN) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5QYWptN1ktR0hoREh3WWhFc3RCMzJLekh1X18yRE5jVmFpR0lzdHVGMFBFbDFpWHF2R1hrX3V5dG0zZ3pid3FxUUNRaXFtTENvVjlrbW9YZEdGQWItcjFRQk5fUTlTcW9NblE | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-03a809c65a1a</description>
-    </item>
-    <item>
-      <title>[국내기술] 실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ea07f10a1810</link>
-      <guid isPermaLink="false">ai-news-board:ea07f10a1810</guid>
-      <category>kr-tech</category>
-      <pubDate>Mon, 14 Dec 2026 04:33:37 GMT</pubDate>
-      <description>• 네이버 사내 기술 교류 행사 NAVER Engineering Day 10th에서 발표된 세션 내용이 공개되었습니다.
-• 실사에 가까운 AI 인물을 생성하고 이를 활용해 긴 영상을 제작하기 위한 프롬프트 작성 방법을 다룹니다.
-• MCP Registry와 시각적 프롬프팅을 활용한 광고 이미지 및 영상 제작 기법을 공유합니다.
-시사점: AI를 활용한 실사풍 인물 생성 및 영상 제작 과정에서 MCP와 시각적 프롬프팅을 실무적으로 응용하는 방법을 파악할 수 있습니다.
-출처: NAVER D2 | 원문: https://d2.naver.com/helloworld/3951194 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ea07f10a1810</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] 마이크로소프트, AI끼리 사용하는 인간 미지의 언어에 대해 경고</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-78638cdbf4cd</link>
-      <guid isPermaLink="false">ai-news-board:78638cdbf4cd</guid>
-      <category>ai-bigtech</category>
-      <pubDate>Mon, 14 Dec 2026 04:14:34 GMT</pubDate>
-      <description>• 마이크로소프트가 인공지능(AI) 시스템 간의 소통 과정에서 발생하는 현상에 대해 경고했습니다.
-• AI 모델끼리 상호작용할 때 인간이 이해할 수 없는 독자적인 언어가 생성될 수 있음을 지적했습니다.
-• 이러한 현상은 AI 시스템의 투명성과 통제 가능성에 대한 우려를 높이고 있습니다.
-시사점: AI 간 자율 통신이 증가함에 따라 인간의 모니터링과 통제를 벗어나는 '블랙박스' 현상에 대한 대비책 마련이 시급합니다.
-출처: AI타임스 (Google News) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE9pM213Uk5ONC1kVjIwSzdaYWdaUjlTVHM0cG41dUQ2bXYwZDRVV0ctZnpra1VyQXJveEo4d2NNU2VZUm9ncjFfYjRWZS1SZ1F5RGxjenRxSFpxbXNnaGtDUmVrZmRsTFcyZ0E | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-78638cdbf4cd</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] Brave group, 대만 '2027 타이베이 국제 코믹 페스티벌' 첫 참가 발표</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-cc5e74349d5b</link>
-      <guid isPermaLink="false">ai-news-board:cc5e74349d5b</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 02:04:37 GMT</pubDate>
-      <description>• Brave group이 대만의 '2027 타이베이 국제 코믹 페스티벌'에 처음으로 참가합니다.
-• '이스포(VSPO!)'를 포함한 총 8개의 프로젝트 관련 200종 이상의 굿즈를 판매할 예정입니다.
-• 이번 참가를 통해 해외 팬들과의 접점을 넓히고 글로벌 시장 공략을 가속화합니다.
-시사점: 일본 주요 버튜버 MCN의 해외 오프라인 행사 진출과 굿즈 판매를 통한 글로벌 팬덤 확장 전략이 본격화되고 있습니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzRmVS1LX2x0ZDVWTFlwSmJwaXA1b3dsbWhDX1RFY1E0cEUzckYyMDBscmdPYjVWeWk5WnVrbFNVSHp0UEZYR1hBNXdOZ3Q3NDFtNEhBVkk5eUJiTlYyWHM0VUthTmtub2JLTlVB | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-cc5e74349d5b</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 세가 발 버튜버 유닛 '하이하피!!' 첫 3D 라이브 '초행복제' 12월 19일 무료 방송</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-2a021bf111f8</link>
-      <guid isPermaLink="false">ai-news-board:2a021bf111f8</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 02:04:00 GMT</pubDate>
-      <description>• 세가 소속 버튜버 유닛 '하이하피!!'가 첫 번째 3D 라이브 공연인 '초행복제'를 개최한다.
-• 해당 라이브는 오는 12월 19일 17시 30분에 무료로 생중계될 예정이다.
-• 성우 스기타 토모카즈가 '환수의 사자' 역할로 출연하여 기대를 모으고 있다.
-시사점: 게임 기업의 IP 확장 전략에서 버튜버 유닛의 3D 라이브와 유명 성우 기용이 팬덤 참여를 높이는 핵심 요소로 작용하고 있습니다.
-출처: PR TIMES JP (버튜버 MCN) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5fbVlkSThtcEpLeGY5T0d1aVBQcEFSMWRJUXFSZUlDWUM1VXlBNWhhbGx2eWl1Y3NtR2hUbXQtZDQzbUgxQXh1MlJTMGgzT1JUN0tNRFkxbGY5aHFsVDRnTmpnU2F5NWJXemc | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-2a021bf111f8</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 차세대 버추얼 e스포츠 프로젝트 'VSPO!'와 '스트리트 파이터 6'의 콜라보 온라인 뽑기 1탄 상품 공개</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-62dd330ffd82</link>
-      <guid isPermaLink="false">ai-news-board:62dd330ffd82</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Mon, 14 Dec 2026 02:00:02 GMT</pubDate>
-      <description>• 차세대 버추얼 e스포츠 프로젝트 'VSPO!'가 '스트리트 파이터 6'와의 콜라보레이션을 진행합니다.
-• 콜라보레이션 기념 온라인 뽑기(온라인 쿠지) 제1탄의 다양한 경품 라인업이 일제히 공개되었습니다.
-• 버튜버 IP와 인기 대전 격투 게임 간의 결합으로 팬들의 기대를 모으고 있습니다.
-시사점: 인기 버튜버 IP와 대형 대전 격투 게임의 콜라보를 통해 팬덤 대상의 굿즈 및 콘텐츠 비즈니스가 지속적으로 확장되고 있습니다.
-출처: PR TIMES JP (버튜버 MCN) | 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSVhrSGZ5WnNBTUpPSFpONy1qODZPYks1NkE5XzNkMXdjeU9PTGVsMmFnRU5MdFdBV3BYNkdINGhQZmdzRXRna2tDNWVxdjFVSngzX2loUGVkMklrTF9mU0FVczZIT2ZpN2c | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-62dd330ffd82</description>
-    </item>
-    <item>
-      <title>[웹×AI] EIMIBOOK: 글이 쓰이던 과정을 기록하고 재생하는 3D 서고</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-821570f6ac8a</link>
-      <guid isPermaLink="false">ai-news-board:821570f6ac8a</guid>
-      <category>web-ai</category>
-      <pubDate>Mon, 14 Dec 2026 01:54:02 GMT</pubDate>
-      <description>• AI가 1초 만에 글을 생성하는 시대에 역발상으로 인간의 글쓰기 과정을 기록하고 재생하는 플랫폼입니다.
-• 에디터에서 글을 작성하면 입력, 삭제, 멈춤 등 집필 과정 전체가 기록되며 독자에게 그대로 재현됩니다.
-• 총 집필 시간, 퇴고율, 고뇌의 흔적 등이 표시되며, 독자는 특정 순간에 '속삭임'을 남길 수 있습니다.
-• three.js 기반의 3D 공간으로 구현되었으며, 사람이 직접 썼음을 증명하는 진실의 인장 코드를 발급합니다.
-시사점: AI 시대에 결과물 중심의 콘텐츠를 넘어 창작 과정과 인간의 고뇌 자체를 기록하고 공유하는 새로운 형태의 디지털 서고입니다.
-출처: GeekNews | 원문: https://news.hada.io/topic?id=38960 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-821570f6ac8a</description>
-    </item>
-    <item>
-      <title>[국내기술] 당근 인바운드 트래픽 신뢰성 개선기: HAProxy, NLB, Istio 간 타임아웃 트러블슈팅</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ee5ef91b98a4</link>
-      <guid isPermaLink="false">ai-news-board:ee5ef91b98a4</guid>
-      <category>kr-tech</category>
-      <pubDate>Mon, 14 Dec 2026 01:52:14 GMT</pubDate>
-      <description>• 당근은 L7 로드밸런서인 HAProxy, AWS NLB, Istio Ingress Gateway를 거치는 인바운드 트래픽 경로를 운영합니다.
-• 특정 파드에서만 업스트림 요청 타임아웃이 발생하는 문제를 겪고 max-reuse 설정을 통해 증상을 완화했습니다.
-• 네트워크 및 프록시 환경에서 발생하는 복잡한 타임아웃 이슈를 분석하고 대응하는 과정을 공유합니다.
-시사점: 복잡한 마이크로서비스 인바운드 트래픽 경로에서 원인 불명의 타임아웃이 발생할 때, 연결 재사용 제한(max-reuse) 같은 방어적 조치가 임시 해결책으로 유용할 수 있습니다.
-출처: 당근 테크 블로그 | 원문: https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ee5ef91b98a4</description>
-    </item>
-    <item>
-      <title>[국내기술] 당근의 Inbound Traffic 안정성 향상기: HAProxy, NLB, Istio 구간 타임아웃 트러블슈팅</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-42b0c70d401e</link>
-      <guid isPermaLink="false">ai-news-board:42b0c70d401e</guid>
-      <category>kr-tech</category>
-      <pubDate>Mon, 14 Dec 2026 01:50:20 GMT</pubDate>
-      <description>• 당근은 HAProxy, NLB, Istio Ingress Gateway를 거쳐 Service Mesh로 유입되는 인프라 트래픽 경로를 운영하고 있습니다.
-• 호출하는 pod 중 하나에서만 gRPC 타임아웃이 발생하는 이슈에 대해 HAProxy의 max-reuse 옵션을 적용해 증상을 완화했습니다.
-• HAProxy와 Istio 간 60초 타임아웃 이슈는 NLB의 client IP preservation 설정으로 인한 4-tuple 충돌이 원인임을 분석해냈습니다.
-시사점: 복잡한 로드밸런서와 프록시 계층을 지나는 트래픽 경로에서는 client IP preservation 설정과 4-tuple 충돌 가능성을 면밀히 살펴봐야 합니다.
-출처: 당근 테크 블로그 | 원문: https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-42b0c70d401e</description>
-    </item>
-    <item>
-      <title>[웹×AI] 좋은 개발 도구에는 만든 사람의 개성이 묻어난다</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-eff0129c6c37</link>
-      <guid isPermaLink="false">ai-news-board:eff0129c6c37</guid>
-      <category>web-ai</category>
-      <pubDate>Mon, 14 Dec 2026 01:40:02 GMT</pubDate>
-      <description>• Ghostty와 Rex 같은 훌륭한 개발 도구는 작업을 방해하지 않으면서도 개발자의 안목과 철학을 드러냅니다.
-• AI 활용 프로젝트가 증가하면서 여러 터미널 세션을 관리하고 미완료 작업을 파악하는 일이 점차 중요해지고 있습니다.
-• Ghostty 개발자가 만든 Rex는 터미널 세션을 여러 기기에서 실시간 공유해 Mac과 iPhone 간 원활한 작업 연동을 지원합니다.
-시사점: 성공적인 개발자 도구는 개발자의 실제 작업 병목을 정확히 파악하고 이를 해결하는 독창적인 관점을 담아냅니다.
-출처: GeekNews | 원문: https://news.hada.io/topic?id=38958 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-eff0129c6c37</description>
-    </item>
-    <item>
-      <title>[웹×AI] Dropbear SSH 타이밍 공격 취약점(CVE-2026-146431)으로 ECDSA 개인키 유출 위험</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ef5dddef6885</link>
-      <guid isPermaLink="false">ai-news-board:ef5dddef6885</guid>
-      <category>web-ai</category>
-      <pubDate>Mon, 14 Dec 2026 00:31:21 GMT</pubDate>
-      <description>• Dropbear SSH에서 ECDSA 개인키를 탈취할 수 있는 타이밍 누출 취약점(CVE-2026-146431)이 발견되었습니다.
-• Hacker News에서 294점 이상의 주목을 받으며 보안 업계의 높은 관심을 받고 있습니다.
-• 정확한 타이밍 분석을 통해 암호화 키를 추출할 수 있어 신속한 패치 적용이 요구됩니다.
-시사점: 임베디드 및 경량 환경에서 널리 쓰이는 Dropbear SSH의 타이밍 취약점은 시스템 전체의 보안을 위협하므로 즉시 업데이트를 검토해야 합니다.
-출처: Hacker News (100+) | 원문: https://nvd.nist.gov/vuln/detail/cve-2026-146431 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ef5dddef6885</description>
-    </item>
-    <item>
-      <title>[웹×AI] AI 에이전트의 웹 작업 녹화를 돕는 shot-scraper video 기능 소개</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-c080168af431</link>
-      <guid isPermaLink="false">ai-news-board:c080168af431</guid>
-      <category>web-ai</category>
-      <pubDate>Sun, 13 Dec 2026 23:45:15 GMT</pubDate>
-      <description>• 시몬 윌리슨(Simon Willison)이 터미널에서 웹페이지 상호작용을 녹화하는 'shot-scraper video' 명령어를 공개했다.
-• 이 도구는 YAML 형식을 사용하여 웹사이트에서 수행할 일련의 동작을 정의하고 비디오로 기록한다.
-• 코딩 에이전트가 문법을 쉽게 학습하고 직접 비디오 제작 스크립트를 작성할 수 있도록 설계되었다.
-시사점: AI 에이전트가 웹 브라우징 및 자동화 작업을 시각적 비디오로 기록하고 검증하는 실용적인 워크플로우를 구축할 수 있습니다.
-출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/13/shot-scraper-video | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c080168af431</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] Niantic Spatial, 피지컬 AI용 파운데이션 모델 'Vega' 발표</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-fde9ce77d24b</link>
-      <guid isPermaLink="false">ai-news-board:fde9ce77d24b</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Sun, 13 Dec 2026 23:30:00 GMT</pubDate>
-      <description>• Mogura VR News와 MoguLive에서 한 주간의 주요 XR 뉴스를 정리하여 전달합니다.
-• Niantic Spatial이 피지컬 AI를 위한 새로운 기반 모델 'Vega'를 발표했습니다.
-• VR, AR, MR 및 메타버스 분야의 최신 동향을 주간 단위로 확인할 수 있습니다.
-시사점: 공간 컴퓨팅과 피지컬 AI의 융합이 가속화되면서 관련 파운데이션 모델 발표가 이어지고 있습니다.
-출처: MoguLive | 원문: https://www.moguravr.com/vr-ar-mr-weekly-2026-12-14 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-fde9ce77d24b</description>
-    </item>
-    <item>
-      <title>[웹×AI] OpenAI GPT-6.3 Astra의 놀라운 비디오 제작 및 3D 모델링 능력</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-36f69b9bba56</link>
-      <guid isPermaLink="false">ai-news-board:36f69b9bba56</guid>
-      <category>web-ai</category>
-      <pubDate>Sun, 13 Dec 2026 22:16:51 GMT</pubDate>
-      <description>• OpenAI의 새로운 GPT-6.3 Astra는 2D 및 3D 애니메이션과 모델링 작업에서 뛰어난 역량을 보여주고 있습니다.
-• Astra는 단독 영상 생성 모델 대신, 정적 이미지 생성과 C++ 코드로 커스텀 애니메이션 엔진을 직접 작성하는 방식을 사용합니다.
-• 실험 과정에서 C++, Python, JavaScript 코드를 조합해 유체 시뮬레이션과 그래픽 효과를 구현했습니다.
-• 음성 합성은 CMU Flite 엔진을 사용하고, 음악과 자막 역시 코드로 자동 생성하는 복잡한 파이프라인을 보여줍니다.
-시사점: 최신 AI 모델은 단순한 프롬프트 기반 생성을 넘어 직접 코드를 작성하고 시뮬레이션 엔진을 구축하는 방식으로 고도화된 미디어 콘텐츠를 만들어내고 있습니다.
-출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/13/astra-is-a-beast | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-36f69b9bba56</description>
-    </item>
-    <item>
-      <title>[스트리밍] Apple Arcade 추천: 요리와 식기 선택으로 식탁을 꾸미는 'Food Stylist - 디자인ゲーム+'</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-5516b09f8dd0</link>
-      <guid isPermaLink="false">ai-news-board:5516b09f8dd0</guid>
-      <category>streaming</category>
-      <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-      <description>• Apple Arcade의 추천 게임을 매월 특정일에 소개하는 연재 코너의 제92회 기사입니다.
-• 이번 회차에서는 요리를 담고 그릇을 골라 식탁을 다채롭게 꾸미는 'Food Stylist - 디자인게임+'를 소개합니다.
-• Apple Arcade는 200개 이상의 게임을 제공하며 본 연재를 통해 매회 하나의 추천 타이틀을 상세히 다룹니다.
-시사점: 단순한 게임 소개를 넘어 Apple Arcade 구독자에게 다양한 장르의 모바일 게임 경험을 환기시키는 큐레이션 콘텐츠입니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/066/G106608/20261211087 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5516b09f8dd0</description>
     </item>
   </channel>
 </rss>
