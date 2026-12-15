@@ -29,6 +29,8 @@
   --cat-bigtech-fg: #15803d;
   --cat-krtech-bg: #fef3c7;
   --cat-krtech-fg: #b45309;
+  --cat-jptech-bg: #e0f2fe;
+  --cat-jptech-fg: #0369a1;
 
   /* 동적 추가 주제용 자동 팔레트 (light) */
   --pal-0-bg: #e9f2ff;
@@ -84,6 +86,8 @@
   --cat-bigtech-fg: #6ee09b;
   --cat-krtech-bg: #382811;
   --cat-krtech-fg: #fbbf24;
+  --cat-jptech-bg: #122b3d;
+  --cat-jptech-fg: #7dd3fc;
 
   /* 동적 추가 주제용 자동 팔레트 (dark) */
   --pal-0-bg: #17253d;
@@ -561,6 +565,11 @@ input {
 .cat-badge--kr-tech {
   background-color: var(--cat-krtech-bg);
   color: var(--cat-krtech-fg);
+}
+
+.cat-badge--jp-tech {
+  background-color: var(--cat-jptech-bg);
+  color: var(--cat-jptech-fg);
 }
 
 .cat-badge--palette-0 { background-color: var(--pal-0-bg); color: var(--pal-0-fg); }

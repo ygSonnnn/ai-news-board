@@ -24,6 +24,7 @@
 | `vtuber-mcn` | 버튜버 MCN | COVER(홀로라이브), ANYCOLOR(니지산지), Brave group(VSPO!), 스텔라이브, 왁타버스/이세계아이돌 등 대형 MCN·IR·프로젝트 동향 |
 | `ai-bigtech` | AI 대기업 | OpenAI, Anthropic, Google DeepMind, Meta AI, xAI, Microsoft, NVIDIA 등 프론티어 모델·인프라·거시 동향 |
 | `kr-tech` | 국내 기술 | 토스 테크, 우아한형제들, 카카오 테크, 네이버 D2, LY Corp, 당근, 컬리 등 국내 빅테크 기술 블로그 실무 동향 |
+| `jp-tech` | 일본 기술 | LY Corp, CyberAgent, Mercari, DeNA, LayerX, ZOZO, Classmethod, Zenn 등 일본 IT 기업 테크 블로그 및 개발자 트렌드 |
 
 ## 디렉터리 구조
 
