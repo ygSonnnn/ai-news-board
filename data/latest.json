@@ -1,18 +1,514 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-15T08:22:19Z",
+  "updated_at": "2026-12-15T16:22:02Z",
   "counts": {
     "total": 200,
-    "web-ai": 48,
-    "streaming": 45,
-    "vtuber-mcn": 49,
-    "ai-bigtech": 41,
-    "kr-tech": 7,
-    "jp-tech": 8,
-    "geeknews": 2
+    "web-ai": 50,
+    "streaming": 38,
+    "vtuber-mcn": 46,
+    "ai-bigtech": 42,
+    "kr-tech": 8,
+    "jp-tech": 12,
+    "geeknews": 4
   },
   "items": [
+    {
+      "id": "e77b64fd4326",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "title_orig": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary_bullets": [
+        "GitHub Blog (Engineering)에서 공개한 'How GitHub Copilot Fusion can save energy on coding agent tasks' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agen",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "github",
+        "copilot",
+        "fusion"
+      ],
+      "published_at": "2026-12-15T16:00:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "b0322f4778df",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_orig": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary_bullets": [
+        "Hugging Face Blog에서 공개한 'Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "ash",
+        "drives",
+        "real"
+      ],
+      "published_at": "2026-12-15T15:47:52Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "a83e276b86e0",
+      "category": "ai-bigtech",
+      "title_ko": "견고하고 도메인에 적응하는 표 형식 파운데이션 모델 구축",
+      "title_orig": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary_bullets": [
+        "Hugging Face 블로그에서 IBM Research와 협력하여 개발한 표 형식 파운데이션 모델(RAD-TFM)을 소개했습니다.",
+        "다양한 도메인에서 표 데이터(Tabular Data)의 특성을 효과적으로 학습하고 일반화하는 방법을 다룹니다.",
+        "기존 머신러닝 방식에 비해 복잡한 비정형 표 구조에서도 강력한 성능과 도메인 적응력을 보여줍니다."
+      ],
+      "takeaway": "표 형식 데이터가 중심이 되는 금융, 의료 등 전통 산업군에서 파운데이션 모델의 활용도가 한층 높아질 것으로 기대됩니다.",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "파운데이션모델",
+        "머신러닝",
+        "ibm"
+      ],
+      "published_at": "2026-12-15T15:13:08Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "3ab3767b19a2",
+      "category": "ai-bigtech",
+      "title_ko": "엔비디아, 대중국 AI 칩 선적 일시 중단 보도",
+      "title_orig": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary_bullets": [
+        "엔비디아가 미국 수출 통제 법상 판매가 허용된 칩을 포함해 일부 AI 칩의 중국 선적을 일시 중단했다고 보도되었습니다.",
+        "이번 조치는 현재의 규제 기준을 충족하는 제품임에도 불구하고 자발적으로 이루어진 것으로 알려졌습니다.",
+        "정확한 중단 배경과 향후 공급 재개 일정은 아직 공식적으로 확인되지 않았습니다."
+      ],
+      "takeaway": "미국의 대중국 수출 통제 법안이 유지되는 상황에서도 빅테크 기업들이 리스크 관리 차원에서 공급망 조정을 선제적으로 검토하고 있음을 시사합니다.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "nvidia",
+        "ai",
+        "수출통제",
+        "반도체"
+      ],
+      "published_at": "2026-12-15T15:11:14Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "ee0d53d44fb7",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] 聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ | GENDAのフィード",
+      "title_orig": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ | GENDAのフィード",
+      "summary_bullets": [
+        "企業テックブログRSS (yamadashy)에서 공개한 '聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ | GENDAのフィード' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。長年の経験で身についた判断は本人にとって当たり前すぎて、改めて説明しようとすると何から話せばよいか分からなくなります。白紙から書き出してもらうのは手間がかかりますし、自分の技を言葉にして渡すことに抵抗を感じる人もいるで",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "ai",
+        "agent",
+        "skill"
+      ],
+      "published_at": "2026-12-15T15:01:05Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "407502e85f98",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] Jira に埋もれた案件を自作ダッシュボードで可視化する | GENDAのフィード",
+      "title_orig": "Jira に埋もれた案件を自作ダッシュボードで可視化する | GENDAのフィード",
+      "summary_bullets": [
+        "企業テックブログRSS (yamadashy)에서 공개한 'Jira に埋もれた案件を自作ダッシュボードで可視化する | GENDAのフィード' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: この記事は、GENDA Advent Calendar 2026 シリーズ5 Day16 の記事です。 GENDA でエンジニアをしている satorun です。 私たちのプロダクトでは、チケット管理に 1 つの Jira プロジェクトを利用しています。日々の進捗管理は Jira だけで十分なのですが、複数のエピックにまたがるような大きな案件となると、全体像の把握が難しくなるという課題がありました",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://zenn.dev/genda_jp/articles/jira-epic-dashboard",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "jira",
+        "genda"
+      ],
+      "published_at": "2026-12-15T15:00:08Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "8ab900543df3",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] How scientists really use AI, according to new data",
+      "title_orig": "How scientists really use AI, according to new data",
+      "summary_bullets": [
+        "Google AI Blog에서 공개한 'How scientists really use AI, according to new data' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "scientists",
+        "really",
+        "use"
+      ],
+      "published_at": "2026-12-15T15:00:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "63427e3908ea",
+      "category": "geeknews",
+      "title_ko": "루프 엔지니어링의 원칙",
+      "title_orig": "루프 엔지니어링의 원칙",
+      "summary_bullets": [
+        "GeekNews에서 공개한 '루프 엔지니어링의 원칙' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 루프 엔지니어링 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함 각 루프에 하나의 측정 가능한 목적 을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함 배포 후 실제 사용량과 버그를 확인해 피드백 루프 를 완성해야 하며, 피드백이",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39053",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "루프",
+        "엔지니어링의",
+        "원칙"
+      ],
+      "published_at": "2026-12-15T14:44:14Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "8589b1ccf1fb",
+      "category": "jp-tech",
+      "title_ko": "PHPer 윈터 Meetup!에서 '취약성 대책은 범사철저' 발표",
+      "title_orig": "「脆弱性対策は凡事徹底」を PHPer ウィンター Meetup! で発表しました - Shin x Blog",
+      "summary_bullets": [
+        "2026년 12월 11일 온라인으로 개최된 'PHPer 윈터 Meetup!'에서 발표를 진행했다.",
+        "애플리케이션 자체의 취약성이 아닌 의존 패키지, 서버, 인프라 등 실행 기반의 취약성 대책을 다뤘다.",
+        "페치콘 Kansai 응원 릴레이 세션의 일환으로 관련 발표 자료와 내용을 블로그에 공유했다."
+      ],
+      "takeaway": "웹 애플리케이션 개발뿐만 아니라 인프라 및 의존 패키지 등 실행 기반 전반에 걸친 꾸준한 취약성 관리의 중요성을 강조합니다.",
+      "url": "https://blog.shin1x1.com/entry/vulnerability-phperwintermeetup2026",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "php",
+        "보안",
+        "이벤트"
+      ],
+      "published_at": "2026-12-15T14:33:13Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "69aac4126eb0",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Fragments: December 15",
+      "title_orig": "Fragments: December 15",
+      "summary_bullets": [
+        "Martin Fowler에서 공개한 'Fragments: December 15' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian per",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "fragments",
+        "december"
+      ],
+      "published_at": "2026-12-15T14:29:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "394b3521492f",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け",
+      "title_orig": "「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 任天堂は本日，情報番組「メトロイドラヴェナスDirect2027.1.7」を2027年1月7日23：00に配信すると発表した。番組では，1月28日発売予定の「メトロイドラヴェナス」について約15分にわたって紹介する。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/041/G104106/20261215046",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "direct",
+        "2027.1.7",
+        "2d"
+      ],
+      "published_at": "2026-12-15T14:17:03Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "2ad5d94f1e22",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
+      "title_orig": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
+      "summary_bullets": [
+        "Hatena Bookmark IT에서 공개한 'ターミナルを Rex に移管したら最高すぎた！ | ashunar0' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Rex. The magical, modern terminal. A terminal that makes every machine feel local, built by the makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows. www.superlogical.com Rex は、Ghostty の開発チームが作っているターミナルです。12 月 3",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://ashunar0.dev/posts/rex-terminal",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "rex",
+        "ashunar0"
+      ],
+      "published_at": "2026-12-15T14:03:45Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "173852ad1c79",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 【ニンダイ】任天堂、「メトロイド ラヴェナス」ダイレクトを1月7日配信",
+      "title_orig": "【ニンダイ】任天堂、「メトロイド ラヴェナス」ダイレクトを1月7日配信",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '【ニンダイ】任天堂、「メトロイド ラヴェナス」ダイレクトを1月7日配信' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 任天堂は、Nintendo Switch 2「メトロイド ラヴェナス」の番組「メトロイド ラヴェナス Direct 2027.1.7」を2027年1月7日23時より配信する。配信時間は約15分。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165111.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "game-watch-streaming"
+      ],
+      "published_at": "2026-12-15T13:59:56Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "0008d79a7134",
+      "category": "geeknews",
+      "title_ko": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+      "title_orig": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공) 테스트 환경 (단일 노트북) ROG Zephyrus G16 (Windows x64) RTX 5090 L",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39052",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "show",
+        "gn",
+        "qalt"
+      ],
+      "published_at": "2026-12-15T13:30:34Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "64bc1f4147eb",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」のデビュー記念グッズの販売が決定！ - ANYCOLOR株式会社",
+      "title_orig": "ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」のデビュー記念グッズの販売が決定！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」のデビュー記念グッズの販売が決定！ - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」のデビュー記念グッズの販売が決定！ ANYCOLOR株式会社",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZDhiMExwVWNDY2xKdnlRUXBZaWJSR0EyT2RLWElEUWlMTDdXQXFDckV4V3RuX3F3d3JRX3VWYzNuLV8xbjctMHY3SUp6bHBnSnJJ",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "anycolor",
+        "shics",
+        "ski"
+      ],
+      "published_at": "2026-12-15T11:41:40Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "69719191453f",
+      "category": "vtuber-mcn",
+      "title_ko": "ANYCOLOR, 신규 프로젝트 'SHICS' 시동",
+      "title_orig": "ANYCOLOR株式会社の新プロジェクト「SHICS」が始動 - PR TIMES",
+      "summary_bullets": [
+        "PR TIMES JP (버튜버 MCN)에서 공개한 'ANYCOLOR株式会社の新プロジェクト「SHICS」が始動 - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ANYCOLOR株式会社の新プロジェクト「SHICS」が始動 PR TIMES",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "ANYCOLOR의 신규 프로젝트 'SHICS'가 향후 버튜버 시장에 어떤 변화를 가져올지 주목할 필요가 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZ0ZON1p1UzRNNm5LdVZYaGJqUnRXZHdqY2trWll5SkctNFBfb0FZMUphWVdoZHJIalptY29CNk9jUUFsVjBRNHJCLWdKQWpaTTVORWQtYk1MdVVZNTRyaUVQRDdQZWpYdWc",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "anycolor",
+        "shics",
+        "버튜버"
+      ],
+      "published_at": "2026-12-15T11:34:08Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "2301ca5fe321",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] ANYCOLORの新プロジェクト「SHICS」よりデビューしたバーチャルボーイズグループ「SKI:PHIX」のファンクラブおよびメッセージアプリを開設 - PR TIMES",
+      "title_orig": "ANYCOLORの新プロジェクト「SHICS」よりデビューしたバーチャルボーイズグループ「SKI:PHIX」のファンクラブおよびメッセージアプリを開設 - PR TIMES",
+      "summary_bullets": [
+        "PR TIMES JP (버튜버 MCN)에서 공개한 'ANYCOLORの新プロジェクト「SHICS」よりデビューしたバーチャルボーイズグループ「SKI:PHIX」のファンクラブおよびメッセージアプリを開設 - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ANYCOLORの新プロジェクト「SHICS」よりデビューしたバーチャルボーイズグループ「SKI:PHIX」のファンクラブおよびメッセージアプリを開設 PR TIMES",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtU2lZWXZYU2wtVVZlaTdFSHJ6SExkREFUdzNFRGY3eDhXclZGNjIyN3RteHIxWUw4SDZlSU1HRmF5d01SVXhZVDVUd1dsaFZjNzg0WmlzQmJXTHlTUERSSEduTGxUYVpWU0E",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "anycolor",
+        "shics",
+        "ski"
+      ],
+      "published_at": "2026-12-15T11:30:01Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "7aa3f2dae152",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] にじさんじのANYCOLOR、新プロジェクト「SHICS」正式発表 第1弾グループ「SKI:PHIX」デビュー - KAI-YOU",
+      "title_orig": "にじさんじのANYCOLOR、新プロジェクト「SHICS」正式発表 第1弾グループ「SKI:PHIX」デビュー - KAI-YOU",
+      "summary_bullets": [
+        "KAI-YOU (Google News)에서 공개한 'にじさんじのANYCOLOR、新プロジェクト「SHICS」正式発表 第1弾グループ「SKI:PHIX」デビュー - KAI-YOU' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: にじさんじのANYCOLOR、新プロジェクト「SHICS」正式発表 第1弾グループ「SKI:PHIX」デビュー KAI-YOU",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xd24yN0hBaWxkUGFWZjNEM1hnRXJGanRRdzJVSXhCb202dGlVRjhuNVd6SmE5RXBIZ013TkluRWVQbklvdnlnaA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "anycolor",
+        "shics",
+        "ski"
+      ],
+      "published_at": "2026-12-15T11:30:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "034ab8cae137",
+      "category": "streaming",
+      "title_ko": "포격 지원 시뮬레이션 'IRON NEST', 북아프리카 배경 신규 확장팩 발표",
+      "title_orig": "「圧倒的に好評」の砲撃支援シミュレーション「IRON NEST」，北アフリカを舞台にした新たな拡張コンテンツを発表。2027年3月に配信予定",
+      "summary_bullets": [
+        "인디 개발자 NickTalmers와 Dominik Latos가 'IRON NEST: Heavy Turret Simulator'의 확장 콘텐츠 'NorthAfricanCampaign'을 발표했습니다.",
+        "이번 확장팩은 북아프리카를 무대로 총 10개의 미션을 제공할 예정입니다.",
+        "2027년 3월 배포를 목표로 하며 콘솔 버전과의 동시 출시도 추진하고 있습니다."
+      ],
+      "takeaway": "긍정적 평가를 받은 인디 시뮬레이션 게임이 신규 지역과 미션을 추가하며 콘텐츠 확장에 나섭니다.",
+      "url": "https://www.4gamer.net/games/017/G101791/20261215038",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "시뮬레이션",
+        "인디게임"
+      ],
+      "published_at": "2026-12-15T11:04:01Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "d1a547a54011",
+      "category": "streaming",
+      "title_ko": "귀멸의 칼날 신작 모바일 게임 '혈풍검극 로얄' 2027년 봄 출시 예정",
+      "title_orig": "「鬼滅の刃」の新作スマホゲーム「鬼滅の刃 血風剣戟モバイル」2027年春に配信決定！炭治郎たち鬼殺隊と鬼に分かれて戦う対人アクション",
+      "summary_bullets": [
+        "애니플렉스가 안드로이드와 iOS용 신작 혈풍검극 액션 게임 '귀멸의 칼날 혈풍검극 모바일'을 2027년 봄에 출시할 예정입니다.",
+        "귀살대와 오니 진영으로 나뉘어 전투를 벌이는 비대칭 대전 액션 게임 형식으로 제작됩니다.",
+        "기본 플레이는 무료이며, 아이템 과금(BM) 방식으로 서비스될 예정입니다."
+      ],
+      "takeaway": "IP 기반 대작 모바일 게임의 장기 개발 및 서비스 전략을 엿볼 수 있는 사례입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165058.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "귀멸의칼날",
+        "모바일게임",
+        "애니플렉스"
+      ],
+      "published_at": "2026-12-15T10:45:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "e654c94b325a",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "title_orig": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "summary_bullets": [
+        "PR TIMES JP (스트리밍 플랫폼)에서 공개한 'プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES PR TIMES",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcklXQmNjRHJoVlVXMTZ6bFRaQ1NsanNrUC1SOGk5bHdzbWdGQmNJNmJfcmZxOXZjamo1STB0SzdNV1k3eUxJc3daeHZfclJWeVJnT0RoZExJQmM2WTBoUjEtNDR6QlMyTGkxbm9qcUxvcmVYakg0R1Z6elREaXdlSFdn",
+      "source": "PR TIMES JP (스트리밍 플랫폼)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "pr",
+        "times"
+      ],
+      "published_at": "2026-12-15T10:40:02Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "62bf04b0d429",
+      "category": "kr-tech",
+      "title_ko": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "title_orig": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "summary_bullets": [
+        "Toss Tech에서 공개한 '폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
+        "카테고리 '국내 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "국내 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://toss.tech/article/securities-llm-gateway",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "kr-tech",
+        "폭발하는",
+        "수요를",
+        "감당하는"
+      ],
+      "published_at": "2026-12-15T08:29:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
     {
       "id": "1f61e924bcc1",
       "category": "kr-tech",
@@ -948,6 +1444,51 @@
       "collected_at": "2026-12-15T08:22:19Z"
     },
     {
+      "id": "5ef51183e5f1",
+      "category": "web-ai",
+      "title_ko": "클라우드프레임워크, AI 기반 공격 대응을 위한 개인정보 처리방침 및 계약 개정",
+      "title_orig": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary_bullets": [
+        "클라우드프레임워크가 AI 기반의 실시간 공격에 대응하기 위해 개인정보 처리방침과 이용 약관을 업데이트했습니다.",
+        "수 분 단위로 진화하는 현대의 AI 공격에 맞서 실시간 방어 체계를 강화하는 내용을 담고 있습니다.",
+        "고객과의 기존 개인정보 보호 약속을 엄격하게 유지하면서 새로운 방어 기능을 원활히 지원하도록 계약 내용을 명확히 했습니다."
+      ],
+      "takeaway": "AI 중심의 보안 위협이 고도화됨에 따라, 보안 플랫폼 역시 실시간 대응력 확보와 프라이버시 보호 기준 조율을 동시에 추진하는 추세입니다.",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "tags": [
+        "cloudflare",
+        "security",
+        "privacy"
+      ],
+      "published_at": "2026-12-14T17:16:25Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
+      "id": "66aa1a1d95e1",
+      "category": "web-ai",
+      "title_ko": "Vercel 테라폼(Terraform) 프로바이더, OIDC 토큰 교환 지원",
+      "title_orig": "Vercel Terraform provider supports OIDC token exchange",
+      "summary_bullets": [
+        "장기 지속형 Vercel API 토큰을 저장할 필요 없이 테라폼을 실행할 수 있습니다.",
+        "버전 5.32.1 이상부터 GitHub Actions 작업 등 워크로드에 발급된 OIDC 토큰을 단기 Vercel 액세스 토큰으로 교환하는 기능을 지원합니다.",
+        "Vercel CLI OIDC 정책을 생성하여 워크로드와 일치시키고 테라폼에 필요한 권한을 부여할 수 있습니다."
+      ],
+      "takeaway": "정적 API 토큰 관리의 보안 리스크를 줄이고, OIDC를 통해 CI/CD 파이프라인에서 더욱 안전한 인프라 배포가 가능해졌습니다.",
+      "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "terraform",
+        "oidc",
+        "devops"
+      ],
+      "published_at": "2026-12-14T16:49:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
+    },
+    {
       "id": "f68f40d174dd",
       "category": "vtuber-mcn",
       "title_ko": "니지산지, '사건부 ~영하의 자장가~' 굿즈 및 낭독 보이스 판매 개시",
@@ -1060,6 +1601,28 @@
       ],
       "published_at": "2026-12-14T15:00:00Z",
       "collected_at": "2026-12-15T08:22:19Z"
+    },
+    {
+      "id": "afa3a6258494",
+      "category": "web-ai",
+      "title_ko": "클라우드프레어, 프로그래머블 플로우 보호(Programmable Flow Protection) 정식 출시",
+      "title_orig": "Programmable Flow Protection is now generally available",
+      "summary_bullets": [
+        "Magic Transit을 위한 프로그래머블 플로우 보호(PFP) 기능이 정식 출시되었습니다.",
+        "pfp-verifier로 검증된 C 프로그램을 통해 맞춤형 UDP 트래픽 필터링이 가능합니다.",
+        "로컬 테스트와 PCAP 리플레이를 지원하며 게이밍, 미디어, QUIC, VPN용 규칙을 안전하게 배포할 수 있습니다."
+      ],
+      "takeaway": "복잡한 맞춤형 UDP 트래픽 보안과 필터링을 검증된 C 코드를 통해 네트워크 엣지에서 안전하게 처리할 수 있게 되었습니다.",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "tags": [
+        "cloudflare",
+        "security",
+        "network"
+      ],
+      "published_at": "2026-12-14T14:00:00Z",
+      "collected_at": "2026-12-15T16:22:02Z"
     },
     {
       "id": "c66494a85cb9",
@@ -3989,568 +4552,6 @@
         "미래전망"
       ],
       "published_at": "2026-12-11T16:00:03Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "29b2d71d44b8",
-      "category": "web-ai",
-      "title_ko": "AI 학습을 위한 기술 서적 및 논문 추천을 묻는 Ask HN",
-      "title_orig": "Ask HN: Technical books for learning AI?",
-      "summary_bullets": [
-        "Hacker News 커뮤니티에 AI 학습을 위한 기술 서적 추천을 요청하는 글이 게시되었습니다.",
-        "작성자는 특히 심도 있는 수학적 세부 사항을 다루는 책이나 논문을 원한다고 밝혔습니다.",
-        "해당 게시글은 266개 이상의 추천과 116개의 댓글을 모으며 큰 관심을 받았습니다."
-      ],
-      "takeaway": "단순 개론서를 넘어 수학적 원리와 수식을 깊이 파고드는 AI 전문 서적에 대한 개발자들의 수요가 높음을 보여줍니다.",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "인공지능",
-        "도서추천",
-        "머신러닝"
-      ],
-      "published_at": "2026-12-11T15:57:15Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "f1ec2fe81b07",
-      "category": "ai-bigtech",
-      "title_ko": "구글 딥마인드, CANOS-PST 및 CANOS-Switch로 전력망 혼잡 완화 기술 공개",
-      "title_orig": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch - Google DeepMind",
-      "summary_bullets": [
-        "구글 딥마인드가 전력망 혼잡 문제를 해결하기 위한 새로운 기술인 CANOS-PST와 CANOS-Switch를 발표했다.",
-        "급증하는 전력 수요 속에서 기존 전력망의 효율성을 높이고 제약을 완화하는 데 초점을 맞추고 있다.",
-        "AI 기반 최적화 기법을 활용해 전력망 운영의 안정성과 효율성을 동시에 개선하고자 한다."
-      ],
-      "takeaway": "재생에너지 확대와 AI 데이터센터로 인해 가중되는 전력망 부하 문제를 AI 기반 최적화 기술로 해결하려는 빅테크의 시도가 본격화되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdCcktHNGhObmN1UDRaNk10UF9zOGZ3LVRUMzBWUUt3Mlltb2NfMk53N2F5dUNWYWFOMjFrTkllRnRMNG9ZZmVoc1lFWjhIQnJXenl0a1ZYY1JwdDdlelBRRkthYjE3eEVTTzlmYXFjR2RQRkluUFVkUVFmZzE2THlhT0ttOWlGMXdjZjln",
-      "source": "Google DeepMind Blog (Google News)",
-      "lang": "en",
-      "tags": [
-        "구글딥마인드",
-        "전력망",
-        "인공지능",
-        "에너지"
-      ],
-      "published_at": "2026-12-11T15:02:06Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "efee1d4f8651",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話",
-      "title_orig": "採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 '採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: セガ フェイブが配信する、アーケード用ビデオゲームのコンテンツダウンロードシステム「ALL.Net P-ras MULTI バージョン3（オールネットプラスマルチ バージョン3）」(※以下「APM3」)の配信タイトルに、10月15日から新たに「M2ShotTriggers ARCADE（エムツーショットトリガーズ アーケード）」が加わった。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/interview/2160587.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "m2shottriggers",
-        "arcade",
-        "tiger"
-      ],
-      "published_at": "2026-12-11T15:00:00Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "7ca95df875c0",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] Easing power grid congestion",
-      "title_orig": "Easing power grid congestion",
-      "summary_bullets": [
-        "Google DeepMind Blog에서 공개한 'Easing power grid congestion' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "source": "Google DeepMind Blog",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "easing",
-        "power",
-        "grid"
-      ],
-      "published_at": "2026-12-11T14:59:34Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "fe9b7f0c5832",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン",
-      "title_orig": "「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン",
-      "summary_bullets": [
-        "PANORA에서 공개한 '「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ツインエンジンは12月11日、映画「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」を12月12日(土)0時に正式オープンすることを発表（VRChatワールドページ）。あわせて、「ツクヨミ」ワ The post 「超かぐや姫！」に登場する仮想空間・ツクヨミを再現した「VRツクヨミワールド」が12/12 0時に正式オープン first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/166545",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vr"
-      ],
-      "published_at": "2026-12-11T13:28:15Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "5f17a22cc169",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
-      "title_orig": "「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
-      "summary_bullets": [
-        "4Gamer.net에서 공개한 '「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: HoYoverseは本日（2026年12月11日），「崩壊：スターレイル」のVer.4.8「フィルムから来た旅人」を12月23日に配信すると発表した。「ゼンレスゾーンゼロ」とのコラボではエレンとアストラ・ヤオが参戦する。アストラ・ヤオとその育成素材はログインするだけで受け取れる。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.4gamer.net/games/599/G059954/20261211104",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "ver.4.8"
-      ],
-      "published_at": "2026-12-11T13:18:27Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "52a4592623f2",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】",
-      "title_orig": "スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 'スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: コトブキヤは、配信番組「アルカナディア5周年記念トークライブ」にてスマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」のプレイ映像を公開した。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2164256.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "gleam",
-        "gatherers"
-      ],
-      "published_at": "2026-12-11T13:01:21Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "7fac7a299d1f",
-      "category": "streaming",
-      "title_ko": "에어소프트 스포츠를 충실히 재현한 FPS 'Airsoft Online' Steam 얼리 액세스 출시",
-      "title_orig": "当たったらしっかりヒット宣言。エアソフトスポーツを忠実に再現したFPS「Airsoft Online」，Steamで配信開始",
-      "summary_bullets": [
-        "PixomniaStudio는 2026년 12월 10일 신작 'Airsoft Online'의 얼리 액세스 버전을 Steam에 출시했다.",
-        "이 게임은 개발자의 실제 경험과 세계 각국의 플레이 영상을 바탕으로 에어소프트 스포츠를 충실히 재현한 스포츠 FPS이다.",
-        "에어소프트 건을 활용한 슈팅 게임의 독특한 플레이 방식을 경험할 수 있다."
-      ],
-      "takeaway": "실제 에어소프트 경험과 글로벌 플레이어들의 연구를 바탕으로 한 틈새시장 공략형 스포츠 FPS 게임의 등장.",
-      "url": "https://www.4gamer.net/games/066/G106673/20261211097",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "fps",
-        "steam",
-        "에어소프트",
-        "얼리액세스"
-      ],
-      "published_at": "2026-12-11T11:43:52Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "c34a20ad2cf2",
-      "category": "vtuber-mcn",
-      "title_ko": "어벤져스: 두스데이, 홀로라이브와 함께하는 전국 5대 도시 상영회 및 애프터 토크 개최 결정",
-      "title_orig": "『アベンジャーズ／ドゥームズデイ』ホロライブと映画館にアッセンブル！ホロライブと一緒に楽しむ、上映会＆アフタートーク 全国５都市で開催決定！ | カバー株式会社のプレスリリース - PR TIMES",
-      "summary_bullets": [
-        "영화 '어벤져스: 두스데이'와 홀로라이브가 협업한 특별 상영회와 애프터 토크가 개최됩니다.",
-        "이번 행사는 일본 전국 5개 도시의 영화관에서 진행될 예정입니다.",
-        "홀로라이브 버튜버들과 팬들이 함께 영화를 관람하고 소통하는 자리가 마련됩니다."
-      ],
-      "takeaway": "IP 간의 경계를 넘어선 버튜버와 블록버스터 영화의 극장 제휴 마케팅이 오프라인 팬덤 참여를 확대하는 주요 전략으로 자리 잡고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjalVfUDB6ZGNUbWdxVU82ZjdUenNTNDkzUmtkLTZWYk5DVWxoRTZoVlR0UV9zSFlKa2k5TmhJNWFQQ2RkNFRDTWxoNmUwcEVhNVFQWHFhdTJ4UWxPelFFTFpNM09hcmIxN0E",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "홀로라이브",
-        "버튜버",
-        "어벤져스",
-        "콜라보"
-      ],
-      "published_at": "2026-12-11T11:21:10Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "2a95ae767e3b",
-      "category": "streaming",
-      "title_ko": "D2 메가텐, 12월 14일 20시부터 9주년 직전 방송 스트리밍 예고",
-      "title_orig": "「Ｄ2メガテン」，12月14日20時から「師走の9周年直前放送！」を配信",
-      "summary_bullets": [
-        "모바일 게임 'D2 Megami Tensei Liberation'이 9주년을 앞두고 특별 생방송을 진행합니다.",
-        "방송은 2026년 12월 14일 오후 8시부터 시작될 예정입니다.",
-        "9주년 관련 최신 정보와 다양한 업데이트 소식이 공개될 것으로 기대됩니다."
-      ],
-      "takeaway": "장수 모바일 게임의 주기적인 라이브 스트리밍은 유저 참여를 높이고 핵심 업데이트를 효과적으로 알리는 주요 채널입니다.",
-      "url": "https://www.4gamer.net/games/393/G039361/20261211093",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "d2메가텐",
-        "모바일게임",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-11T11:06:47Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "8a7f9f7cb0a9",
-      "category": "streaming",
-      "title_ko": "체인 크로니クル, 메인 스토리 '미래의 밀레니엄 II' 배포 개시",
-      "title_orig": "「チェンクロ」，メインストーリー「ミレニアムの未来II」の配信を開始",
-      "summary_bullets": [
-        "모바일 RPG '체인 크로니클'이 메인 스토리 '미래의 밀레니엄 II'의 배포를 시작했습니다.",
-        "이번 업데이트를 통해 새로운 스토리와 함께 게임 내 콘텐츠가 확장됩니다.",
-        "플레이어들은 새로운 에피소드를 통해 게임의 세계관을 더욱 깊이 즐길 수 있습니다."
-      ],
-      "takeaway": "장수 모바일 게임의 꾸준한 메인 스토리 업데이트는 기존 유저의 이탈을 방지하고 몰입도를 유지하는 핵심 전략입니다.",
-      "url": "https://www.4gamer.net/games/223/G022384/20261211090",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "체인크로니클",
-        "모바일게임",
-        "업데이트"
-      ],
-      "published_at": "2026-12-11T11:01:35Z",
-      "collected_at": "2026-12-13T02:37:15Z"
-    },
-    {
-      "id": "49557147eca3",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場",
-      "title_orig": "「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場",
-      "summary_bullets": [
-        "PANORA에서 공개한 '「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Helixes 小説家・西尾維新原作のアニメ「〈物語〉シリーズ」と、ホロライブ所属のVTuberユニット「秘密結社holoX」によるコラボレーション展示『X物語 -バツモノガタリ-』を、2027年1月3日（日）から1月 The post 「〈物語〉シリーズ」×「秘密結社holoX」体験型展示「X物語 -バツモノガタリ-」グッズ第3弾 特別ポスター・ジップアップパーカーなどが登場 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/166539",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "holox"
-      ],
-      "published_at": "2026-12-11T10:27:37Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "604f20558741",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース",
-      "title_orig": "7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース",
-      "summary_bullets": [
-        "PANORA에서 공개한 '7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 株式会社GENKI 株式会社GENKI（本社：東京都港区、代表取締役社長：⼤井基⾏）は、新音楽レーベルJOI MUSIC（ヨミ：ジェイオーアイミュージック）から､7人組バーチャルアイドルグループ「FouRTe Proje The post 7人組バーチャルアイドル・FouRTe Project、両A面シングルCD「Upside Down / RE:verse」を2/10リリース first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/166533",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "fourte",
-        "project",
-        "cd"
-      ],
-      "published_at": "2026-12-11T10:26:01Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "8896dadd122c",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE",
-      "title_orig": "mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE",
-      "summary_bullets": [
-        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 'mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) - Da-iCE' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: mellow-fan（旧:OPENREC.tv）「岩岡徹チャンネル」生配信 (徹) Da-iCE",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fMHJtbnRqQWlSYWVSaWJmbElBa2pEaERCRHFZeDJjQ2wzZUNKM05HUHJmcVVKYTEzWjNLckhRaGxJd0J0Q05PSHBVTTdiSVZhY3QtSXVoWlhqaU8z",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "mellow-fan",
-        "openrec.tv",
-        "da-ice"
-      ],
-      "published_at": "2026-12-11T10:17:27Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "927c9f4c4280",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー",
-      "title_orig": "声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー",
-      "summary_bullets": [
-        "MoguLive에서 공개한 '声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 2026年12月18日、声優VTuberプロジェクト「Theatre Role」から新ユニットVelvetteがデビューします。メンバーは花野井リサと榊かすみの2名。プロジェクトを展開するのは、声と物語を軸に活動するクリ […] The post 声優VTuberユニット「Velvette」花野井リサと榊かすみデビュー appeared first on Mogura VR .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.moguravr.com/theatre-role-velvette-debut",
-      "source": "MoguLive",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vtuber",
-        "velvette"
-      ],
-      "published_at": "2026-12-11T09:30:00Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "62f98589e623",
-      "category": "streaming",
-      "title_ko": "캡콤, '록맨' 시리즈 기념 방송서 신작 '록맨: 듀얼 오버라이드' 발매일 공개 예정",
-      "title_orig": "「ロックマン：デュアル オーバーライド」の発売日を発表へ。デジタル番組「Rockman Anniversary Special」，12月17日7：00に配信",
-      "summary_bullets": [
-        "캡콤은 록맨 시리즈 39주년 기념일에 맞춰 디지털 방송 'Rockman Anniversary Special'을 2026년 12월 17일 오전 7시에配信한다고 발표했습니다.",
-        "이번 방송을 통해 최신작인 '록맨: 듀얼 오버라이드'의 구체적인 발매일이 공개될 예정입니다.",
-        "팬들의 기대를 모으고 있는 시리즈 최신작의 출시 일정과 관련 정보가 이번 행사를 통해 베일을 벗습니다."
-      ],
-      "takeaway": "장수 IP의 신작 정보 공개 일정이 확정됨에 따라 팬들의 이목이 집중되는 중입니다.",
-      "url": "https://www.4gamer.net/games/968/G096894/20261211082",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "록맨",
-        "캡콤",
-        "게임",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-11T09:22:49Z",
-      "collected_at": "2026-12-13T02:37:15Z"
-    },
-    {
-      "id": "25705b6a7c72",
-      "category": "vtuber-mcn",
-      "title_ko": "커버 주식회사, '홀로라이브 우메다 윈터 스탬프랠리 2026' 개최 발표",
-      "title_orig": "ホロライブ 梅田ウインタースタンプラリー2026を開催！ - カバー株式会社",
-      "summary_bullets": [
-        "커버 주식회사가 홀로라이브와 연계된 '우메다 윈터 스탬프랠리 2026' 개최를 발표했습니다.",
-        "오프라인 지역 연계 이벤트를 통해 팬들에게 새로운 현장 참여 경험을 제공할 예정입니다.",
-        "상세한 일정과 참여 방법은 공식 채널을 통해 순차적으로 공개될 계획입니다."
-      ],
-      "takeaway": "버튜버 IP의 오프라인 지역 연계 이벤트는 팬덤 참여도를 높이고 지역 경제와의 시너지를 창출하는 중요한 전략입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbWZBRjlhUlFaaDRRR3lyb2pmYmZQWHFPUDN2RjBrNmFLcnFieWF0YVNqMVkyOW9UNlprUC1EVlozM2ZCN0s2MlZzNzZ3VUtCZW5xdmd1R2tZQQ",
-      "source": "COVER / Hololive 공식·IR (Google News)",
-      "lang": "ja",
-      "tags": [
-        "홀로라이브",
-        "버튜버",
-        "이벤트"
-      ],
-      "published_at": "2026-12-11T09:06:22Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "c7606aad0b87",
-      "category": "vtuber-mcn",
-      "title_ko": "홀로라이브 시시로 보탄, 약 24개 점포가 참여하는 '시시론 라멘 페스' 개최 발표",
-      "title_orig": "ホロライブ獅白ぼたん、約24店舗が集うラーメンフェス「ししろんのラーメンフェス」開催を発表",
-      "summary_bullets": [
-        "홀로라이브 소속 버튜버 시시로 보탄이 프로듀스하는 '시시론 라멘 페스' 개최가 발표되었습니다.",
-        "이번 이벤트는 2027년 2월 19일부터 이온몰 마쿠하리 신도심·도요사 공원에서 진행됩니다.",
-        "약 24개의 라멘 점포가 모이며, 입장료는 무료이고 음식과 굿즈 판매 등이 예정되어 있습니다."
-      ],
-      "takeaway": "버튜버 IP가 오프라인 대규모 미식 이벤트 및 지역 상권과 연계되는 확장 사례를 보여줍니다.",
-      "url": "https://www.moguravr.com/shishiro-botan-ramen-fes",
-      "source": "MoguLive",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "홀로라이브",
-        "시시로보탄",
-        "이벤트"
-      ],
-      "published_at": "2026-12-11T09:00:00Z",
-      "collected_at": "2026-12-13T02:37:15Z"
-    },
-    {
-      "id": "662f458f4b05",
-      "category": "web-ai",
-      "title_ko": "파이썬 JSON 라이브러리 orjson에서 패치되지 않은 치명적 취약점 발견",
-      "title_orig": "Unpatched critical vulnerabilities in orjson",
-      "summary_bullets": [
-        "보안 업체 Trail of Bits가 인기 파이썬 JSON 파싱 라이브러리인 orjson에서 치명적인 취약점을 발견했습니다.",
-        "메인테이너가 패치 버전을 출시하지 않아, 신뢰할 수 없는 소스의 JSON을 다루는 경우 즉각적인 조치가 필요합니다.",
-        "대응 방안으로 라이브러리를 완전히 제거하거나 새로 포크된 meteorjson으로 전환하는 것이 권장됩니다.",
-        "orjson은 vLLM, Streamlit, AutoGPT 등 수많은 유명 오픈소스에서 의존하고 있어 광범위한 영향이 우려됩니다."
-      ],
-      "takeaway": "메인테이너가 방치된 인기 오픈소스 라이브러리는 공급망 공격의 주요 표적이 되므로, 의존성 점검 및 대체재로의 마이그레이션 계획을 수립해야 합니다.",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "python",
-        "security",
-        "json",
-        "vulnerability"
-      ],
-      "published_at": "2026-12-11T08:30:19Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "c240c0d8dc3a",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売",
-      "title_orig": "「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 '「Forza Horizon 6」沖縄国際通りらしきスクショ公開！初の拡張DLCが2027年1月22日発売' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 2027年1月22日配信予定の「Forza Horizon 6」第1弾拡張コンテンツ「Forza Horizon 6: Racers Paradise」の公式画像およびトレーラーが公開された。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2164138.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "forza",
-        "horizon",
-        "dlc"
-      ],
-      "published_at": "2026-12-11T08:08:59Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "8cec0d86d6ee",
-      "category": "web-ai",
-      "title_ko": "[웹개발 × AI] The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "title_orig": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "summary_bullets": [
-        "Smashing Magazine에서 공개한 'The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work",
-        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences",
-      "source": "Smashing Magazine",
-      "lang": "en",
-      "tags": [
-        "web-ai",
-        "secret",
-        "of",
-        "tomorrow"
-      ],
-      "published_at": "2026-12-11T08:00:00Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "8f04cf795bab",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "title_orig": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "summary_bullets": [
-        "Anthropic News & Engineering (Google News)에서 공개한 'Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w",
-      "source": "Anthropic News & Engineering (Google News)",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "updating",
-        "alignment",
-        "ai"
-      ],
-      "published_at": "2026-12-11T07:22:11Z",
-      "collected_at": "2026-12-12T01:38:32Z"
-    },
-    {
-      "id": "08b3023136a3",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了",
-      "title_orig": "「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 '「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Cygames及びプラチナゲームズは、2027年配信予定のAndroid/iOS/PS（Steam）用リアルタイムタクティクスバトルRPG「ロストオーダー」において、開発体制の変更を発表した。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2164112.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "game-watch-streaming"
-      ],
-      "published_at": "2026-12-11T06:59:38Z",
-      "collected_at": "2026-12-12T14:12:41Z"
-    },
-    {
-      "id": "7c99397b366f",
-      "category": "streaming",
-      "title_ko": "테일즈 오브 지 어비스 리프라이즈 2027년 발매 결정",
-      "title_orig": "「テイルズ オブ ジ アビス リプライズ」2027年発売決定！ 刷新されたビジュアルやバトル、再構成されたシナリオで「ルークの冒険譚」が蘇る鈴木千尋さんとゆかなさんが登場するスペシャル番組の配信も決定",
-      "summary_bullets": [
-        "반다이 남코 엔터테인먼트가 RPG '테일즈 오브 지 어비스 리프라이즈'를 2027년에 발매한다고 공식 발표했다.",
-        "대응 플랫폼은 PS5, Xbox Series X|S, Nintendo Switch 2, Steam이다.",
-        "비주얼과 배틀이 쇄신되고 시나리오가 재구성되어 루크의 모험담이 새롭게 부활할 예정이다.",
-        "발매 결정과 함께 아나운스먼트 트레일러와 공식 사이트가 공개되었다."
-      ],
-      "takeaway": "명작 RPG의 리메이크를 통해 차세대 플랫폼 및 최신 환경에서 IP의 생명력을 연장하려는 시도입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2164082.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "게임",
-        "테일즈오브지어비스",
-        "반다이남코"
-      ],
-      "published_at": "2026-12-11T06:02:50Z",
-      "collected_at": "2026-12-12T14:16:10Z"
-    },
-    {
-      "id": "b1d31ed510a8",
-      "category": "streaming",
-      "title_ko": "다카쓰키 시장 vs 시마모토 정장 주장기 대국 제7국, 니코니코 생방송 중계 결정",
-      "title_orig": "高槻市長VS島本町長 中将棋対局 第7局 配信決定！スペシャルゲストに「将棋のまち高槻PR大使」つるの剛士さんが登場！1月11日15:30～ニコニコ生放送で配信！ - PONY CANYON NEWS",
-      "summary_bullets": [
-        "다카쓰키 시장과 시마모토 정장의 주장기 대국 제7국이 니코니코 생방송을 통해 중계됩니다.",
-        "특별 게스트로 '장기의 도시 다카쓰키 PR 대사'인 츠루노 타케시가 출연합니다.",
-        "방송은 1월 11일 오후 3시 30분부터 시작될 예정입니다."
-      ],
-      "takeaway": "지자체 단체장 간의 이색 대국과 대중문화 인사의 협업을 통해 지역 문화와 플랫폼 생태계의 관심을 높이는 좋은 사례입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GUzFuRjZsaEdOVU1JWEhEVUJVY1pjQjNncmQ3Nml2X0l6UVFfcUJtaFNfUVNXek9wcXg2dmpCMFZIdThkODJmOUxwWG1YTXA0Q1NUQXJrWQ",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "니코니코",
-        "스트리밍",
-        "장기",
-        "이벤트"
-      ],
-      "published_at": "2026-12-11T05:03:49Z",
       "collected_at": "2026-12-12T14:16:10Z"
     }
   ]
