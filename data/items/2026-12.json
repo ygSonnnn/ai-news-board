@@ -1,18 +1,521 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-16T10:02:30Z",
+  "updated_at": "2026-12-16T20:11:43Z",
   "counts": {
-    "total": 283,
-    "web-ai": 68,
-    "streaming": 62,
-    "vtuber-mcn": 61,
-    "ai-bigtech": 54,
+    "total": 308,
+    "web-ai": 73,
+    "streaming": 67,
+    "vtuber-mcn": 66,
+    "ai-bigtech": 58,
     "kr-tech": 10,
-    "jp-tech": 20,
-    "geeknews": 8
+    "jp-tech": 24,
+    "geeknews": 10
   },
   "items": [
+    {
+      "id": "e3010c50a3fa",
+      "category": "ai-bigtech",
+      "title_ko": "Sevii, Amazon Bedrock을 활용해 자율형 사이버 방어 에이전트 구축",
+      "title_orig": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "summary_bullets": [
+        "Sevii는 AWS 기반의 자율 방어 및 조치(ADR) 플랫폼을 구축했습니다.",
+        "Amazon Bedrock을 활용한 자율형 사이버 워리어 에이전트가 위협을 탐지, 조사, 조치합니다.",
+        "기사에서는 Sevii의 AWS 아키텍처와 고객 배포 사례, 보안 통제 방안을 소개합니다."
+      ],
+      "takeaway": "생성형 AI와 파운데이션 모델을 활용한 보안 자동화가 위협 대응 속도를 크게 높이고 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "amazon bedrock",
+        "cybersecurity",
+        "ai"
+      ],
+      "published_at": "2026-12-16T19:53:32Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "4f754e2a41a9",
+      "category": "ai-bigtech",
+      "title_ko": "구글, 교육용 검색에서 AI 요약 강제 적용 계획 철회",
+      "title_orig": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary_bullets": [
+        "구글이 미국 연방거래위원회(FTC)와의 합의에 따라 학교용 제품에서 AI 오버뷰 등의 기능을 강제하던 정책을 철회했다.",
+        "구글 교육 부문 부사장 크리스 필립스는 학교 관리자가 AI 기능이 없는 검색 버전을 선택할 수 있게 될 것이라고 밝혔다.",
+        "이번 조치는 교육 기관의 자율성을 존중하고 규제 당국의 압박에 대응하기 위한 조치로 풀이된다."
+      ],
+      "takeaway": "에드테크 및 AI 도입 과정에서 기관의 제어권과 사용자 선택권 보장이 규제 대응의 핵심 요소로 부각되고 있습니다.",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "google",
+        "ftc",
+        "ai",
+        "교육"
+      ],
+      "published_at": "2026-12-16T19:16:26Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "0250c15f796e",
+      "category": "streaming",
+      "title_ko": "트위캐스에서 RPG 쯔꾸르 제작 및 작업 방송 진행 중",
+      "title_orig": "ツイキャスにてRPGツクール制作配信中！ / RPGツクールでRPG作成しながら作業配信！ - Howl.Link",
+      "summary_bullets": [
+        "일본의 라이브 스트리밍 플랫폼 트위캐스(TwitCasting)에서 RPG 쯔꾸르를 활용한 게임 제작 방송이 진행되고 있습니다.",
+        "크리에이터가 직접 RPG를 만드는 과정을 실시간으로 공유하며 작업하는 형태의 방송입니다.",
+        "제작 과정과 작업 모습을 시청자와 소통하며 진행하는 콘텐츠로 주목받고 있습니다."
+      ],
+      "takeaway": "개발 과정을 실시간으로 공유하는 작업 방송은 시청자 참여를 높이고 크리에이터와 팬 간의 소통을 강화하는 효과적인 콘텐츠 방식입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93UGhJOUY5RXR3SV94cEd1OGRkMENpRTdXeUowNEpxU2cxR1VRbmlVUnAzcV8yRVdkOUsw",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "트위캐스",
+        "rpg쯔꾸르",
+        "스트리밍",
+        "게임개발"
+      ],
+      "published_at": "2026-12-16T18:48:13Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "7d6eb1fe070a",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] OpenAI thinks AI agents need to get simpler",
+      "title_orig": "OpenAI thinks AI agents need to get simpler",
+      "summary_bullets": [
+        "The Verge AI에서 공개한 'OpenAI thinks AI agents need to get simpler' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "openai",
+        "thinks",
+        "ai"
+      ],
+      "published_at": "2026-12-16T18:36:51Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "88f7264b3b52",
+      "category": "geeknews",
+      "title_ko": "Opensky: OpenAI OSOM(Operator)의 오픈소스 대안",
+      "title_orig": "Opensky - OpenAI Skydive의 오픈소스 대안",
+      "summary_bullets": [
+        "macOS, Windows, Linux를 지원하는 무료 오픈소스 AI 데스크톱 제어 에이전트입니다.",
+        "음성이나 텍스트로 앱 실행, 클릭, 스크롤, 텍스트 입력 등의 작업을 수행할 수 있습니다.",
+        "ChatGPT, Gemini Live 등의 클라우드 모델뿐만 아니라 Ollama와 Whisper를 통한 완전한 오프라인 실행을 지원합니다.",
+        "기본 명령은 API 키 없이 로컬에서 처리되며, 활성 창 내에서 새 스크린샷 전송 없이 버튼 위치를 식별할 수 있습니다."
+      ],
+      "takeaway": "클라우드 의존도를 낮추고 프라이버시를 강화한 로컬 AI 데스크톱 제어 도구의 오픈소스 대안이 주목받고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39128",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai에이전트",
+        "오픈소스",
+        "데스크톱자동화",
+        "ollama"
+      ],
+      "published_at": "2026-12-16T18:35:23Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "c4aba7cf29e6",
+      "category": "ai-bigtech",
+      "title_ko": "구글, 10억 달러 FTC 합의 이후 학교에서 검색 내 AI 기능 끌 수 있게 허용",
+      "title_orig": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary_bullets": [
+        "구글은 과거 AI와 검색이 너무 깊게 통합되어 있어 학교가 검색 접근성을 잃지 않고는 AI 기능을 비활성화할 수 없다고 주장했다.",
+        "미국 연방거래위원회(FTC)와의 10억 달러 규모 합의 이후 정책 변화가 이루어졌다.",
+        "이번 조치로 교육 기관들은 구글 검색 환경에서 AI 기능을 선택적으로 끌 수 있게 된다."
+      ],
+      "takeaway": "빅테크 기업의 규제 기관 합의가 교육용 제품의 기능 통제권과 서비스 설계 방식에 직접적인 변화를 이끌어내고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "google",
+        "ai",
+        "ftc",
+        "edtech"
+      ],
+      "published_at": "2026-12-16T17:39:53Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "908832b1804e",
+      "category": "geeknews",
+      "title_ko": "구글, 취약점 탐지부터 패치까지 수행하는 사이버 보안 AI 'Gemini Titanium' 공개",
+      "title_orig": "Gemini Titanium - 취약점 탐지부터 패치, 침투 테스트까지 수행하는 Google의 사이버 보안 AI 모델",
+      "summary_bullets": [
+        "구글이 고난도 보안 테스트를 수행하도록 설계된 사이버 보안 AI 모델 'Gemini Titanium'을 공개했습니다.",
+        "취약점 탐지, 악용 가능성 검증, 침투 테스트, 패치 등 7개 핵심 보안 영역을 지원합니다.",
+        "Chrome 보안팀의 Chromium 테스트에서 경쟁 모델 대비 5배 많은 검증된 취약점을 발견했습니다."
+      ],
+      "takeaway": "AI가 취약점 탐지를 넘어 패치와 리버스 엔지니어링까지 수행하며 사이버 보안 공방의 패러다임을 바꾸고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39125",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "보안",
+        "ai",
+        "구글"
+      ],
+      "published_at": "2026-12-16T17:38:54Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "59bc889e8b95",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] How to use evals to make GitHub Copilot more effective",
+      "title_orig": "How to use evals to make GitHub Copilot more effective",
+      "summary_bullets": [
+        "GitHub Blog (Engineering)에서 공개한 'How to use evals to make GitHub Copilot more effective' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "to",
+        "use",
+        "evals"
+      ],
+      "published_at": "2026-12-16T17:31:44Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "f30172a6e27e",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "title_orig": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 151 # Comments: 52",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "deepseek",
+        "flash",
+        "beats"
+      ],
+      "published_at": "2026-12-16T16:53:55Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "07f52b38b49e",
+      "category": "web-ai",
+      "title_ko": "RTX 4090 두 개로 온수를 데우고 AI를 구동하는 월 799달러 온수기",
+      "title_orig": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "summary_bullets": [
+        "두 개의 RTX 4090 그래픽카드를 활용해 샤워용 온수를 데우는 독특한 온수기가 등장했다.",
+        "해당 장비는 고성능 GPU 연산 능력을 제공하는 동시에 온수 가동을 위한 열에너지를 생산한다.",
+        "구독 모델 형식으로 월 799달러의 비용이 청구되는 제품이다."
+      ],
+      "takeaway": "고성능 GPU의 막대한 발열을 난방이나 온수 등 실생활 유틸리티로 활용하려는 독창적인 하드웨어 시도입니다.",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "gpu",
+        "rtx4090",
+        "하드웨어",
+        "ai"
+      ],
+      "published_at": "2026-12-16T16:24:50Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "0781896098a4",
+      "category": "jp-tech",
+      "title_ko": "공개 전 스캔으로 끝내지 않는 공개 리포지토리 보안 관리법",
+      "title_orig": "公開前のスキャンだけで終わらせない公開リポジトリの守り方：全履歴の確認から外からの書き込みの制限まで | GENDAのフィード",
+      "summary_bullets": [
+        "해커톤 출품 등을 위해 개인 GitHub에 공개 리포지토리를 생성하는 경우가 많다.",
+        "공개된 리포지토리는 외부 노출 기회가 많아 전체 Git 이력 확인 및 외부 쓰기 제한 등의 철저한 관리가 필요하다.",
+        "단순 공개 전 취약점 스캔을 넘어 지속적이고 종합적인 리포지토리 보안 대책이 요구된다."
+      ],
+      "takeaway": "공개 리포지토리는 해커톤 등 일회성 공개라 하더라도 전체 이력 관리와 외부 접근 통제를 포함한 엄격한 보안 대책이 필수적입니다.",
+      "url": "https://zenn.dev/genda_jp/articles/6895cecd66deb4",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "github",
+        "git",
+        "devsecops"
+      ],
+      "published_at": "2026-12-16T15:01:05Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "fc1cb3c17e99",
+      "category": "jp-tech",
+      "title_ko": "레코쵸크: AI를 활용한 murket 조사 업무 자동화 사례",
+      "title_orig": "murketの調査業務をAIに任せた話 | RecoChoku Engineering Blog",
+      "summary_bullets": [
+        "레코쵸크 엔지니어링 블로그에서 murket 관련 조사 업무를 AI에게 맡긴 경험을 공유했습니다.",
+        "사내 반복적이거나 시간이 소요되는 조사 프로세스에 생성형 AI를 도입했습니다.",
+        "AI 활용을 통해 업무 효율성을 높이고 수작업 부담을 줄인 과정을 설명합니다."
+      ],
+      "takeaway": "단순 반복적인 조사 업무에 AI를 도입함으로써 개발 및 운영 효율을 크게 개선할 수 있습니다.",
+      "url": "https://techblog.recochoku.jp/13606",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "업무자동화",
+        "일본테크블로그"
+      ],
+      "published_at": "2026-12-16T15:00:46Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "ddcb8c812406",
+      "category": "jp-tech",
+      "title_ko": "EU 디지털 옴니버스와 GDPR 개정 전망",
+      "title_orig": "The EU Digital Omnibus and the GDPR",
+      "summary_bullets": [
+        "EU는 디지털 경쟁력 유지를 위해 새로운 디지털 옴니버스 규제를 추진하고 있습니다.",
+        "이번 움직임은 2027년을 목표로 GDPR의 구체적인 작동 방식에 변화를 가져올 것으로 예상됩니다.",
+        "유럽 시장에서 활동하는 기업들은 규제 변화에 따른 컴플라이언스 대응 전략을 미리 점검해야 합니다."
+      ],
+      "takeaway": "2027년 예상되는 GDPR 메커니즘 변화는 유럽 진출 기업의 데이터 처리 및 규정 준수 전략에 직접적인 영향을 미칠 것입니다.",
+      "url": "https://dev.classmethod.jp/articles/Europes-attempt-to-stay-competitive-and-the-GDPR",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "gdpr",
+        "eu",
+        "보안법규",
+        "유럽"
+      ],
+      "published_at": "2026-12-16T14:44:00Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "e0b820f12fcf",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "title_orig": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "summary_bullets": [
+        "Cloudflare Blog에서 공개한 'You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "you",
+        "can",
+        "leak"
+      ],
+      "published_at": "2026-12-16T14:00:00Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "192e79fa7230",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] ホロライブ・鷹嶺ルイの初ソロライブ「REBELLION」、JOYSOUND「みるハコ」で1/17から配信",
+      "title_orig": "ホロライブ・鷹嶺ルイの初ソロライブ「REBELLION」、JOYSOUND「みるハコ」で1/17から配信",
+      "summary_bullets": [
+        "PANORA에서 공개한 'ホロライブ・鷹嶺ルイの初ソロライブ「REBELLION」、JOYSOUND「みるハコ」で1/17から配信' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 株式会社エクシング USEN＆U-NEXT GROUPの株式会社エクシングが展開する通信カラオケ「JOYSOUND」の映像視聴サービス「みるハコ」にて、女性VTuber グループ「ホロライブ」所属の「鷹嶺ルイ」が、12月 The post ホロライブ・鷹嶺ルイの初ソロライブ「REBELLION」、JOYSOUND「みるハコ」で1/17から配信 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/167008",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "rebellion",
+        "joysound"
+      ],
+      "published_at": "2026-12-16T13:17:34Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "2be383a1ee7a",
+      "category": "jp-tech",
+      "title_ko": "[re:Invent 2026] AWS Network Firewall 프록시로 송신 트래픽을 단계별로 제어하기",
+      "title_orig": "[レポート] AWS Network Firewall のプロキシで送信トラフィックを段階的に絞り込むビルダーセッション「Hands-on with the AWS Network Firewall proxy for secure egress」に参加してきました #SEC313 #AWSreInvent",
+      "summary_bullets": [
+        "AWS Network Firewall을 명시적 프로キシ로 활용해 프라이버시 워크로드의 송신 트래픽을 제어하는 빌더 세션에 참여했습니다.",
+        "프로기시를 통한 통신과 라우트를 통한 통신을 단 하나의 정책으로 관리하는 방법을 실습을 통해 체험했습니다.",
+        "안전한 에그레스(egress) 트래픽 관리를 위한 단계별 필터링 아키텍처를 다루었습니다."
+      ],
+      "takeaway": "클라우드 아키텍처에서 단일 정책으로 복수의 송신 경로를 효과적으로 통제할 수 있는 실무적 인사이트를 제공합니다.",
+      "url": "https://dev.classmethod.jp/articles/reinvent2026-report-sec313",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "networkfirewall",
+        "security",
+        "reinvent"
+      ],
+      "published_at": "2026-12-16T12:45:05Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "d08c627b8c58",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] アニメ風のかわいらしいキャラで戦う対戦FPS「WTF - Waifu Tactical Force」，デモ版をSteamで配信開始",
+      "title_orig": "アニメ風のかわいらしいキャラで戦う対戦FPS「WTF - Waifu Tactical Force」，デモ版をSteamで配信開始",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 'アニメ風のかわいらしいキャラで戦う対戦FPS「WTF - Waifu Tactical Force」，デモ版をSteamで配信開始' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ExtremelyNormalは本日（2026年12月16日），開発中の新作タイトル「WTF-WaifuTacticalForce」のデモ版をリリースした。本作は，アリーナを縦横無尽に移動しながら激しい銃撃戦を楽しめる，アニメ風グラフィックスが特徴の対戦FPSだ。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/919/G091902/20261216056",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "fps",
+        "wtf",
+        "waifu"
+      ],
+      "published_at": "2026-12-16T12:24:55Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "20e85541b603",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 타카네 루이 1st 라이브 영상, JOYSOUND '미루하코'를 통해 전국 노래방에 배포",
+      "title_orig": "「ホロライブ」所属 鷹嶺ルイ1stライブ映像を、JOYSOUND「みるハコ」で全国のカラオケルームに配信！限定グッズ付きチケットや直筆サイン入りグッズが当たるキャンペーンも開催！ - PR TIMES",
+      "summary_bullets": [
+        "홀로라이브 소속 타카네 루이의 첫 번째 라이브 영상이 JOYSOUND '미루하코' 서비스로 일본 전국 노래방에 배포된다.",
+        "한정 굿즈가 포함된 시청 티켓 판매와 함께 친필 사인 굿즈를 증정하는 추첨 캠페인이 개최된다.",
+        "팬들이 노래방의 대형 화면과 음향을 통해 라이브 현장감을 즐길 수 있는 기회를 제공한다."
+      ],
+      "takeaway": "버튜버 IP가 오프라인 엔터테인먼트 공간인 노래방 플랫폼과 결합하여 팬들에게 새로운 시청 경험과 굿즈 이벤트를 제공하는 효과적인 팬덤 마케팅 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRnV6d2hCNlkybU5fVnhoZXdseE1XUWd1ekoyMUc1UjEyVGMxVkQ1SUFQOWdBTlBVWUdPRXJEVTBRSW5KT0RJd0dPUXFBZERIdGVtb1h3aFltVkttUFRCUTN4c1UxeHNXM2c",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "홀로라이브",
+        "타카네루이",
+        "노래방"
+      ],
+      "published_at": "2026-12-16T12:00:02Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "188c947c5026",
+      "category": "streaming",
+      "title_ko": "인도 시니어 변호사 하리시 살베, 법정 라이브 스트리밍에 대한 우려 제기",
+      "title_orig": "'Kick The Cameras Out Of Courtrooms': Harish Salve Questions Live-Streaming Of Court Proceedings - LawBeat",
+      "summary_bullets": [
+        "인도의 저명한 변호사 하리시 살베가 법정 진행 상황의 라이브 스트리밍에 대해 의문을 제기했습니다.",
+        "그는 법원 내 카메라 방영이 미치는 영향과 부작용에 대한 우려를 표명했습니다.",
+        "이번 발언은 사법 절차의 생중계가 재판 과정에 미치는 실효성과 적절성에 대한 논의를 촉발하고 있습니다."
+      ],
+      "takeaway": "사법 정의의 투명성 제고를 위한 법정 스트리밍이 피고인과 재판부에 미치는 영향에 대한 신중한 검토가 요구됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnlSZ2Q2ZFlKdlBDVFhSWVR1aWYwWEZUWlVaeG9HbTVXV0kzMTZVVzdDdnVIZmg5c1RKTmx2N08yUC1Ld1FwWExrMzBBY0dOekM0NFJiSW1sT0pnYmZXT1UzOFQxWV9kVUEzZlM5eDBxcExBUzA3WDhDU2M5RjVWVlh2YXR0akphU2dMX1lNeFBXUWNBandXQWVfV0RxQnI2dGVDXzVGR1c3SXhnb2J5elE1VTdaR1NtTkU1RV9YOHVMVWozODcxdEVyZU_SAdIBQVVfeXFMT3AzNGRtRmhxSG5GUmtwaGRVd3Q1QzduZzNsaGJLTVQwZzN2UDFaYnNFMHNfdThJeWUtbGpTZFpDUHpuRm9mOFY3TnVLY0w0ZkhlZ1lDN1JsT0pRX2JzVVJpUnFQSUg5X2pFN2JTU2tlazlra3hUaVZVWmx0T2RlRHByUVhEd041Z2VIUFFiYl9neVlqWUd0b19yMmViY1BPOXlZOHZKSC16UWhRcy1LMHJBSTlKRUh3ZGk0S21seWthS3RyVFQ2SC1iOXd5S1g3ZnFn",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "법정",
+        "라이브스트리밍",
+        "스트리밍플랫폼",
+        "미디어"
+      ],
+      "published_at": "2026-12-16T11:50:20Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "17201db4718d",
+      "category": "streaming",
+      "title_ko": "모바일 게임 「프로세카」, 공식 생방송 「프로세카 방송국 #39」 12월 29일 배포 결정",
+      "title_orig": "「プロセカ」，「プロセカ放送局 #39」を12月29日に配信",
+      "summary_bullets": [
+        "모바일 리듬게임 '프로젝트 세카이 컬러풀 스테이지! feat. 하츠네 미쿠'의 공식 생방송 정보가 공개되었습니다.",
+        "이번 방송은 '프로세카 방송국 #39'라는 타이틀로 12월 29일에 진행될 예정입니다.",
+        "방송을 통해 게임 관련 최신 정보 및 향후 업데이트 내용 등이 전달될 것으로 기대됩니다."
+      ],
+      "takeaway": "인기 모바일 리듬게임의 정기 생방송 편성을 통해 유저 소통 및 지속적인 콘텐츠 환기를 도모하고 있습니다.",
+      "url": "https://www.4gamer.net/games/476/G047609/20261216046",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "프로세카",
+        "모바일게임",
+        "리듬게임",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-16T10:48:31Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "a3136b0ff1ab",
+      "category": "vtuber-mcn",
+      "title_ko": "네코마기 토로로, k4sen 등 '젠레스 존 제로' 버전 3.4 업데이트 기념 특별 생방송 진행",
+      "title_orig": "猫麦とろろ、k4senらが「ゼンレスゾーンゼロ」で「すごろく×レイド」に挑戦 12/18に特別生配信",
+      "summary_bullets": [
+        "UUUM 마케팅이 '젠레스 존 제로' Ver 3.4 업데이트 기념 특별 생방송 이벤트 개최를 발표했다.",
+        "네코마기 토로로와 k4sen 등 인기 크리에이터들이 출연해 게임 속 콘텐츠에 도전한다.",
+        "출연진들은 이번 방송을 통해 '주사위 놀이와 레이드' 조합의 콘텐츠를 선보일 예정이다."
+      ],
+      "takeaway": "대형 게임 업데이트와 인기 인플루언서를 결합한 마케팅 이벤트는 팬덤의 참여와 화제성을 극대화하는 효과적인 수단입니다.",
+      "url": "https://panora.tokyo/archives/166995",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "zenlesszonezero",
+        "uuum",
+        "event"
+      ],
+      "published_at": "2026-12-16T10:33:34Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "6503190353ab",
+      "category": "streaming",
+      "title_ko": "니코니코 생방송, 시오타 이키 생일 및 크리스마스 특집 방송 결정",
+      "title_orig": "【12月23日(水)21時～生放送】塩田一期のバースデー＆クリスマス特番がニコニコ生放送にて放送決定！高橋健介・小西成弥がゲストとして生出演！ - PR TIMES",
+      "summary_bullets": [
+        "시오타 이키의 생일 및 크리스마스 특집 생방송이 12월 23일 21시에 니코니코 생방송에서 진행됩니다.",
+        "이번 방송에는 게스트로 타카하시 켄스케와 코니시 세이야가 생출연할 예정입니다.",
+        "팬들과 함께 기념일과 크리스마스를 축하하는 다양한 프로그램이 송출될 예정입니다."
+      ],
+      "takeaway": "플랫폼의 라이브 스트리밍 기능을 활용한 팬 커뮤니티 중심의 이벤트성 콘텐츠 운영 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83VlpvRkd0aXY1ekNsaUJJLTRZMWR4NUZacGNHWTd3ZmRnN3MzcWx1VzR4LUFxZS1yeFJ6cGp5bDR6ZExwZzZGRzBOaEpBZUlDeFFVZVdrV0NZbC1Eb1AzRGh4b1l6cmJMZmc",
+      "source": "PR TIMES JP (스트리밍 플랫폼)",
+      "lang": "ja",
+      "tags": [
+        "스트리밍",
+        "니코니코",
+        "이벤트"
+      ],
+      "published_at": "2026-12-16T10:31:06Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
     {
       "id": "ba5010ab3a31",
       "category": "streaming",
@@ -280,6 +783,30 @@
       "collected_at": "2026-12-16T10:02:30Z"
     },
     {
+      "id": "446681ef8c5e",
+      "category": "web-ai",
+      "title_ko": "Vercel, 내구성이 강화된 AI SDK HarnessAgent v2 출시",
+      "title_orig": "HarnessAgent v2 adds durable execution",
+      "summary_bullets": [
+        "HarnessAgent v2가 내구성 있는 실행(durable execution)에 대한 네이티브 지원을 추가하여 출시되었습니다.",
+        "안정적인 백엔드를 통해 에이전트 실행이 충돌 및 일시적 오류에서 복구되며 프로세스 간 세션 유지가 가능합니다.",
+        "Claude Code, Codex, OpenCode 등을 위한 어댑터와 설정 가능한 ToolLoopAgent 기반의 새로운 AI SDK 하네스를 포함합니다.",
+        "멀티테넌시, MCP 서버 설정, 내장 도구 승인, 워크스페이스 신뢰 정책 등의 새로운 기능이 추가되었습니다."
+      ],
+      "takeaway": "AI 에이전트 개발 시 내구성(Durability)과 프로세스 간 세션 제어가 중요해짐에 따라 실무 도입 안정성이 한층 높아졌습니다.",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai-sdk",
+        "agent",
+        "web-ai"
+      ],
+      "published_at": "2026-12-16T07:00:00Z",
+      "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
       "id": "642aa79de85a",
       "category": "streaming",
       "title_ko": "니코니코 생방송 스트리머들의 이색 합동 방송 이벤트 개최",
@@ -300,6 +827,28 @@
       ],
       "published_at": "2026-12-16T06:35:30Z",
       "collected_at": "2026-12-16T10:02:30Z"
+    },
+    {
+      "id": "d47d2817026b",
+      "category": "vtuber-mcn",
+      "title_ko": "아이돌 버튜버 그룹 '라비파레!!', 2027년 첫 리얼 라이브 'Dragon Derby' 개최 발표",
+      "title_orig": "会いに行けるアイドルVTuber「らびぱれ!!」、2027年初のリアルライブ「Dragon Derby」を1月9日（土）に開催！一般チケット販売中 - PR TIMES",
+      "summary_bullets": [
+        "아이돌 버튜버 그룹 '라비파레!!'가 2027년 첫 번째 리얼 라이브 'Dragon Derby'를 1월 9일(토)에 개최한다.",
+        "현재 일반 티켓 판매가 진행 중이며 팬들의 기대를 모으고 있다.",
+        "오프라인 콘서트를 통해 팬들과 직접 소통하는 아이돌 콘셉트의 버튜버 활동을 강화하고 있다."
+      ],
+      "takeaway": "버튜버 IP의 수익 모델이 온라인 스트리밍을 넘어 대규모 오프라인 리얼 라이브 콘서트 중심으로 확장되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcUMzdkUxeUZKNVUwTWdOVTdxWENWbDV3UDI3QWItaWp2V0VXM3gtSDhZY0lLa0VzU0FZWjJRNlpXVFkxMkxGT0dEV0FjNU5YS29ERUpVQUhDaTdTTkdJWkYwemJ6TmNXZkE",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "라이브",
+        "mcn"
+      ],
+      "published_at": "2026-12-16T06:32:15Z",
+      "collected_at": "2026-12-16T20:11:43Z"
     },
     {
       "id": "32a636f25d0e",
@@ -819,6 +1368,28 @@
       ],
       "published_at": "2026-12-16T02:10:39Z",
       "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "79e12e2bf57e",
+      "category": "vtuber-mcn",
+      "title_ko": "ANYCOLOR, 음악 중심의 새로운 버튜버 프로젝트 'SHICS' 시동",
+      "title_orig": "ANYCOLOR、音楽主軸の新プロジェクト「SHICS」始動を発表",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 음악을 주축으로 하는 신규 프로젝트 'SHICS'를 발표했습니다.",
+        "프로젝트의 첫 번째 소속 그룹으로 4인조 버추얼 보이그룹 'SKI:PHIX'가 데뷔했습니다.",
+        "새로운 프로젝트를 통해 버추얼 음악 콘텐츠 분야의 확장을 노리고 있습니다."
+      ],
+      "takeaway": "ANYCOLOR가 기존 버튜버 사업을 넘어 음악 장르에 특화된 신규 프로젝트를 통해 IP 다각화를 시도하고 있습니다.",
+      "url": "https://www.moguravr.com/anycolor-new-project-shics-skiphix-debut",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "anycolor",
+        "버튜버",
+        "mcn"
+      ],
+      "published_at": "2026-12-16T02:00:00Z",
+      "collected_at": "2026-12-16T20:11:43Z"
     },
     {
       "id": "b15104217f6b",
