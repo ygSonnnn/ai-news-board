@@ -1,18 +1,576 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-15T16:22:02Z",
+  "updated_at": "2026-12-16T04:58:08Z",
   "counts": {
-    "total": 233,
-    "web-ai": 58,
-    "streaming": 52,
-    "vtuber-mcn": 53,
-    "ai-bigtech": 46,
-    "kr-tech": 8,
-    "jp-tech": 12,
-    "geeknews": 4
+    "total": 258,
+    "web-ai": 63,
+    "streaming": 57,
+    "vtuber-mcn": 57,
+    "ai-bigtech": 50,
+    "kr-tech": 9,
+    "jp-tech": 16,
+    "geeknews": 6
   },
   "items": [
+    {
+      "id": "32a636f25d0e",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] 福岡Tech LT大忘年会 2026 イベントレポート",
+      "title_orig": "福岡Tech LT大忘年会 2026 イベントレポート",
+      "summary_bullets": [
+        "Money Forward Developers에서 공개한 '福岡Tech LT大忘年会 2026 イベントレポート' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: はじめに こんにちは！クラウド経費 ガーディアングループのしまむーです。 2026年12月10日、マネーフォワード福岡開発拠点にて「福岡Tech LT大忘年会2026」が開催されました！ 昨年に続いての開催となった今回も、満員御礼！多くの方にお集まりいただき、とても賑やかな大忘年会となりました。当日の様子を、写真とともに振り返っていきます。 moneyforward.connpass.com 個性豊かなLTが盛りだくさん！ 今回のLT募",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://moneyforward-dev.jp/entry/2026/12/16/fukuoka-tech-lt-party-in-2026",
+      "source": "Money Forward Developers",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "tech",
+        "lt"
+      ],
+      "published_at": "2026-12-16T06:00:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "4f7bb513baf3",
+      "category": "streaming",
+      "title_ko": "ABEMA, 학원 러브코미디 애니메이션 '딸기 100%' 전화 무료 일괄 방송 결정",
+      "title_orig": "ABEMA、学園ラブコメアニメ「いちご100％」の全話無料一挙放送を12月16日16時から実施放送後1週間の無料配信も実施",
+      "summary_bullets": [
+        "일본 스트리밍 플랫폼 ABEMA가 애니메이션 '딸기 100%' 전화 무료 일괄 방송을 실시합니다.",
+        "이번 일괄 방송은 약 4년 만에 진행되는 이벤트로 12월 16일 16시부터 시작됩니다.",
+        "방송 종료 후에도 1주일 동안 무료로 시청할 수 있는 기간이 제공됩니다."
+      ],
+      "takeaway": "구작 인기 애니메이션의 무료 일괄 방송과 제한적 다시보기 제공은 플랫폼 체류 시간 증대에 효과적인 전략입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165294.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "abema",
+        "애니메이션",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-16T04:43:46Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "03165d81e52b",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 石見銀山、普段は入れない坑道の奥をVRで体験 「石見銀山フェス」を名古屋・栄で12/26・27開催",
+      "title_orig": "石見銀山、普段は入れない坑道の奥をVRで体験 「石見銀山フェス」を名古屋・栄で12/26・27開催",
+      "summary_bullets": [
+        "PANORA에서 공개한 '石見銀山、普段は入れない坑道の奥をVRで体験 「石見銀山フェス」を名古屋・栄で12/26・27開催' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 島根県 島根県大田市にある石見銀山は、来年2027年に世界遺産登録20周年、発見500年を迎えます。その記念事業として名古屋市・栄で石見銀山の歴史や魅力を体験できるイベントを開催します。当日は学芸員による解説も行います The post 石見銀山、普段は入れない坑道の奥をVRで体験 「石見銀山フェス」を名古屋・栄で12/26・27開催 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166908",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vr"
+      ],
+      "published_at": "2026-12-16T04:42:44Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "5d88a7249303",
+      "category": "ai-bigtech",
+      "title_ko": "메타, 왓츠앱에서 인스팅트 퇴출 후 인도에 뮤즈 출시",
+      "title_orig": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary_bullets": [
+        "메타가 인도 시장에 새로운 앱인 뮤즈를 출시했습니다.",
+        "뮤즈 앱은 출시 시점에 인도에서 iOS 기기 전용으로만 제공됩니다.",
+        "이번 출시는 왓츠앱에서 인스팅트가 퇴출된 이후 이루어졌습니다."
+      ],
+      "takeaway": "메타가 인도 모바일 시장에서 새로운 서비스 포트폴리오를 구축하며 플랫폼 전략에 변화를 주고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "메타",
+        "인도",
+        "모바일앱",
+        "ios"
+      ],
+      "published_at": "2026-12-16T03:42:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "3c6b858ad175",
+      "category": "jp-tech",
+      "title_ko": "초보자를 위한 Snowflake의 특징, 기능 및 AI 활용법 소개",
+      "title_orig": "【初心者向け】Snowflakeの特徴・機能及びAIの活用 | truestarテックブログのフィード",
+      "summary_bullets": [
+        "truestar Advent Calendar 2026의 16일 차 기고글입니다.",
+        "초보자의 시각에서 Snowflake의 핵심 특징과 기능을 알기 쉽게 설명합니다.",
+        "Snowflake 환경에서의 AI 활용 방안에 대해서도 다룹니다."
+      ],
+      "takeaway": "데이터 웨어하우스 입문자가 Snowflake의 기본 기능과 AI 연계 가능성을 파악하기 좋은 기초 가이드입니다.",
+      "url": "https://zenn.dev/truestar/articles/7d73c66046d550",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "snowflake",
+        "데이터",
+        "ai"
+      ],
+      "published_at": "2026-12-16T03:41:04Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "e007c4438275",
+      "category": "geeknews",
+      "title_ko": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+      "title_orig": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+      "summary_bullets": [
+        "GeekNews에서 공개한 '브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회 하고 온라인 쇼핑몰에서 Pix 결제를 요청 할 수 있게 됨 개방형 표준 MCP 를 지원하는 ChatGPT, Claude, Grok Bot 등과 연결할 수 있으며, 요금제와 플랫폼 등에 따라 이용 가능 여부가 달라짐 AI는 결제 요청만 준비하며, 사용자가 설정한 건별/일일 한도 이내라도 모든 결제를 Nubank 앱에서 직접 승",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39095",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "브라질",
+        "nubank",
+        "ai"
+      ],
+      "published_at": "2026-12-16T03:32:52Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "31608e8a1488",
+      "category": "jp-tech",
+      "title_ko": "업무 개선을 1년간 담당하며 깨달은 소중한 세 가지 교훈",
+      "title_orig": "業務改善に1年間携わって気づいた、大切な3つのこと | URUMO開発ブログのフィード",
+      "summary_bullets": [
+        "URUMO 주식회사 플랫폼개발부에서 소매업용 제품 개발 및 사내 업무 개선을 담당한 1년간의 회고입니다.",
+        "업무 자동화와 시스템 개발 등 다양한 개선 활동을 진행했습니다.",
+        "단순한 기술력만으로는 업무 개선을 성공적으로 이끌기 어렵다는 점을 실감했습니다."
+      ],
+      "takeaway": "사내 업무 개선 프로젝트의 성공은 기술력뿐만 아니라 현업과의 소통과 종합적인 접근 방식을 필요로 합니다.",
+      "url": "https://zenn.dev/urumo_tech/articles/5cd07557177e7a",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "업무개선",
+        "개발문화",
+        "회고"
+      ],
+      "published_at": "2026-12-16T03:31:03Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "73d788a8b39c",
+      "category": "jp-tech",
+      "title_ko": "프로그래밍 무경험 세무사의 AI 업무툴 자작, 그리고 월 100시간의 '보수 지옥'",
+      "title_orig": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+      "summary_bullets": [
+        "프로그래밍 경험이 없는 세무사가 앤스로픽의 AI 코딩 도구 'Claude Code'를 이용해 회계 처리 시스템을 약 1개월 만에 자작했습니다.",
+        "통장과 영수증으로 仕訳(전표) 데이터를 만드는 시스템 구축에는 성공했으나, 운영 후 7월 한 달 동안만 변경 이력이 81건에 달하는 등 유지보수의 어려움을 겪었습니다.",
+        "비전문가가 AI를 활용해 빠르게 소프트웨어를 개발할 수 있게 되었지만, 지속 가능한 운영과 유지보수라는 새로운 과제가 대두되었습니다."
+      ],
+      "takeaway": "AI를 통한 누구나 가능한 소프트웨어 개발 시대가 열렸으나, 비즈니스 환경 변화에 따른 유지보수 역량과 관리 체계의 중요성이 커지고 있습니다.",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "claude",
+        "개발",
+        "업무자동화"
+      ],
+      "published_at": "2026-12-16T03:27:51Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "ed846f256912",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 츠노마키 와타메의 '하바나이' 4주년 기념 책 12월 16일 발매",
+      "title_orig": "ホロライブ・角巻わための「はばない」4周年記念本が12/16発売 聖地巡礼マップや本人インタビューを収録",
+      "summary_bullets": [
+        "포플라사가 홀로라이브 소속 츠노마키 와타메의 '츠노마키 와타메의 Have a nice day! 4th anniversary BOOK'을 12월 16일에 발매한다.",
+        "이번 기념 책에는 성지 순례 맵과 본인 인터뷰 등 다양한 콘텐츠가 수록된다.",
+        "팬들을 위한 기념비적인 서적으로 관련 정보가 PANORA를 통해 공개되었다."
+      ],
+      "takeaway": "버튜버 IP의 미디어 믹스와 굿즈 확장 전략이 단행본 형태로 가속화되고 있습니다.",
+      "url": "https://panora.tokyo/archives/166881",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "출판"
+      ],
+      "published_at": "2026-12-16T03:04:25Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "fb8919e15af5",
+      "category": "streaming",
+      "title_ko": "게임프릭 신작 '비 온 뒤 맑음 여자' 선행 체험기",
+      "title_orig": "ゲームフリーク新作「雨のちハレ女」先行体験。天気を見て，街を巡って，戦って，洗濯して――1週間で感じた，日常の延長で楽しめる親しみやすさ",
+      "summary_bullets": [
+        "게임프릭이 개발한 스마트폰 게임 '비 온 뒤 맑음 여자'가 2026년 12월 17일 출시를 앞두고 있습니다.",
+        "이 게임은 날씨와 빨래를 핵심 테마로 삼아 일상적인 느낌으로 가볍게 즐길 수 있는 것이 특징입니다.",
+        "날씨를 확인하고 거리를 돌아다니며 전투와 빨래를 수행하는 1주일간의 플레이 경험을 전달합니다.",
+        "부담 없이 시작할 수 있으면서도 플레이할수록 깊은 재미를 느낄 수 있는 매력을 지니고 있습니다."
+      ],
+      "takeaway": "일상적인 소재와 친숙한 게임성을 결합해 가볍게 시작해 오래 즐길 수 있는 모바일 타이틀의 가능성을 보여줍니다.",
+      "url": "https://www.4gamer.net/games/042/G104241/20261208001",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임프릭",
+        "모바일게임",
+        "신작"
+      ],
+      "published_at": "2026-12-16T03:00:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "8f06400de7d5",
+      "category": "ai-bigtech",
+      "title_ko": "네이버, AI 에이전트 '버드' 출시… 에이전트 대전 참전",
+      "title_orig": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전 - AI타임스",
+      "summary_bullets": [
+        "네이버가 자체 AI 에이전트 서비스 '버드'를 전격 출시했습니다.",
+        "풍부한 자체 생태계를 앞세워 본격적인 AI 에이전트 시장 경쟁에 가세했습니다.",
+        "국내외 빅테크 기업들이 주도하는 에이전트 대전에 새로운 변수가 될 전망입니다."
+      ],
+      "takeaway": "국내 플랫폼 생태계를 장악한 네이버가 AI 에이전트를 통해 사용자 경험과 비즈니스 모델을 어떻게 확장할지 주목됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eFNqWWJCN0g4WVR0SDlMamN4QlBtNy1MVDVkRzhCanlRb3pGbFgtd05JN3ItY1dFMldPdHJZd3BUaGd5b3hJNGoxSnpIYWE2NlR0R2U2X0dFUHdWTlRFb1I3aEotRklkV0E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "네이버",
+        "ai에이전트",
+        "버드"
+      ],
+      "published_at": "2026-12-16T02:54:24Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "3178039226c4",
+      "category": "streaming",
+      "title_ko": "게임보이 어드밴스에서 레이트레이싱에 도전하는 3D 제작 툴 'Frullino3D' 크라우드 펀딩 진행 중",
+      "title_orig": "ゲームボーイアドバンスでレイトレーシングに挑戦。3Dグラフィックスを作る「小さな遊び場」，「Frullino3D」がクラウドファンディング中",
+      "summary_bullets": [
+        "게임보이 어드밴스용 3D 그래픽 제작 툴 'Frullino3D'가 킥스타터에서 크라우드 펀딩을 진행 중이다.",
+        "3D 공간에 다양한 물체를 배치하고 광원과 표면 질감을 설정하여 레イト레이싱 렌더링을 즐길 수 있다.",
+        "해당 프로젝트의 펀딩 지원 접수는 2026년 12월 27일까지 진행된다."
+      ],
+      "takeaway": "한계가 명확한 레트로 하드웨어에서 레이트레이싱과 3D 그래픽에 도전하는 독창적인 인디 개발 프로젝트입니다.",
+      "url": "https://www.4gamer.net/games/999/G999903/20261216007",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "gba",
+        "레트로게임",
+        "3d그래픽",
+        "크라우드펀딩"
+      ],
+      "published_at": "2026-12-16T02:33:01Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "b0ff1c11dde8",
+      "category": "geeknews",
+      "title_ko": "RTINGS, 주요 TV 제조사 펌웨어에서 자사 테스트 인식 및 성능 조작 코드 발견",
+      "title_orig": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
+      "summary_bullets": [
+        "RTINGS가 LG, 삼성, TCL, 하이센스 등 주요 TV 펌웨어에서 자사 테스트를 참조하는 코드를 발견함.",
+        "LG TV는 특정 저더 테스트 패턴을 인식해 프레임 간격을 조정했으나 배경을 바꾸자 효과가 사라짐.",
+        "삼성 TV는 테스트 대응 펌웨어 수정이 실제 25fps 영상의 저더 문제 해결로 이어짐.",
+        "HDR 밝기와 화이트 밸런스 측정에서도 업계 표준 테스트 창 크기를 감지하는 코드가 확인됨."
+      ],
+      "takeaway": "벤치마크 테스트 환경에만 최적화하는 제조사 관행이 드러남에 따라, 실무와 제품 평가에서 실제 사용자 환경 검증의 중요성이 커지고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39094",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "tv",
+        "펌웨어",
+        "벤치마크",
+        "rtings"
+      ],
+      "published_at": "2026-12-16T02:32:46Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "a50feeba49ec",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 0기생, 2년 만의 3D 라이브 개최… 크리스마스 밤에 5인 집결",
+      "title_orig": "ホロライブ0期生、2年ぶりの3Dライブ開催 クリスマスの夜に5人が集結 - KAI-YOU",
+      "summary_bullets": [
+        "홀로라이브 0기생 멤버들이 2년 만에 완전체로 3D 라이브를 개최한다.",
+        "크리스마스 밤을 맞아 5명의 멤버가 한자리에 모여 팬들과 소통할 예정이다.",
+        "이번 라이브는 KAI-YOU 등 주요 매체를 통해 보도되며 큰 기대를 모으고 있다."
+      ],
+      "takeaway": "버튜버 MCN 시장에서 장수 IP와 초기 멤버들의 완전체 오프라인/3D 이벤트는 팬덤 결속력을 높이는 핵심 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zcWF2Vkk2ZFRKekRfWmhNdFlTbC1YVGdfUmtpLXNmMXNhN0hMaFJHQ0tVQ0pDRGZHd2pKTlZ1N3VXbmF2ZDJ4Wg",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "3d라이브"
+      ],
+      "published_at": "2026-12-16T02:20:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "cadc59dc3904",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] SHICS プロジェクト - ANYCOLOR株式会社",
+      "title_orig": "SHICS プロジェクト - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'SHICS プロジェクト - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: SHICS プロジェクト ANYCOLOR株式会社",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWZ2JzMHJnWkxTWHV2MTYwaFRWTnZkMlpMTUxxbkU4aXZ6TUVoZjdUam5WX2ZTOTJnbkwyX2tfeDVob1Q3eDQtVkFEZGEybmNfMkE",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "shics",
+        "anycolor"
+      ],
+      "published_at": "2026-12-16T02:10:39Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "c8f0828073c8",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 2020年に配信延期の「鬼滅の刃 血風剣戟ロワイアル」はタイトルを変更し再スタート。約6年ぶりの告知「鬼滅の刃 血風剣戟モバイル」として2027年春配信へ",
+      "title_orig": "2020年に配信延期の「鬼滅の刃 血風剣戟ロワイアル」はタイトルを変更し再スタート。約6年ぶりの告知「鬼滅の刃 血風剣戟モバイル」として2027年春配信へ",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '2020年に配信延期の「鬼滅の刃 血風剣戟ロワイアル」はタイトルを変更し再スタート。約6年ぶりの告知「鬼滅の刃 血風剣戟モバイル」として2027年春配信へ' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: アニプレックスは、Android/iOS用非対称対戦型サバイバルアクション「鬼滅の刃 血風剣戟ロワイアル」について、タイトルを「鬼滅の刃 血風剣戟モバイル」へ変更し2027年春に配信することを明らかにした。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165147.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "game-watch-streaming"
+      ],
+      "published_at": "2026-12-16T01:21:52Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "b68469568aa8",
+      "category": "kr-tech",
+      "title_ko": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+      "title_orig": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+      "summary_bullets": [
+        "방화벽으로 분리된 엄격한 은행 망 내부 환경에서 WebRTC를 활용한 영상 인증 시스템 구축 과정을 공유합니다.",
+        "오픈소스 미디어 서버를 도입하여 망 분리 환경의 기술적 한계를 극복했습니다.",
+        "녹화된 영상 데이터를 누락 없이 안전하게 저장하고 관리하는 체계를 구현했습니다."
+      ],
+      "takeaway": "보안이 엄격한 금융권 망 분리 환경에서도 오픈소스 미디어 서버와 WebRTC를 활용해 안정적인 실시간 영상 인증 시스템 구축이 가능합니다.",
+      "url": "https://toss.tech/article/webrtc-video-verification",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "webrtc",
+        "금융",
+        "영상인증",
+        "인프라"
+      ],
+      "published_at": "2026-12-16T01:00:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "9f287cf4b792",
+      "category": "ai-bigtech",
+      "title_ko": "오픈AI, 완전한 RSI 추진 철회… 인간 이해 수준 넘어서면 중단",
+      "title_orig": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\" - AI타임스",
+      "summary_bullets": [
+        "오픈AI가 완전한 재귀적 자기 개선(RSI)을 추진하지 않겠다고 밝혔다.",
+        "인간의 이해 수준을 따라가지 못할 경우 개발을 중단하겠다는 입장을 표명했다.",
+        "AI 안전성과 통제 가능성을 확보하기 위한 방안으로 풀이된다."
+      ],
+      "takeaway": "AI 고도화 과정에서 기술 발전 속도와 인간의 통제력 간의 균형이 핵심 과제로 부각되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SFlHMWQ0MHFZUzBuei1rckp1RzNNd3RYQVlncGo1dnVaVjZrNjk2QWJDWklaVXRUb1Q2NTlvVm9vV1M4cmZpTjQ4cmk2WVM4ZTFNTjYwandtV3dkLWJuU3k4c2VkMFhQVUE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "오픈아이",
+        "인공지능",
+        "ai안전성"
+      ],
+      "published_at": "2026-12-16T00:40:16Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "fec49a111191",
+      "category": "web-ai",
+      "title_ko": "오픈소스 및 오픈웨이트 AI 보호를 위한 미 의회 촉구 성명",
+      "title_orig": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary_bullets": [
+        "오픈 인텔리전스 재단이 미국 의회에 오픈소스 및 오픈웨이트 AI를 보호할 것을 촉구했다.",
+        "인공지능 기술의 개방성이 혁신을 촉진하고 특정 기업의 독점을 막는 핵심 요소임을 강조한다.",
+        "규제 논의 과정에서 오픈 모델의 특수성과 혜택이 충분히 고려되어야 한다는 입장을 담고 있다."
+      ],
+      "takeaway": "AI 규제 입법 과정에서 오픈소스 진영과 빅테크 간의 정책적 주도권 싸움이 본격화되고 있습니다.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "opensource",
+        "ai",
+        "정책"
+      ],
+      "published_at": "2026-12-16T00:36:57Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "1331141b491d",
+      "category": "web-ai",
+      "title_ko": "Rtings, TV 펌웨어에서 자사 이름 언급 및 테스트 조작 정황 발견",
+      "title_orig": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "summary_bullets": [
+        "유명 리뷰 사이트 Rtings가 TV 펌웨어 코드 내에서 자사 이름이 언급되는 것을 발견했습니다.",
+        "해당 펌웨어 코드는 성능 테스트 및 벤치마크 과정에서 결과를 조작하는 데 사용된 것으로 나타났습니다.",
+        "제조사들이 리뷰어 대상 테스트에서 우수한 점수를 받기 위해 편법을 사용했다는 의혹이 제기되고 있습니다."
+      ],
+      "takeaway": "하드웨어 및 벤치마크 테스트에서 제조사의 편법 대응에 대한 신뢰성 검증과 투명성 확보가 더욱 중요해지고 있습니다.",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "hardware",
+        "review",
+        "firmware"
+      ],
+      "published_at": "2026-12-16T00:26:59Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "51293cc59ced",
+      "category": "streaming",
+      "title_ko": "OPENREC 어패럴 브랜드 'with mellow', 하이퍼 게임 대회 FINAL X 'Lifeguard' 콜라보 상품 발표",
+      "title_orig": "株式会社OPENRECが手がけるアパレルブランド「with mellow」より配信者ハイパーゲーム大会FINAL × 超生命体飲料『ライフガード』監修商品を含むコラボアパレルを発表！ - Infoseek",
+      "summary_bullets": [
+        "OPENREC이 운영하는 어패럴 브랜드 'with mellow'에서 신규 콜라보레이션 의류를 발표했습니다.",
+        "이번 콜라보는 '방송인 하이퍼 게임 대회 FINAL'과 초생명체 음료 'Lifeguard'의 감수로 제작되었습니다.",
+        "스트리밍 플랫폼과 식음료 브랜드, 그리고 게임 대회의 이색적인 협업 상품으로 주목받고 있습니다."
+      ],
+      "takeaway": "스트리밍 플랫폼과 인기 게임 대회 IP가 이종 산업(음료 브랜드)과의 협업을 통해 굿즈 및 어패럴 영역으로 수익 모델과 팬덤 마케팅을 확장하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zMmJ2aFU5TlNuaVNWLUZhLW5SZmxZdjRTc2ZvZUkwSGdrMVdrTVBYam40MGFXR3kzRUhPbzM5WXZKS3hGTFVERkFfT29SZzI3OVhTcjJKdUxxcmRjd29UMExfbEt5dDJsaDh4bHBJTFBOQQ",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "openrec",
+        "스트리밍",
+        "콜라보",
+        "어패럴"
+      ],
+      "published_at": "2026-12-16T00:15:29Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "df36a0036976",
+      "category": "ai-bigtech",
+      "title_ko": "OpenAI의 안전 감사 기업 '굿파이어', 21억 달러 가치로 2억 달러 투자 유치",
+      "title_orig": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary_bullets": [
+        "2024년에 설립된 AI 안전 감사 기업 굿파이어가 21억 달러의 기업 가치로 2억 달러의 투자금을 유치함.",
+        "굿파이어는 OpenAI가 강력한 AI 모델을 더 잘 이해하고 제어할 수 있도록 돕는 소수의 안전 감사 기업 중 하나로 선정된 바 있음.",
+        "AI 모델의 내부 메커니즘을 규명하고 안전성을 확보하기 위한 기술 스타트업에 대한 시장의 관심이 크게 증가하고 있음."
+      ],
+      "takeaway": "AI 모델의 고도화와 함께 안전성 검증 및 제어 기술을 제공하는 전문 감사 기업의 시장 가치가 급등하고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai안전",
+        "투자동향",
+        "openai"
+      ],
+      "published_at": "2026-12-15T23:35:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "a7a8d60a7c5c",
+      "category": "web-ai",
+      "title_ko": "Datasette Agent용 샌드박스 플러그인 'datasette-agent-sandbox-sprites 0.1a0' 출시",
+      "title_orig": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary_bullets": [
+        "Datasette Agent를 위한 새로운 샌드박스 플러그인 버전 0.1a0가 출시되었습니다.",
+        "이 플러그인은 에이전트 세션이 안전하게 코드를 실행할 수 있는 환경을 제공합니다.",
+        "Fly의 새로운 Sprites 2.0 기술을 활용하여 샌드박스 기능을 구동합니다."
+      ],
+      "takeaway": "AI 에이전트의 안전한 코드 실행을 위해 격리된 샌드박스 환경과 클라우드 인프라의 결합이 중요해지고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "ai agents",
+        "sandboxing"
+      ],
+      "published_at": "2026-12-15T22:58:14Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "c4885579cb69",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] datasette-secrets 0.3a1",
+      "title_orig": "datasette-secrets 0.3a1",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'datasette-secrets 0.3a1' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes o",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "datasette-secrets",
+        "0.3a1"
+      ],
+      "published_at": "2026-12-15T22:27:05Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
+    {
+      "id": "fa0197286a2a",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] How we make Vercel Flags fast",
+      "title_orig": "How we make Vercel Flags fast",
+      "summary_bullets": [
+        "Vercel Blog에서 공개한 'How we make Vercel Flags fast' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.Evaluation",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "we",
+        "make",
+        "vercel"
+      ],
+      "published_at": "2026-12-15T22:05:00Z",
+      "collected_at": "2026-12-16T04:58:08Z"
+    },
     {
       "id": "e77b64fd4326",
       "category": "web-ai",
