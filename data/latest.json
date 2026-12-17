@@ -1,18 +1,541 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-17T02:57:26Z",
+  "updated_at": "2026-12-17T17:07:58Z",
   "counts": {
     "total": 200,
-    "web-ai": 41,
-    "streaming": 37,
-    "vtuber-mcn": 41,
-    "ai-bigtech": 31,
-    "kr-tech": 10,
-    "jp-tech": 28,
-    "geeknews": 12
+    "web-ai": 39,
+    "streaming": 38,
+    "vtuber-mcn": 35,
+    "ai-bigtech": 33,
+    "kr-tech": 9,
+    "jp-tech": 32,
+    "geeknews": 14
   },
   "items": [
+    {
+      "id": "78f8c504bb7b",
+      "category": "ai-bigtech",
+      "title_ko": "iOS용 새로운 구글 파이낸스 앱 출시",
+      "title_orig": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary_bullets": [
+        "구글이 실시간 시장 데이터와 AI 통찰력을 제공하는 새로운 구글 파이낸스 앱을 iOS용으로 출시했습니다.",
+        "사용자는 새로운 앱을 통해 실시간 데이터로 포트폴리오를 추적할 수 있습니다.",
+        "즉각적인 AI 분석 기능을 통해 금융 시장에 대한 빠른 인사이트를 얻을 수 있습니다."
+      ],
+      "takeaway": "구글이 모바일 금융 서비스 영역에서 AI 기반 인사이트를 강화하며 iOS 사용자 경험을 확장하고 있습니다.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "tags": [
+        "구글",
+        "ios",
+        "금융앱",
+        "ai"
+      ],
+      "published_at": "2026-12-17T17:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "3daad9bebb11",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link",
+      "title_orig": "今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 Howl.Link",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Vb0IzYmNYMjFDUGJrLTdaQnZLZGhiUEpPUmszQTl6TmhrWmY5V2Z2dENwTF9ScEhjOEs4",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "howl.link"
+      ],
+      "published_at": "2026-12-17T16:10:55Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "5c8eda3f0ea9",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Where to split large models across GPU nodes, Part 1: Training",
+      "title_orig": "Where to split large models across GPU nodes, Part 1: Training",
+      "summary_bullets": [
+        "AWS Machine Learning Blog에서 공개한 'Where to split large models across GPU nodes, Part 1: Training' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "where",
+        "to",
+        "split"
+      ],
+      "published_at": "2026-12-17T16:07:20Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "046fc6aa7fd4",
+      "category": "ai-bigtech",
+      "title_ko": "OpenShell과 NVIDIA NeMo Relay를 활용한 지속형 시뮬레이션 에이전트 제어 및 추적",
+      "title_orig": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "summary_bullets": [
+        "수 시간에서 수 일간 실행되는 물리적 AI 및 시뮬레이션 에이전트의 안정적 제어 방법을 소개합니다.",
+        "OpenShell과 NVIDIA NeMo Relay를 결합하여 에이전트의 작업 실행 과정을 추적하고 관리할 수 있습니다.",
+        "가상 창고 패킹 셀 구축과 같은 복잡한 시나리오에서 코드를 작성하고 장비를 배치하는 에이전트의 효율성을 높입니다."
+      ],
+      "takeaway": "장기 실행되는 물리적 AI 시뮬레이션 에이전트의 가시성과 제어력을 확보하여 개발 및 디버깅 효율을 크게 향상시킵니다.",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "source": "NVIDIA Technical Blog",
+      "lang": "en",
+      "tags": [
+        "nvidia",
+        "ai agents",
+        "simulation"
+      ],
+      "published_at": "2026-12-17T16:06:12Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "1868313c1684",
+      "category": "web-ai",
+      "title_ko": "미스트랄 AI, 1M 컨텍스트 지원 'Mistral 5 Flash 및 Nano' 모델 공개",
+      "title_orig": "Mistral 5 Flash and Nano",
+      "summary_bullets": [
+        "미스트랄 AI가 새로운 경량 모델인 Mistral 5 Flash와 Nano를 발표했습니다.",
+        "두 모델 모두 100만 토큰에 달하는 대규모 컨텍스트 윈도우를 지원합니다.",
+        "효율성과 속도에 초점을 맞춰 다양한 온디바이스 및 실시간 애플리케이션에 적합합니다."
+      ],
+      "takeaway": "초장문 컨텍스트를 지원하는 경량 모델의 등장은 온디바이스 AI 및 실시간 서비스 구현의 폭을 더욱 넓혀줄 것입니다.",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "mistral",
+        "ai",
+        "llm",
+        "web-ai"
+      ],
+      "published_at": "2026-12-17T16:05:10Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "0c990036e4da",
+      "category": "ai-bigtech",
+      "title_ko": "Amazon SageMaker AI optimizer로 커스텀 모델 구축 및 호스팅하기",
+      "title_orig": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "summary_bullets": [
+        "Amazon SageMaker AI optimizer는 작업과 품질 기준을 설명하면 AI 에이전트가 최적의 계획을 제안하는 새로운 기능입니다.",
+        "에이전트가 기성 모델 테스트부터 프롬프트 최적화, 미세조정(fine-tuning)까지 다양한 실험을 자동으로 수행합니다.",
+        "의도 분류(intent classification) 유스케이스를 통해 미세조정, 리더보드, 모델 호스팅 기능을 활용하는 방법을 설명합니다."
+      ],
+      "takeaway": "AI 에이전트를 활용한 자동화된 모델 최적화와 미세조정으로 머신러닝 개발 공수를 크게 줄일 수 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "sagemaker",
+        "ai",
+        "mlops",
+        "aws"
+      ],
+      "published_at": "2026-12-17T16:02:12Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "a510a3146ad2",
+      "category": "web-ai",
+      "title_ko": "OpenCode, 일렉트론(Electron) 버리고 네이티브 Rust로 전환",
+      "title_orig": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "summary_bullets": [
+        "OpenCode가 기존 일렉트론 기반에서 네이티브 Rust 기반으로 아키텍처를 전면 전환했습니다.",
+        "네이티브 전환을 통해 최대 100배 빠른 속도와 40MB 수준의 가벼운 메모리 사용량을 달성했습니다.",
+        "이번 변경 사항은 v2.6.0 릴리스를 통해 공개되었습니다."
+      ],
+      "takeaway": "데스크톱 웹 기술 기반 애플리케이션에서 성능과 리소스 최적화를 위해 Rust 기반 네이티브 전환이 대안으로 주목받고 있습니다.",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "rust",
+        "electron",
+        "웹개발",
+        "성능최적화"
+      ],
+      "published_at": "2026-12-17T15:01:06Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "ced135e17a97",
+      "category": "jp-tech",
+      "title_ko": "비동기 이벤트 시스템에서 상태 역전을 막는 설계: 메시지 순서 역전과 재시도 대응 전략",
+      "title_orig": "非同期イベントで状態を巻き戻させない設計の考え方：処理の追い越しと再試行に備える三つの仕組み | GENDAのフィード",
+      "summary_bullets": [
+        "메시지큐나 이벤트버스 환경에서는 네트워크 지연 등으로 인해 이벤트가 보낸 순서대로 처리되지 않을 수 있습니다.",
+        "오래된 이벤트가 나중에 도착하여 최신 상태를 과거로 되돌리는 현상(상태 역전)이 발생할 수 있습니다.",
+        "이를 방지하기 위해 순서 보장, 버전 관리, 멱등성 및 재시도 제어 등 3가지 설계 메커니즘이 필요합니다."
+      ],
+      "takeaway": "분산 이벤트 기반 아키텍처에서는 순서 보장과 버전 관리를 통해 비동기 처리의 상태 유실 및 역전 문제를 예방해야 합니다.",
+      "url": "https://zenn.dev/genda_jp/articles/97f44323390dcf",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "비동기",
+        "이벤트드븐",
+        "아키텍처",
+        "백엔드"
+      ],
+      "published_at": "2026-12-17T15:01:05Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "99809a1d5c31",
+      "category": "jp-tech",
+      "title_ko": "M5StickS3와 바벨을 활용한 웨이트 트레이닝 폼 분석 웹앱 제작기",
+      "title_orig": "M5StickS3をバーベルに付けて、筋トレのフォーム崩れを見てみた",
+      "summary_bullets": [
+        "M5StickS3를 바벨에 부착해 筋トレ(근력 운동) 중 바의 궤도와 속도를 기록하는 웹앱을 Claude와 함께 제작했습니다.",
+        "가속도 적분 시 발생하는 오차를 억제하는 메커니즘을 적용했습니다.",
+        "헬스장에서 스쿼트와 벤치프레스를 수행하며 세트 후반의 폼이 1렙(1회)째와 어떻게 달라지는지 비교·분석했습니다."
+      ],
+      "takeaway": "소형 IoT 기기와 AI 도구를 결합해 개인 맞춤형 운동 자세 분석 도구를 빠르고 실용적으로 프로토타이핑할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/hasuto-m5sticks3-barbell-workout-form",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "m5sticks3",
+        "iot",
+        "claude",
+        "헬스케어"
+      ],
+      "published_at": "2026-12-17T15:00:12Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "2e6817c12c59",
+      "category": "jp-tech",
+      "title_ko": "대용량 데이터 조회 시 Firestore SDK 사용의 함정",
+      "title_orig": "大量データ取得時にFirestore SDKを利用する上での落とし穴 | Bitkey Developersのフィード",
+      "summary_bullets": [
+        "비트키의 안드로이드 앱 개발 과정에서 Firestore SDK 사용 시 예상치 못한 동작과 관련한 불량 조사 내용을 정리한 글입니다.",
+        "스마트ロック 조작 앱을 안드로이드 태블릿의 검증 환경에서 실행하는 과정에서 문제가 발생했습니다.",
+        "대량의 유저 정보를 가진 계정으로 로그인한 이후 특정 이슈가 발생하는 현상을 다루고 있습니다."
+      ],
+      "takeaway": "NoSQL 데이터베이스인 Firestore를 클라이언트 SDK로 대용량 데이터와 함께 사용할 때는 예상치 못한 성능 저하나 동작 오류에 유의해야 합니다.",
+      "url": "https://zenn.dev/bitkey_dev/articles/cb109440d9b851",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "firestore",
+        "android",
+        "database"
+      ],
+      "published_at": "2026-12-17T15:00:09Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "41125b0022a5",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] Try the Stranger than Heaven Prologue Demo on Consoles",
+      "title_orig": "Try the Stranger than Heaven Prologue Demo on Consoles",
+      "summary_bullets": [
+        "Siliconera에서 공개한 'Try the Stranger than Heaven Prologue Demo on Consoles' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: The Stranger than Heaven Prologue Demo is out now on the PS5 and Xbox Series X and covers the 1915 Kokura period.",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.siliconera.com/try-the-stranger-than-heaven-prologue-demo-on-consoles",
+      "source": "Siliconera",
+      "lang": "en",
+      "tags": [
+        "vtuber-mcn",
+        "try",
+        "stranger",
+        "than"
+      ],
+      "published_at": "2026-12-17T15:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "103e20218e27",
+      "category": "streaming",
+      "title_ko": "Fate/EXTRA Record 체험판 인프레션: 프로로서 첫 싸움까지 즐기는 월의 성배 전쟁",
+      "title_orig": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
+      "summary_bullets": [
+        "TYPE-MOON의 RPG 'Fate/EXTRA Record' 체험판 배포가 오늘 시작되었습니다.",
+        "이번 체험판에서는 프로롤로그부터 제1회전까지의 내용을 온전히 즐길 수 있습니다.",
+        "기사를 통해 게임의 기본적인 진행 흐름과 플레이 리포트를 확인할 수 있습니다."
+      ],
+      "takeaway": "기대작 RPG의 정식 출시 전 주요 초반 내용을 직접 검증해 볼 수 있는 좋은 기회입니다.",
+      "url": "https://www.4gamer.net/games/520/G052062/20261215001",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "fate",
+        "rpg",
+        "게임체험판",
+        "4gamer"
+      ],
+      "published_at": "2026-12-17T15:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "08f5432b8e44",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Owning the story and outsourcing visuals to AI",
+      "title_orig": "Owning the story and outsourcing visuals to AI",
+      "summary_bullets": [
+        "Martin Fowler에서 공개한 'Owning the story and outsourcing visuals to AI' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or pie",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "owning",
+        "story",
+        "outsourcing"
+      ],
+      "published_at": "2026-12-17T14:36:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "74c32c590f5d",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催",
+      "title_orig": "にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催",
+      "summary_bullets": [
+        "PANORA에서 공개한 'にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ANYCOLOR株式会社 ANYCOLOR株式会社(本社：東京都港区 代表取締役：田角陸、以下「当社」)が運営するVTuber / バーチャルライバーグループ「にじさんじ」は、所属ライバー加賀美ハヤト、不破湊、甲斐田晴に The post にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/167295",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "rof-mao",
+        "ep",
+        "run"
+      ],
+      "published_at": "2026-12-17T14:34:56Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "4c4bba4b09dd",
+      "category": "geeknews",
+      "title_ko": "Meta, 대량 하위 작업 병렬 처리를 위한 경량 멀티모달 모델 'Muse Ember 1.1' 공개",
+      "title_orig": "Muse Ember 1.1 - 대량의 하위 작업을 병렬 처리하는 경량 멀티모달 모델",
+      "summary_bullets": [
+        "Meta가 코드 수정, 도구 호출, 문서 요약 등을 병렬 처리하는 경량 멀티모달 모델 Muse Ember 1.1을 공개했다.",
+        "텍스트, 이미지, 오디오, 동영상을 직접 처리하며 Meta의 멀티모달 모델 중 가장 작고 비용 효율이 높다.",
+        "Muse Wonder나 Muse Spark가 수립한 계획에 따라 여러 Ember 에이전트가 동시에 대규모 작업을 수행할 수 있다.",
+        "공개된 13개 벤치마크 중 12개에서 주요 경쟁 모델인 Claude Haiku 5.5와 GPT-6 Luna를 앞섰다."
+      ],
+      "takeaway": "복잡한 대규모 AI 에이전트 워크플로우에서 비용 효율적인 경량 멀티모달 모델을 병렬로 활용하는 방식이 표준으로 자리 잡고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39176",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "meta",
+        "ai에이전트",
+        "멀티모달",
+        "llm"
+      ],
+      "published_at": "2026-12-17T14:26:42Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "bf1c340071d9",
+      "category": "streaming",
+      "title_ko": "트위치 차기 CEO 스티븐 질렛, 선물 구독 기능도 몰라... 스스로 '스트리밍 뉴비' 인정",
+      "title_orig": "Incoming Twitch CEO Stephen Gillett Admits He Is A Streaming 'Noob' After Not Knowing About Gifted Subs - NDTV Sports",
+      "summary_bullets": [
+        "스티븐 질렛이 트위치의 차기 CEO로 내정된 가운데 스트리밍 문화에 대한 이해 부족을 고백했습니다.",
+        "그는 방송 중 시청자가 다른 시청자에게 구독권을 선물하는 '선물 구독(Gifted Subs)' 기능을 알지 못해 스스로를 '뉴비'라고 칭했습니다.",
+        "업계에서는 플랫폼에 대한 깊은 이해가 필요한 트위치 수장으로서 그의 전문성에 대한 우려와 관심이 동시에 나오고 있습니다."
+      ],
+      "takeaway": "커뮤니티 문화와 핵심 기능을 깊이 알아야 하는 라이브 스트리밍 플랫폼 리더십의 중요성을 보여주는 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZDgyVXpDV2RKZnFHOExfTFhqVlVJOFlwU09SMlRFT0wyRERUeWxKR255cXJlWHBpWEhEdlNESVpLdF9yTVB2SEVBa0xfc1FubjB1VUIwUzlrczVlMmVSbVVQTXhpWHh2ckhnRmZBSG8yazdiYXZPUzRLdllJaWtRRVJrbGllN3RjN0VvZ3V2U3JxODBKVjJiUlQ4b3pPTkZ4WnhLT2VwUDVwQ1EyVGE3OE9yTWlwRk5LMlVuYVREaF8wQ2dQSmtwbFEtRGhoYWVSSFl3RDJyaHZnam9Pbzd6a2FFNl8",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "트위치",
+        "ceo",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-17T14:24:01Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "cc5156dfb630",
+      "category": "streaming",
+      "title_ko": "신작 'STRANGER THAN HEAVEN' PS5 및 Xbox용 프롤로그 체험판 배포 개시",
+      "title_orig": "PC5/Xbox版「STRANGER THAN HEAVEN」のプロローグを遊べる体験版が配信スタート。メインテーマの配信や新キャストも明らかに",
+      "summary_bullets": [
+        "세가가 2027년 1월 15일 발매 예정인 신작 'STRANGER THAN HEAVEN'의 특별 방송을 진행했다.",
+        "이에 맞춰 PS5와 Xbox Series X|S 버전을 대상으로 게임의 프롤로그를 즐길 수 있는 체험판 배포가 시작됐다.",
+        "이번 방송을 통해 메인 테마곡의 배포 소식과 새로운 캐스트 정보도 함께 공개되었다."
+      ],
+      "takeaway": "기대작의 출시를 앞두고 프롤로그 체험판을 선공개하여 사전 유저 반응을 확보하고 기대감을 높이는 전략입니다.",
+      "url": "https://www.4gamer.net/games/865/G086590/20261217057",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "세가",
+        "체험판",
+        "신작"
+      ],
+      "published_at": "2026-12-17T14:23:50Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "b0a8889772f8",
+      "category": "jp-tech",
+      "title_ko": "AWS CodePipeline V2의 3가지 실행 모드(SUPERSEDED, QUEUED, PARALLEL) 동작 비교 검증",
+      "title_orig": "CodePipelineの実行モード（SUPERSEDED / QUEUED / PARALLEL）の違いを、3回続けて起動して確かめてみた",
+      "summary_bullets": [
+        "CodePipeline V2의 실행 모드별 동작 차이를 확인하기 위해 동일한 파이프라인을 3회 연속으로 기동하여 검증했습니다.",
+        "스테이지별 시작 및 종료 시각을 실측하여 실행의 추월(SUPERSEDED)과 대기열(QUEUED) 처리 방식을 명확히 밝혔습니다.",
+        "PARALLEL 모드를 포함한 각 모드별 구체적인 파이프라인 실행 및 제어 흐름의 차이를 확인했습니다."
+      ],
+      "takeaway": "파이프라인 동시 실행 시 부하 관리와 빌드 최적화를 위해 워크로드 특성에 맞는 V2 실행 모드 선택이 필수적입니다.",
+      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-codepipeline-kensho",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "awscodepipeline",
+        "cicd",
+        "devops"
+      ],
+      "published_at": "2026-12-17T14:07:27Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "80a7322bf4bd",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目",
+      "title_orig": "VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目",
+      "summary_bullets": [
+        "PANORA에서 공개한 'VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ＊本記事はニード氏のBlogより転載したものとなります どうも！ロリかお姉さんだったらお姉さんにあこがれる男、ニードです！ 今回は、気が付けば長い付き合いになった友人のAsaLiさんからご依頼を受けて、新規イベント「Si The post VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/167240",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vrchat",
+        "sillage"
+      ],
+      "published_at": "2026-12-17T14:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "fb2905e4c86a",
+      "category": "geeknews",
+      "title_ko": "PHP, 치명적 취약점 수정을 위한 보안 업데이트 예고",
+      "title_orig": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
+      "summary_bullets": [
+        "PHP 보안팀이 2026년 12월 17일에 정규 릴리스 주기의 일환으로 보안 업데이트를 배포할 예정입니다.",
+        "이번 업데이트는 현재 지원되는 모든 PHP 버전에 영향을 미치는 치명적(CRITICAL) 심각도의 취약점을 수정합니다.",
+        "해당 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생하는 것으로 확인되었습니다.",
+        "PHP 보안팀은 패치 배포 즉시 신속하게 업그레이드할 수 있도록 사전 준비를 권고했습니다."
+      ],
+      "takeaway": "모든 지원 버전에서 치명적 취약점 패치가 예고되었으므로, PHP 기반 시스템 운영자는 배포 일정에 맞춰 신속한 업그레이드 준비가 필요합니다.",
+      "url": "https://news.hada.io/topic?id=39175",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "php",
+        "보안",
+        "취약점",
+        "업데이트"
+      ],
+      "published_at": "2026-12-17T13:53:25Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "4789347dde53",
+      "category": "vtuber-mcn",
+      "title_ko": "ANYCOLOR, ROF-MAO EP 'RUN IT BACK' 2027년 3월 발매 및 3rd 라이브 개최 결정",
+      "title_orig": "ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ ANYCOLOR株式会社",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "인기 버튜버 유닛의 장기적인 음반 발매 및 대규모 오프라인 콘서트 일정을 미리 공개하며 팬덤 비즈니스의 지속성을 확보하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uX2dQT1AxbTlCeUFrTDNTRmRHVERfbkdKWjg2NWdXeVpPdTFkLXZ4S0JIRnI3YTVNclFFcGFjdXo4OXJFVng5YklUT3JFUjdUOHNiUUYxWQ",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "nijisanji",
+        "anycolor",
+        "rof-mao"
+      ],
+      "published_at": "2026-12-17T12:02:59Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "a3ac9a117675",
+      "category": "kr-tech",
+      "title_ko": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+      "title_orig": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+      "summary_bullets": [
+        "지점이 없는 인터넷 은행에 매일 도착하는 종이 서류를 디지털화하는 시스템을 구축했습니다.",
+        "시스템이 종이 서류를 먼저 읽고 처리한 뒤, 사람이 최종 확인하는 방식으로 업무 프로세스를 개선했습니다.",
+        "반복적이고 수동적인 서류 처리 과정을 자동화하여 효율성을 높였습니다."
+      ],
+      "takeaway": "디지털 네이티브인 인터넷 은행에서도 피할 수 없는 오프라인 서류 업무를 기술을 통해 효율화하고 제로화에 다가가는 과정을 보여줍니다.",
+      "url": "https://toss.tech/article/paper-zero-1",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "핀테크",
+        "업무자동화",
+        "토스"
+      ],
+      "published_at": "2026-12-17T10:54:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
+      "id": "8e87a4d2d6a5",
+      "category": "web-ai",
+      "title_ko": "바이브 코딩의 접근성 부채 문제",
+      "title_orig": "The Accessibility Debt Of Vibe Coding",
+      "summary_bullets": [
+        "AI 도구를 활용한 빠른 개발 방식인 바이브 코딩은 심각한 접근성 부채를 누적시킬 수 있습니다.",
+        "AI 도구는 종종 웹 접근성에 위배되는 디자인 패턴을 그대로 재현하는 경향이 있습니다.",
+        "자동화된 테스트만으로는 모든 접근성 문제를 감지하기 어려우므로 워크플로우 전반에 걸친 관리가 필요합니다."
+      ],
+      "takeaway": "AI 기반 개발 속도전에 밀려 간과하기 쉬운 웹 접근성 문제를 사전에 식별하고 각 개발 단계마다 체계적으로 관리해야 합니다.",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+      "source": "Smashing Magazine",
+      "lang": "en",
+      "tags": [
+        "accessibility",
+        "ai",
+        "vibe-coding",
+        "webdev"
+      ],
+      "published_at": "2026-12-17T08:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
     {
       "id": "b83d32b0159f",
       "category": "jp-tech",
@@ -675,6 +1198,28 @@
       "collected_at": "2026-12-16T20:11:43Z"
     },
     {
+      "id": "feec7e60f78d",
+      "category": "web-ai",
+      "title_ko": "캘리포니아 펠리컨의 겨울철 잔류와 해양 생태계 위기",
+      "title_orig": "California Brown Pelican",
+      "summary_bullets": [
+        "캘리포니아 필러 포인트 항구에서 캘리포니아 갈색펠리컨들이 목격되었습니다.",
+        "이 시기에 펠리컨들이 번식지를 찾아 남쪽으로 이동하지 못하고 지역 해변에 남아 있는 것은 이례적입니다.",
+        "해양 여건 악화로 먹이가 부족해지면서 국제조류구호(International Bird Rescue)가 이들의 구조와 지원을 호소하고 있습니다."
+      ],
+      "takeaway": "이상 기후와 해양 생태계 변화가 야생동물의 서식 및 이동 패턴에 직접적인 타격을 주고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "wildlife",
+        "생태계",
+        "환경"
+      ],
+      "published_at": "2026-12-16T16:35:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
+    },
+    {
       "id": "07f52b38b49e",
       "category": "web-ai",
       "title_ko": "RTX 4090 두 개로 온수를 데우고 AI를 구동하는 월 799달러 온수기",
@@ -741,6 +1286,29 @@
       ],
       "published_at": "2026-12-16T15:00:46Z",
       "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "9277aedb235e",
+      "category": "kr-tech",
+      "title_ko": "지갑 속에 남는 행사: AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "title_orig": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "summary_bullets": [
+        "if(kakao)26에서는 디지털카드가 단순 입장권을 넘어 세션 참석, 네트워킹, 경품 교환까지 행사의 모든 참여를 카카오톡 지갑에 남기는 경험으로 확장되었습니다.",
+        "카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 담당하며 여러 조직이 협력하여 개발했습니다.",
+        "행사 참여 과정에서 AI 에이전트 기술이 활용되어 디지털카드 제작과 운영 효율성을 높였습니다."
+      ],
+      "takeaway": "대규모 기술 행사의 오프라인 경험과 디지털 지갑 서비스를 결합하여 지속적인 사용자 접점을 만드는 좋은 사례입니다.",
+      "url": "https://tech.kakao.com/posts/856",
+      "source": "Kakao Tech",
+      "lang": "ko",
+      "tags": [
+        "카카오",
+        "디지털카드",
+        "ai에이전트",
+        "이벤트"
+      ],
+      "published_at": "2026-12-16T15:00:00Z",
+      "collected_at": "2026-12-17T17:07:58Z"
     },
     {
       "id": "ddcb8c812406",
@@ -3966,577 +4534,6 @@
       ],
       "published_at": "2026-12-14T10:30:00Z",
       "collected_at": "2026-12-15T01:08:17Z"
-    },
-    {
-      "id": "a2d5dedde7c3",
-      "category": "streaming",
-      "title_ko": "코에이 테크모, '삼국지' 시리즈 40주년 기념 BGM 음원 스트리밍 서비스 전격 공개",
-      "title_orig": "「三國志」シリーズのBGMがSpotifyやApple Musicなど各種音楽配信サービスに登場",
-      "summary_bullets": [
-        "코에이 테크모 게임스가 역사 시뮬레이션 '삼국지' 시리즈 출시 40주년을 기념하여 BGM 음원을 전격 공개했습니다.",
-        "Spotify와 Apple Music 등 주요 음악 스트리밍 서비스를 통해 음원을 감상할 수 있습니다.",
-        "초대 '삼국지'부터 '삼국지 패도'까지 총 18개 작품의 BGM이 라인업에 포함되었습니다."
-      ],
-      "takeaway": "게임 지식재산권(IP)의 가치를 높이기 위해 추억의 OST를 디지털 스트리밍으로 확장하는 레트로 팬 공략 전략입니다.",
-      "url": "https://www.4gamer.net/games/991/G999109/20261214030",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "삼국지",
-        "ost",
-        "스트리밍",
-        "게임음악"
-      ],
-      "published_at": "2026-12-14T09:58:06Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "ad3f3166e95d",
-      "category": "vtuber-mcn",
-      "title_ko": "버튜버 MCN ぶいすぽっ！(VSPO!), 스투리트 파이터 6 콜라보 온라인 복권 제1탄 출시",
-      "title_orig": "「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 - Saiga NAK",
-      "summary_bullets": [
-        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 '「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 - Saiga NAK' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 「ぶいすぽっ！」×「スト6」のコラボオンラインくじ第1弾が12月23日から販売！ゲーミングクッションやTシャツなど全33種類の賞品が公開 Saiga NAK",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 IP와 대세 격투게임 간의 콜라보레이션을 통해 팬덤을 타겟으로 한 굿즈 및 마케팅 활동이 활발히 전개되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeE5YMFBjbzNxcGVWU3RrQ1g0aThsdjJhOWs4QWp1TG10NlFqQmYwRTVsZHV4alluV0ZqY2RTT0ladUZnWE9sYlVQUDNuZy1EZ3dXbXhUdlMzcE9lVWlKU0Nza01mX0otNE1lNXc4dUhndkRjZVpCOUV0UVlVTXR1SF9hY0p4T3VSOUI1ONIBkgFBVV95cUxQdGtTWF9PdTZtMmFONE00dGNCczh5OENGbzZ5VVAtWEtXZU5uN2R0RWxDTHNTZGhmczE5NVZ1YlN5VFNjd2dpbUU4WTRqVk44bnZZYWRJMjhDZUcyOFBtQkd0bE9nMzhiY2Q5aHlyV1dDeEdBVUZNNC1LelRQTXFBZ1FWa0ZyWnlfSThIQ1h4OEdXQQ",
-      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "vspo",
-        "스트리트파이터6",
-        "콜라보"
-      ],
-      "published_at": "2026-12-14T09:56:31Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "ac48122c9cf9",
-      "category": "vtuber-mcn",
-      "title_ko": "홀로라이브 주오후테이 라덴, 페리 여행 중 에도 시대 기타마에센과 해상 물류 역사 다뤄",
-      "title_orig": "ホロライブ儒烏風亭らでん、フェリーで船旅へ 配信で江戸時代からの北前船や海上物流の歴史を語る - KAI-YOU",
-      "summary_bullets": [
-        "홀로라이브 소속 버츄얼 유튜버 주오후테이 라덴이 페리를 이용한 선박 여행을 진행했습니다.",
-        "라이브 방송을 통해 에도 시대부터 이어져 온 기타마에센과 해상 물류의 역사에 대해 깊이 있는 이야기를 전했습니다.",
-        "문화 예술과 역사에 조명이 깊은 그녀의 특유의 매력을 살린 콘텐츠로 팬들의 주목을 받았습니다."
-      ],
-      "takeaway": "버츄얼 유튜버의 일상적 경험과 인문학적 지식이 결합된 방송 콘텐츠가 팬들에게 독특한 지적 즐거움을 제공합니다.",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTc1ZjVTB2T3ViR3FPM2FRM1BVTE1taXRfaEtxZ056eGFpVm5KOXVJY2RaNWp0MEliTzljT3g1OEp5Rm43VjFzQQ",
-      "source": "KAI-YOU (Google News)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "홀로라이브",
-        "주오후테이 라덴",
-        "해상물류"
-      ],
-      "published_at": "2026-12-14T09:56:00Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "bd57355d9803",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演",
-      "title_orig": "メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演",
-      "summary_bullets": [
-        "PANORA에서 공개한 'メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 横須賀市 ～VR空間で物語の世界に入り込む、新感覚の演劇が開幕！～ 横須賀市では、メタバースを活用した都市魅力の発信や観光PRを目的としたプロジェクト「メタバースヨコスカ」を推進しています。 この度、メタバースヨコスカ3 The post メタバースヨコスカで「VRイマーシブシアター」開催決定 「BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-」を上演 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/166709",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vr",
-        "bloom",
-        "rebel"
-      ],
-      "published_at": "2026-12-14T09:22:04Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "837b4bcfe23e",
-      "category": "vtuber-mcn",
-      "title_ko": "VTuber '히비 유토리'와 토야마현 후나하시촌이 협업, 디지털 탕찰 '오시유후다' 출시",
-      "title_orig": "VTuber「日々ゆとり」と舟橋村がコラボ 入浴券つきデジタル湯札「推し湯札」がTOKKENで販売開始",
-      "summary_bullets": [
-        "아루야무가 운영하는 NFT 판매 플랫폼 'TOKKEN'을 통해 VTuber 콜라보 상품이 판매를 시작했습니다.",
-        "이번 협업은 토야마현 후나하시촌과의 제휴로 이루어졌습니다.",
-        "입욕권이 포함된 디지털 탕찰인 '오시유후다'가 주요 상품으로 제공됩니다."
-      ],
-      "takeaway": "지자체와 VTuber의 협업을 통한 디지털 자산 및 로컬 관광 상품 연계 사례가 확대되고 있습니다.",
-      "url": "https://panora.tokyo/archives/166704",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "nft",
-        "지자체협업"
-      ],
-      "published_at": "2026-12-14T09:20:22Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "fdc3b71050c7",
-      "category": "vtuber-mcn",
-      "title_ko": "Brave group, 대만 대형 애니메이션 행사 '2027 타이베이 국제동만절' 최초 참가",
-      "title_orig": "Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
-      "summary_bullets": [
-        "Brave group / VSPO! / Neo-Porte (Google News JP)에서 공개한 'Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Brave group、台湾の大型アニメ・漫画イベント「2027 台北國際動漫節」に初出展 | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN의 글로벌 영토 확장과 해외 대형 이벤트 진출이 활발해지고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BSFJvcnNVZUk2dmhQejMwUU1XRkUtTkdJZUpwMVpUenpHMkt1Q3JsMjF3Vk9nVEswSzR0Qm1YRkpSOTdSWEZB",
-      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
-      "lang": "ja",
-      "tags": [
-        "bravegroup",
-        "vtuber",
-        "대만"
-      ],
-      "published_at": "2026-12-14T08:12:28Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "5a74c5bd1f92",
-      "category": "streaming",
-      "title_ko": "미연시 게임 '바니 가든', 12월 17일 긴급 생방송 실시 및 신정보 공개 예고",
-      "title_orig": "「バニーガーデン」の緊急生放送を12月17日20：00に配信。花奈役の星谷美緒さん，英梨紗役の首藤志奈さんが出演し，新情報を発表",
-      "summary_bullets": [
-        "qureate사가 연애 어드벤처 게임 '바니 가든'의 공식 긴급 생방송을 12월 17일 20시에 진행한다고 발표했습니다.",
-        "방송에는 카나 역의 호시야 미오와 엘리사 역의 슈토 시나가 출연할 예정입니다.",
-        "이번 방송을 통해 게임과 관련된 특별한 신정보가 발표될 계획입니다."
-      ],
-      "takeaway": "인기 어드벤처 게임의 후속 정보 공개를 통해 팬들의 지속적인 참여와 커뮤니티 관심을 유지하는 마케팅 전략입니다.",
-      "url": "https://www.4gamer.net/games/767/G076707/20261214019",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "바니가든",
-        "게임",
-        "스트리밍",
-        "qureate"
-      ],
-      "published_at": "2026-12-14T07:25:23Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "ed0e1b22ec44",
-      "category": "web-ai",
-      "title_ko": "에이전트 26개로 1인 회사를 운영하며 작성한 Claude Code 한국어 가이드",
-      "title_orig": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
-      "summary_bullets": [
-        "사람 1명이 결재만 담당하고, 26개의 Claude Code 서브에이전트가 기획·코드·배포·스토어 제출을 분담하는 1인 앱 스튜디오 운영 사례입니다.",
-        "실제 운영 과정에서 겪은 권한 제어, 보안 플러그인 충돌, 스크립트 오류 등 생생한 트러블슈팅 경험을 담고 있습니다.",
-        "설치, 권한 모드, hooks, 서브에이전트 등 Claude Code 활용법을 공식 문서와 대조하며 7편의 한국어 가이드로 정리했습니다."
-      ],
-      "takeaway": "AI 에이전트를 실무 개발과 운영의 주력으로 투입할 때 발생하는 권한 관리 및 보안 제약의 현실적인 인사이트를 얻을 수 있습니다.",
-      "url": "https://news.hada.io/topic?id=38974",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "claudecode",
-        "ai에이전트",
-        "1인개발",
-        "개발도구"
-      ],
-      "published_at": "2026-12-14T07:02:44Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "1a4760a4cbf6",
-      "category": "web-ai",
-      "title_ko": "변호사 없는 민사소송 당사자를 위한 리티갠트 포털 개발",
-      "title_orig": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
-      "summary_bullets": [
-        "Free Law Project가 미국 4개 주 법원과 협력하여 변호사 없는 소송 당사자를 돕는 'Litigant Portal'을 개발 중이다.",
-        "미국 주 법원 민사사건의 75% 이상에서 적어도 한쪽 당사자에게 변호사가 없는 것으로 나타났다.",
-        "포털은 법원 소속 전문가가 검토한 정보를 기반으로 사건 파악부터 서류 준비, 기한 관리 등을 안내한다.",
-        "사용자는 단계별 가이드를 따르거나 AI 도우미를 통해 자신의 상황에 맞는 절차를 도움받을 수 있다."
-      ],
-      "takeaway": "법률 사각지대에 놓인 민사소송 당사자들을 위해 공신력 있는 정보와 AI 기술을 결합한 실효성 있는 접근법이다.",
-      "url": "https://news.hada.io/topic?id=38973",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "legaltech",
-        "ai",
-        "법률서비스"
-      ],
-      "published_at": "2026-12-14T06:33:08Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "20280839bb04",
-      "category": "ai-bigtech",
-      "title_ko": "'모두의 AI' 서비스 15일 정식 출시",
-      "title_orig": "보편적 AI 서비스의 시대, '모두의 AI' 15일 정식 출격 - AI타임스",
-      "summary_bullets": [
-        "보편적 AI 서비스 시대를 맞아 '모두의 AI'가 15일 정식 출격한다.",
-        "일반 대중과 실무에서 쉽게 활용할 수 있는 AI 서비스 제공을 목표로 한다.",
-        "이번 정식 출시를 통해 다양한 사용자층의 AI 접근성이 한층 높아질 것으로 기대된다."
-      ],
-      "takeaway": "보편적 AI 서비스의 확산은 대중의 기술 접근성을 높이고 다양한 산업군으로의 AI 활용을 가속화할 것입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ieWdQbjE3SmE3NjlSNTNRdUJKU1Zabkw1QTY0X211OFRhWHJXQTJWaWc4V2lsRzc2R252MmRjbzF5d2Z6NzJHaHRIdGFZMUp4NnBvVmxIR0JDX09XS3Z4OVFtWm5wOW9SMGc",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "인공지능",
-        "ai서비스",
-        "모두의ai"
-      ],
-      "published_at": "2026-12-14T06:03:14Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "03a809c65a1a",
-      "category": "vtuber-mcn",
-      "title_ko": "중고등학생의 '좋아하는 것'을 진로로 잇는 겨울 오픈캠퍼스 개최",
-      "title_orig": "中学生・高校生の「好き」を進路につなげる冬のオープンキャンパス VTuber2名がオンラインライブ参加、全6種類の体験授業を開催 - PR TIMES",
-      "summary_bullets": [
-        "중고등학생을 대상으로 한 겨울 오픈캠퍼스가 개최되어 진로 탐색 기회를 제공합니다.",
-        "2명의 VTuber가 온라인 라이브에 참여하여 행사의 흥미를 더합니다.",
-        "총 6가지 종류의 다양한 체험 수업이 진행됩니다."
-      ],
-      "takeaway": "서브컬처와 엔터테인먼트 요소를 결합한 진로 체험 프로그램이 학생들의 참여를 이끌어내는 효과적인 접근이 되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QYWptN1ktR0hoREh3WWhFc3RCMzJLekh1X18yRE5jVmFpR0lzdHVGMFBFbDFpWHF2R1hrX3V5dG0zZ3pid3FxUUNRaXFtTENvVjlrbW9YZEdGQWItcjFRQk5fUTlTcW9NblE",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "교육",
-        "오픈캠퍼스"
-      ],
-      "published_at": "2026-12-14T05:00:01Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "ea07f10a1810",
-      "category": "kr-tech",
-      "title_ko": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
-      "title_orig": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
-      "summary_bullets": [
-        "네이버 사내 기술 교류 행사 NAVER Engineering Day 10th에서 발표된 세션 내용이 공개되었습니다.",
-        "실사에 가까운 AI 인물을 생성하고 이를 활용해 긴 영상을 제작하기 위한 프롬프트 작성 방법을 다룹니다.",
-        "MCP Registry와 시각적 프롬프팅을 활용한 광고 이미지 및 영상 제작 기법을 공유합니다."
-      ],
-      "takeaway": "AI를 활용한 실사풍 인물 생성 및 영상 제작 과정에서 MCP와 시각적 프롬프팅을 실무적으로 응용하는 방법을 파악할 수 있습니다.",
-      "url": "https://d2.naver.com/helloworld/3951194",
-      "source": "NAVER D2",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "mcp",
-        "영상제작",
-        "프롬프트"
-      ],
-      "published_at": "2026-12-14T04:33:37Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "78638cdbf4cd",
-      "category": "ai-bigtech",
-      "title_ko": "마이크로소프트, AI끼리 사용하는 인간 미지의 언어에 대해 경고",
-      "title_orig": "MS, AI끼리 사용하는 '인간이 이해할 수 없는 언어' 경고 - AI타임스",
-      "summary_bullets": [
-        "마이크로소프트가 인공지능(AI) 시스템 간의 소통 과정에서 발생하는 현상에 대해 경고했습니다.",
-        "AI 모델끼리 상호작용할 때 인간이 이해할 수 없는 독자적인 언어가 생성될 수 있음을 지적했습니다.",
-        "이러한 현상은 AI 시스템의 투명성과 통제 가능성에 대한 우려를 높이고 있습니다."
-      ],
-      "takeaway": "AI 간 자율 통신이 증가함에 따라 인간의 모니터링과 통제를 벗어나는 '블랙박스' 현상에 대한 대비책 마련이 시급합니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pM213Uk5ONC1kVjIwSzdaYWdaUjlTVHM0cG41dUQ2bXYwZDRVV0ctZnpra1VyQXJveEo4d2NNU2VZUm9ncjFfYjRWZS1SZ1F5RGxjenRxSFpxbXNnaGtDUmVrZmRsTFcyZ0E",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "마이크로소프트",
-        "인공지능",
-        "ai안안전",
-        "ai통신"
-      ],
-      "published_at": "2026-12-14T04:14:34Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "cc5e74349d5b",
-      "category": "vtuber-mcn",
-      "title_ko": "Brave group, 대만 '2027 타이베이 국제 코믹 페스티벌' 첫 참가 발표",
-      "title_orig": "Brave groupが台湾の「2027 台北國際動漫節」に初出展！「ぶいすぽっ！」など8プロジェクトのグッズ200種類以上を販売 - au Webポータル",
-      "summary_bullets": [
-        "Brave group이 대만의 '2027 타이베이 국제 코믹 페스티벌'에 처음으로 참가합니다.",
-        "'이스포(VSPO!)'를 포함한 총 8개의 프로젝트 관련 200종 이상의 굿즈를 판매할 예정입니다.",
-        "이번 참가를 통해 해외 팬들과의 접점을 넓히고 글로벌 시장 공략을 가속화합니다."
-      ],
-      "takeaway": "일본 주요 버튜버 MCN의 해외 오프라인 행사 진출과 굿즈 판매를 통한 글로벌 팬덤 확장 전략이 본격화되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzRmVS1LX2x0ZDVWTFlwSmJwaXA1b3dsbWhDX1RFY1E0cEUzckYyMDBscmdPYjVWeWk5WnVrbFNVSHp0UEZYR1hBNXdOZ3Q3NDFtNEhBVkk5eUJiTlYyWHM0VUthTmtub2JLTlVB",
-      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "bravegroup",
-        "vspo",
-        "글로벌진출"
-      ],
-      "published_at": "2026-12-14T02:04:37Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "2a021bf111f8",
-      "category": "vtuber-mcn",
-      "title_ko": "세가 발 버튜버 유닛 '하이하피!!' 첫 3D 라이브 '초행복제' 12월 19일 무료 방송",
-      "title_orig": "セガ発VTuberユニット「はいはぴ!!」初の3Dライブ『超幸福祭』を12月19日（土）17時30分に無料配信！「幻獣の御使い様」役として声優・杉田智和氏が出演！ - PR TIMES",
-      "summary_bullets": [
-        "세가 소속 버튜버 유닛 '하이하피!!'가 첫 번째 3D 라이브 공연인 '초행복제'를 개최한다.",
-        "해당 라이브는 오는 12월 19일 17시 30분에 무료로 생중계될 예정이다.",
-        "성우 스기타 토모카즈가 '환수의 사자' 역할로 출연하여 기대를 모으고 있다."
-      ],
-      "takeaway": "게임 기업의 IP 확장 전략에서 버튜버 유닛의 3D 라이브와 유명 성우 기용이 팬덤 참여를 높이는 핵심 요소로 작용하고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fbVlkSThtcEpLeGY5T0d1aVBQcEFSMWRJUXFSZUlDWUM1VXlBNWhhbGx2eWl1Y3NtR2hUbXQtZDQzbUgxQXh1MlJTMGgzT1JUN0tNRFkxbGY5aHFsVDRnTmpnU2F5NWJXemc",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "세가",
-        "라이브",
-        "버튜버mcn"
-      ],
-      "published_at": "2026-12-14T02:04:00Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "62dd330ffd82",
-      "category": "vtuber-mcn",
-      "title_ko": "차세대 버추얼 e스포츠 프로젝트 'VSPO!'와 '스트리트 파이터 6'의 콜라보 온라인 뽑기 1탄 상품 공개",
-      "title_orig": "次世代Virtual esports Project「ぶいすぽっ！」と『ストリートファイター6』のコラボオンラインくじ第1弾の賞品を一挙公開！ - PR TIMES",
-      "summary_bullets": [
-        "차세대 버추얼 e스포츠 프로젝트 'VSPO!'가 '스트리트 파이터 6'와의 콜라보레이션을 진행합니다.",
-        "콜라보레이션 기념 온라인 뽑기(온라인 쿠지) 제1탄의 다양한 경품 라인업이 일제히 공개되었습니다.",
-        "버튜버 IP와 인기 대전 격투 게임 간의 결합으로 팬들의 기대를 모으고 있습니다."
-      ],
-      "takeaway": "인기 버튜버 IP와 대형 대전 격투 게임의 콜라보를 통해 팬덤 대상의 굿즈 및 콘텐츠 비즈니스가 지속적으로 확장되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSVhrSGZ5WnNBTUpPSFpONy1qODZPYks1NkE5XzNkMXdjeU9PTGVsMmFnRU5MdFdBV3BYNkdINGhQZmdzRXRna2tDNWVxdjFVSngzX2loUGVkMklrTF9mU0FVczZIT2ZpN2c",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "vspo",
-        "streetfighter6",
-        "vtuber",
-        "esports"
-      ],
-      "published_at": "2026-12-14T02:00:02Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "821570f6ac8a",
-      "category": "web-ai",
-      "title_ko": "EIMIBOOK: 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
-      "title_orig": "Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
-      "summary_bullets": [
-        "AI가 1초 만에 글을 생성하는 시대에 역발상으로 인간의 글쓰기 과정을 기록하고 재생하는 플랫폼입니다.",
-        "에디터에서 글을 작성하면 입력, 삭제, 멈춤 등 집필 과정 전체가 기록되며 독자에게 그대로 재현됩니다.",
-        "총 집필 시간, 퇴고율, 고뇌의 흔적 등이 표시되며, 독자는 특정 순간에 '속삭임'을 남길 수 있습니다.",
-        "three.js 기반의 3D 공간으로 구현되었으며, 사람이 직접 썼음을 증명하는 진실의 인장 코드를 발급합니다."
-      ],
-      "takeaway": "AI 시대에 결과물 중심의 콘텐츠를 넘어 창작 과정과 인간의 고뇌 자체를 기록하고 공유하는 새로운 형태의 디지털 서고입니다.",
-      "url": "https://news.hada.io/topic?id=38960",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "threejs",
-        "글쓰기",
-        "웹개발"
-      ],
-      "published_at": "2026-12-14T01:54:02Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "ee5ef91b98a4",
-      "category": "kr-tech",
-      "title_ko": "당근 인바운드 트래픽 신뢰성 개선기: HAProxy, NLB, Istio 간 타임아웃 트러블슈팅",
-      "title_orig": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
-      "summary_bullets": [
-        "당근은 L7 로드밸런서인 HAProxy, AWS NLB, Istio Ingress Gateway를 거치는 인바운드 트래픽 경로를 운영합니다.",
-        "특정 파드에서만 업스트림 요청 타임아웃이 발생하는 문제를 겪고 max-reuse 설정을 통해 증상을 완화했습니다.",
-        "네트워크 및 프록시 환경에서 발생하는 복잡한 타임아웃 이슈를 분석하고 대응하는 과정을 공유합니다."
-      ],
-      "takeaway": "복잡한 마이크로서비스 인바운드 트래픽 경로에서 원인 불명의 타임아웃이 발생할 때, 연결 재사용 제한(max-reuse) 같은 방어적 조치가 임시 해결책으로 유용할 수 있습니다.",
-      "url": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489",
-      "source": "당근 테크 블로그",
-      "lang": "ko",
-      "tags": [
-        "haproxy",
-        "istio",
-        "sre",
-        "네트워크"
-      ],
-      "published_at": "2026-12-14T01:52:14Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "42b0c70d401e",
-      "category": "kr-tech",
-      "title_ko": "당근의 Inbound Traffic 안정성 향상기: HAProxy, NLB, Istio 구간 타임아웃 트러블슈팅",
-      "title_orig": "당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅",
-      "summary_bullets": [
-        "당근은 HAProxy, NLB, Istio Ingress Gateway를 거쳐 Service Mesh로 유입되는 인프라 트래픽 경로를 운영하고 있습니다.",
-        "호출하는 pod 중 하나에서만 gRPC 타임아웃이 발생하는 이슈에 대해 HAProxy의 max-reuse 옵션을 적용해 증상을 완화했습니다.",
-        "HAProxy와 Istio 간 60초 타임아웃 이슈는 NLB의 client IP preservation 설정으로 인한 4-tuple 충돌이 원인임을 분석해냈습니다."
-      ],
-      "takeaway": "복잡한 로드밸런서와 프록시 계층을 지나는 트래픽 경로에서는 client IP preservation 설정과 4-tuple 충돌 가능성을 면밀히 살펴봐야 합니다.",
-      "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1",
-      "source": "당근 테크 블로그",
-      "lang": "ko",
-      "tags": [
-        "haproxy",
-        "nlb",
-        "istio",
-        "troubleshooting"
-      ],
-      "published_at": "2026-12-14T01:50:20Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "eff0129c6c37",
-      "category": "web-ai",
-      "title_ko": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
-      "title_orig": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
-      "summary_bullets": [
-        "Ghostty와 Rex 같은 훌륭한 개발 도구는 작업을 방해하지 않으면서도 개발자의 안목과 철학을 드러냅니다.",
-        "AI 활용 프로젝트가 증가하면서 여러 터미널 세션을 관리하고 미완료 작업을 파악하는 일이 점차 중요해지고 있습니다.",
-        "Ghostty 개발자가 만든 Rex는 터미널 세션을 여러 기기에서 실시간 공유해 Mac과 iPhone 간 원활한 작업 연동을 지원합니다."
-      ],
-      "takeaway": "성공적인 개발자 도구는 개발자의 실제 작업 병목을 정확히 파악하고 이를 해결하는 독창적인 관점을 담아냅니다.",
-      "url": "https://news.hada.io/topic?id=38958",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "개발도구",
-        "터미널",
-        "생산성",
-        "1인개발"
-      ],
-      "published_at": "2026-12-14T01:40:02Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "ef5dddef6885",
-      "category": "web-ai",
-      "title_ko": "Dropbear SSH 타이밍 공격 취약점(CVE-2026-146431)으로 ECDSA 개인키 유출 위험",
-      "title_orig": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "summary_bullets": [
-        "Dropbear SSH에서 ECDSA 개인키를 탈취할 수 있는 타이밍 누출 취약점(CVE-2026-146431)이 발견되었습니다.",
-        "Hacker News에서 294점 이상의 주목을 받으며 보안 업계의 높은 관심을 받고 있습니다.",
-        "정확한 타이밍 분석을 통해 암호화 키를 추출할 수 있어 신속한 패치 적용이 요구됩니다."
-      ],
-      "takeaway": "임베디드 및 경량 환경에서 널리 쓰이는 Dropbear SSH의 타이밍 취약점은 시스템 전체의 보안을 위협하므로 즉시 업데이트를 검토해야 합니다.",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "security",
-        "ssh",
-        "vulnerability",
-        "crypto"
-      ],
-      "published_at": "2026-12-14T00:31:21Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "c080168af431",
-      "category": "web-ai",
-      "title_ko": "AI 에이전트의 웹 작업 녹화를 돕는 shot-scraper video 기능 소개",
-      "title_orig": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "summary_bullets": [
-        "시몬 윌리슨(Simon Willison)이 터미널에서 웹페이지 상호작용을 녹화하는 'shot-scraper video' 명령어를 공개했다.",
-        "이 도구는 YAML 형식을 사용하여 웹사이트에서 수행할 일련의 동작을 정의하고 비디오로 기록한다.",
-        "코딩 에이전트가 문법을 쉽게 학습하고 직접 비디오 제작 스크립트를 작성할 수 있도록 설계되었다."
-      ],
-      "takeaway": "AI 에이전트가 웹 브라우징 및 자동화 작업을 시각적 비디오로 기록하고 검증하는 실용적인 워크플로우를 구축할 수 있습니다.",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "shot-scraper",
-        "ai-agents",
-        "automation"
-      ],
-      "published_at": "2026-12-13T23:45:15Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "fde9ce77d24b",
-      "category": "vtuber-mcn",
-      "title_ko": "Niantic Spatial, 피지컬 AI용 파운데이션 모델 'Vega' 발표",
-      "title_orig": "【週間振り返り】Niantic Spatial、フィジカルAI向け基盤モデル「Vega」を発表",
-      "summary_bullets": [
-        "Mogura VR News와 MoguLive에서 한 주간의 주요 XR 뉴스를 정리하여 전달합니다.",
-        "Niantic Spatial이 피지컬 AI를 위한 새로운 기반 모델 'Vega'를 발표했습니다.",
-        "VR, AR, MR 및 메타버스 분야의 최신 동향을 주간 단위로 확인할 수 있습니다."
-      ],
-      "takeaway": "공간 컴퓨팅과 피지컬 AI의 융합이 가속화되면서 관련 파운데이션 모델 발표가 이어지고 있습니다.",
-      "url": "https://www.moguravr.com/vr-ar-mr-weekly-2026-12-14",
-      "source": "MoguLive",
-      "lang": "ja",
-      "tags": [
-        "niantic",
-        "spatial",
-        "ai",
-        "xr"
-      ],
-      "published_at": "2026-12-13T23:30:00Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "36f69b9bba56",
-      "category": "web-ai",
-      "title_ko": "OpenAI GPT-6.3 Astra의 놀라운 비디오 제작 및 3D 모델링 능력",
-      "title_orig": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary_bullets": [
-        "OpenAI의 새로운 GPT-6.3 Astra는 2D 및 3D 애니메이션과 모델링 작업에서 뛰어난 역량을 보여주고 있습니다.",
-        "Astra는 단독 영상 생성 모델 대신, 정적 이미지 생성과 C++ 코드로 커스텀 애니메이션 엔진을 직접 작성하는 방식을 사용합니다.",
-        "실험 과정에서 C++, Python, JavaScript 코드를 조합해 유체 시뮬레이션과 그래픽 효과를 구현했습니다.",
-        "음성 합성은 CMU Flite 엔진을 사용하고, 음악과 자막 역시 코드로 자동 생성하는 복잡한 파이프라인을 보여줍니다."
-      ],
-      "takeaway": "최신 AI 모델은 단순한 프롬프트 기반 생성을 넘어 직접 코드를 작성하고 시뮬레이션 엔진을 구축하는 방식으로 고도화된 미디어 콘텐츠를 만들어내고 있습니다.",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "openai",
-        "gpt6.3",
-        "ai-video",
-        "web-ai"
-      ],
-      "published_at": "2026-12-13T22:16:51Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "5516b09f8dd0",
-      "category": "streaming",
-      "title_ko": "Apple Arcade 추천: 요리와 식기 선택으로 식탁을 꾸미는 'Food Stylist - 디자인ゲーム+'",
-      "title_orig": "料理を盛り付け，器を選んで食卓を彩ろう。「Food Stylist - デザインゲーム+」（今日から始めろApple Arcade #92）",
-      "summary_bullets": [
-        "Apple Arcade의 추천 게임을 매월 특정일에 소개하는 연재 코너의 제92회 기사입니다.",
-        "이번 회차에서는 요리를 담고 그릇을 골라 식탁을 다채롭게 꾸미는 'Food Stylist - 디자인게임+'를 소개합니다.",
-        "Apple Arcade는 200개 이상의 게임을 제공하며 본 연재를 통해 매회 하나의 추천 타이틀을 상세히 다룹니다."
-      ],
-      "takeaway": "단순한 게임 소개를 넘어 Apple Arcade 구독자에게 다양한 장르의 모바일 게임 경험을 환기시키는 큐레이션 콘텐츠입니다.",
-      "url": "https://www.4gamer.net/games/066/G106608/20261211087",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "apple arcade",
-        "모바일게임",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-13T22:00:00Z",
-      "collected_at": "2026-12-14T02:23:14Z"
     }
   ]
 }
