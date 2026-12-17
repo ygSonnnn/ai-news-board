@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:11:43Z",
+  "updated_at": "2026-12-17T02:57:26Z",
   "timezone": "Asia/Seoul",
   "retention_days": 90,
   "model": "gemini-3.5-flash-lite",
   "daily": [
     {
       "date": "2026-12-17",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 19,
+      "runs": 2,
+      "attempted": 50,
+      "gemini_success": 43,
       "fallback_429": 0,
-      "fallback_other": 6,
-      "prompt_tokens": 8431,
-      "candidates_tokens": 4093,
-      "total_tokens": 12524
+      "fallback_other": 7,
+      "prompt_tokens": 20443,
+      "candidates_tokens": 9147,
+      "total_tokens": 29590
     },
     {
       "date": "2026-12-16",
@@ -53,17 +53,29 @@
   "monthly": [
     {
       "month": "2026-12",
-      "runs": 9,
-      "attempted": 193,
-      "gemini_success": 142,
+      "runs": 10,
+      "attempted": 218,
+      "gemini_success": 166,
       "fallback_429": 0,
-      "fallback_other": 51,
-      "prompt_tokens": 71187,
-      "candidates_tokens": 29985,
-      "total_tokens": 101172
+      "fallback_other": 52,
+      "prompt_tokens": 83199,
+      "candidates_tokens": 35039,
+      "total_tokens": 118238
     }
   ],
   "recent_runs": [
+    {
+      "run_at": "2026-12-17T02:57:26Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "attempted": 25,
+      "gemini_success": 24,
+      "fallback_429": 0,
+      "fallback_other": 1,
+      "prompt_tokens": 12012,
+      "candidates_tokens": 5054,
+      "total_tokens": 17066
+    },
     {
       "run_at": "2026-12-16T20:11:43Z",
       "provider": "gemini",

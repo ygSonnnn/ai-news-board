@@ -1,18 +1,472 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-16T20:11:43Z",
+  "updated_at": "2026-12-17T02:57:26Z",
   "counts": {
     "total": 200,
-    "web-ai": 44,
-    "streaming": 40,
-    "vtuber-mcn": 40,
-    "ai-bigtech": 32,
+    "web-ai": 41,
+    "streaming": 37,
+    "vtuber-mcn": 41,
+    "ai-bigtech": 31,
     "kr-tech": 10,
-    "jp-tech": 24,
-    "geeknews": 10
+    "jp-tech": 28,
+    "geeknews": 12
   },
   "items": [
+    {
+      "id": "b83d32b0159f",
+      "category": "jp-tech",
+      "title_ko": "클로드 코드 개발 노우하우 대공개 스페셜 #2 오사카 행사 및 발표 후기",
+      "title_orig": "「Claude Code開発ノウハウ大公開スペシャル#2」を大阪で開催＆登壇しました！",
+      "summary_bullets": [
+        "오사카에서 'Claude Code 개발 노우하우 대공개 스페셜 #2' 행사가 개최되었습니다.",
+        "새로운 기능인 Claude Projects에 대한 발표 내용과 활용 사례를 공유했습니다.",
+        "Agent View에서 Claude Projects로 전환할 때의 변화와 실제 적용 방식을 깊이 있게 다뤘습니다."
+      ],
+      "takeaway": "클로드 코드를 활용한 개발 효율화 및 에이전트 환경 전환에 대한 실무적 인사이트를 제공합니다.",
+      "url": "https://dev.classmethod.jp/articles/claude-code-knowhow-special-2",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "claudecode",
+        "ai",
+        "개발노하우"
+      ],
+      "published_at": "2026-12-17T02:47:29Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "5028333ac505",
+      "category": "streaming",
+      "title_ko": "닌텐도, 스위치용 '피크민 4' 업데이트 Ver.2.0.1 배포 시작",
+      "title_orig": "Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 'Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 任天堂は12月17日、Nintendo Switch 2 /Nintendo Switch用リアルタイムストラテジー・アクション「ピクミン4」の更新データVer.2.0.1を配信開始した。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "게임 플레이 경험 개선을 위한 마이너 버그 및 조작감 수정 중심의 안정성 패치입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165555.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "닌텐도",
+        "피크민4",
+        "게임업데이트"
+      ],
+      "published_at": "2026-12-17T02:30:38Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "2bd16db4d55b",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "title_orig": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "summary_bullets": [
+        "Latent Space에서 공개한 '🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics,",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://latent.space/p/dyno",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "gpu",
+        "biology",
+        "adrian"
+      ],
+      "published_at": "2026-12-17T02:22:56Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "07511583ad07",
+      "category": "jp-tech",
+      "title_ko": "LayerX, pmconf 2026に4年連続ゴールドスポンサーとして協賛 ＆ バクラク事業から2名が登壇",
+      "title_orig": "LayerXはpmconf 2026にゴールドスポンサーとして協賛 ＆ 東京DAY1に2名が登壇します！",
+      "summary_bullets": [
+        "LayerXは「プロダクトマネージャーカンファレンス 2026（pmconf 2026）」東京開催にゴールドスポンサーとして協賛する。",
+        "2023年から4年連続でのゴールドスポンサー協賛となり、AIを前提としたプロダクト開発の知見を共有する。",
+        "東京DAY1にはバクラク事業から簗隼人と榎本悠介の2名が登壇し、AI時代におけるプロダクトづくりの課題と実践について講演する。"
+      ],
+      "takeaway": "AIを活用した開発の高速化が進む中、顧客の成果に直結する真に価値あるプロダクトをいかに作るかという実践知が共有されている。",
+      "url": "https://tech.layerx.co.jp/entry/pmconf2026-sponsor",
+      "source": "LayerX エンジニアブログ",
+      "lang": "ja",
+      "tags": [
+        "layerx",
+        "pmconf",
+        "プロダクトマネジメント",
+        "ai開発"
+      ],
+      "published_at": "2026-12-17T02:04:42Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "69d61964372f",
+      "category": "jp-tech",
+      "title_ko": "AI 개발 맥락에서 스크럼을 정리해 보니: AI 시대야말로 스크럼 이벤트가 필요하다",
+      "title_orig": "スクラムをAI開発文脈で整理してみたら、AI開発時代こそスクラムイベント行うべきかも",
+      "summary_bullets": [
+        "사이버에이전트의 AI 사업본부에서 AI 개발 맥락에 맞춰 스크럼 방법론을 재해석함",
+        "예측 불가능성이 높은 AI 개발 시대일수록 스크럼 이벤트의 중요성이 더욱 커짐을 주장함",
+        "변화하는 환경에 유연하게 대응하기 위한 애자일 프레임워크의 가치를 조명함"
+      ],
+      "takeaway": "불확실성이 높은 AI 개발 프로젝트일수록 전통적인 관리 방식보다 스크럼을 통한 빈 빠른 피드백과 적응이 필수적입니다.",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68418",
+      "source": "CyberAgent Developers",
+      "lang": "ja",
+      "tags": [
+        "scrum",
+        "ai개발",
+        "애자일",
+        "사이베에이전트"
+      ],
+      "published_at": "2026-12-17T02:02:14Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "e43c0d60be89",
+      "category": "jp-tech",
+      "title_ko": "손으로 그린 구성도를 촬영하면 AWS 인프라가 구축되는 자동화 시스템",
+      "title_orig": "[アドカレ2026] 手描きの構成図を撮ったらAWSが建った | DENET 技術ブログ",
+      "summary_bullets": [
+        "종이에 손으로 그린 아키텍처 구성도를 촬영하여 이미지로 입력받는 기능을 구현했다.",
+        "인식된 구성도 기반으로 AWS 리소스를 자동으로 구축하는 워크플로우를 소개했다.",
+        "DENET 기술 블로그의 어드벤트 캘린더 2026 기사로 공개되었다."
+      ],
+      "takeaway": "스케치 단계의 인프라 설계도를 곧바로 클라우드 환경으로 프로비저닝할 수 있는 실용적인 아이디어입니다.",
+      "url": "https://blog.denet.co.jp/%e3%82%a2%e3%83%89%e3%82%ab%e3%83%ac2026-%e7%b4%99%e3%81%ab%e6%8f%8f%e3%81%84%e3%81%9f%e6%a7%8b%e6%88%90%e5%9b%b3%e3%82%92%e6%92%ae%e5%bd%b1%e3%81%97%e3%81%9f%e3%82%89aws%e3%81%8c%e5%bb%ba%e3%81%a3",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "인프라자동화",
+        "클라우드"
+      ],
+      "published_at": "2026-12-17T02:00:20Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "39ce950516e2",
+      "category": "vtuber-mcn",
+      "title_ko": "KEN IKEDA, 신작 VR 아트 'ironomi' 12월 20일 후쿠오카서 발표",
+      "title_orig": "KEN IKEDA、新作VRアート「ironomi」を福岡で12/20に発表 作品の中に入り込む体験を提供",
+      "summary_bullets": [
+        "주식회사 AIR PLANT가 창업 23주년을 기념하여 켄 이케다(KEN IKEDA)의 솔로 전시회를 개최합니다.",
+        "신작 VR 아트 작품 'ironomi'를 오는 12월 20일 후쿠오카에서 발표합니다.",
+        "관람객이 직접 작품 속으로 들어가는 듯한 몰입형 VR 체험을 제공할 예정입니다."
+      ],
+      "takeaway": "예술과 VR 기술의 융합을 통해 관람객이 작품의 세계관을 오롯이 체감할 수 있는 새로운 형태의 몰입형 전시 경험을 제시합니다.",
+      "url": "https://panora.tokyo/archives/167044",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vr아트",
+        "전시",
+        "후쿠오카"
+      ],
+      "published_at": "2026-12-17T01:43:00Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "552247e526e0",
+      "category": "vtuber-mcn",
+      "title_ko": "아시라세, 시각장애인용 AR·음성 실내 내비게이션 'IndoorFlow' 체험회 개최",
+      "title_orig": "Ashirase、視覚障害者の移動を支えるAR・音声屋内ナビ「IndoorFlow」体験会を12/24にゆめタウン広島で開催",
+      "summary_bullets": [
+        "주식회사 아시라세가 시각장애인의 이동을 지원하는 AR 및 음성 기반 실내 내비게이션 'IndoorFlow' 체험회를 개최합니다.",
+        "이번 체험회는 2026년 12월 24일 유메타운 히로시마에서 열리는 'RCC 라디오 차리티 뮤직톤' 공개 방송과 연계하여 진행됩니다.",
+        "IndoorFlow는 시각장애인이 실내에서 더욱 안전하고 원활하게 이동할 수 있도록 돕는 보조 기술입니다."
+      ],
+      "takeaway": "AR과 음성 기술을 활용한 시각장애인 보조 내비게이션이 실제 현장 체험을 통해 상용화 및 접근성 개선에 다가가고 있습니다.",
+      "url": "https://panora.tokyo/archives/167043",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "ar",
+        "accessibility",
+        "내비게이션"
+      ],
+      "published_at": "2026-12-17T01:41:24Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "c414574a156a",
+      "category": "ai-bigtech",
+      "title_ko": "메타의 뮤즈 에이전트, 이미지 및 동영상 생성 기능 추가",
+      "title_orig": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary_bullets": [
+        "메타의 인공지능 에이전트 '뮤즈'가 이미지와 동영상 생성 기능을 새롭게 지원하기 시작했다.",
+        "사용자들은 생성된 미디어 콘텐츠를 메타의 다양한 소셜 미디어 앱에 공유할 수 있다.",
+        "이번 업데이트로 인해 연휴 기간 동안 AI가 생성한 콘텐츠가 대량 유통될 것으로 예상된다."
+      ],
+      "takeaway": "메타가 AI 에이전트의 멀티모달 생성 기능을 소셜 플랫폼 생태계 전반으로 빠르게 확장하고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "meta",
+        "ai",
+        "소셜미디어"
+      ],
+      "published_at": "2026-12-17T01:09:22Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "3e46ccacf997",
+      "category": "geeknews",
+      "title_ko": "ArachneControl: 로그인된 브라우저를 활용하는 셀프호스트 수집기",
+      "title_orig": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+      "summary_bullets": [
+        "이미 로그인된 사용자의 브라우저 세션과 쿠키를 활용하여 로그인 벽 문제를 해결합니다.",
+        "서버가 직접 타겟에 요청하지 않고 클라이언트 브라우저에서 읽어오므로 타겟 부하와 차단을 회피합니다.",
+        "수집 로직이 변경되어도 클라이언트 재배포 없이 서버 수정만으로 대응할 수 있습니다.",
+        "클릭 레시피와 MCP 에이전트 기능을 지원하여 다양한 웹 데이터를 손쉽게 수집할 수 있습니다."
+      ],
+      "takeaway": "크롤링 시 고질적인 로그인 세션 유지와 차단 문제를 브라우저 활용과 서버 주도 로직으로 우회하는 실용적인 접근법입니다.",
+      "url": "https://news.hada.io/topic?id=39152",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "크롤러",
+        "셀프호스팅",
+        "mcp",
+        "웹스크래핑"
+      ],
+      "published_at": "2026-12-17T01:06:14Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "896268c3433f",
+      "category": "geeknews",
+      "title_ko": "풀 리퀘스트를 없애고 장점만 남기기",
+      "title_orig": "풀 리퀘스트를 없애고 장점만 남기기",
+      "summary_bullets": [
+        "Zed 개발팀은 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업을 진행하고 있습니다.",
+        "기존 PR 절차에서 동료와의 논의 및 자동 검사 통과 후 병합이라는 핵심 두 단계만 남겼습니다.",
+        "에이전트와의 대화 스레드에서 동료를 @멘션하여 코드 리뷰를 시작하고, 에이전트에게 구현 이유를 질문할 수 있습니다."
+      ],
+      "takeaway": "AI 에이전트를 활용한 대화형 맥락 공유로 전통적인 PR 프로세스를 간소화하고 개발 생산성을 높일 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=39149",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "git",
+        "ai",
+        "개발문화"
+      ],
+      "published_at": "2026-12-17T00:50:02Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "8518ed88916f",
+      "category": "ai-bigtech",
+      "title_ko": "전직 AI 연구원들, 오픈AI와 앤스로픽이 경쟁 유지 위해 안전 기준 완화했다고 주장",
+      "title_orig": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary_bullets": [
+        "오픈AI와 앤스로픽의 전직 연구원들이 회사가 경쟁력을 유지하기 위해 안전 기준을 타협했다고 진술했습니다.",
+        "상업적 압박과 직원들의 재정적 유인, 치열한 경쟁이 자체적인 AI 안전 규제 역량을 약화시킨다는 의혹이 제기되었습니다.",
+        "이번 폭로는 AI 기업들이 스스로 안전을 통제하는 방식의 실효성에 의문을 제기하고 있습니다."
+      ],
+      "takeaway": "상업적 경쟁이 심화되는 상황에서 AI 기업들의 자율 규제와 안전 기준 준수에 대한 외부 감시의 목소리가 커질 것입니다.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "인공지능",
+        "오픈ai",
+        "앤스로픽",
+        "ai안전"
+      ],
+      "published_at": "2026-12-17T00:21:58Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "454913872509",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 '모모츠키 하구'와 후나하시촌이 콜라보! 입욕권 포함 디지털 온천패 '오시유후다' 출시",
+      "title_orig": "VTuber「桃月はぐ」と舟橋村がコラボ！入浴券つきデジタル湯札「推し湯札」をTOKKENで販売 - PR TIMES",
+      "summary_bullets": [
+        "버튜버 '모모츠키 하구'와 일본 후나하시촌이 협업을 진행함.",
+        "입욕권이 포함된 디지털 온천패 '오시유후다'가 TOKKEN 플랫폼을 통해 판매됨.",
+        "지역 관광 활성화를 위한 디지털 기술과 버튜버 IP의 결합 사례임."
+      ],
+      "takeaway": "버튜버 IP와 지역 지자체가 협력하여 디지털 상품을 통한 지역 관광 및 온천 활성화를 시도하는 좋은 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOR2dDNHRhY05RLWpRNDJSVjg2Tmt6MndDaGgtdEtRLVpaMTFiSFd6cWQ4eU04X212MHJxMjZ1YlNKU2NYWGZoend1Rll5RXlwanROcFF5Z3B4bUhlazB0eXUyeFB3blNWeFE",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "버튜버",
+        "지역상생",
+        "디지털티켓"
+      ],
+      "published_at": "2026-12-17T00:00:02Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "1986f8ffe774",
+      "category": "web-ai",
+      "title_ko": "Datasette Enrichments, AI 에이전트 기반 데이터 변환 지원 추가",
+      "title_orig": "Datasette Enrichments (Datasette Advent Day 16)",
+      "summary_bullets": [
+        "Datasette Enrichments는 지오코딩이나 정규식 추출 등 테이블의 행 단위 데이터 변환 기능을 제공합니다.",
+        "최신 릴리스에서는 Datasette Agent 지원이 추가되어 AI가 직접 데이터 변환 방식을 제안하고 설정할 수 있습니다.",
+        "이를 통해 사용자는 에이전트의 도움을 받아 손쉽게 데이터를 처리하고 가공할 수 있게 되었습니다."
+      ],
+      "takeaway": "AI 에이전트가 데이터 가공 도구의 설정과 추천까지 담당하는 워크플로우 자동화가 점차 확대되고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "ai",
+        "데이터변환"
+      ],
+      "published_at": "2026-12-16T23:54:15Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "2934b9bf6081",
+      "category": "web-ai",
+      "title_ko": "캐나다의 프라이버시 침해 법안 C-22 통과로 기업들 철수 선언",
+      "title_orig": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "summary_bullets": [
+        "캐나다에서 사법 영장 없이 정부가 디지털 서비스에 감시 도구 탑재를 요구할 수 있는 법안 C-22가 통과되었습니다.",
+        "이 법안에 따라 기업들은 사용자 위치와 상호작용 기록 등을 최대 6개월간 보관하도록 강제될 수 있습니다.",
+        "캐나다의 VPN 업체인 윈드스크라이브(Windscribe)는 이에 불응하며 캐나다 시장에서 철수하겠다고 발표했습니다."
+      ],
+      "takeaway": "정부의 감시 강화 법안 통과로 인해 현지 테크 기업들의 이탈이 가속화되며 프라이버시 우려가 커지고 있습니다.",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "보안",
+        "프라이버시",
+        "캐나다",
+        "규제"
+      ],
+      "published_at": "2026-12-16T23:44:46Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "c81a3d17ff63",
+      "category": "web-ai",
+      "title_ko": "80세 개발자가 Claude와 함께 만든 AI 기반 지혜의 토론장 'Wisdom Playground'",
+      "title_orig": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary_bullets": [
+        "80세의 비프로그래머 개발자가 아이패드에서 Claude와 대화하며 단 몇 달 만에 웹사이트를 구축했습니다.",
+        "사용자가 고민을 입력하면 부처, 예수, 마르쿠스 아우렐리우스 등 역사적 인물과 사상가 79명 중 최대 10명이 서로 의견을 나누며 답변을 제공합니다.",
+        "GitHub Pages와 Cloudflare Worker를 기반으로 계정, 광고, 데이터 저장 없이 무료로 운영됩니다."
+      ],
+      "takeaway": "노코드 및 AI 도구의 발전으로 비전문가도 자신의 인생 철학을 담은 창의적인 웹 서비스를 직접 구현할 수 있는 시대가 열렸습니다.",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "webdev",
+        "claude",
+        "showhn"
+      ],
+      "published_at": "2026-12-16T23:02:25Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "5da65bfa635b",
+      "category": "vtuber-mcn",
+      "title_ko": "게임을 만드는 버튜버 사무소 '논크레디트(NON CREDIT)' 시동",
+      "title_orig": "ゲームを創るVTuber事務所「NON CREDIT（ノンクレジット）」始動 - PR TIMES",
+      "summary_bullets": [
+        "게임을 제작하는 새로운 버튜버 사무소 'NON CREDIT'이 공식 출범했습니다.",
+        "버튜버 활동과 게임 개발을 결합한 독창적인 형태의 엔터테인먼트 활동을 지향합니다.",
+        "관련 상세 정보 및 향후 계획은 PR TIMES를 통해 순차적으로 공개될 예정입니다."
+      ],
+      "takeaway": "단순 방송을 넘어 직접 게임을 개발하고 IP를 확장하는 버튜버 MCN의 새로운 시도.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFUWRoWmpEQ2NxdTZZOEZkWXJoUVptYy1PUGc2by1DYkhyaTA2SFlUNHdiV284eXZkdlVUcTRhRk5PUkxDZmtXV0c3a2dUSDYweTNTM3FHSkRNd2JwbE1kUldqSjZyci1WUmc",
+      "source": "PR TIMES JP (버튜버 MCN)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "mcn",
+        "게임개발",
+        "논크레디트"
+      ],
+      "published_at": "2026-12-16T22:30:02Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "0c113c906900",
+      "category": "web-ai",
+      "title_ko": "xkcd 3338: 인터넷 친구들",
+      "title_orig": "xkcd 3338: Internet Friends",
+      "summary_bullets": [
+        "사이먼 윌리슨이 길고 깊이 있는 최신 xkcd 만화 'Internet Friends'를 공유했다.",
+        "해당 만화는 인터넷 역사와 AI, 생성형 AI, LLM 등을 주제로 다루고 있다.",
+        "Lobste.rs를 통해 소개되었으며 충분한 시간을 들여 읽어볼 가치가 있는 작품이다."
+      ],
+      "takeaway": "웹 문화와 AI의 발전 과정을 독특한 시각으로 담아낸 xkcd 만화는 업계 종사자들에게 깊은 인상을 남깁니다.",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "xkcd",
+        "ai",
+        "llm",
+        "internet"
+      ],
+      "published_at": "2026-12-16T22:17:40Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "8ef010298530",
+      "category": "ai-bigtech",
+      "title_ko": "마침내 현실이 된 AI '자비스', 그 등장 배경과 의미",
+      "title_orig": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유 - AI타임스",
+      "summary_bullets": [
+        "최근 AI 기술의 발전으로 영화 속 '자비스'처럼 사용자의 요구를 능동적으로 수행하는 시스템이 등장하고 있다.",
+        "텍스트를 넘어 음성과 실시간 상호작용이 고도화되면서 AI 비서의 활용도가 급격히 높아졌다.",
+        "업계에서는 이를 단순한 챗봇을 넘어선 에이전트 형태의 패러다임 전환으로 평가하고 있다."
+      ],
+      "takeaway": "AI가 단순 대화형 도구를 넘어 사용자의 실무를 직접 수행하는 에이전트 서비스로 빠르게 진화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EMXNiVHlCd3VQYUlyNTRQelo0SlB5WWdDX09MLWI3UDNjaUdqQ2hCQmhkaWN1c3pOQXhqbW8wVWZqNUM0RDF3dy1iMFpjTm5IU19UOGtlVHZsOHRXZ0ZzMEFHNlM4MEcyZWc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "자비스",
+        "인공지능",
+        "에이전트"
+      ],
+      "published_at": "2026-12-16T22:00:00Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
+      "id": "18d4f049776f",
+      "category": "web-ai",
+      "title_ko": "Vercel, AI 에이전트 간 호환성을 높이는 Agent Plugins 1.1 공개",
+      "title_orig": "Agent Plugins 1.1 brings portable hooks to agents",
+      "summary_bullets": [
+        "Agent Plugins 1.1은 에이전트 전용 실행 가능한 핸들러인 '포터블 훅(Portable hooks)' 기능을 새롭게 도입했습니다.",
+        "플러그인 작성자는 스킬, MCP 서버 설정과 함께 훅을 패키징하여 다양한 호환 클라이언트에서 검증, 컨텍스트 제공, 자동화를 수행할 수 있습니다.",
+        "포터블 툴 프로파일(Portable tool profiles)을 통해 서로 다른 클라이언트 간에도 파일 수정 및 도구 호출 정보를 공통된 방식으로 처리합니다.",
+        "구글 딥마인드가 기술 운영 위원회에 합류했으며, 주요 AI 클라이언트와 개발 도구들이 이번 버전을 지원합니다."
+      ],
+      "takeaway": "AI 에이전트 도구와 스킬을 여러 클라이언트 환경에서 일관되게 공유하고 자동화할 수 있는 표준 패키징 방식이 더욱 강화되고 있습니다.",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "agent",
+        "vercel",
+        "mcp"
+      ],
+      "published_at": "2026-12-16T21:00:00Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
     {
       "id": "e3010c50a3fa",
       "category": "ai-bigtech",
@@ -517,6 +971,28 @@
       "collected_at": "2026-12-16T20:11:43Z"
     },
     {
+      "id": "ca60d4a9a6f9",
+      "category": "streaming",
+      "title_ko": "호러 어드벤처 게임 '리애니멀(REANIMAL)', 추가 스토리 제2장 'Red Flags' 배포 개시",
+      "title_orig": "「REANIMAL」，追加ストーリー第2章“Red Flags”が配信開始。廃墟となったオフィスビルを探索し，新たな脅威から生き延びよう",
+      "summary_bullets": [
+        "THQ Nordic이 호러 어드벤처 게임 'REANIMAL'의 추가 스토리 제2장 'Red Flags'의 배포를 시작했다.",
+        "본작은 '리トルナイトメア(리틀 나이트메어)' 시리즈의 1, 2편을 제작한 Tarsier Studios의 신작이다.",
+        "플레이어는 폐허가 된 오피스 빌딩을 탐색하며 새로운 위협으로부터 살아남아야 한다."
+      ],
+      "takeaway": "명작 호러 개발진의 신작인 만큼, 추가 스토리 업데이트를 통해 팬들에게 한층 더 확장된 공포 경험을 제공할 것으로 기대됩니다.",
+      "url": "https://www.4gamer.net/games/830/G083028/20261216037",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "reanimal",
+        "게임",
+        "호러"
+      ],
+      "published_at": "2026-12-16T10:02:05Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
       "id": "ba5010ab3a31",
       "category": "streaming",
       "title_ko": "[스트리밍 플랫폼] 猫又となって江戸の町で自由な暮らしを楽しむADV「コンソールアーカイブス 猫侍」，12月17日配信。150種類を超えるイベントを収録",
@@ -624,6 +1100,28 @@
       ],
       "published_at": "2026-12-16T09:15:02Z",
       "collected_at": "2026-12-16T10:02:30Z"
+    },
+    {
+      "id": "91426daa8e27",
+      "category": "streaming",
+      "title_ko": "트위캐스(TwitCasting) 실시간 방송 진행 안내",
+      "title_orig": "いざ❗️ツイキャス配信中📻 / 京都・長岡京おもてなし武将隊つつじツイキャス - Howl.Link",
+      "summary_bullets": [
+        "교토 나가오카쿄 오모테나시 무장대 쓰쓰지가 트위캐스에서 라디오 방송을 진행 중입니다.",
+        "Howl.Link를 통해 시청 및 청취가 가능합니다.",
+        "실시간 소통을 중심으로 한 모바일 스트리밍 서비스가 활용되고 있습니다."
+      ],
+      "takeaway": "지역 문화 홍보 및 팬 소통 수단으로 라이브 스트리밍 플랫폼의 활용이 이어지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oRm9fWkxoY1E4Y21qTnMtWVlfdG1QUU5DMzlUZ1RRYjN3Wk95ZGczbnhnWHdDT3lHRFFB",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "스트리밍",
+        "트위캐스",
+        "라이브"
+      ],
+      "published_at": "2026-12-16T09:08:37Z",
+      "collected_at": "2026-12-17T02:57:26Z"
     },
     {
       "id": "3c76dc361869",
@@ -736,6 +1234,29 @@
       ],
       "published_at": "2026-12-16T08:30:14Z",
       "collected_at": "2026-12-16T10:02:30Z"
+    },
+    {
+      "id": "6fd60cf498b6",
+      "category": "streaming",
+      "title_ko": "1인 구매로 4인 동시 플레이 가능한 협동 퍼즐 어드벤처 'You're Nuts!' 출시",
+      "title_orig": "1人が買えば4人まで一緒に遊べる。協力型パズルADV「You're Nuts! - ユー・アー・ナッツ！」，配信開始",
+      "summary_bullets": [
+        "EPGames는 최대 4인이 함께 즐기는 협동 퍼즐 어드벤처 게임 'You're Nuts! - ユー・アー・ナッツ！'를 출시했다.",
+        "플레이어들은 폐공장 깊은 곳의 출구를 찾기 위해 퍼즐로 잠긴 문을 열며 나아가야 한다.",
+        "한 명이 게임을 구매하면 최대 4명까지 함께 플레이할 수 있는 방식을 지원한다."
+      ],
+      "takeaway": "한 명의 구매로 여러 플레이어가 참여할 수 있는 라이선스 구조는 협동 멀티플레이어 게임의 진입 장벽을 낮추는 효과적인 전략입니다.",
+      "url": "https://www.4gamer.net/games/067/G106745/20261216030",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "인디게임",
+        "퍼즐",
+        "멀티플레이",
+        "스팀"
+      ],
+      "published_at": "2026-12-16T08:14:39Z",
+      "collected_at": "2026-12-17T02:57:26Z"
     },
     {
       "id": "6bfdb524d442",
@@ -1326,6 +1847,28 @@
       "collected_at": "2026-12-16T04:58:08Z"
     },
     {
+      "id": "ecdbebe3a094",
+      "category": "streaming",
+      "title_ko": "신무라 아카리, 트위캐스에서 모처럼 얼굴 공개 방송 진행",
+      "title_orig": "久しぶりの顔出し 新村あかりツイキャス配信タイム~ / 新村あかり - Howl.Link",
+      "summary_bullets": [
+        "신무라 아카리가 트위캐스를 통해 오랜만에 얼굴을 공개하며 라이브 방송을 진행했습니다.",
+        "팬들과 소통하는 실시간 스트리밍 타임으로 관심을 모았습니다.",
+        "Howl.Link를 통해 관련 방송 정보가 공유되었습니다."
+      ],
+      "takeaway": "개인 스트리머들의 플랫폼 활용과 팬 소통 방식이 다변화되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93NTBzLVRCZXdyYlhuSk9LUWF6TzlKVlpiMFdobXlpUDFrUEJLWldibk5faHJYR2F5LTM4",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "트위캐스",
+        "스트리밍",
+        "크리에이터"
+      ],
+      "published_at": "2026-12-16T02:26:28Z",
+      "collected_at": "2026-12-17T02:57:26Z"
+    },
+    {
       "id": "a50feeba49ec",
       "category": "vtuber-mcn",
       "title_ko": "홀로라이브 0기생, 2년 만의 3D 라이브 개최… 크리스마스 밤에 5인 집결",
@@ -1390,6 +1933,28 @@
       ],
       "published_at": "2026-12-16T02:00:00Z",
       "collected_at": "2026-12-16T20:11:43Z"
+    },
+    {
+      "id": "5193c9cf3f83",
+      "category": "vtuber-mcn",
+      "title_ko": "아키바 PC Hotline!: 최근 아키바 주요 이벤트 및 팝업스토어 소식 공개",
+      "title_orig": "「ぶいすぽっ！年末カウントダウン2026」キャンペーン、「アズールプロミリア」リリース記念イベント開催、書泉で「ピンク・レディー/宇宙船サジタリウス」のポップアップなど～ 最近の秋葉原 イベント/ポップストア編 - AKIBA PC Hotline!",
+      "summary_bullets": [
+        "브이스포!의 '연말 카운트다운 2026' 캠페인 개최 소식이 전해졌다.",
+        "'아주르 프로미리아' 출시 기념 이벤트가 진행될 예정이다.",
+        "서점 쇼센에서 '핑크 레이디 / 우주선 사지타리우스' 팝업스토어가 개최된다."
+      ],
+      "takeaway": "아키하바라 현지에서 버튜버 IP와 신작 게임, 레트로 문화가 어우러진 다양한 오프라인 이벤트가 활발히 전개되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BZDN6bUFHTTFfdGhZVlNETTMzR25ETVBZbHA5R0VmVU9iR1ZadWxKOU9CSnFib1NFanNINU1tOFRTVjl3Y0lXVFgzd2FGMWN3M1lTTDFtTUItSjF2My1pMmVFQmhTdlM1VTJFU2J4dkxtZw",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "브이스포",
+        "아키하바라",
+        "팝업스토어"
+      ],
+      "published_at": "2026-12-16T02:00:00Z",
+      "collected_at": "2026-12-17T02:57:26Z"
     },
     {
       "id": "b15104217f6b",
@@ -3972,571 +4537,6 @@
       ],
       "published_at": "2026-12-13T22:00:00Z",
       "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "36dbc2c357ff",
-      "category": "streaming",
-      "title_ko": "유벤투스 대 몬차 생중계 시청 방법: TV 채널 및 스트리밍 정보",
-      "title_orig": "Watch Juventus vs Monza live today: TV channel and streaming details - Goal.com",
-      "summary_bullets": [
-        "Google News (Twitch / Kick / Live)에서 공개한 'Watch Juventus vs Monza live today: TV channel and streaming details - Goal.com' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Watch Juventus vs Monza live today: TV channel and streaming details Goal.com",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스포츠 실시간 스트리밍 및 중계 정보는 경기 전 공식 채널을 통해 확인하는 것이 가장 정확합니다.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0JlUXJzLW1XM1hndW4zVndvUnprbVhrUFp3YkU3dXFkbXJjdXJJRkFkaTFtRFBVQWxfSV9hejZRMGpnQnVOc1lQdm8wZk9ES0ZHd2k1UzI2ZWFTM1JtOVJ2MGxDR3Roa1hkUUJMbVRlbUttazdheGpySVJkeTlnLUIzRmJyS0tOT19xZFBWeXY0LUtZYl9fN2hBTjZ0MVg1T0w5LWZ1VmNpQmg4X2wtRUtKbjlSVnNmckpN",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "스포츠",
-        "스트리밍",
-        "축구"
-      ],
-      "published_at": "2026-12-13T21:11:44Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "17c181c6286e",
-      "category": "web-ai",
-      "title_ko": "원플러스 패드 2 프로에서 네이티브 macOS 구동 프로젝트",
-      "title_orig": "Native macOS on OnePlus Pad 2 Pro",
-      "summary_bullets": [
-        "안드로이드 태블릿인 원플러스 패드 2 프로에서 네이티브 macOS를 구동하려는 오픈소스 프로젝트가 공개되었습니다.",
-        "해당 프로젝트는 GitHub를 통해 관련 설정 및 가이드 문서를 제공하고 있습니다.",
-        "하드웨어 아키텍처가 다른 기기에서의 macOS 구동 시도라는 점에서 기술 커뮤니티의 관심을 끌었습니다."
-      ],
-      "takeaway": "비정상적인 하드웨어 환경에서 운영체제 한계를 시험하는 개발자들의 흥미로운 하드웨어 해킹 사례입니다.",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "macos",
-        "hardware",
-        "opensource"
-      ],
-      "published_at": "2026-12-13T21:00:41Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "c6ab0168bf64",
-      "category": "streaming",
-      "title_ko": "유벤투스 대 몬차 경기 생중계 시청 방법 및 스트리밍 안내",
-      "title_orig": "Watch Juventus vs Monza live today: TV channel and streaming details - Goal.com",
-      "summary_bullets": [
-        "유벤투스와 몬차의 오늘 경기 생중계 시청을 위한 TV 채널 및 스트리밍 정보가 공개되었습니다.",
-        "Goal.com을 통해 해당 경기의 실시간 시청 세부 정보를 확인할 수 있습니다.",
-        "축구 팬들은 제공되는 방송 채널과 온라인 스트리밍 경로를 통해 경기를 시청할 수 있습니다."
-      ],
-      "takeaway": "스포츠 실시간 스트리밍 및 중계 정보는 팬들의 접근성을 높이는 핵심 콘텐츠입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFE3aGhyQnJKUEdWM1VXLXhfbTFGa0ZySlk0c19HNXh2MUo5N3ZXNllLUmVWT2dnMHJxeVhTSVMtckVrTHBydjBvZ1F5aVdEVnZDbE13bHFRYWpZMXlnZ0VxM2hTSGx1cVlLRXVkZUF5MWQ3R2VuN05QWmxfY1Nrb3NIUGdzeGxvcmF0bTFYMlRQMWxnZzFuY0lrQlo0VElMb2dhcXlhWmpGN0lRdFJxQWZFMEJXWndrcDhB",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "streaming",
-        "sports",
-        "축구"
-      ],
-      "published_at": "2026-12-13T20:00:51Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "caef79540627",
-      "category": "ai-bigtech",
-      "title_ko": "클로드 사용자들의 가장 큰 요구사항은 AI 안전성",
-      "title_orig": "Claude users’ biggest request is AI safety",
-      "summary_bullets": [
-        "앤스로픽이 49만 명 이상의 클로드 및 클로드 코드 사용자를 대상으로 설문조사를 진행했습니다.",
-        "이번 조사는 AI가 사용자의 삶에 미친 영향과 회사에 바라는 점을 파악하기 위해 실시되었습니다.",
-        "사용자 설문 결과, 가장 많이 요청된 핵심 관심사는 AI 안전성인 것으로 나타났습니다."
-      ],
-      "takeaway": "AI 모델의 고도화와 실사용자 증가 속에서 안전성과 신뢰성이 서비스 선택의 가장 중요한 기준이 되고 있습니다.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "tags": [
-        "anthropic",
-        "claude",
-        "aisafety"
-      ],
-      "published_at": "2026-12-13T19:33:17Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "85dbfcb0f4a8",
-      "category": "web-ai",
-      "title_ko": "AI는 15일마다 공공 인터넷 분량의 텍스트를 생성하고 있다",
-      "title_orig": "AI is writing the equivalent of the public internet every 15 days",
-      "summary_bullets": [
-        "AI 모델들이 전 세계 공공 인터넷상의 텍스트 총량과 맞먹는 규모의 콘텐츠를 15일마다 생성하고 있습니다.",
-        "급증하는 LLM의 텍스트 생성량은 웹 데이터 생태계와 데이터 오염 문제에 큰 영향을 미치고 있습니다.",
-        "인간이 작성한 데이터보다 AI가 생성한 데이터의 비중이 빠르게 증가하고 있습니다."
-      ],
-      "takeaway": "폭발적인 AI 생성 텍스트의 증가는 향후 AI 학습 데이터 품질 관리와 웹 생태계 전반에 큰 패러다임 변화를 요구합니다.",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "ai",
-        "llm",
-        "웹개발",
-        "데이터"
-      ],
-      "published_at": "2026-12-13T19:06:06Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "f2d27910bbae",
-      "category": "streaming",
-      "title_ko": "트위캐스 시작했습니다! 리리리짱 방송",
-      "title_orig": "ツイキャスはじめました！🐨ただいま！！！！！ / りりりちゃん配信 - Howl.Link",
-      "summary_bullets": [
-        "인기 크리에이터 리리리짱이 라이브 스트리밍 플랫폼 '트위캐스'에서 방송을 시작했습니다.",
-        "팬들을 향해 '다녀왔어'라는 인사와 함께 복귀 및 플랫폼 확장을 알렸습니다.",
-        "Howl.Link를 통해 해당 방송의 정보가 공유되었습니다."
-      ],
-      "takeaway": "주요 크리에이터들의 멀티 플랫폼 진출과 실시간 소통 채널 다변화가 활발해지고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84bzhGZWUzQkV4TlFNV2VnWk00NE10bW56SEZRZXBlZ1BMTkF5YWVxajlOTEIwQ3ZIN3Rn",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "트위캐스",
-        "스트리밍",
-        "라이브방송"
-      ],
-      "published_at": "2026-12-13T15:59:53Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "43b88fb1576c",
-      "category": "web-ai",
-      "title_ko": "오픈웨이트 모델을 위한 결정론적 BitTorrent 정보해시",
-      "title_orig": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "summary_bullets": [
-        "오픈웨이트 AI 모델 파일 공유를 위한 결정론적 BitTorrent 정보해시(Infohash) 규격을 다룬 문서입니다.",
-        "모델 파일의 무결성 검증과 분산 P2P 배포 효율성을 높이기 위한 기술적 명세를 제공합니다.",
-        "중앙 서버 의존도를 낮추고 BitTorrent 프로토콜을 활용해 대용량 모델 가중치를 안정적으로 배포할 수 있습니다."
-      ],
-      "takeaway": "대규모 AI 모델 파일의 분산 배포와 무결성 관리를 위해 P2P 프로토콜 표준화가 실효성 있는 대안이 되고 있습니다.",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "bittorrent",
-        "ai모델",
-        "p2p",
-        "웹개발"
-      ],
-      "published_at": "2026-12-13T14:26:20Z",
-      "collected_at": "2026-12-14T10:23:12Z"
-    },
-    {
-      "id": "213915eeb3b7",
-      "category": "streaming",
-      "title_ko": "무대 '럭키독 1 on Stage -No Pain No Gain-', DMM TV에서 최속 아카이브 독점 배포",
-      "title_orig": "舞台『ラッキードッグ1 on Stage -No Pain No Gain-』DMM TVで最速アーカイブを独占配信！ - PR TIMES",
-      "summary_bullets": [
-        "PR TIMES JP (스트리밍 플랫폼)에서 공개한 '舞台『ラッキードッグ1 on Stage -No Pain No Gain-』DMM TVで最速アーカイブを独占配信！ - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 舞台『ラッキードッグ1 on Stage -No Pain No Gain-』DMM TVで最速アーカイブを独占配信！ PR TIMES",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "인기 무대 콘텐츠의 독점 아카이브 배포는 플랫폼의 이용자 유입과 락인(Lock-in) 효과를 높이는 주요 전략입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWFYcVhMeUNYUFBsVXVnVmdyYlJhSUNxcThLWHp0SDJIR1J4YXNodnB4SUNzZ1ZiMkdTT0hTcDNrU3E5VU95aTdQWDYxVVFLTTVnOHZrWlA1d0JQYXVpb2Z0cWtDOGhseFlTZ3ZieDhkeEx4UGpyWTBtd1hpSktLR0Nn",
-      "source": "PR TIMES JP (스트리밍 플랫폼)",
-      "lang": "ja",
-      "tags": [
-        "dmмtv",
-        "스트리밍",
-        "공연"
-      ],
-      "published_at": "2026-12-13T11:36:57Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "8d08722a932c",
-      "category": "web-ai",
-      "title_ko": "컴파일 시점에 메모리 안전성을 검사하는 Safe C와 Safe C++",
-      "title_orig": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
-      "summary_bullets": [
-        "Safe C와 Safe C++는 Clang에 내장된 정적 분석기로 C와 C++의 메모리 안전성을 검증합니다.",
-        "포인터 연산과 검사 없는 형 변환 등을 금지하며 안전성을 증명할 수 없는 코드는 오류로 처리합니다.",
-        "수명, 이동, 스레드 검사를 컴파일 시점에 수행하고 런타임에는 최소한의 트랩만 남깁니다.",
-        "실제 CVE 21건을 모두 차단하고 NIST Juliet 테스트 8,330건을 통과하는 등 효과가 검증되었습니다."
-      ],
-      "takeaway": "C/C++에서도 런타임 오버헤드를 최소화하면서 컴파일 시점의 정적 분석으로 메모리 안전성을 확보할 수 있는 길이 열리고 있습니다.",
-      "url": "https://news.hada.io/topic?id=38906",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "c++",
-        "메모리안전성",
-        "정적분석",
-        "컴파일러"
-      ],
-      "published_at": "2026-12-13T11:32:37Z",
-      "collected_at": "2026-12-13T15:07:10Z"
-    },
-    {
-      "id": "c863b776d6cb",
-      "category": "streaming",
-      "title_ko": "일본 록밴드 ZIGGY의 '연말 ROCK SHOW', 니코니코 생방송을 통해 독점 생중계 결정",
-      "title_orig": "ZIGGY「年忘れROCK SHOW」12月29日(火)ニコニコ生放送にて独占生中継が決定！前半は無料配信！ - PR TIMES",
-      "summary_bullets": [
-        "일본의 록밴드 ZIGGY가 개최하는 '연말 ROCK SHOW' 공연이 니코니코 생방송에서 독점 생중계된다.",
-        "해당 공연은 12월 29일 화요일에 진행될 예정이다.",
-        "공연의 전반부는 무료로 시청할 수 있도록 제공된다."
-      ],
-      "takeaway": "인기 아티스트의 라이브 공연 생중계 시 전반부 무료 스트리밍은 신규 플랫폼 유저를 모으는 효과적인 전략입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR1BJcUZyeVhMVW1oUXFpS250cUJjdl9GR0IxV215c2h3cnhid1lrbWdSZmtyTk1FSDFzUGQxWGF5VmpZZTN2dzdtSnpzLVhWUkN6RVJneVRXeWFvcDYzcmxlZ05GZ2RXTWRuQy0tQi1GcThfT0w3bl9mWmxYeEdLbzFB",
-      "source": "PR TIMES JP (스트리밍 플랫폼)",
-      "lang": "ja",
-      "tags": [
-        "스트리밍",
-        "공연",
-        "니코니코생방송"
-      ],
-      "published_at": "2026-12-13T10:37:11Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "0c1e31dd09c7",
-      "category": "streaming",
-      "title_ko": "ZIGGY의 '연말 ROCK SHOW', 12월 29일 니코니코 생방송에서 독점 생중계 결정",
-      "title_orig": "ZIGGY「年忘れROCK SHOW」12月29日(火)ニコニコ生放送にて独占生中継が決定！前半は無料配信！ - PR TIMES",
-      "summary_bullets": [
-        "락밴드 ZIGGY의 '연말 ROCK SHOW' 공연이 니코니코 생방송을 통해 독점 생중계된다.",
-        "공연 일자는 12월 29일 화요일로 예정되어 있다.",
-        "시청 편의를 위해 공연 전반부는 무료로 생방송될 예정이다."
-      ],
-      "takeaway": "아티스트의 연말 공연이 온라인 스트리밍 플랫폼을 통해 독점 중계되며 초기 세션을 무료로 개방해 팬들의 접근성을 높였다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yVkpMLUNsQ2JwaElWUENKWmpTMW10T1BrYV9FYkVjLUluRWdWSGllUXU2dDhmVVFxMFdrbDVuMVh0TTdqXzdJTGk2Si1HLUlNZGttMFdGb2UyMm1SYWlvMFdGcUJtUkRuNVE",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "니코니코",
-        "스트리밍",
-        "공연"
-      ],
-      "published_at": "2026-12-13T10:00:02Z",
-      "collected_at": "2026-12-13T15:07:10Z"
-    },
-    {
-      "id": "4e04c6d4c692",
-      "category": "web-ai",
-      "title_ko": "OpenAI의 11월 매출 성장률 3%로 둔화, 주요 고객 지출도 대폭 감소",
-      "title_orig": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
-      "summary_bullets": [
-        "OpenAI의 11월 매출은 전월 대비 3% 증가하는 데 그쳤으며, 기업 매출은 1%, 소비자 매출은 6% 증가했습니다.",
-        "주요 고객 3사의 신규 모델 지출액은 전작 출시 초기 대비 95% 감소한 것으로 나타났습니다.",
-        "Google의 신규 모델 출시 이후 OpenAI가 여름에 확보했던 시장 점유율 일부를 상실했습니다."
-      ],
-      "takeaway": "AI 모델 시장에서 고객의 전환 비용이 낮아 경쟁사의 신제품 출시가 기존 점유율과 매출 성장에 즉각적인 타격을 줄 수 있음을 시사합니다.",
-      "url": "https://news.hada.io/topic?id=38902",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "openai",
-        "ai시장",
-        "매출둔화"
-      ],
-      "published_at": "2026-12-13T09:32:53Z",
-      "collected_at": "2026-12-13T15:07:10Z"
-    },
-    {
-      "id": "365acb3fd3fc",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始",
-      "title_orig": "にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始",
-      "summary_bullets": [
-        "PANORA에서 공개한 'にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ANYCOLOR株式会社 2026年12月14日(月)18時から「Cookie Palette」グッズの販売を開始！ VTuberグループ「にじさんじ」所属の、アルス・アルマル、魁星、弦月藤士郎、椎名唯華、健屋花那、夢追 The post にじさんじから「Cookie Palette」グッズが登場 12/14 18時から販売開始 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/166622",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "cookie",
-        "palette"
-      ],
-      "published_at": "2026-12-13T09:28:01Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "34bf705ee7b1",
-      "category": "ai-bigtech",
-      "title_ko": "12시간 만에 3D 게임 제작... GPT-6.3 아스트라에 쏟아지는 호평",
-      "title_orig": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평 - AI타임스",
-      "summary_bullets": [
-        "단 12시간 만에 3D 게임을 제작할 수 있는 GPT-6.3 아스트라가 공개되며 업계의 큰 호평을 받고 있습니다.",
-        "AI 기술의 발전으로 복잡한 3D 게임 개발 과정이 대폭 단축되고 있습니다.",
-        "고도화된 AI 모델이 콘텐츠 제작 및 게임 개발 영역에서 실질적인 생산성 혁신을 보여주고 있습니다."
-      ],
-      "takeaway": "AI 모델의 발전 속도가 빨라지면서 게임 제작과 같은 복잡한 창작 영역에서도 개발 기간과 비용이 혁신적으로 단축될 전망입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CT0hYaVdLVlFtWVptTDhud3FFc1V6bmcxdE1Ic0p6X3lhMVV4WVdveHFSYmIxUlRUOUJud2VWdkpTc3ZRZ2RrWGVlcUg5bG1oZFFXRW1FYlhpOWlVOHpMVko4cWFLY3oyWUE",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "gpt",
-        "게임개발",
-        "인공지능"
-      ],
-      "published_at": "2026-12-13T09:20:00Z",
-      "collected_at": "2026-12-13T15:07:10Z"
-    },
-    {
-      "id": "83d57c073248",
-      "category": "ai-bigtech",
-      "title_ko": "개빈 뉴섬, 퇴임 앞두고 AI 규제 강화 추진",
-      "title_orig": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화 - AI타임스",
-      "summary_bullets": [
-        "개빈 뉴섬 캘리포니아 주지사가 퇴임을 앞두고 인공지능(AI) 규제 강화를 추진하고 있습니다.",
-        "주요 내용으로 RSI(반복성 긴장 장해 등) 제한 및 AI를 활용한 해고에 대한 신고 의무화가 포함되었습니다.",
-        "이번 조치는 노동 시장과 AI 기술 도입에 큰 영향을 미칠 것으로 예상됩니다."
-      ],
-      "takeaway": "정치권의 AI 규제가 노동 환경과 고용 관행 영역으로 빠르게 확장되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hbmJMRmRId25Sa0g2aXpFQVlSSENxZ0JXcTE5UUdoRW5ST0w0SzZVUGplQzJfUjJtbmF1UWJWUExMMmp4MGlvcjVLR09kOGhfMkw4d3RPdEFLUk44T0JWQjZVeWNMM3J1MFE",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "ai규제",
-        "인공지능",
-        "정책",
-        "노동"
-      ],
-      "published_at": "2026-12-13T09:15:00Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "59dbf05a923e",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社",
-      "title_orig": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社",
-      "summary_bullets": [
-        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ ANYCOLOR株式会社",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vRFVmemVIU281d3VVekMySVU0OHV4bW02dXdUMW4xRl9kSmMxZHNyZS1ERFFNRTJDYmx6VnJNN3pyX3RBMzNiMEZvTmd3VTZCR1JfN0Z3",
-      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "cookie",
-        "palette",
-        "anycolor"
-      ],
-      "published_at": "2026-12-13T09:11:31Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "cead85d87424",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES",
-      "title_orig": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES",
-      "summary_bullets": [
-        "PR TIMES JP (버튜버 MCN)에서 공개한 'にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ PR TIMES",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PbUFkTTJBMnhFZEZCVmxIdWhHVmVtZ1VxdjhNa2gteHNHX1NEbFZrOXZOa3U2WHd3eGRZMlJrRTN5MVp0THNENDVULTdKbnpzSUdBYjcxQVdZbkhKb05uZ3VFZ1JscmFlN3c",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "cookie",
-        "palette",
-        "pr"
-      ],
-      "published_at": "2026-12-13T09:10:02Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "65bc5faeb834",
-      "category": "ai-bigtech",
-      "title_ko": "소프트뱅크, 젠슨 황이 추천했던 데이터센터 기업 매각",
-      "title_orig": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다 - AI타임스",
-      "summary_bullets": [
-        "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 알려졌던 데이터센터 관련 기업의 지분을 다시 매각했습니다.",
-        "정확한 매각 조건이나 배경은 본문 발췌 내용에 상세히 언급되지 않았습니다.",
-        "이번 매각은 소프트뱅크의 자산 포트폴리오 재편 전략의 일환으로 주목받고 있습니다."
-      ],
-      "takeaway": "소프트뱅크의 투자 포트폴리오 조정이 AI 및 데이터센터 인프라 관련 시장에 미칠 영향을 주시할 필요가 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2MmQ5d1lLRVNSemNWNFIxcG1TYjl2bFBwZld3RmhTam84endsa0xETkxaOUZLMDVqaDJZWEZBcXppWjNhRExqYzQxRnJCMDlwRUJNZE51UnNuR1hvdEg0ZURRU0tLYWV0VXc",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "소프트뱅크",
-        "데이터센터",
-        "인공지능",
-        "비즈니스"
-      ],
-      "published_at": "2026-12-13T09:03:37Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "80afa2c2edc0",
-      "category": "streaming",
-      "title_ko": "애니메이션 '우마무스메 신데렐라 그레이', 아리마 기념 맞춰 니코니코 생방송서 일괄 방송",
-      "title_orig": "アニメ「ウマ娘 シンデレラグレイ」有馬記念に合わせてニコニコ生放送で一挙放送 - ナタリー",
-      "summary_bullets": [
-        "애니메이션 '우마무스메 신데렐라 그레이'가 아리마 기념 개최 시기에 맞춰 니코니코 생방송에서 일괄 방송된다.",
-        "이번 특별 방송은 나탈리를 통해 관련 소식이 전해졌다.",
-        "대형 경마 이벤트인 아리마 기념과 연계하여 팬들의 시청 집중도를 높일 것으로 기대된다."
-      ],
-      "takeaway": "콘텐츠 방영 시기를 주요 오프라인/스포츠 이벤트와 연계하여 화제성과 몰입도를 극대화하는 미디어 마케팅 전략입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GRGhRaFYwQ2NWUnRueUt5OGw5c3Q2cUlnQkhXdmJIb3JMa0JZMVlkaV9hMndncnlxUEhfY2dfTlBoWXI1enpvSndVZEE",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "애니메이션",
-        "우마무스메",
-        "니코니코",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-13T09:00:00Z",
-      "collected_at": "2026-12-14T02:23:14Z"
-    },
-    {
-      "id": "e1dbb84c0573",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com",
-      "title_orig": "How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com",
-      "summary_bullets": [
-        "Google News (Twitch / Kick / Live)에서 공개한 'How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds - news.bet365.com' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: How to watch Napoli v AC Milan: Live streaming, TV channel, kick-off time & odds news.bet365.com",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUk1zMk9HXzNnbTRLamtmelZ5RERVS2sxajV6TGtrQnVGSEZtZmdCMVIyZDlRdmFTY3lUa19LbGdpSm1rXzVMdHo0Q2lmTThrQURCU3pnUzdDVnB3a0NfUEYwaU9LendKR1RqV2ZRRWtJckxoREtFZXZENmpCTEpoRk5HNm1Xc0ZwSVVTLWJWSWM2c1pZdlNlQmFwSkRIYVFkMWJEMjM4Z3loNGFUWHozRjRINHVrVUVEbWM1TkdlUWZVcDhZcy1sa0ZHekdVUXppMWxN",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "streaming",
-        "to",
-        "watch",
-        "napoli"
-      ],
-      "published_at": "2026-12-13T08:14:47Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "a2739c83f1e1",
-      "category": "ai-bigtech",
-      "title_ko": "구글, 최신 모델 적용으로 '제미나이 노트북' 환각 현상 93% 감소",
-      "title_orig": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\" - AI타임스",
-      "summary_bullets": [
-        "구글이 '제미나이 노트북'에 최신 AI 모델을 적용했다고 발표했습니다.",
-        "업데이트를 통해 모델의 환각(할루시네이션) 현상이 93% 감소했습니다.",
-        "정확도가 대폭 향상되면서 문서 기반 작업의 신뢰성이 높아졌습니다."
-      ],
-      "takeaway": "최신 모델 도입을 통한 환각 현상 대폭 개선은 AI 노트 서비스의 실무 활용도를 한층 높일 것입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Db0otOHRfY3dKMWhRYXBnQ0lobmFnWVBQbVBaMUR4cV9GWVV2ZTdwVURZUndFeks1ZkItU1RKX001LUg1ZzVKVkdHTHRMVV9WM1ZGZlBlQzJXRUgtOWhZNExwd2JxVGIzZ1E",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "구글",
-        "제미나이",
-        "ai",
-        "환각현상"
-      ],
-      "published_at": "2026-12-13T07:12:13Z",
-      "collected_at": "2026-12-13T15:07:10Z"
-    },
-    {
-      "id": "f87944954bd7",
-      "category": "web-ai",
-      "title_ko": "No Slop UI: Claude Code 및 Codex용 무료 UI 디자인 스킬",
-      "title_orig": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
-      "summary_bullets": [
-        "반복되는 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 제공한다.",
-        "사용자가 찾는 정보를 우선 파악하고 기존 기능을 유지하며 최소한의 변경으로 UI를 개선한다.",
-        "카드 목록에서 진행이 막힌 릴리스와 담당자를 한눈에 확인하거나 UI 초안 설계에도 활용할 수 있다.",
-        "별도의 설치 과정 없이 화면 검토와 디자인 작업에 사용할 수 있다."
-      ],
-      "takeaway": "AI 코딩 에이전트에게 재사용 가능한 UI 디자인 스킬을 부여함으로써, 반복적인 화면 수정 작업을 체계적이고 효율적으로 자동화할 수 있습니다.",
-      "url": "https://news.hada.io/topic?id=38895",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "ui",
-        "claude-code",
-        "codex",
-        "ai"
-      ],
-      "published_at": "2026-12-13T06:32:29Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "ce63672c17e2",
-      "category": "web-ai",
-      "title_ko": "a'log(에이로그): 정리되지 않은 생각을 AI가 다듬어주는 텍스트 기반 블로그",
-      "title_orig": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
-      "summary_bullets": [
-        "정제된 글 작성의 피로감과 기존 소셜 미디어의 피로도를 해소하기 위해 개발된 텍스트 기반 블로그 서비스입니다.",
-        "사용자가 대략적으로 남긴 생각을 AI가 읽기 좋은 글 형태로 다듬어줍니다.",
-        "사람들이 생각을 공유할 때 발생하는 부가적인 비효율과 부담감을 최소화하는 것을 목표로 합니다."
-      ],
-      "takeaway": "AI를 활용한 글쓰기 보조 기능이 개인 블로그의 진입 장벽을 낮추고 텍스트 중심의 소셜 경험을 혁신할 수 있습니다.",
-      "url": "https://news.hada.io/topic?id=38893",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "블로그",
-        "ai",
-        "글쓰기"
-      ],
-      "published_at": "2026-12-13T04:55:17Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "6894ae314801",
-      "category": "vtuber-mcn",
-      "title_ko": "게임 특화 버튜버 사무소 'Re:AcT Gaming', 12월 31일부로 운영 종료",
-      "title_orig": "ゲーム特化VTuber事務所「Re:AcT Gaming」が12/31をもって運営体制終了",
-      "summary_bullets": [
-        "버튜버 사무소 'Re:AcT'에서 파생된 게임 전문 'Re:AcT Gaming'이 운영 체제를 종료한다고 발표했다.",
-        "운영 종료 시점은 2026년 12월 31일로 예정되어 있다.",
-        "미카(mika)가 운영을 맡아왔던 게임 특화 버튜버 레이블이다."
-      ],
-      "takeaway": "버튜버 시장의 경쟁 심화와 세분화 속에서 전문 레이블의 구조조정 및 운영 종료 사례가 나타나고 있습니다.",
-      "url": "https://panora.tokyo/archives/166605",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "reactive",
-        "업계동향"
-      ],
-      "published_at": "2026-12-13T04:51:12Z",
-      "collected_at": "2026-12-13T09:52:16Z"
-    },
-    {
-      "id": "75858d3bd02f",
-      "category": "web-ai",
-      "title_ko": "전자기 결함 주입(EMFI)을 이용한 스마트 홈 기기 펌웨어 추출",
-      "title_orig": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "summary_bullets": [
-        "전자기 결함 주입(EMFI) 기법을 활용하여 스마트 홈 기기의 펌웨어를 추출하는 과정을 다룹니다.",
-        "보쉬(Bosch) 스마트 홈 기기를 대상으로 한 보안 분석 및 리버스 엔지니어링 사례를 공유합니다.",
-        "하드웨어 보안 취약점 분석 과정과 실제 펌웨어 추출 방법을 상세히 설명합니다."
-      ],
-      "takeaway": "하드웨어 보안 분석에서 전자기 결함 주입(EMFI)이 물리적 펌웨어 추출에 어떻게 활용되는지 보여주는 실무 사례입니다.",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "firmware",
-        "security",
-        "hardware",
-        "iot"
-      ],
-      "published_at": "2026-12-13T04:34:55Z",
-      "collected_at": "2026-12-13T15:07:10Z"
     }
   ]
 }
