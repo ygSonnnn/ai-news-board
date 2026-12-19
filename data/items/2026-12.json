@@ -1,18 +1,427 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-18T16:38:52Z",
+  "updated_at": "2026-12-19T01:50:04Z",
   "counts": {
-    "total": 408,
-    "web-ai": 93,
-    "streaming": 86,
-    "vtuber-mcn": 84,
-    "ai-bigtech": 74,
+    "total": 433,
+    "web-ai": 98,
+    "streaming": 91,
+    "vtuber-mcn": 89,
+    "ai-bigtech": 78,
     "kr-tech": 13,
-    "jp-tech": 40,
-    "geeknews": 18
+    "jp-tech": 44,
+    "geeknews": 20
   },
   "items": [
+    {
+      "id": "a49fbe148c2d",
+      "category": "jp-tech",
+      "title_ko": "AWS HealthOmics 연동을 위한 Seqera Cloud 계정 생성 및 액세스 토큰 발급 방법",
+      "title_orig": "AWS HealthOmics のために Seqera Cloud のアカウントを作成してアクセストークンを発行してみる",
+      "summary_bullets": [
+        "AWS HealthOmics에서 Seqera Containers를 사용하기 위해 사전 준비 과정을 다룹니다.",
+        "Seqera Cloud에 계정을 생성하고 연동에 필요한 액세스 토큰을 발급하는 절차를 설명합니다.",
+        "바이오인포메틱스 워크플로우 관리를 위한 클라우드 서비스 간 통합 설정 가이드입니다."
+      ],
+      "takeaway": "AWS HealthOmics와 Seqera Cloud를 연동하여 유전체 분석 파이프라인의 컨테이너 실행 환경을 효율적으로 구축할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/aws-healthomics-seqera-cloud-access-token",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "healthomics",
+        "seqera",
+        "바이오인포메틱스"
+      ],
+      "published_at": "2026-12-19T01:47:41Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "2e5a0d8470ef",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽, AI 연구 보호 조치 확대",
+      "title_orig": "Expanding our safeguards on AI research - Anthropic",
+      "summary_bullets": [
+        "앤트로픽이 AI 연구와 관련된 안전장치를 확장한다고 발표했습니다.",
+        "급변하는 인공지능 기술 환경에서 안전성과 보안을 강화하기 위한 조치입니다.",
+        "세부적인 연구 보호 방안과 적용 범위에 대한 관심이 집중되고 있습니다."
+      ],
+      "takeaway": "AI 대기업들이 기술 발전과 함께 안전 및 보안 조치를 선제적으로 강화하는 추세입니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc",
+      "source": "Anthropic News & Engineering (Google News)",
+      "lang": "en",
+      "tags": [
+        "anthropic",
+        "ai안전",
+        "인공지능"
+      ],
+      "published_at": "2026-12-19T01:45:19Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "8e2ffb1a7f63",
+      "category": "jp-tech",
+      "title_ko": "Amazon Aurora DSQL, PostgreSQL 트리거 지원 추가",
+      "title_orig": "[アップデート] Amazon Aurora DSQL が PostgreSQL のトリガーにも対応しました",
+      "summary_bullets": [
+        "Amazon Aurora DSQL이 PostgreSQL 트리거 기능을 새롭게 지원하기 시작했습니다.",
+        "이번 업데이트를 통해 데이터베이스 내에서 복잡한 자동화 로직과 제약 조건을 더 유연하게 처리할 수 있게 되었습니다.",
+        "분산 SQL 환경에서도 기존 PostgreSQL 기반 애플리케이션의 호환성과 활용도가 한층 높아졌습니다."
+      ],
+      "takeaway": "Aurora DSQL의 기능 확장으로 기존 PostgreSQL 기반 마이그레이션과 복잡한 비즈니스 로직 구현이 더욱 수월해졌습니다.",
+      "url": "https://dev.classmethod.jp/articles/aurora-dsql-triggers",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "aurora",
+        "postgresql",
+        "database"
+      ],
+      "published_at": "2026-12-19T01:36:54Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "c91eb98aed73",
+      "category": "streaming",
+      "title_ko": "소시지 테마의 독특한 VR 게임들이 모였다: 연초 글로벌 출시 앞둔 체험 행사 리포트",
+      "title_orig": "ソーセージのVRゲームが，じわじわ熱くなっている。年明けの世界配信に向けた「Made in Japan XR Project」お披露目イベントレポート",
+      "summary_bullets": [
+        "2026년 12월 12일 도쿄 시부야에서 'SAUSAGEXRGAMETASTINGPARTY' 이벤트가 개최되었다.",
+        "연초 세계 시장 출시를 앞두고 10개 이상의 소시지 XR 게임이 한자리에 모였다.",
+        "일본의 XR 프로젝트 일환으로 진행된 이번 행사는 독창적인 소시지 소재의 VR 콘텐츠를 선보였다."
+      ],
+      "takeaway": "기발하고 틈새를 노린 인디 XR 콘텐츠가 글로벌 시장을 겨냥해 독자적인 생태계를 구축하고 있습니다.",
+      "url": "https://www.4gamer.net/games/991/G999101/20261214012",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "vr",
+        "게임",
+        "xr",
+        "일본"
+      ],
+      "published_at": "2026-12-19T01:30:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "4479854263e3",
+      "category": "ai-bigtech",
+      "title_ko": "'모두의 AI' 출시 사흘 만에 일일 이용자 200만 명 돌파",
+      "title_orig": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원 - AI타임스",
+      "summary_bullets": [
+        "'모두의 AI' 서비스가 출시 사흘 만에 하루 이용자 200만 명을 기록했습니다.",
+        "정부는 내년에 1700억 원 규모의 지원을 차등 방식으로 투입할 예정입니다.",
+        "초기 흥행에 성공한 AI 서비스에 대한 정책적·재정적 지원이 본격화되고 있습니다."
+      ],
+      "takeaway": "정부의 대규모 차등 지원 정책과 맞물려 초기 흥행에 성공한 AI 서비스의 성과가 주목받고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NExDUzBodlJTYlRqY1doVHZJVF9zZVNqWXM4VXJLRDl2R0tFYnVKTGswTzZQR2ZJc0J0WEkwWHNySGpqclp1clNQVlNncDktbjJfQmd2ampQaFNhWW1fT0pLZmhQU1BzOEE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "정부지원",
+        "모두의ai"
+      ],
+      "published_at": "2026-12-19T01:28:58Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "8a012d83fe71",
+      "category": "geeknews",
+      "title_ko": "Anthropic이 직접 제품을 만들 때, 스타트업이 살아남는 방법",
+      "title_orig": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+      "summary_bullets": [
+        "금융팀용 AI 스타트업 Windkey의 창업자가 대형 AI 기업과의 경쟁에서 살아남을 전략을 공유했습니다.",
+        "스타트업은 산업별 현장의 복잡한 예외 상황과 업무 관행을 파악하는 데서 차별점을 가질 수 있습니다.",
+        "특정 AI 모델에 종속되지 않고 작업별로 모델을 조합하거나 교체하여 제품 개선에 활용할 수 있습니다."
+      ],
+      "takeaway": "범용 AI 모델의 기능 확장에 맞서, 스타트업은 깊이 있는 도메인 전문성과 유연한 모델 조합으로 승부해야 합니다.",
+      "url": "https://news.hada.io/topic?id=39276",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "스타트업",
+        "인공지능",
+        "anthropic",
+        "비즈니스"
+      ],
+      "published_at": "2026-12-19T01:20:02Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "24d087dd4741",
+      "category": "geeknews",
+      "title_ko": "AI 시대에 뛰어난 엔지니어가 되는 법: 미첼 하시모토의 코드 리뷰 전략",
+      "title_orig": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+      "summary_bullets": [
+        "HashiCorp 공동 창업자인 미첼 하시모토는 AI 시대에 신입 엔지니어에게도 관리자 같은 판단력이 필요하다고 강조합니다.",
+        "AI가 작성한 코드를 검토하는 범위는 요구사항의 명확성과 독립적 검증 가능 여부에 따라 달라집니다.",
+        "독립적 검증이 가능한 터미널 앱의 Swift 바인딩 코드는 거의 읽지 않는 반면, 핵심 라이브러리인 libghostty의 변경 사항은 전부 검토합니다.",
+        "핵심 코드를 검토할 때 AI가 작성한 코드에서 거의 매번 논리적 문제를 발견한다고 밝혔습니다."
+      ],
+      "takeaway": "AI가 코드를 대신 작성하는 시대에도 엔지니어는 철저한 검증과 아키텍처 판단력을 유지해야 합니다.",
+      "url": "https://news.hada.io/topic?id=39274",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "엔지니어링",
+        "코드리뷰"
+      ],
+      "published_at": "2026-12-19T01:00:03Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "c43d8ddd1fe1",
+      "category": "jp-tech",
+      "title_ko": "2026년, 개발자의 생산성을 지탱한 개발 환경과 애착 가는 도구들",
+      "title_orig": "2026年、私の出力を支えた開発環境と愛着のあるツールたち | Goodpatch Tech Blog",
+      "summary_bullets": [
+        "Goodpatch Advent Calendar 2026의 19일차 기사로 발행된 개발 환경 소개 글입니다.",
+        "작성자는 2026년 9월 굿패치의 완전 자회사가 된 주식회사 Band의 대표 코하이입니다.",
+        "개발자의 일상을 지탱하는 다양한 애착 도구들과 기술 스택을 공유하고 있습니다."
+      ],
+      "takeaway": "개인 개발 환경과 도구 선택은 조직 편입 이후에도 지속적인 생산성과 개발자 경험을 유지하는 데 중요한 역할을 합니다.",
+      "url": "https://goodpatch-tech.hatenablog.com/entry/kohey2026env",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "개발환경",
+        "생산성",
+        "굿패치"
+      ],
+      "published_at": "2026-12-19T01:00:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "496f25306677",
+      "category": "jp-tech",
+      "title_ko": "아테나 조회만으로 프로덕션 S3에 503 SlowDown이 발생한 원인과 대응",
+      "title_orig": "Athena で件数を調べただけなのに、本番の処理で S3 の 503 SlowDown が出た話 | OPTiM TECH BLOG",
+      "summary_bullets": [
+        "아테나로 S3 로그를 조회한 후 동일한 경로를 읽는 본번 처리에서 GetObject 503 SlowDown 에러가 발생했습니다.",
+        "S3의 요청 레이트 제한은 '파티셔닝된 프리픽스' 단위로 공유되는 구조이기 때문에 발생한 문제입니다.",
+        "건수를 메트릭스로 모니터링하는 재발 방지 대책을 도입하고, GET/HEAD 상한이 인상된 후에도 남아있는 주의사항을 정리했습니다."
+      ],
+      "takeaway": "서버리스 쿼리 실행 시에도 S3 프리픽스 공유 제한에 따른 스로틀링 영향을 고려한 아키텍처 설계가 필요합니다.",
+      "url": "https://tech-blog.optim.co.jp/entry/2026/12/19/100000",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "amazon s3",
+        "amazon athena",
+        "인프라"
+      ],
+      "published_at": "2026-12-19T01:00:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "a6e5a764e5dc",
+      "category": "ai-bigtech",
+      "title_ko": "ChatGPT의 'Skydive' 음성 제어 기능, Windows 버전 출시",
+      "title_orig": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary_bullets": [
+        "OpenAI가 macOS 버전에 이어 Windows용 ChatGPT 데스크톱 앱에도 'Skydive' 음성 제어 모드를 출시했습니다.",
+        "이 기능은 컴퓨터 제어가 가능한 새로운 음성 제어 모드입니다.",
+        "OpenAI는 당분간 프로(Pro) 요금제 외에 더 저렴한 ChatGPT 플랜 사용자에게도 일시적으로 Skydive 접근 권한을 확대하고 있습니다."
+      ],
+      "takeaway": "AI 음성 제어 기능이 고가 요금제 독점에서 점차 일반 데스크톱 플랫폼과 하위 플랜으로 빠르게 확장되는 추세입니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "chatgpt",
+        "openai",
+        "windows",
+        "음성인식"
+      ],
+      "published_at": "2026-12-18T23:04:08Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "4f5141162926",
+      "category": "ai-bigtech",
+      "title_ko": "EFF, 구글에 검색 결과 내 AI 요약 기능 비활성화 요구 및 크롬 확장프로그램 출시",
+      "title_orig": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary_bullets": [
+        "디지털 권리 단체 EFF가 구글과 빙의 AI 생성 요약 기능을 끌 수 있는 옵션을 제공할 것을 요구했다.",
+        "이와 함께 검색 결과에서 AI 요약을 자동으로 제거해주는 무료 브라우저 확장프로그램을 공개했다.",
+        "사용자가 원할 경우 전통적인 검색 경험을 선택할 수 있어야 한다는 점을 강조했다."
+      ],
+      "takeaway": "검색 엔진의 AI 기능 기본 탑재에 대한 사용자 선택권 논란이 커지면서, 강제되는 AI 인터페이스에 대응하는 우회 도구들이 주목받고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "eff",
+        "구글검색",
+        "프라이버시"
+      ],
+      "published_at": "2026-12-18T22:19:44Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "590c2d86ea7c",
+      "category": "web-ai",
+      "title_ko": "Vercel, 프로 플랜과 토큰 패스를 결합한 10달러 홀리데이 번들 출시",
+      "title_orig": "Holiday bundle: $10 for Pro and Token Pass",
+      "summary_bullets": [
+        "Vercel은 자격 요건을 갖춘 팀을 대상으로 첫 달 프로 플랜과 토큰 패스를 10달러에 제공하는 홀리데이 번들을 공개했다.",
+        "이번 혜택에는 최대 100달러 상당의 토큰 패스 크레딧, 20달러의 월 인프라 크레딧, 첫 해 무료 도메인이 포함된다.",
+        "첫 달 이후에는 취소하지 않을 경우 월 25달러로 자동 갱신되며, 프로와 토큰 패스 모두 처음 이용하는 팀이 대상이다.",
+        "프로모션 기간은 2026년 12월 18일부터 2027년 1월 3일까지 진행된다."
+      ],
+      "takeaway": "Vercel이 연말연시를 맞아 AI 개발 및 인프라 구축 진입 장벽을 낮추기 위한 파격적인 할인 번들을 선보였다.",
+      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai",
+        "webdev"
+      ],
+      "published_at": "2026-12-18T21:35:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "29cedc996d6b",
+      "category": "web-ai",
+      "title_ko": "오픈 데이터 포털 검색 및 Datasette 데이터 가져오기 기능 소개",
+      "title_orig": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "summary_bullets": [
+        "Datasette Advent 18일차를 맞아 두 가지 새로운 플러그인이 공개되었습니다.",
+        "datasette-import-from-url 플러그인은 CSV, TSV, JSON URL을 입력해 테이블로 가져오는 UI를 제공합니다.",
+        "datasette-open-data-search 플러그인은 Socrata 정부 오픈 데이터 포털을 검색하고 가져오기 폼을 자동 완성합니다.",
+        "브라우저 기반의 Datasette Lite를 통해 해당 기능을 직접 체험해 볼 수 있습니다."
+      ],
+      "takeaway": "공공 오픈 데이터와 외부 정형 데이터를 개인 데이터베이스 도구인 Datasette로 손쉽게 통합할 수 있는 유용한 워크플로우를 제공합니다.",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "open-data",
+        "web"
+      ],
+      "published_at": "2026-12-18T21:31:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "89353da9a0ab",
+      "category": "web-ai",
+      "title_ko": "Vercel, AI 게이트웨이용 토큰 패스 구독 플랜 개편 (월 5달러부터)",
+      "title_orig": "Token Pass now starts at $5 for up to $100 in tokens",
+      "summary_bullets": [
+        "Vercel의 오픈웨이트 모델용 월 구독 서비스인 'Token Pass'가 월 5달러 및 20달러의 두 가지 등급으로 개편되었습니다.",
+        "월 5달러의 기본 플랜은 최대 100달러 상당의 사용량을 제공하며 5시간 단위의 사용량 제한이 적용됩니다.",
+        "월 20달러의 Plus 플랜은 최대 200달러 상당의 사용량을 제공하며 별도의 5시간 제한이 없습니다.",
+        "모든 Token Pass 요청은 제로 데이터 리텐션(Zero Data Retention) 정책이 적용됩니다."
+      ],
+      "takeaway": "개발 에이전트와 AI 앱에서 오픈웨이트 모델을 더 경제적이고 유연하게 활용할 수 있는 선택지가 확대되었습니다.",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai",
+        "webdev"
+      ],
+      "published_at": "2026-12-18T21:30:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "25836cce9a58",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] datasette-import-from-url 0.1a1",
+      "title_orig": "datasette-import-from-url 0.1a1",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'datasette-import-from-url 0.1a1' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "datasette-import-from",
+        "url",
+        "0.1a1"
+      ],
+      "published_at": "2026-12-18T19:58:31Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "43b93b84d19a",
+      "category": "streaming",
+      "title_ko": "신임 트위치 CEO, 선물 구독 기능에 놀라며 자신을 '스트리밍 뉴비'로 인정",
+      "title_orig": "Incoming Twitch CEO Admits He's a Streaming \"Noob\" After Being Surprised by Gifted Subs - EarlyGame",
+      "summary_bullets": [
+        "트위치의 신임 CEO가 선물 구독 기능에 대해 놀라움을 표했다.",
+        "그는 스스로를 스트리밍 분야의 '뉴비(초보자)'라고 솔직하게 인정했다.",
+        "이번 발언은 플랫폼 수장의 라이브 스트리밍 문화에 대한 이해도와 관련해 관심을 모으고 있다."
+      ],
+      "takeaway": "플랫폼의 수장이 생태계의 핵심 기능을 낯설어한다는 점은 향후 커뮤니티 소통과 정책 방향성에 어떤 영향을 미칠지 주목하게 만듭니다.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc3ZkNW14eW13UFNtemIyOXphVmpiTnhkV2dWRk54WXNybjRjdlZmbl9hMDFTUHgtMDhmcmxKYkJQcXpuS3lpZTNLQVlhZWhDV3laaWg4RzJlR3BUZ0g4TXRDMDhXOGRhcmtLcEx0TzZUM19JaVhXRzRuNTU3OFJ3LUlfZjNlblM2VDJobUpWTTBhdw",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "트위치",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-18T19:00:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "99ebda92b8dc",
+      "category": "streaming",
+      "title_ko": "트위치, 자격 요건을 갖춘 DJ들에게 유료 대시보드 캠페인 개방",
+      "title_orig": "Twitch opens paid dashboard campaigns to eligible DJs - Quasa.io",
+      "summary_bullets": [
+        "트위치가 플랫폼 내에서 활동하는 자격 요건을 갖춘 DJ들을 대상으로 유료 대시보드 캠페인을 시작했습니다.",
+        "이번 조치를 통해 DJ들은 스트리밍 활동을 통해 수익을 창출할 수 있는 새로운 기회를 얻게 됩니다.",
+        "트위치는 라이브 스트리밍 음악 크리에이터들을 위한 지원과 수익화 모델을 지속적으로 확대하고 있습니다."
+      ],
+      "takeaway": "트위치가 음악 스트리머와 DJ들을 위한 수익화 옵션을 다각화하며 플랫폼 내 생태계 강화를 도모하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdU1uZm1EM051ZjJoa3I3TVlxRW5OM1JqZDRfTkNDVkJpYlVKZzdVNVpQMGlXYzlmYmg5eDZWb0dzT0xla1lQdGRUTVJWOW43SFhJZU5xRGZDTWpSTm1mdkZDRHNXeTBpN1JZbW5RdDJjU0YwYmRZNFpaaldZRHduLWpGZmt0QWxDOXJYb2tDbDRnWjc0Y3dQTnRB",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "streaming",
+        "dj",
+        "monetization"
+      ],
+      "published_at": "2026-12-18T18:53:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "7d0d14a724ac",
+      "category": "web-ai",
+      "title_ko": "일본 홋카이도 동부 해역에서 규모 7.1 지진 발생",
+      "title_orig": "M 7.1 – East of Hokkaido, Japan",
+      "summary_bullets": [
+        "미국지질조사국(USGS)이 일본 홋카이도 동부 지역에서 발생한 규모 7.1의 지진 정보를 발표했습니다.",
+        "해당 지진 소식은 해커뉴스 등 온라인 커뮤니티에서 기술자 및 이용자들의 큰 관심을 받았습니다.",
+        "실시간 자연재해 정보와 관련해 기술 커뮤니티 내에서 관련 데이터 및 피드 공유가 이루어졌습니다."
+      ],
+      "takeaway": "글로벌 기술 커뮤니티에서는 실시간 자연재해 발생 시 신속한 데이터 공유와 정보 확산의 채널로 적극 활용됩니다.",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "지진",
+        "재난정보",
+        "해커뉴스"
+      ],
+      "published_at": "2026-12-18T18:48:12Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
     {
       "id": "6bbcb51f9ce3",
       "category": "jp-tech",
@@ -262,6 +671,52 @@
       "collected_at": "2026-12-18T16:38:52Z"
     },
     {
+      "id": "6c59293de27d",
+      "category": "vtuber-mcn",
+      "title_ko": "STPR과 스이파라의 '파피스이', 최애 컬러로 즐기는 핫 드링크 12월 25일 출시",
+      "title_orig": "STPRとスイパラの「ぱふぃすい」、推し色で楽しめるホットドリンクを12/25発売 スリーブは全6色",
+      "summary_bullets": [
+        "STPR은 이케부쿠로의 테이크아웃 스위츠점 'Puffy & Sweety'(파피스이)에서 겨울 한정 '오리지널 핫 드링크'를 12월 25일에 발매한다.",
+        "가격은 세금 포함 880엔이며, 판매 기간은 2027년 3월 31일까지다.",
+        "팬들이 최애 색상으로 즐길 수 있도록 총 6색의 슬리브가 제공된다."
+      ],
+      "takeaway": "버튜버 및 크리에이터 MCN이 IP 팬덤 비즈니스의 일환으로 오프라인 F&B 콜라보레이션을 장기 진행하며 굿즈 경험을 확장하고 있습니다.",
+      "url": "https://panora.tokyo/archives/167594",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "stpr",
+        "버튜버",
+        "굿즈",
+        "f&b"
+      ],
+      "published_at": "2026-12-18T13:22:31Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "6d8640894a3a",
+      "category": "vtuber-mcn",
+      "title_ko": "VRM 어워드 2026 최우수상에 언리얼 엔진 플러그인 'VRM4U' 선정",
+      "title_orig": "「VRMアワード2026」最優秀賞はUnreal Engine向けプラグイン「VRM4U」 審査員全員一致で選出",
+      "summary_bullets": [
+        "VRM 컨소시엄이 3D 아바타 파일 형식 'VRM'을 활용한 프로젝트를 시상하는 'VRM 어워드 2026'의 수상작을 발표함",
+        "4개 부문에 노미네이트된 총 20개 작품 중에서 언리얼 엔진용 플러그인 'VRM4U'가 심사위원 전원 일치로 최우수상에 선정됨",
+        "이번 수상은 3D 아바타 생태계에서 플랫폼 간 연동성과 개발 편의성을 높인 기술이 높게 평가받았음을 보여줌"
+      ],
+      "takeaway": "VRM 포맷이 유니티를 넘어 언리얼 엔진 등 다양한 환경으로 확장되며 3D 아바타 생태계의 표준으로 깊게 뿌리내리고 있습니다.",
+      "url": "https://panora.tokyo/archives/167623",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vrm",
+        "언리얼엔진",
+        "3d아바타",
+        "버튜버"
+      ],
+      "published_at": "2026-12-18T13:19:37Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
       "id": "7d4d9ecdf3e6",
       "category": "ai-bigtech",
       "title_ko": "[AI 대기업] Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -329,6 +784,28 @@
       ],
       "published_at": "2026-12-18T12:25:18Z",
       "collected_at": "2026-12-18T16:38:52Z"
+    },
+    {
+      "id": "5d4d7f0c1398",
+      "category": "streaming",
+      "title_ko": "투 포인트 뮤지엄, Strange Horticulture 등 3개 작품과의 무료 콜라보 콘텐츠 배포 개시",
+      "title_orig": "「ツーポイントミュージアム」，「Strange Horticulture」など3作品とのコラボコンテンツを無料配信開始",
+      "summary_bullets": [
+        "투 포인트 뮤지엄이 Strange Horticulture 등 3개 작품과의 콜라보레이션 콘텐츠를 선보였습니다.",
+        "이번에 추가된 콜라보 콘텐츠는 플레이어에게 무료로 제공됩니다.",
+        "다양한 게임 IP와의 연계를 통해 박물관 경영 시뮬레이션의 즐거움을 확장합니다."
+      ],
+      "takeaway": "게임 간 크로스오버 콘텐츠를 통한 무료 업데이트는 기존 유저의 리텐션 유지와 신규 유저 유입에 효과적인 전략입니다.",
+      "url": "https://www.4gamer.net/games/828/G082821/20261218056",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "콜라보",
+        "업데이트"
+      ],
+      "published_at": "2026-12-18T12:14:25Z",
+      "collected_at": "2026-12-19T01:50:04Z"
     },
     {
       "id": "5e54d3fab6f4",
@@ -535,6 +1012,29 @@
       "collected_at": "2026-12-18T16:38:52Z"
     },
     {
+      "id": "eb380909860a",
+      "category": "vtuber-mcn",
+      "title_ko": "‘VRM 어워드 2026’ 결과 발표, 최우수상은 언리얼 엔진 플러그인 ‘VRM4U’",
+      "title_orig": "「VRMアワード2026」の結果が発表、最優秀賞は、Unreal Engine向けプラグイン「VRM4U」に",
+      "summary_bullets": [
+        "VRM 컨소시엄은 3D 아바타 규격 'VRM' 활용 작품을 시상하는 'VRM 어워드 2026'의 수상작을 발표했습니다.",
+        "기존 아바타 어워드를 리뉴얼하여 신설된 제1회 행사입니다.",
+        "영예의 최우수상은 언리얼 엔진용 플러그인 'VRM4U'가 차지했습니다."
+      ],
+      "takeaway": "3D 아바타 표준 규격인 VRM의 생태계가 확장되면서 개발 도구와 플랫폼 간 연동성이 더욱 중요해지고 있습니다.",
+      "url": "https://www.moguravr.com/vrm-consortium-vrm-awards-2026-vrm4u",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vrm",
+        "버튜버",
+        "3d아바타",
+        "언리얼엔진"
+      ],
+      "published_at": "2026-12-18T05:00:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
       "id": "3ce661c2431b",
       "category": "streaming",
       "title_ko": "[스트리밍 플랫폼] Incoming Twitch CEO Learns Streaming Basics From Lacy - Peradaban.id",
@@ -556,6 +1056,72 @@
       ],
       "published_at": "2026-12-18T04:23:05Z",
       "collected_at": "2026-12-18T16:38:52Z"
+    },
+    {
+      "id": "d60e589b63a1",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 사무소 실스테라, '우타구이네코 요모기' 합류 결정 및 신규 탤런트 모집 개시",
+      "title_orig": "VTuber事務所シルステラに「歌喰猫よもぎ」加入決定！ 新規タレント募集も開始",
+      "summary_bullets": [
+        "실버스타 재팬이 운영하는 VTuber 사무소 'Silver Stellar Stage(실스테라)'에 신규 탤런트 '우타구이네코 요모기'가 합류합니다.",
+        "2026년 12월 16일 공식 합류 소식이 발표되었습니다.",
+        "소속 탤런트 합류와 동시에 새로운 VTuber 탤런트 모집도 함께 시작되었습니다."
+      ],
+      "takeaway": "중소 규모 VTuber 사무소들이 소속 탤런트 영입과 신규 오디션을 통해 지속적인 세력 확장을 도모하고 있습니다.",
+      "url": "https://www.moguravr.com/silstellar-yomogi-join-new-talent-recruitment",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "mcn",
+        "버튜버"
+      ],
+      "published_at": "2026-12-18T04:00:00Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "6b414e2ea878",
+      "category": "vtuber-mcn",
+      "title_ko": "포커 체이스와 나나시인크의 크리스마스 콜라보레이션 상세 내용 공개",
+      "title_orig": "ポーカーチェイス×ななしいんくXmasコラボとは？開催期間・登場キャラ・報酬を解説 - LightTHREE",
+      "summary_bullets": [
+        "포커 체이스와 버추얼 유튜버 그룹 '나나시인크'의 크리스마스 콜라보레이션 이벤트 개최",
+        "개최 기간, 등장 캐릭터, 게임 내 보상 등에 대한 상세 정보 제공",
+        "라이트스리(LightTHREE)를 통해 이벤트 관련 내용 안내"
+      ],
+      "takeaway": "버추얼 유튜버 IP와 모바일 게임 간의 콜라보레이션은 팬덤 유입과 참여를 높이는 효과적인 마케팅 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16NHBxYVVJbzFqR0hmM1AzM2FzbTVqQTFYVTRTSGZzYXVjQkxTZHZzNWQwTkZvbG1OaS10M284SnZpLTdRWHgybEJHZmhSN3g4R19uNQ",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "콜라보",
+        "게임"
+      ],
+      "published_at": "2026-12-18T02:45:31Z",
+      "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "2168797d27c0",
+      "category": "streaming",
+      "title_ko": "에픽게임즈 스토어, '마이 타임 샌드록' 무료 배포 실시",
+      "title_orig": "「きみのまちサンドロック」が5,940円 → 無料に！ Epic Games Storeで12月19日1時まで",
+      "summary_bullets": [
+        "에픽게임즈 스토어에서 패시 게임즈의 마을 만들기 시뮬레이션 RPG '마이 타임 샌드록'이 무료로 배포되고 있다.",
+        "정가 5,940엔 상당의 타이틀을 기간 한정으로 비용 부담 없이 이용할 수 있다.",
+        "이번 무료 배포 이벤트는 12월 19일 오전 1시까지 진행된다."
+      ],
+      "takeaway": "에픽게임즈 스토어의 주기적인 무료 게임 배포가 유저들의 플랫폼 유입과 게임 인지도 제고에 기여하고 있습니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165907.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "에픽게임즈스토어",
+        "게임",
+        "무료배포"
+      ],
+      "published_at": "2026-12-18T01:58:08Z",
+      "collected_at": "2026-12-19T01:50:04Z"
     },
     {
       "id": "814c503d7913",
