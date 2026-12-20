@@ -1,18 +1,358 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-19T15:44:05Z",
+  "updated_at": "2026-12-20T01:36:03Z",
   "counts": {
-    "total": 458,
-    "web-ai": 103,
-    "streaming": 96,
-    "vtuber-mcn": 93,
-    "ai-bigtech": 83,
+    "total": 483,
+    "web-ai": 108,
+    "streaming": 101,
+    "vtuber-mcn": 95,
+    "ai-bigtech": 89,
     "kr-tech": 13,
-    "jp-tech": 48,
-    "geeknews": 22
+    "jp-tech": 53,
+    "geeknews": 24
   },
   "items": [
+    {
+      "id": "90e19ccee482",
+      "category": "jp-tech",
+      "title_ko": "MCP의 인증과 인가는 어디까지 게이트웨이에 맡길 수 있을까?",
+      "title_orig": "MCPの認証・認可はどこまでゲートウェイに任せられる？ | Hacobuテックブログのフィード",
+      "summary_bullets": [
+        "Hacobu 테크 블로그에 공개된 MCP(Model Context Protocol) 관련 기술 아티클입니다.",
+        "업무에서 자주 사용하는 기능을 MCP 서버로 구현하고 활용하는 개발 경험을 공유하고 있습니다.",
+        "MCP 시스템 구축 시 인증 및 인가 처리를 API 게이트웨이에 어느 수준까지 위임할 수 있는지 다루고 있습니다."
+      ],
+      "takeaway": "MCP 도입 시 보안 및 접근 제어(인증/인가)를 아키텍처 상 어디에 배치할지 고민하는 엔지니어에게 유용한 인사이트를 제공합니다.",
+      "url": "https://zenn.dev/hacobu/articles/17f781c819b233",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "mcp",
+        "인증인가",
+        "api게이트웨이",
+        "hacobu"
+      ],
+      "published_at": "2026-12-20T01:00:05Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "35e90bf53908",
+      "category": "jp-tech",
+      "title_ko": "AI 시대의 문서 관리 및 운영 노하우",
+      "title_orig": "AI 時代のドキュメント運用 | OPTiM TECH BLOG",
+      "summary_bullets": [
+        "AI로 문서를 작성할 경우 분량이 지나치게 길어지거나 불필요한 추측이 포함되는 문제가 발생합니다.",
+        "정보 저장소의 기준을 명확히 하고 skills, lint 검사, 별도 세션의 AI 리뷰 등을 도입했습니다.",
+        "사람이 읽기 좋은 실용적인 문서를 유지하기 위해 시도한 구체적인 개선 방법을 소개합니다."
+      ],
+      "takeaway": "AI 문서 생성의 효율성을 높이려면 명확한 규칙과 자동화된 검증 도구를 통한 품질 관리가 필수적입니다.",
+      "url": "https://tech-blog.optim.co.jp/entry/2026/12/20/100000",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "문서작성",
+        "개발문화"
+      ],
+      "published_at": "2026-12-20T01:00:00Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "5602dab25467",
+      "category": "web-ai",
+      "title_ko": "Datasette 공식 웹사이트와 어드벤트 캘린더의 구현 구조",
+      "title_orig": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary_bullets": [
+        "datasette.io와 어드벤트 캘린더가 어떻게 Datasette 기반으로 구축되었는지 그 비하인드 스토리를 공개합니다.",
+        "MacWhisper와 Claude Code를 활용하여 동영상 대본 페이지를 생성하는 방식을 설명합니다.",
+        "정적 데이터 아키텍처 패턴인 Baked Data 패턴의 적용 사례를 다룹니다."
+      ],
+      "takeaway": "Datasette와 최신 AI 도구를 결합하여 효율적인 콘텐츠 중심 웹사이트를 구축하는 실용적인 아키텍처 사례를 보여줍니다.",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "baked-data",
+        "web-ai"
+      ],
+      "published_at": "2026-12-19T23:56:01Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "624f06b852ac",
+      "category": "jp-tech",
+      "title_ko": "구글 딥마인드 AI 안전성 연구 책임자 사임, 'AI판 체르노빌' 경고하며 개발 속도 조절 촉구",
+      "title_orig": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "summary_bullets": [
+        "구글 딥마인드에서 AI 내부 동작 해명 연구를 이끌던 니얼 난다가 12월 18일 X를 통해 퇴사 사실을 밝혔다.",
+        "AI의 고성능화 속도에 비해 안전성 연구가 따라가지 못하고 있는 점을 퇴사 이유로 꼽았다.",
+        "향후 AI 리스크를 평가하는 미국 비영리단체 등에 합류하여 활동할 예정이다."
+      ],
+      "takeaway": "AI 고도화 경쟁 속에서 안전성 연구의 중요성과 개발 속도 조절을 요구하는 내부 목소리가 커지고 있습니다.",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "google deepmind",
+        "ai 안전성",
+        "인공지능",
+        "업계 동향"
+      ],
+      "published_at": "2026-12-19T23:24:54Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "c26f7d3e6897",
+      "category": "web-ai",
+      "title_ko": "Claude API 비용을 절감하는 방법",
+      "title_orig": "Don't pay Claude API rates",
+      "summary_bullets": [
+        "Claude API의 높은 사용 요금을 아끼기 위한 대안과 최적화 전략을 다룬 글입니다.",
+        "개발 과정에서 프롬프트 효율성을 높이고 불필요한 토큰 소비를 줄이는 방법을 설명합니다.",
+        "비용 부담을 줄이면서도 AI 모델의 성능을 유지하는 실용적인 팁을 제공합니다."
+      ],
+      "takeaway": "AI API 연동 프로젝트에서는 토큰 최적화와 비용 관리가 서비스 지속 가능성을 좌우하는 핵심 요소입니다.",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "api",
+        "비용절감",
+        "인공지능"
+      ],
+      "published_at": "2026-12-19T22:47:07Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "0413cd2bbc73",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽, 외부용 클로드의 AI 개발 능력 제한에 일론 머스크 등 업계 반발",
+      "title_orig": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발 - AI타임스",
+      "summary_bullets": [
+        "앤트로픽이 외부용 클로드 모델의 AI 개발 능력을 제한하는 조치를 도입했습니다.",
+        "일론 머스크를 비롯한 업계 관계자들이 이러한 기능 제한 정책에 대해 반발하고 있습니다.",
+        "AI 모델의 성능 및 활용 범위를 둘러싼 기업 간 정책과 보안 기준에 관심이 집중되고 있습니다."
+      ],
+      "takeaway": "AI 모델의 활용성과 안전성을 둘러싼 기업들의 정책적 제한이 업계의 주요 쟁점으로 떠오르고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSTZsal9HWTJtOXRreDZDR3hObDhzMV9abnFYSnFxUDBLUG5JUGl1bnctRFJqWDNpNW1qcEQxTVlsQ2RzVjJHSWlnRmExSUZob0Vrc1dZU245bVpKVkRoVnNyR3FYaXRxUHc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "anthropic",
+        "claude",
+        "인공지능",
+        "일론머스크"
+      ],
+      "published_at": "2026-12-19T22:28:20Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "806a4945b080",
+      "category": "jp-tech",
+      "title_ko": "퍼블릭 IP 없이 VPC 엔드포인트만으로 EC2에 Session Manager 접속하기",
+      "title_orig": "VPC エンドポイント 2 つで、プライベートサブネットの EC2 インスタンスに Session Manager で接続してみた",
+      "summary_bullets": [
+        "인터넷 게이트웨이와 퍼블릭 IP가 없는 프라이빗 서브넷의 EC2 인스턴스에 VPC 엔드포인트를 통해 접속하는 방법을 검증했습니다.",
+        "Systems Manager Session Manager를 활용하여 안전하게 EC2 인스턴스를 원격 제어하는 구성을 테스트했습니다.",
+        "접속 과정에서 ec2messages 관련 VPC 엔드포인트의 필요성에 대해서도 함께 확인했습니다."
+      ],
+      "takeaway": "인터넷 연결이 차단된 폐쇄망 환경에서도 VPC 엔드포인트를 적절히 구성하면 Systems Manager를 통한 안전한 EC2 관리가 가능합니다.",
+      "url": "https://dev.classmethod.jp/articles/ssm-connect-ec2-without-internet",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "vpc",
+        "ec2",
+        "security"
+      ],
+      "published_at": "2026-12-19T22:00:11Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "8033923ccfba",
+      "category": "web-ai",
+      "title_ko": "AI 코딩 도구 사용 경험에 따른 인식 차이",
+      "title_orig": "Quoting Maciej Cegłowski",
+      "summary_bullets": [
+        "AI 코딩 보조 도구를 실제 업무에 사용해본 개발자들은 AI를 혁신적인 기술로 평가했습니다.",
+        "반면 인문·사회과학 분야 참여자들은 AI를 과대평가된 저작권 침해 도구로 여기며 회의적인 반응을 보였습니다.",
+        "코딩 경험 유무에 따른 이러한 인식 격차로 인해 양측 간의 소통과 논쟁이 어려운 상황입니다."
+      ],
+      "takeaway": "AI 기술의 파급력에 대한 평가는 실제 도구 활용 경험의 유무에 따라 극단적으로 갈리는 양상을 보입니다.",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "개발",
+        "생성형ai",
+        "llm"
+      ],
+      "published_at": "2026-12-19T21:53:24Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "3a5032a71a39",
+      "category": "geeknews",
+      "title_ko": "1Password, 가짜 채용 면접 보안 침해 여파로 사내 Linux 기기 사용 중단 예정",
+      "title_orig": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
+      "summary_bullets": [
+        "1Password 개발자가 가짜 채용 면접 중 받은 악성 코딩 과제를 개인 PC에서 실행해 보안 침해가 발생함.",
+        "공격자는 기존 SSH 연결을 통해 보안 도구가 부족한 사내 Linux 기기로 이동하여 운영 환경에서 악성 코드를 실행함.",
+        "악성 코드 실행으로 24분간 일부 고객 정보와 계정 복구 및 초대 토큰이 유출되었으나 비밀번호 금고는 안전함.",
+        "1Password는 이번 사고 이후 사내 Linux 기기 사용을 전면 중단할 예정임."
+      ],
+      "takeaway": "사회공학적 기법을 활용한 표적 공격은 강력한 보안 인프라를 갖춘 기업도 우회할 수 있어 개발자 대상 보안 교육과 단말기 통제가 필수적입니다.",
+      "url": "https://news.hada.io/topic?id=39325",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "보안",
+        "1password",
+        "해킹"
+      ],
+      "published_at": "2026-12-19T21:38:35Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "07a65ba46d7d",
+      "category": "jp-tech",
+      "title_ko": "Snowflake AI 기능 비용 확인 및 과다 사용 방지 설정 가이드",
+      "title_orig": "SnowflakeのAI機能を安心して使うために、コストの確認方法と使いすぎを防ぐ設定を整理してみた",
+      "summary_bullets": [
+        "Snowflake의 AI 기능 도입 증가에 따라 비용 관리의 중요성이 대두되고 있습니다.",
+        "AI Functions, Cortex Search, Cortex Agents 등 주요 기능별 비용 확인 방법을 정리했습니다.",
+        "공식 문서 기반으로 예산 초과와 과다 사용을 방지하기 위한 설정 방법을 안내합니다."
+      ],
+      "takeaway": "Snowflake의 다양한 AI 기능을 도입할 때는 예상치 못한 비용 발생을 막기 위해 기능별 사용량 모니터링과 사전 예산 제한 설정이 필수적입니다.",
+      "url": "https://dev.classmethod.jp/articles/snowflake-how-to-check-ai-cost",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "snowflake",
+        "ai",
+        "비용관리"
+      ],
+      "published_at": "2026-12-19T21:00:08Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "228a142428a6",
+      "category": "geeknews",
+      "title_ko": "구글 AI 해석 가능성 팀 리더 닐 난다(Neel Nanda), 빠른 AI 발전 속도 우려하며 사임",
+      "title_orig": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+      "summary_bullets": [
+        "구글에서 3년간 AI 해석 가능성 팀을 이끌었던 닐 난다가 최근 사임했다.",
+        "그는 현재 AI 발전 속도가 지나치게 빨라 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 판단했다.",
+        "앞으로 AI 개발 속도를 늦추고 안전성 확보를 위한 시간을 확보하는 일에 집중할 계획이다."
+      ],
+      "takeaway": "AI 최고 수준의 연구자마저 빠른 개발 속도에 따른 안전성 우려로 이탈하는 현상은, 업계 전반에 기술 발전과 통제력 사이의 균형 재조정이 시급함을 보여줍니다.",
+      "url": "https://news.hada.io/topic?id=39322",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "구글",
+        "ai안전",
+        "해석가능성"
+      ],
+      "published_at": "2026-12-19T20:37:56Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "0a7cb7050698",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽의 AI 연구 제한 조치: 안전을 위한 것인가, 경쟁자 견제인가?",
+      "title_orig": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary_bullets": [
+        "앤트로픽이 AI 연구 제한 정책을 도입하며 스스로 이 접근법이 인기가 없을 것이라고 예상함.",
+        "해당 조치가 실질적인 안전 확보를 위한 것인지, 아니면 경쟁사를 견제하기 위한 목적(kneecap)인지에 대한 의문이 제기됨.",
+        "AI 대기업들의 연구 자율성과 개방성을 둘러싼 업계의 논쟁이 가중되고 있음."
+      ],
+      "takeaway": "AI 안전 규제와 연구 제한 조치가 기업의 리스크 관리 수단을 넘어 경쟁 우위를 점하기 위한 전략적 도구로 활용되는지에 대한 업계의 감시가 강화되고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "anthropic",
+        "ai안전",
+        "인공지능",
+        "테크정책"
+      ],
+      "published_at": "2026-12-19T20:05:57Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "db679f147341",
+      "category": "web-ai",
+      "title_ko": "링크드인 프리미엄 판매를 위한 기만적 마케팅 수법 고발",
+      "title_orig": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "summary_bullets": [
+        "한 개발자가 링크드인의 서비스 요청 기능을 통해 실제 의뢰가 온 것으로 오인해 프리미엄 구독을 결제함.",
+        "구독 직후 대기열에 있던 모든 요청 목록이 사라졌으며, 이는 데이팅 앱에서 흔히 쓰이는 가짜 유도 전술로 밝혀짐.",
+        "고객 지원팀은 AI 챗봇으로 인간 상담 연결을 거부했으며, 환불 요청 역시 오류를 발생시킴.",
+        "결국 신용카드 회사를 통한 차지백(지불거절) 절차를 진행한 후에야 링크드인 측으로부터 환불을 받아냄."
+      ],
+      "takeaway": "플랫폼 기업들의 다크 패턴과 기만적인 유료화 유도 수법에 대한 업계의 주의와 감시가 필요합니다.",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "linkedin",
+        "darkpattern",
+        "프리미엄"
+      ],
+      "published_at": "2026-12-19T19:18:21Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "2d5e71a509f5",
+      "category": "vtuber-mcn",
+      "title_ko": "VR 아이돌 '에노구', 첫 대형 주최 이벤트 '산걸' 2월 6일 개최",
+      "title_orig": "VRアイドル・えのぐ、初の大型主催イベント「三傑」を2/6開催 総勢15人でゲーム対決＆音楽ライブ",
+      "summary_bullets": [
+        "VR 아이돌 그룹 '에노구'가 첫 대형 주최 이벤트 'enogu Battle & Music Festival 산걸'의 개최를 발표했습니다.",
+        "이벤트는 2027년 2월 6일(토)에 개최될 예정입니다.",
+        "총 15명이 참여해 게임 대결과 음악 라이브를 선보일 예정입니다."
+      ],
+      "takeaway": "VR 아이돌 그룹이 대규모 협력 이벤트를 통해 게임과 음악을 결합한 새로운 팬 경험을 확장하고 있습니다.",
+      "url": "https://panora.tokyo/archives/167738",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vr아이돌",
+        "에노구",
+        "이벤트"
+      ],
+      "published_at": "2026-12-19T16:13:18Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "a53a68bf0cdf",
+      "category": "streaming",
+      "title_ko": "제234회 트위캐스 PC 방송 진행",
+      "title_orig": "第234回ツイキャス🍓！PCからキャス配信中 - / 第234回ツイキャス🍓 - Howl.link",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '第234回ツイキャス🍓！PCからキャス配信中 - / 第234回ツイキャス🍓 - Howl.link' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 第234回ツイキャス🍓！PCからキャス配信中 - / 第234回ツイキャス🍓 Howl.link",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "개인 라이브 스트리밍 플랫폼에서 정기 방송을 운영하며 팬들과 소통을 이어가고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NNWRXWXg0R0pEQmw5MzhzamJNXy1zWENyOGJ0Ym5uMTN4VmNabDJEb0t4NkRPMFl2cEFV",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "스트리밍",
+        "트위캐스",
+        "라이브방송"
+      ],
+      "published_at": "2026-12-19T15:04:11Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
     {
       "id": "2a874de4736e",
       "category": "jp-tech",
@@ -242,6 +582,29 @@
       "collected_at": "2026-12-19T15:44:05Z"
     },
     {
+      "id": "bafd65ddce25",
+      "category": "vtuber-mcn",
+      "title_ko": "토비다세, 국내외 AR·VR 및 디지털 전시 활용 사례 521건을 담은 무료 치트시트 공개",
+      "title_orig": "TOBIDASE、国内外のAR・VRなど521件の活用事例をまとめた無料早見表を公開",
+      "summary_bullets": [
+        "합동회사 토비다세가 국내외 AR·VR 및 디지털 전시 등 총 521건의 활용 사례를 정리한 무료早見表(치트시트)를 공개했습니다.",
+        "이번에 공개된 자료는 업종 및 체험 종류별로 분류되어 있어 다양한 실무 사례를 쉽게 찾아볼 수 있습니다.",
+        "최신 디지털 기술과 실감형 콘텐츠 도입을 검토하는 기획자와 마케터들에게 유용한 레퍼런스가 될 것으로 기대됩니다."
+      ],
+      "takeaway": "AR·VR 및 디지털 콘텐츠 도입을 고민하는 실무자라면 업종별 우수 사례를 모아둔 무료 자료를 통해 기획 인사이트를 얻을 수 있습니다.",
+      "url": "https://panora.tokyo/archives/167754",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "ar",
+        "vr",
+        "디지털전시",
+        "큐레이션"
+      ],
+      "published_at": "2026-12-19T12:52:00Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
       "id": "3fbbf264c926",
       "category": "ai-bigtech",
       "title_ko": "2026년 12월 LLM 연구 동향: 루프 트랜스포머, Qwen4, 그리고 오픈웨이트 격차",
@@ -375,6 +738,28 @@
       ],
       "published_at": "2026-12-19T10:00:00Z",
       "collected_at": "2026-12-19T15:44:05Z"
+    },
+    {
+      "id": "089173b155f5",
+      "category": "ai-bigtech",
+      "title_ko": "오픈AI, '스카이다이브' 윈도우 확대 및 애플워치 통화 기능 지원",
+      "title_orig": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화 - AI타임스",
+      "summary_bullets": [
+        "오픈AI의 서비스 및 기능이 윈도우 환경으로 확대 적용되고 있습니다.",
+        "애플워치에서는 '닷츠'와의 통화 기능이 지원되도록 연동이 강화되었습니다.",
+        "다양한 플랫폼으로 사용자 접점을 넓히며 접근성을 개선하고 있습니다."
+      ],
+      "takeaway": "오픈AI가 모바일을 넘어 윈도우와 스마트워치 등 다양한 디바이스로 생태계를 확장하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12MlAtaDFKZXZobTU3U013TnhmUEJqZl9wUkVpZTNkZ1NtTndNWFlQT2txVGIzempYMWhnLVN0OGlmZ0o5dU1IOTU1V2lOS1NSblR2R2lrUERoZkNrZk10RG0wV0ZZLWZHeEE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "오픈ai",
+        "ai",
+        "디바이스"
+      ],
+      "published_at": "2026-12-19T09:31:38Z",
+      "collected_at": "2026-12-20T01:36:03Z"
     },
     {
       "id": "cf7ad4575844",
@@ -673,6 +1058,30 @@
       "collected_at": "2026-12-19T01:50:04Z"
     },
     {
+      "id": "04f19d4c56d9",
+      "category": "web-ai",
+      "title_ko": "Vercel AI Gateway, 메타의 'Muse Glimmer 1.5' 모델 지원 추가",
+      "title_orig": "Muse Glimmer 1.5 now available on AI Gateway",
+      "summary_bullets": [
+        "Meta의 30B 오픈웨이트 모델인 'Muse Glimmer 1.5'가 Vercel AI Gateway에 공식 추가되었습니다.",
+        "컨텍스트 윈도우가 1M 토큰으로 확장되었으며 텍스트, 이미지 외에 비디오를 네이티브 입력으로 지원합니다.",
+        "코딩 및 멀티스텝 에이전트 작업 성능이 향상되었으며 단축된 추론 과정과 적은 툴 호출 횟수를 제공합니다.",
+        "Vercel CLI를 통해 Claude Code, Cursor 등 다양한 코딩 에이전트에서 간편하게 연동하여 사용할 수 있습니다."
+      ],
+      "takeaway": "Vercel AI Gateway를 통해 최신 오픈웨이트 모델인 Muse Glimmer 1.5를 마크업 비용 없이 손쉽게 프로젝트에 통합하고 에이전트 성능을 테스트할 수 있습니다.",
+      "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai gateway",
+        "meta",
+        "llm"
+      ],
+      "published_at": "2026-12-19T00:00:00Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
       "id": "a6e5a764e5dc",
       "category": "ai-bigtech",
       "title_ko": "ChatGPT의 'Skydive' 음성 제어 기능, Windows 버전 출시",
@@ -857,6 +1266,29 @@
       "collected_at": "2026-12-19T15:44:05Z"
     },
     {
+      "id": "8e3588543d08",
+      "category": "ai-bigtech",
+      "title_ko": "아마존 베드록(Amazon Bedrock)에서 Z.ai의 최신 플래그십 모델 GLM 5.4 출시",
+      "title_orig": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary_bullets": [
+        "Z.ai의 최신 플래그십 모델인 GLM 5.4가 아마존 베드록에 새롭게 도입되었습니다.",
+        "아마존 베드록 콘솔을 통해 직접 모델을 테스트하고 파이썬 API로 호출할 수 있습니다.",
+        "OpenCode와 연동하여 AI 보조 코딩 작업에 활용할 수 있습니다."
+      ],
+      "takeaway": "다양한 최신 파운데이션 모델이 관리형 서비스로 빠르게 편입되면서, 개발자들의 AI 모델 선택지와 활용 폭이 더욱 넓어지고 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "amazon bedrock",
+        "glm 5.4",
+        "ai",
+        "aws"
+      ],
+      "published_at": "2026-12-18T19:10:24Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
       "id": "43b93b84d19a",
       "category": "streaming",
       "title_ko": "신임 트위치 CEO, 선물 구독 기능에 놀라며 자신을 '스트리밍 뉴비'로 인정",
@@ -922,6 +1354,51 @@
       ],
       "published_at": "2026-12-18T18:48:12Z",
       "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "66fb6d522940",
+      "category": "ai-bigtech",
+      "title_ko": "Amazon SageMaker AI 추론 권장 사항, 수치 기반 목표 설정 지원",
+      "title_orig": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "summary_bullets": [
+        "Amazon SageMaker AI 추론 권장 사항 기능에 수치 기반 성능 목표 설정 기능이 추가되었습니다.",
+        "최저 비용이나 최저 지연 시간 같은 방향성 최적화 대신, 애플리케이션에 필요한 정확한 지연 시간, 처리량, 비용 수치를 직접 설정할 수 있습니다.",
+        "설정한 목표치에 대해 충족(MET) 또는 미충족(NOT_MET) 여부가 표시된 배포 준비 완료된 순위별 권장 사항을 제공합니다."
+      ],
+      "takeaway": "추론 최적화 과정에서 모호한 방향성 대신 비즈니스 요구사항에 부합하는 정확한 수치 목표를 기반으로 실용적인 배포 대안을 도출할 수 있게 되었습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "sagemaker",
+        "ai",
+        "인프라"
+      ],
+      "published_at": "2026-12-18T18:44:55Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "1f8756c82dd1",
+      "category": "ai-bigtech",
+      "title_ko": "구글 딥마인드, '제미나이 헬륨' 모델 카드 공개",
+      "title_orig": "Gemini Helium - Model Card - Google DeepMind",
+      "summary_bullets": [
+        "구글 딥마인드가 제미나이 제품군의 새로운 모델인 '제미나이 헬륨'의 모델 카드를 발표했습니다.",
+        "모델 카드는 인공지능 모델의 성능, 아키텍처, 한계 및 안전성에 대한 핵심 정보를 제공합니다.",
+        "이번 공개는 구글의 최신 AI 기술 발전 상황과 모델 운용 투명성을 보여줍니다."
+      ],
+      "takeaway": "구글의 신규 AI 모델 스펙이 공개됨에 따라 향후 제품군 적용 범위와 성능에 업계의 이목이 집중되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZlFTSEJZZzJBTGR0U1R5YzJlamR1emNBdkhyTXZseGo5ZDNNUmRTUTh0Zk50bWY4TDBNUDhwMWUtdmVoOVBFME1VR2R1d3g1dDF6NW9RZ2ZlYjE1LUdFUTBUclJ5cmt1",
+      "source": "Google DeepMind Blog (Google News)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "google",
+        "gemini"
+      ],
+      "published_at": "2026-12-18T17:59:14Z",
+      "collected_at": "2026-12-20T01:36:03Z"
     },
     {
       "id": "7d7402a027ce",
@@ -1356,6 +1833,51 @@
       "collected_at": "2026-12-19T01:50:04Z"
     },
     {
+      "id": "b92cca1b1a34",
+      "category": "streaming",
+      "title_ko": "페르소나 30주년 기념 크리스마스 특별 방송, 12월 25일 20시 방영 결정",
+      "title_orig": "「ペルソナ30周年」クリスマス特番，12月25日20：00から配信",
+      "summary_bullets": [
+        "아틀라스의 인기 RPG '페르소나' 시리즈의 30주년을 기념하는 특별 크리스마스 방송이 진행됩니다.",
+        "방송 일시는 12월 25일 오후 8시부터 시작될 예정입니다.",
+        "팬들을 위한 다양한 시리즈 관련 정보와 기념 콘텐츠가 공개될 것으로 기대됩니다."
+      ],
+      "takeaway": "장수 IP의 기념일을 활용한 팬 커뮤니케이션 및 신작 정보 공개 여부에 업계의 이목이 집중됩니다.",
+      "url": "https://www.4gamer.net/games/918/G091829/20261218054",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "페르소나",
+        "아틀라스",
+        "게임방송"
+      ],
+      "published_at": "2026-12-18T12:05:40Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "0ec099714d4d",
+      "category": "streaming",
+      "title_ko": "용과 같이 시리즈, 게임 스트리머 응원 프로젝트 최종 결과 발표",
+      "title_orig": "「龍が如く」シリーズ，ゲーム配信者応援プロジェクトの最終結果を発表",
+      "summary_bullets": [
+        "세가가 '용과 같이' 시리즈를 대상으로 진행한 게임 스트리머 응원 프로젝트의 최종 결과가 발표되었습니다.",
+        "이번 프로젝트는 게임 스트리머들이 '용과 같이' 관련 콘텐츠를 원활하게 방송하고 홍보할 수 있도록 지원하기 위해 마련되었습니다.",
+        "구체적인 수상자 및 참여 현황에 대한 정보가 공식 발표를 통해 공개되었습니다."
+      ],
+      "takeaway": "게임 IP 홀더들이 크리에이터와의 상생을 위해 적극적인 지원 프로젝트를 확대하는 추세입니다.",
+      "url": "https://www.4gamer.net/games/947/G094758/20261218050",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "용과같이",
+        "스트리머",
+        "게임",
+        "세가"
+      ],
+      "published_at": "2026-12-18T11:38:26Z",
+      "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
       "id": "5e54d3fab6f4",
       "category": "geeknews",
       "title_ko": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
@@ -1491,6 +2013,29 @@
       ],
       "published_at": "2026-12-18T08:00:00Z",
       "collected_at": "2026-12-18T16:38:52Z"
+    },
+    {
+      "id": "3fa103c25ed1",
+      "category": "streaming",
+      "title_ko": "팩트체크: N3On이 정말로 킥(Kick) 스트리밍을 그만두는가?",
+      "title_orig": "Fact Check: Is N3On Really Quitting Streaming On Kick? - NDTV Sports",
+      "summary_bullets": [
+        "유명 스트리머 N3On의 킥(Kick) 플랫폼 은퇴설에 대한 팩트체크가 제기되었습니다.",
+        "일각에서 제기된 방송 중단 소문의 진위 여부를 확인하는 보도가 나왔습니다.",
+        "해당 이슈는 최근 스트리머 커뮤니티와 팬들 사이에서 큰 관심을 모으고 있습니다."
+      ],
+      "takeaway": "인플루언서의 은퇴 및 플랫폼 이탈 루머는 팬덤과 플랫폼 생태계에 즉각적인 영향을 미치므로 공식 발표를 통한 교차 검증이 필수적입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHB3MnNBS1FwUmd6aVZPMzFVaFpuMFZlU3Y3dWhqSEQ3NV9mb0VvSVozZ1dQT2VCeUhFR0pJQjVCOWNxOGRkYjZzcldYYU1rai12ajBXcWdBYXZGVHdDU3hrLWN3OWVJS25OeUpiTWJkSDFfWDNDaVRVbU9RRUI0TzdCZXNpM2x2dURrUmpLRm5XS1F0bTc5OVhteHpsSEVwMkpz",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "스트리밍",
+        "킥",
+        "크리에이터",
+        "이슈"
+      ],
+      "published_at": "2026-12-18T08:00:00Z",
+      "collected_at": "2026-12-20T01:36:03Z"
     },
     {
       "id": "8b3ab1cf5945",
@@ -1670,6 +2215,29 @@
       ],
       "published_at": "2026-12-18T01:58:08Z",
       "collected_at": "2026-12-19T01:50:04Z"
+    },
+    {
+      "id": "e307b7724903",
+      "category": "streaming",
+      "title_ko": "오다와라시, 12월 19일 쇼난 벨마레 대 마치다전 무료 라이브 스트리밍 실시",
+      "title_orig": "【小田原市】12月19日、湘南ベルマーレの町田戦を無料ライブ配信 - 湘南人",
+      "summary_bullets": [
+        "오다와라시는 12월 19일에 열리는 쇼난 벨마레와 마치다의 경기를 무료로 라이브 중계합니다.",
+        "이번 라이브 스트리밍은 지역 주민과 축구 팬들이 장소에 구애받지 않고 경기를 즐길 수 있도록 제공됩니다.",
+        "중계 관련 상세 정보는 지역 미디어 '쇼난진'을 통해 확인할 수 있습니다."
+      ],
+      "takeaway": "지역 자치단체와 미디어가 협력하여 스포츠 경기를 무료로 중계함으로써 지역 커뮤니티의 참여와 관심을 높이는 좋은 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9neEdWMk9UdkxrQUs1ZjF2Z0NhZXNHR3ZZVHlKd0NlNFhLME1Va05HS184LWhQS0R6aklDVGlxY18zSkVSTHdhdEtSVUYxSUJONjFNdFVPbzFfdHZfQ0xSbEdYb2VHSzQ1OURtWGhiMEg",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "라이브스트리밍",
+        "축구",
+        "오다와라시",
+        "쇼난벨마레"
+      ],
+      "published_at": "2026-12-18T01:58:02Z",
+      "collected_at": "2026-12-20T01:36:03Z"
     },
     {
       "id": "814c503d7913",
