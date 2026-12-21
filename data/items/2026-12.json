@@ -1,18 +1,431 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-20T15:58:36Z",
+  "updated_at": "2026-12-21T01:45:08Z",
   "counts": {
-    "total": 508,
-    "web-ai": 110,
-    "streaming": 106,
-    "vtuber-mcn": 99,
-    "ai-bigtech": 95,
+    "total": 530,
+    "web-ai": 113,
+    "streaming": 110,
+    "vtuber-mcn": 103,
+    "ai-bigtech": 98,
     "kr-tech": 13,
-    "jp-tech": 59,
-    "geeknews": 26
+    "jp-tech": 65,
+    "geeknews": 28
   },
   "items": [
+    {
+      "id": "d4237b7cd183",
+      "category": "vtuber-mcn",
+      "title_ko": "러브라이브 μ's 음악 프로듀서 키사라 요헤이가 신규 기업 'FORTONA' 설립",
+      "title_orig": "「ラブライブ！」μ’sの音楽プロデューサー・木皿陽平がFORTONA設立 デザイン監修は箕星太朗、ボイスモデルに大西亜玖璃、佐内瑠奈",
+      "summary_bullets": [
+        "러브라이브 μ's의 음악 프로듀서인 키사라 요헤이가 신회사 'FORTONA'를 설립함",
+        "디자인 감수는 미노보시 타로가 맡았으며, 보이스 모델로는 오오니시 아구리, 사나이 루나가 참여함",
+        "팬 한 명 한 명과의 대화를 기억하고 다음 만남에서 이어가는 기능을 제공할 예정임"
+      ],
+      "takeaway": "유명 크리에이터와 성우진이 참여한 새로운 형태의 팬 소통 중심 버추얼·캐릭터 비즈니스 전개가 주목된다.",
+      "url": "https://panora.tokyo/archives/167921",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "스타트업",
+        "엔터테인먼트"
+      ],
+      "published_at": "2026-12-21T01:27:56Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "ffe6b18d4df2",
+      "category": "jp-tech",
+      "title_ko": "Zscaler 경유 Session Manager 연결 성공/실패 원인 CloudTrail 트러블슈팅",
+      "title_orig": "Zscaler 経由の Session Manager 接続が成功したり失敗したりする原因を CloudTrail から切り分けてみた",
+      "summary_bullets": [
+        "Zscaler(ZIA, ZPA)를 경유한 AWS Session Manager 연결이 성공하거나 실패하는 원인을 CloudTrail 로그로 추적했습니다.",
+        "조사 결과 ZIA와 ZPA에서 서로 다른 연결 경로가 사용되었으며, SCP(서비스 제어 정책)의 조건 설정이 불충분했던 것이 원인으로 판명되었습니다.",
+        "퍼블릭 경로와 VPC 엔드포인트 경유 모두에 대응할 수 있도록 SCP를 수정하는 방법을 소개합니다."
+      ],
+      "takeaway": "네트워크 프록시와 제로 트러블 보안 솔루션을 AWS와 연동할 때는 VPC 엔드포인트와 퍼블릭 경로 양쪽을 고려한 SCP 및 IAM 정책 설비가 필수적입니다.",
+      "url": "https://dev.classmethod.jp/articles/zscaler-session-manager-cloudtrail-troubleshooting",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "zscaler",
+        "cloudtrail",
+        "troubleshooting"
+      ],
+      "published_at": "2026-12-21T01:26:34Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "eac284fa8fcb",
+      "category": "jp-tech",
+      "title_ko": "워드프레스 DB 연결 오류, GPT 활용해 30분 만에 원인 파악 및 복구 완료한 사례",
+      "title_orig": "WordPressでデータベース接続エラー。GPTで調査開始から約5分で復旧、約30分で一時対応完了した話。",
+      "summary_bullets": [
+        "워드프레스 사이트가 데이터베이스 연결 오류로 중단되는 장애가 발생했습니다.",
+        "ChatGPT를 활용해 디스크 용량 압박 조사, 로그 정리, 자동 로테이션 설정, 테마 수정까지 진행했습니다.",
+        "조사 시작 후 약 5분 만에 복구에 착수하여 약 30분 만에 임시 대응을 완료했습니다."
+      ],
+      "takeaway": "장애 대응 초기 단계에서 생성형 AI를 실시간 가이드로 활용하면 문제 해결 시간을 크게 단축할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/wordpress-error-fix-by-gpt",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "wordpress",
+        "gpt",
+        "장애대응",
+        "devops"
+      ],
+      "published_at": "2026-12-21T01:25:44Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "93450e477517",
+      "category": "geeknews",
+      "title_ko": "코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "title_orig": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "summary_bullets": [
+        "Antigravity와 Claude Code 등에서 활용하는 다중 코딩 에이전트 오케스트레이션 5가지 패턴을 소개함",
+        "Google과 MIT 연구에 따르면 독립적인 금융 과제에서는 여러 에이전트가 단일 에이전트보다 최대 80.8% 높은 점수를 기록함",
+        "반면 순차적 계획 수립 과제에서는 여러 에이전트를 사용할 때 성능이 39~70% 낮아지는 결과를 보임",
+        "작업의 독립성과 결과 검증 가능성에 따라 적절한 에이전트 협업 방식을 선택해야 함"
+      ],
+      "takeaway": "작업의 독립성과 검증 가능성에 따라 다중 에이전트의 협업 방식을 다르게 설계해야 실효성을 높일 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=39396",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "코딩에이전트",
+        "오케스트레이션",
+        "개발생산성"
+      ],
+      "published_at": "2026-12-21T01:20:02Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "55414dec0dd9",
+      "category": "vtuber-mcn",
+      "title_ko": "중동·북아프리카 기반 vMEKA, 신규 VTuber '빈센트' 데뷔 발표",
+      "title_orig": "中東・北アフリカで活動するvMEKAからVTuber「ヴィンセント」がデビュー 12/27午前4時に初配信",
+      "summary_bullets": [
+        "PANORA에서 공개한 '中東・北アフリカで活動するvMEKAからVTuber「ヴィンセント」がデビュー 12/27午前4時に初配信' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 画像提供：vMEKA Studio 中東・北アフリカを中心に活動するクリエイター事務所のvMEKAは12月20日、「Gen ZERO」の1人目となるVTuber「ヴィンセント」のデビューを発表した。日本時間の12月27日 The post 中東・北アフリカで活動するvMEKAからVTuber「ヴィンセント」がデビュー 12/27午前4時に初配信 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 중심이던 VTuber 시장이 중동 및 북아프리카(MENA) 지역으로 점차 영토를 확장하고 있음을 보여주는 사례입니다.",
+      "url": "https://panora.tokyo/archives/167901",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "vmeka",
+        "mena",
+        "버튜버"
+      ],
+      "published_at": "2026-12-21T01:02:04Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "dfdb07e4c606",
+      "category": "jp-tech",
+      "title_ko": "Docker Sandboxes를 활용해 AI가 자율 구동하는 랩 구축하기",
+      "title_orig": "Docker Sandboxesを使ってAIが自走するラボを作ってみる | wwwave's Techblogのフィード",
+      "summary_bullets": [
+        "제품 개선 및 리파인먼트 문화 속에서 아이디어를 구체화하기 위한 시도로 AI 자율 구동 랩을 구축함.",
+        "안전한 실험 환경을 위해 Docker Sandboxes 기술을 도입함.",
+        "AI가 스스로 판단하고 동작할 수 있는 개발 및 테스트 환경을 구현함."
+      ],
+      "takeaway": "격리된 샌드박스 환경을 결합함으로써 AI 에이전트의 자율 실행 실험을 보다 안전하고 효과적으로 시도할 수 있습니다.",
+      "url": "https://zenn.dev/wwwave/articles/aaf366c3d9d637",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "docker",
+        "ai",
+        "개발환경",
+        "자동화"
+      ],
+      "published_at": "2026-12-21T01:00:08Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "103473571b3d",
+      "category": "jp-tech",
+      "title_ko": "AWS 13개 전 자격증을 반년 만에 모두 취득한 방법",
+      "title_orig": "AWS全冠を半年で達成した話 | NTT DATA TECHのフィード",
+      "summary_bullets": [
+        "NTT데이터 소속 엔지니어가 베타판을 포함해 AWS의 모든 13개 인증 자격증을 약 반년 만에 취득했습니다.",
+        "일반적으로 긴 준비 기간이 필요한 전관(全冠) 달성을 단기간에 성공한 학습 경험과 노하우를 공유합니다.",
+        "AI기술부 소속의 저자가 실무와 병행하며 치밀한 계획을 통해 시험을 준비한 과정이 소개되었습니다."
+      ],
+      "takeaway": "철저한 일정 관리와 집중적인 학습 전략을 통해 방대한 클라우드 자격증을 단기간에 마스터할 수 있음을 보여줍니다.",
+      "url": "https://zenn.dev/nttdata_tech/articles/badbe7326bde9a",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "자격증",
+        "클라우드",
+        "커리어"
+      ],
+      "published_at": "2026-12-21T01:00:07Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "50985ca7dbcf",
+      "category": "jp-tech",
+      "title_ko": "신규 프로젝트의 QA 버그를 절반으로 줄인 '불량 가시화'와 'AI 기반 qa-review 워크플로우' 실전기",
+      "title_orig": "新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録",
+      "summary_bullets": [
+        "QA 페이즈의 버그가 순수 구현 실수를 넘어 설계 고려 누락과 테스트 케이스 추종 누락에서 기인함을 페이즈별 분류로 가시화했습니다.",
+        "테스트 실시 직전 코드베이스 전체와 테스트 설계서를 AI로 대조하는 qa-review Skill을 도입해 재발 방지와 리스크를 조기 검출합니다.",
+        "카세(case)별 서브 에이전트를 병렬 실행하고 구현 수정 없이 리포트 출력과 ask 레이블을 도입하여 인간이 판단하는 안전한 구조를 만들었습니다.",
+        "해당 워크플로우 도입 결과 QA 페이즈에서 발견되는 버그 수가 과거 평균 대비 약 50%에서 66%까지 감소하는 효과를 거두었습니다."
+      ],
+      "takeaway": "AI를 활용한 품질 검증은 코드 수정까지 맡기기보다 리포트 출력과 인간의 판단 중심(ask)으로 설계할 때 실무에서 가장 큰 효과를 발휘합니다.",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
+      "source": "freee Developers Hub",
+      "lang": "ja",
+      "tags": [
+        "qa",
+        "ai",
+        "testing",
+        "automation"
+      ],
+      "published_at": "2026-12-21T01:00:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "52e309ced89b",
+      "category": "streaming",
+      "title_ko": "중세 묘지 관리 시뮬레이션 'Graveyard Keeper' 에픽게임즈 스토어 무료 배포",
+      "title_orig": "「Graveyard Keeper」が今だけ無料！ Epic Gamesストアで12月22日まで自分だけの墓地を建設・運営する中世墓地管理シミュレーション",
+      "summary_bullets": [
+        "에픽게임즈 스토어에서 PC 게임 'Graveyard Keeper'의 무료 배포를 시작했다.",
+        "이번 무료 배포 이벤트는 12월 22일 오전 1시까지 진행된다.",
+        "자신만의 묘지를 건설하고 운영하는 독특한 중세 배경의 시뮬레이션 게임이다."
+      ],
+      "takeaway": "에픽게임즈 스토어의 정기적인 인디 게임 무료 배포를 통해 플랫폼 유입을 유도하는 전략의 일환입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166371.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "epicgames",
+        "graveyardkeeper",
+        "pc게임"
+      ],
+      "published_at": "2026-12-21T00:57:39Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "7d59f0fcebc0",
+      "category": "geeknews",
+      "title_ko": "AI 개발 시대에도 변하지 않는 엔지니어링 문제 해결 방식",
+      "title_orig": "AI로 소프트웨어 개발이 달라져도 변하지 않은 것들",
+      "summary_bullets": [
+        "Uber와 Stripe의 전직 엔지니어링 리더 Will Larson이 AI 도구 변화 속에서도 변치 않는 문제 해결의 본질을 설명합니다.",
+        "과거와 달리 AI 에이전트를 활용해 관리자 역할을 유지하면서도 주당 100건이 넘는 PR을 프로덕션에 반영하고 있습니다.",
+        "특정 기술에 대한 지식은 유통기한이 짧지만, 시스템을 개선하고 현장으로 돌아가는 접근 방식은 여전히 유효합니다."
+      ],
+      "takeaway": "기술 스택과 도구가 급변하더라도 문제 해결 능력과 자동화에 대한 접근 방식은 개발 리더십의 핵심 역량으로 남습니다.",
+      "url": "https://news.hada.io/topic?id=39388",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "소프트웨어개발",
+        "엔지니어링"
+      ],
+      "published_at": "2026-12-21T00:41:02Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "89cfa8cfd6bb",
+      "category": "jp-tech",
+      "title_ko": "AI時代の寄り道（金脈）の見つけ方",
+      "title_orig": "AI時代の寄り道（金脈）の見つけ方",
+      "summary_bullets": [
+        "AIの活用によって開発スピードが上がり生まれた余力を、成果の数字だけでなく別の領域への「寄り道」に使うアプローチを紹介しています。",
+        "エンジニアがQA領域に少し足を踏み入れ、リスク分析のプロセスなどを工夫したことで、チーム全体のリードタイム最適化につながった事例を取り上げています。",
+        "寄り道を行う際は、本筋を外れないことや、相手に変化を押し付けずスモールスタートで小さく試すことの重要性を説いています。"
+      ],
+      "takeaway": "AIによる効率化で生まれた余力を別の領域（金脈）への挑戦に使い、ゲーム感覚で仕事を楽しむことがバーンアウトを防ぐスパイスになる。",
+      "url": "https://developers.freee.co.jp/entry/2026/12/21/090000",
+      "source": "freee Developers Hub",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "developer",
+        "japan",
+        "agile"
+      ],
+      "published_at": "2026-12-21T00:00:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "833d50ec9624",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 【週間振り返り】MetaのAIエージェント「Muse」がRay-Ban Metaでも使えるように。ベータ版が米国先行で一般公開",
+      "title_orig": "【週間振り返り】MetaのAIエージェント「Muse」がRay-Ban Metaでも使えるように。ベータ版が米国先行で一般公開",
+      "summary_bullets": [
+        "MoguLive에서 공개한 '【週間振り返り】MetaのAIエージェント「Muse」がRay-Ban Metaでも使えるように。ベータ版が米国先行で一般公開' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 「週間振り返りXRニュース」では、Mogura VR News / MoguLiveで掲載したニュースの中から見逃せない注目記事をピックアップ。読者の皆さんに、VRやAR、MR、そしてメタバースに関する最新情報をギュッと […] The post 【週間振り返り】MetaのAIエージェント「Muse」がRay-Ban Metaでも使えるように。ベータ版が米国先行で一般公開 appeared first on Mogura VR .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.moguravr.com/vr-ar-mr-weekly-2026-12-21",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "meta",
+        "ai",
+        "muse"
+      ],
+      "published_at": "2026-12-20T23:30:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "8cb893be0862",
+      "category": "streaming",
+      "title_ko": "퍼즐앤드래곤 IP의 데스크톱 상주형 방어 게임 '태스크바 & 드래곤즈' 얼리 액세스 시작",
+      "title_orig": "【今週のモチベ】パズドラを題材にした常駐型ゲーム「タスクバー＆ドラゴンズ」の早期アクセスが始まる 2026年12月21日〜12月27日【PR】",
+      "summary_bullets": [
+        "퍼즐앤드래곤 시리즈를 소재로 한 데스크톱 상주형 방치형 디펜스 게임 '태스크바 & 드래곤즈'가 얼리 액세스를 시작합니다.",
+        "주간 연재 기획 '이번 주의 모티베이션'을 통해 소개된 신작 게임 정보입니다.",
+        "작업 표시줄 등 데스크톱 환경에 상주하며 즐길 수 있는 독특한 형식의 타이틀입니다."
+      ],
+      "takeaway": "IP 확장 전략의 일환으로 색다른 플레이 환경을 제공하는 데스크톱 상주형 게임의 시도입니다.",
+      "url": "https://www.4gamer.net/games/954/G095479/20261220003",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "퍼즐앤드래곤",
+        "인디게임",
+        "방치형게임",
+        "얼리액세스"
+      ],
+      "published_at": "2026-12-20T23:00:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "13aad0967948",
+      "category": "web-ai",
+      "title_ko": "Datasette Lite를 재사용 가능한 웹 컴포넌트로 쉽게 설치하는 법",
+      "title_orig": "The Web Component (Datasette Advent Day 20)",
+      "summary_bullets": [
+        "Datasette Lite는 Pyodide와 WebAssembly를 이용해 브라우저 위에서 Datasette를 완전히 구동합니다.",
+        "기존에는 자체 사이트에 Datasette Lite를 호스팅하는 과정이 복잡했으나, 최근 npm 패키지가 출시되었습니다.",
+        "새로운 datasette-lite npm 패키지를 통해 웹 컴포넌트 형태로 어디서나 손쉽게 재사용할 수 있습니다.",
+        "제공되는 설정 도구를 통해 UI로 설정을 맞추고 복사한 HTML 코드를 웹 애플리케이션에 바로 적용할 수 있습니다."
+      ],
+      "takeaway": "복잡한 브라우저 기반 데이터 도구 구동을 표준 웹 컴포넌트와 npm 패키지로 단순화하여 프론트엔드 통합이 더욱 쉬워졌습니다.",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "web-components",
+        "webassembly",
+        "npm"
+      ],
+      "published_at": "2026-12-20T22:50:17Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "bdb70126f487",
+      "category": "streaming",
+      "title_ko": "킥 스트리머 Blame, IRL 스트리밍 은퇴 발표",
+      "title_orig": "What happened to Kick streamer Blame? Content creator announces his exit from IRL streaming - The Times of India",
+      "summary_bullets": [
+        "킥(Kick) 플랫폼에서 활동하던 스트리머 Blame이 IRL(야외 생방송) 스트리밍 활동 중단을 선언했습니다.",
+        "이번 발표는 크리에이터 본인의 입장을 통해 직접 전달되었습니다.",
+        "구체적인 은퇴 배경과 향후 계획에 대해서는 추가적인 내용 확인이 필요합니다."
+      ],
+      "takeaway": "플랫폼 생태계에서 인기를 끌던 IRL 크리에이터의 이탈은 라이브 스트리밍 업계의 콘텐츠 트렌드 변화에 영향을 줄 수 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEd6XzR3TllQZjY2dzlFMC1Ickl0RnVwTXNLdHBYN0FSXzFDZWM5UWIwSGJ4dFRZZExfazFIdjZfczBNcWw3TnVqbHREQWxoWFJUZzBxTzhyckZPX3diNzhVaGFpTEVTcGtKc1BnV3N5Q0JValdwWHMwOGZvaDhDNFd5VkRuUXg1RFh0LWhoVlVNZ1R2Q3JoWklhWjhVZjVBcHR3eTR4WnE1azdMaXAyU0RMWFdqbWVYb2JJQjNkQjRiRXJXVkVTR0FSTUtKOFpSLS1nWk5aT2pxNmpOcXFPQmRkazVab1g3aGl0ZEM4ejVvRDFFelVtdktFRTlLbkFV0gGGAkFVX3lxTE96YWl3OHY0M0RmLWFQQXllbk4taHFiZTJUN1B5bEhIN05WUll4SklrTEZldlRybm9LY3lPN3RQV002UHByN0RPWVlLN1JGSEo0SmdGangtQThjSzk3ZFI2bUJjcHVuUThRTUNoOHh4ODhQSmFxWUZNM1FERS0xeWlJRlJSWGd4SWZWbUNVUDZBVjJGVHpyUmtLV3hOaEEzNnptVm1NMnQtWHk5ay0zbWNxNEs5UzYzc1JYbnFSWEc4YlVZRVNfNlNCT0JVU1U3c2p2NkVhSzctdTBiZXdjUTNtWFF2bzhWSDl6NGdBT3pXTnVqd2Y1RXJaZkhJbHRIRkIxZGMtMnc",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "kick",
+        "streaming",
+        "irl"
+      ],
+      "published_at": "2026-12-20T20:31:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "99f1a62b562e",
+      "category": "web-ai",
+      "title_ko": "DeepSeek, 고성능 분산 파일시스템 '3FS' 오픈소스 공개",
+      "title_orig": "3FS: High Performance Distributed Filesystem",
+      "summary_bullets": [
+        "DeepSeek이 개발한 고성능 분산 파일시스템(3FS)이 오픈소스로 공개되었습니다.",
+        "대규모 AI 워크로드와 데이터 집약적 작업을 처리하기 위해 설계되었습니다.",
+        "Hacker News에서 250포인트 이상을 기록하며 높은 관심을 받고 있습니다."
+      ],
+      "takeaway": "대규모 AI 모델 학습 및 데이터 처리를 위한 고성능 분산 스토리지 인프라 선택지가 넓어졌습니다.",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "filesystem",
+        "deepseek",
+        "distributed-systems",
+        "ai"
+      ],
+      "published_at": "2026-12-20T18:22:56Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "38fe17c9ec9c",
+      "category": "web-ai",
+      "title_ko": "블루베리 섭취가 인지 기능과 연관된 뇌 영역의 혈류를 증가시킨다",
+      "title_orig": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "summary_bullets": [
+        "블루베리 섭취가 인지 기능과 관련된 뇌 영역으로의 혈류를 증가시키는 것으로 나타났다.",
+        "해당 연구는 캔자스대학교 의료센터(KUMC)의 연구 결과를 바탕으로 한다.",
+        "식단과 뇌 건강 사이의 연관성을 보여주는 대표적인 사례 중 하나이다."
+      ],
+      "takeaway": "식습관 개선이 뇌 혈류량과 인지 기능 향상에 직접적인 영향을 미칠 수 있음을 시사합니다.",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "건강",
+        "뇌과학",
+        "식단",
+        "연구"
+      ],
+      "published_at": "2026-12-20T16:57:50Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "9fbc684402e2",
+      "category": "ai-bigtech",
+      "title_ko": "a16z 마틴 카사도, AI에 전념해 자신만의 '웨스트월드' 구축 중",
+      "title_orig": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary_bullets": [
+        "안데르센 호로위츠(a16z)의 파트너 마틴 카사도가 AI 기술에 완전히 몰입하고 있다.",
+        "드라마 '웨스트월드'에서 영감을 받은 지속 가능한 가상 세계를 직접 구축하고 있다.",
+        "자택을 그록봇(Grokbot)에게 개방해 영화 '위어드 사이언스' 같은 실험적인 저택을 짓게 만들고 있다."
+      ],
+      "takeaway": "최근 AI 업계 리더들이 단순 투자를 넘어 개인의 삶과 공간 전반에 자율 AI 에이전트를 깊숙이 결합하는 실험을 본격화하고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "a16z",
+        "에이전트",
+        "테크리뷰"
+      ],
+      "published_at": "2026-12-20T16:10:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
     {
       "id": "369d6424ec3f",
       "category": "geeknews",
@@ -359,6 +772,51 @@
       "collected_at": "2026-12-20T15:58:36Z"
     },
     {
+      "id": "1e885c21776d",
+      "category": "ai-bigtech",
+      "title_ko": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐 - AI타임스",
+      "title_orig": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐 - AI타임스",
+      "summary_bullets": [
+        "AI타임스 (Google News)에서 공개한 'AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐 - AI타임스' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐 AI타임스",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00YVVtTFdLeF9jQTVSb0c2Ui1MLXhPd0M5X3ZMMjlTeHUyUGxYeUd4NjJCOFZsU3BvaFJKUzJCR09td0dvWnlTWGRkNUJfRDF2by1sOS1JWU11djcydmJaQVQycDhON3J4UVE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai-bigtech",
+        "ai",
+        "과학자",
+        "검증"
+      ],
+      "published_at": "2026-12-20T10:36:04Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
+      "id": "f5745d47f32c",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 이슈트렌드] 정치 현안 속 '모두의 AI' 및 미 정부 해킹 사건 주목",
+      "title_orig": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제 - AI타임스",
+      "summary_bullets": [
+        "조희대 탄핵 및 이상민 징역 확정 등 주요 정치 이슈가 보도되었습니다.",
+        "국내에서는 '모두의 AI' 관련 동향이 주요 화제로 다뤄졌습니다.",
+        "미국 정부를 겨냥한 해킹 사건이 AI 및 기술 업계의 주요 관심사로 부각되었습니다."
+      ],
+      "takeaway": "국내외 주요 정치·사회적 사건과 맞물려 AI 기술 활용과 보안 위협에 대한 경각심이 동시에 고조되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VakZ1cmVrQ3FGRHdTQU9BOEVmaUdpZXVTd3paeUhHMU1weElqeFQxTEh0eWlIM0R6UEJzbGxyN1hBQzZyeVoybnFxRklacXAtREJYMUJYNUVXZVdaWFNLSXZHWFFPa3BOakE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai이슈",
+        "모두의ai",
+        "보안"
+      ],
+      "published_at": "2026-12-20T10:33:17Z",
+      "collected_at": "2026-12-21T01:45:08Z"
+    },
+    {
       "id": "e0ff94536337",
       "category": "web-ai",
       "title_ko": "Show HN: 무한 캔버스 기반의 웹 브라우저, Canvas Browser",
@@ -675,6 +1133,28 @@
       ],
       "published_at": "2026-12-19T22:00:11Z",
       "collected_at": "2026-12-20T01:36:03Z"
+    },
+    {
+      "id": "f7d404e352d3",
+      "category": "vtuber-mcn",
+      "title_ko": "2026년 가장 많이 재생된 버튜버 악곡은? 6,034곡을 집계·조사한 백서 공개",
+      "title_orig": "2026年に最も聴かれたVTuber楽曲は？ 6034曲を集計／調査した白書が公開 - KAI-YOU",
+      "summary_bullets": [
+        "2026년 동안 사랑받은 버튜버 악곡들을 집계하고 조사한 백서가 공개되었습니다.",
+        "총 6,034곡의 방대한 데이터를 대상으로 조사가 진행되었습니다.",
+        "버튜버 음악 트렌드와 청취 동향을 파악할 수 있는 지표를 제공합니다."
+      ],
+      "takeaway": "버튜버 음악 시장의 규모와 대중적 영향력을 데이터로 확인할 수 있는 유용한 업계 자료입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xQWpJY1NaTHBtTXNkRE1qOVg1UW9BQXFGb3pCQU41ZXU0ekVScUZtaHZEdkR1UUJrbDIyUWNKbEZNZk1uYXJxVA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "음악",
+        "트렌드"
+      ],
+      "published_at": "2026-12-19T22:00:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
     },
     {
       "id": "8033923ccfba",
@@ -1130,6 +1610,29 @@
       ],
       "published_at": "2026-12-19T12:51:30Z",
       "collected_at": "2026-12-19T15:44:05Z"
+    },
+    {
+      "id": "e6a0a16cd4d8",
+      "category": "streaming",
+      "title_ko": "아티스트 imase의 라이브 공연 '본음', 니코니코 생방송을 통해 생중계 결정",
+      "title_orig": "imase LIVE 2027 「本音」、ニコニコ生放送で3月22日（月）に生配信！ - ZDNET Japan",
+      "summary_bullets": [
+        "imase의 라이브 투어인 imase LIVE 2027 '본음' 공연이 니코니코 생방송을 통해 실시간으로 중계된다.",
+        "생중계 일정은 3월 22일 월요일로 예정되어 있다.",
+        "이번 중계를 통해 현장에 방문하지 못한 팬들도 온라인으로 라이브를 즐길 수 있게 된다."
+      ],
+      "takeaway": "아티스트의 대규모 라이브 공연을 온라인 스트리밍으로 확장하여 팬덤과의 접점을 넓히는 플랫폼 협업 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LNEJyMi1uc0lTRUR0REZxUXlKQ3ZRNEtnOExIaGRZZHV5Y0x5NHVERHc1ODN5TEFTZmQ3QnBFRUlMdEkxUGZUaF91R0MtVVlmY3FB",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "니코니코생방송",
+        "imase",
+        "스트리밍",
+        "공연"
+      ],
+      "published_at": "2026-12-19T12:00:00Z",
+      "collected_at": "2026-12-21T01:45:08Z"
     },
     {
       "id": "3e1f3dcc7c16",
