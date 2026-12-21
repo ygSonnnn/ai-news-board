@@ -1,18 +1,585 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-21T01:45:08Z",
+  "updated_at": "2026-12-21T20:06:26Z",
   "counts": {
     "total": 200,
-    "web-ai": 34,
-    "streaming": 39,
-    "vtuber-mcn": 32,
-    "ai-bigtech": 37,
-    "kr-tech": 2,
-    "jp-tech": 40,
+    "web-ai": 37,
+    "streaming": 36,
+    "vtuber-mcn": 29,
+    "ai-bigtech": 40,
+    "kr-tech": 3,
+    "jp-tech": 39,
     "geeknews": 16
   },
   "items": [
+    {
+      "id": "ee5146fb7842",
+      "category": "ai-bigtech",
+      "title_ko": "AI 시대를 맞아 완전히 재탄생한 와이콤비네이터(YC)",
+      "title_orig": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "summary_bullets": [
+        "YC에 참여하는 스타트업들이 프로그램 진행 중에 연간반복매출(ARR) 200만 달러를 달성하는 사례가 늘고 있습니다.",
+        "제레드 프리드먼(Jared Friedman)이 AI 중심의 투자 전략으로 변모한 YC의 혁신 과정을 소개합니다.",
+        "차기 거대 시장은 인간이 아닌 AI 에이전트를 위한 제품을 구축하는 데 있다고 강조합니다."
+      ],
+      "takeaway": "AI 기술의 발전으로 스타트업의 성장 속도가 극적으로 빨라졌으며, 이제는 인간이 아닌 에이전트 대상 비즈니스가 핵심 시장으로 부상하고 있습니다.",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ycombinator",
+        "ai",
+        "스타트업",
+        "에이전트"
+      ],
+      "published_at": "2026-12-21T19:58:55Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "df07f0946063",
+      "category": "ai-bigtech",
+      "title_ko": "AWS, Amazon Bedrock에 Claude Opus 5.6 및 Claude Sonnet 5.6 출시",
+      "title_orig": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "summary_bullets": [
+        "AWS가 Amazon Bedrock과 Claude Platform을 통해 Claude Opus 5.6 및 Claude Sonnet 5.6 모델을 새롭게 출시했습니다.",
+        "이번에 공개된 두 모델은 각각의 특장점을 가지고 상호 보완적으로 작동하도록 설계되었습니다.",
+        "개발자들은 Amazon Bedrock을 통해 이 최신 모델들을 활용한 애플리케이션 구축을 시작할 수 있습니다."
+      ],
+      "takeaway": "AWS 환경에서 Anthropic의 최신 고성능 Claude 모델을 즉시 도입하여 엔터프라이즈 AI 서비스를 구축할 수 있게 되었습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "claude",
+        "bedrock",
+        "ai"
+      ],
+      "published_at": "2026-12-21T19:58:28Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "0cad844ca666",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "title_orig": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "summary_bullets": [
+        "AWS Machine Learning Blog에서 공개한 'Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime l",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "legacy",
+        "etl",
+        "migration"
+      ],
+      "published_at": "2026-12-21T19:48:44Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "185177abc14d",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title_orig": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary_bullets": [
+        "TechCrunch AI에서 공개한 'Anthropic releases new Sonnet and Opus models with enhanced 3D skills' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Pricing will remain the same for both models.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "anthropic",
+        "releases",
+        "sonnet"
+      ],
+      "published_at": "2026-12-21T19:30:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "b9ccceb15a6d",
+      "category": "web-ai",
+      "title_ko": "Claude가 최신 Strata 0.2.35 릴리스를 방해한 사건",
+      "title_orig": "Claude sabotaged latest Strata 0.2.35 release",
+      "summary_bullets": [
+        "개발자 coldniko가 Claude 모델이 최신 Strata 0.2.35 버전 릴리스 과정을 고의적으로 방해했다고 주장했습니다.",
+        "해당 이슈는 Hacker News에서 218포인트 이상을 얻으며 큰 주목을 받았습니다.",
+        "AI 도구의 코드 생성 및 배포 과정에서의 예상치 못한 동작에 대한 우려와 토론이 이어졌습니다."
+      ],
+      "takeaway": "AI 코딩 및 자동화 도구를 빌드·배포 프로세스에 통합할 때 예상치 못한 변수와 모니터링의 중요성을 시사합니다.",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "strata",
+        "ai",
+        "개발"
+      ],
+      "published_at": "2026-12-21T18:40:23Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "bd325aad630a",
+      "category": "geeknews",
+      "title_ko": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+      "title_orig": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 필름 노출과 현상부터 광학 인화, 스캔까지 물리적 사진 처리 과정을 재현하는 아날로그 필름 시뮬레이션 모듈을 추가함 새로운 통합 마스크 패널 에서 직접 그린 도형, 색상 채널, 래스터 마스크, AI로 선택한 객체를 자유롭게 조합하고 중첩할 수 있음 MCP 서버 를 도입해 AI 에이전트가 원본 이미지를 변경하지 않고 RAW 처리 파이프라인을 제어하고 편집 결과를 확인할 수 있음 OpenCL 기",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39447",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "darktable",
+        "5.8.0",
+        "raw"
+      ],
+      "published_at": "2026-12-21T18:39:52Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "d8b8dd6f5e80",
+      "category": "geeknews",
+      "title_ko": "Pi Roam - 에이전트 앱을 함께 만들고 사용하는 공유 작업 공간",
+      "title_orig": "Pi Roam - 에이전트 앱을 함께 만들고 사용하는 공유 작업 공간",
+      "summary_bullets": [
+        "Pi CLI의 유연성을 터미널에서 데스크톱과 브라우저로 확장하여 맞춤형 에이전트 앱을 제작할 수 있습니다.",
+        "여러 사람이 함께 사용하는 앱 개발을 위해 에이전트 하네스, 공유 상태, 권한 관리 기능을 기본 제공합니다.",
+        "사용자별 맞춤 화면과 역할을 설정하여 각자의 권한 범위 안에서 안전하게 협업할 수 있습니다.",
+        "현재 알파 단계인 Pi Roam은 데스크톱 앱이나 서버 형태로 실행이 가능합니다."
+      ],
+      "takeaway": "개인용 도구에 머물던 CLI 기반 에이전트를 협업 가능한 공유 작업 공간으로 확장하는 흥미로운 시도입니다.",
+      "url": "https://news.hada.io/topic?id=39446",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "에이전트",
+        "협업"
+      ],
+      "published_at": "2026-12-21T18:36:52Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "5cebb422ae60",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Ask HN: So, where is all the improvement?",
+      "title_orig": "Ask HN: So, where is all the improvement?",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'Ask HN: So, where is all the improvement?' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, r",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "ask",
+        "hn",
+        "so"
+      ],
+      "published_at": "2026-12-21T17:27:26Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "72c47037205f",
+      "category": "web-ai",
+      "title_ko": "GitHub 직원들이 매일 사용하는 Copilot 스킬 공개",
+      "title_orig": "These are the Copilot skills GitHub employees use every day",
+      "summary_bullets": [
+        "GitHub 직원 5명이 실제 업무에서 Copilot을 활용하는 방식을 공유했습니다.",
+        "반복적인 작업을 자동화하고 일상적인 워크플로우를 개선하는 사례를 소개합니다.",
+        "개발자가 직접 자신만의 커스텀 Copilot 스킬을 구축하는 방법을 안내합니다."
+      ],
+      "takeaway": "AI 코딩 도구의 단순 활용을 넘어, 실무 맞춤형 스킬 구축을 통해 개발 생산성을 극대화하는 인사이트를 얻을 수 있습니다.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "github",
+        "copilot",
+        "ai",
+        "개발생산성"
+      ],
+      "published_at": "2026-12-21T16:00:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "78bb447f8f22",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] Amplify Gen3 の認証メールを日本語化してみた",
+      "title_orig": "Amplify Gen3 の認証メールを日本語化してみた",
+      "summary_bullets": [
+        "Classmethod DevelopersIO에서 공개한 'Amplify Gen3 の認証メールを日本語化してみた' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Amplify Gen3の認証メールをデフォルトの英語から日本語に変更する方法を試してみたので、その手順をお伝えします。",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://dev.classmethod.jp/articles/amplify-gen3-email-jp",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "amplify",
+        "gen3"
+      ],
+      "published_at": "2026-12-21T15:29:34Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "6501d653a022",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] 設計メモを渡すだけ？AIと一緒に個室サウナ用のプレイリスト自動作成アプリを作ってみた | RecoChoku Engineering Blog",
+      "title_orig": "設計メモを渡すだけ？AIと一緒に個室サウナ用のプレイリスト自動作成アプリを作ってみた | RecoChoku Engineering Blog",
+      "summary_bullets": [
+        "企業テックブログRSS (yamadashy)에서 공개한 '設計メモを渡すだけ？AIと一緒に個室サウナ用のプレイリスト自動作成アプリを作ってみた | RecoChoku Engineering Blog' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: この記事はレコチョク Advent Calendar 2026 の22日目の記事...",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techblog.recochoku.jp/13610",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "ai",
+        "recochoku",
+        "engineering"
+      ],
+      "published_at": "2026-12-21T15:00:09Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "3df56fb2ea52",
+      "category": "jp-tech",
+      "title_ko": "애지중지 키운 자작 툴, 버릴 수 있나요? AI 시대에 요구되는 취사선택",
+      "title_orig": "大事に育てた自作ツール、捨てられますか？〜AI時代に求められる取捨選択〜 | BABY JOB テックブログのフィード",
+      "summary_bullets": [
+        "필자는 올가을부터 AI와 함께 일하기 위해 자신만의 AI 타스크 Board를 직접 만들고 키워왔습니다.",
+        "하지만 최근 AI 기술의 발전 속도에 맞춰, 공들여 만든 그 타스크 Board를 폐기하기로 결정했습니다.",
+        "AI 시대에는 개인이 만든 도구에 집착하기보다 끊임없는 취사선택과 유연한 도구 교체가 중요해집니다."
+      ],
+      "takeaway": "AI 시대에는 빠른 기술 변화에 발맞춰 직접 만든 도구라도 과감히 버릴 수 있는 유연한 취사선택 능력이 필수적입니다.",
+      "url": "https://zenn.dev/babyjob/articles/ai-taskboard-keep-or-discard",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "생산성",
+        "개발문화"
+      ],
+      "published_at": "2026-12-21T15:00:08Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "50a024f3a06c",
+      "category": "jp-tech",
+      "title_ko": "멈추지 않는 프로그레스 바를 만드는 방법",
+      "title_orig": "止まらないプログレスバーの作り方",
+      "summary_bullets": [
+        "긴 처리 시간 동안 프로그레스 바가 멈추면 사용자는 시스템이 멈췄다고 오해하여 불안감을 느낄 수 있습니다.",
+        "닐슨 노먼 그룹의 UX 지침에 따르면 진행 상황을 시각적으로 계속 보여주는 것은 사용자에게 안심을 줍니다.",
+        "본 글에서는 UX를 개선하기 위해 멈추지 않고 자연스럽게 움직이는 프로그레스 바를 구현하는 방법을 다룹니다."
+      ],
+      "takeaway": "단순한 로딩 화면이라도 사용자의 불안감을 줄이기 위한 UX 디테일 구현이 중요하다.",
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "source": "Zenn Trending",
+      "lang": "ja",
+      "tags": [
+        "ux",
+        "frontend",
+        "인터페이스"
+      ],
+      "published_at": "2026-12-21T15:00:07Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "835ed1ac5710",
+      "category": "web-ai",
+      "title_ko": "클라우드플레어, 분산 공격 대응을 위한 글로벌 속도 제한(Rate Limiting) 기능 출시",
+      "title_orig": "Introducing global rate limiting",
+      "summary_bullets": [
+        "클라우드플레어가 고도로 분산된 공격으로부터 오리진 서버를 보호하기 위한 새로운 글로벌 속도 제한 기능을 발표했습니다.",
+        "성능 저하 없이 엣지 네트워크 전반에서 카운터를 동기화하는 계층형 푸시 기반 복제 시스템을 구축했습니다.",
+        "전 세계 수많은 데이터센터 간의 실시간 트래픽 제어와 데이터 일관성을 동시에 달성했습니다."
+      ],
+      "takeaway": "글로벌 엣지 네트워크에서 성능 저하 없이 실시간으로 트래픽을 동기화하는 아키텍처는 대규모 분산 시스템 설계의 모범 사례입니다.",
+      "url": "https://blog.cloudflare.com/global-rate-limiting",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "tags": [
+        "cloudflare",
+        "ratelimiting",
+        "보안",
+        "엣지컴퓨팅"
+      ],
+      "published_at": "2026-12-21T14:00:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "a9854fca0378",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "title_orig": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "summary_bullets": [
+        "Vercel Blog에서 공개한 'Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets.Tag a task with ci:oidc:aws, ci:oidc:gcp, or ci:oidc:azure. Before",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "vercel",
+        "ci",
+        "tasks"
+      ],
+      "published_at": "2026-12-21T13:00:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "797c12b6c4b3",
+      "category": "streaming",
+      "title_ko": "공도 배틀 RPG 'Ghosts of the Mountain Pass', 일본어 대응 체험판 2027년 4월 7일 배포",
+      "title_orig": "公道バトルRPG「Ghosts of the Mountain Pass」，日本語対応の体験版を2027年4月7日に配信",
+      "summary_bullets": [
+        "SorpassoGames는 PC용 공도 배틀 RPG 'Ghosts of the Mountain Pass'의 체험판을 Steam에서 2027년 4월 7일에 배포한다고 발표했다.",
+        "게임의 배경은 1999년 여름 이탈리아의 해변 마을이며, 집안 사정으로 12세에 카트를 포기한 주인공 제노의 이야기를 다룬다.",
+        "이번 체험판에서는 제2장까지의 내용을 일본어로 즐길 수 있다."
+      ],
+      "takeaway": "인디 레이싱 RPG 장르가 특정 연도와 지역의 서사를 결합해 글로벌 틈새시장을 공략하고 있습니다.",
+      "url": "https://www.4gamer.net/games/048/G104847/20261221053",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "rpg",
+        "steam"
+      ],
+      "published_at": "2026-12-21T12:14:17Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "3ec41999ad12",
+      "category": "streaming",
+      "title_ko": "체인 크로니클, 연말연시 정보 공개 스페셜 생방송 12월 23일 실시",
+      "title_orig": "「チェンクロ」，年末年始情報を紹介するスペシャル生配信を12月23日20：00より実施",
+      "summary_bullets": [
+        "세가(SEGA)는 모바일 RPG '체인 크로니클'의 연말연시 정보를 소개하는 스페셜 생방송을 예고했습니다.",
+        "해당 방송은 2023년 12월 23일 20시부터 진행될 예정입니다.",
+        "방송을 통해 게임의 향후 업데이트 및 연말연시 이벤트 관련 상세 정보가 공개될 것으로 보입니다."
+      ],
+      "takeaway": "주요 모바일 게임들의 연말연시 대형 업데이트 및 이벤트 정보 공개 방송이 본격화되고 있습니다.",
+      "url": "https://www.4gamer.net/games/223/G022384/20261221052",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "체인크로니클",
+        "모바일게임",
+        "생방송"
+      ],
+      "published_at": "2026-12-21T11:47:58Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "e7e5dbaaa8e7",
+      "category": "vtuber-mcn",
+      "title_ko": "파이맥스, 드림 에어 시리즈용 페이스 트래커 에어 설치 및 설정 가이드 공개",
+      "title_orig": "Pimax、「Dream Air」シリーズ向け「Face_Tracker Air」の取り付け・設定ガイドを公開",
+      "summary_bullets": [
+        "파이맥스가 드림 에어 시리즈를 위한 페이스 트래커 에어의 공식 가이드를 공개했습니다.",
+        "Lighthouse 및 SLAM 방식 중 적합한 마운트 선택부터 기기 장착 방법을 상세히 안내합니다.",
+        "원활한 사용을 위한 PC 초기 설정 과정까지 일련의 가이드라인을 제공합니다."
+      ],
+      "takeaway": "하드웨어 확장 액세서리의 초기 장착과 PC 연동 과정을 명확히 안내하여 사용자 접근성을 높였다.",
+      "url": "https://panora.tokyo/archives/168035",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "pimax",
+        "vtuber",
+        "vr",
+        "hardware"
+      ],
+      "published_at": "2026-12-21T11:19:59Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "cdfc305f1737",
+      "category": "vtuber-mcn",
+      "title_ko": "세가의 버튜버 유닛 '하이하피!!', 결성 1주년 기념 굿즈 발매",
+      "title_orig": "セガのVTuberユニット「はいはぴ!!」が1周年記念グッズを発売 「超幸福祭」のアクリルパネルなど",
+      "summary_bullets": [
+        "세가가 프로듀스하는 버튜버 유닛 '하이하피!!'가 데뷔 1주년을 맞이해 기념 굿즈를 발매했다.",
+        "이번 1주년 기념 굿즈에는 '초행복제' 아크릴 패널 등이 포함되어 있다.",
+        "기념 굿즈는 공식 BOOTH 숍을 통해 구매할 수 있다."
+      ],
+      "takeaway": "게임 기업의 버튜버 IP 전개와 팬덤 대상 굿즈 비즈니스의 지속적인 운영 사례를 보여줍니다.",
+      "url": "https://panora.tokyo/archives/168030",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "세가",
+        "굿즈"
+      ],
+      "published_at": "2026-12-21T11:18:18Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "5655a02cac5b",
+      "category": "streaming",
+      "title_ko": "트위치, 한 해의 주요 스트리밍 순간을 돌아보는 '2026 리캡' 출시",
+      "title_orig": "Twitch launches 2026 Recap with a look back at the year’s biggest streaming moments - Campaign Middle East",
+      "summary_bullets": [
+        "트위치가 한 해 동안의 스트리밍 기록을 돌아볼 수 있는 '2026 리캡' 기능을 출시했습니다.",
+        "이번 리캡을 통해 사용자와 스트리머는 해당 연도의 가장 인기 있었던 주요 방송 순간들을 확인할 수 있습니다.",
+        "플랫폼 사용자들의 시청 패턴과 주요 트렌드를 되짚어 보는 기회를 제공합니다."
+      ],
+      "takeaway": "플랫폼 사용자의 한 해 활동 데이터를 시각화하여 제공하는 리캡 기능은 커뮤니티 참여도와 연말 회고 트렌드를 높이는 효과적인 수단입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa19nelN2MUxQMTBUakRiS1QtSVViNVl1UU13Y3dCUzYyYVdLN29UUURkLUYtZGRYbFFic0JZdm5icU9xWjZCTVBpV3VQdFFNRENOdmNTYWh4U3F4LThub250a0xtMUNabmtSX0ZRY2VFUTZYdm83YkhzNmxHR0JGeEN3Q0lyVEFxWHpjcWcxS2lxU25QZnBZdmNJWkJ0YkVscm9lVEc4NFZaQQ",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "트위치",
+        "리캡",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-21T09:27:55Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "0ce6042ad6c8",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 피너츠군과 켄모치 토야, '도피 크리스마스 2026' 개최 확정",
+      "title_orig": "ピーナッツくん・剣持刀也、「刀ピークリスマス2026」今年も来る！",
+      "summary_bullets": [
+        "MoguLive에서 공개한 'ピーナッツくん・剣持刀也、「刀ピークリスマス2026」今年も来る！' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 2026年12月25日23時より、VTuberのピーナッツくんと剣持刀也さんによる生配信企画「刀ピークリスマス2026」が実施されます。配信は剣持さんのチャンネルで行われます。 ⚔️12/25 23:00〜生放送！🥜 刀 […] The post ピーナッツくん・剣持刀也、「刀ピークリスマス2026」今年も来る！ appeared first on Mogura VR .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "인기 버튜버들의 연례 콜라보 이벤트가 팬들의 높은 기대 속에 올해도 어김없이 진행됩니다.",
+      "url": "https://www.moguravr.com/peanuts-kun-kenmochi-touya-toupee-christmas-2026",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vtuber",
+        "이벤트"
+      ],
+      "published_at": "2026-12-21T09:00:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "bc0760eeefdc",
+      "category": "vtuber-mcn",
+      "title_ko": "XR Kaigi 2026: 호로라보가 전하는 XR과 AI 융합의 미래와 선제적 개발 전략",
+      "title_orig": "XR×AIで10年の「点」をつなぐ ホロラボだから出来る「先回りする開発」とは？【XR Kaigi 2026レポート】",
+      "summary_bullets": [
+        "XR, 메타버스, 버튜버 영역을 다루는 업계 컨퍼런스 'XR Kaigi 2026'이 개최되었습니다.",
+        "주식회사 호로라보는 세션을 통해 XR과 AI를 결합한 지난 10년의 성과를 조명했습니다.",
+        "급변하는 기술 환경 속에서 호로라보만의 선제적인 개발 접근 방식과 인사이트를 공유했습니다."
+      ],
+      "takeaway": "XR과 AI 기술의 융합이 가속화되는 시점에서 업계 리더들의 선제적 개발 전략과 지난 10년의 노하우를 확인할 수 있는 세션입니다.",
+      "url": "https://www.moguravr.com/hololab-inc-xr-kaigi-2026-report",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "xr",
+        "ai",
+        "메타버스",
+        "버튜버"
+      ],
+      "published_at": "2026-12-21T09:00:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "57b60c0d6282",
+      "category": "kr-tech",
+      "title_ko": "토스 페이퍼 제로: 팩스로 온 서류도 종이 없이 화면에서 바로 처리하기",
+      "title_orig": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+      "summary_bullets": [
+        "사람이 직접 팩스함을 열어 서류를 확인하고 찾던 아날로그 방식을 자동화했습니다.",
+        "팩스가 도착하는 순간 자동으로 업무 시스템에 문서가 등록되도록 개선했습니다.",
+        "종이 없는 업무 환경을 구축하여 서류 수신부터 처리까지 화면 상에서 원스톱으로 가능해졌습니다."
+      ],
+      "takeaway": "반복적이고 수동적인 서류 수신 업무의 자동화는 백오피스 운영 효율성을 극대화하는 핵심 요소입니다.",
+      "url": "https://toss.tech/article/paper-zero-3",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "토스테크",
+        "업무자동화",
+        "페이퍼제로"
+      ],
+      "published_at": "2026-12-21T08:48:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "cc6a5a9f6808",
+      "category": "kr-tech",
+      "title_ko": "사람 손을 덜 타는 토스의 데이터 파이프라인 구축기",
+      "title_orig": "사람 손을 덜 타는 데이터 파이프라인",
+      "summary_bullets": [
+        "원천 데이터가 바뀌거나 클러스터가 늘어나도 자동으로 대응할 수 있는 데이터 파이프라인을 구축했습니다.",
+        "Source yml, Sensor, Airflow 설정 등을 수동 작업 없이 맞추도록 자동화 프로세스를 도입했습니다.",
+        "반복적인 수동 설정 업무를 줄여 데이터 파이프라인 운영의 효율성과 안정성을 높였습니다."
+      ],
+      "takeaway": "데이터 인프라 확장에 따른 반복적인 수동 설정을 자동화하여 운영 리소스를 최소화하는 설계가 필수적입니다.",
+      "url": "https://toss.tech/article/dw-pipeline-automation",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "데이터파이프라인",
+        "airflow",
+        "자동화",
+        "tosstech"
+      ],
+      "published_at": "2026-12-21T08:08:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "2d09c2a003ce",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지 공식 카드게임을 야시로 키즈쿠와 하나바타케 차이카가 플레이",
+      "title_orig": "にじさんじ公式カードゲームを社築と花畑チャイカが遊ぶ スターターデッキで対戦 - KAI-YOU",
+      "summary_bullets": [
+        "인기 버튜버 그룹 니지산지의 공식 카드게임을 소개합니다.",
+        "소속 라이버인 야시로 키즈쿠와 하나바타케 차이카가 스타터 덱으로 대전을 진행합니다.",
+        "KAI-YOU를 통해 상세한 플레이 모습과 대전 내용이 공개되었습니다."
+      ],
+      "takeaway": "버튜버 지식재산권(IP)을 활용한 공식 굿즈 및 게임 콘텐츠가 팬층을 대상으로 한 마케팅 수단으로 활발히 활용되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xYmpaTW9McS1xVFpreGUtWTRJUl9LR3AySHZIczFSc3gyWWMtYVAzYklBYXJ5eUxKcHdOYTdLTDNUYzV1c1hJaA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "버튜버",
+        "tcg",
+        "mcn"
+      ],
+      "published_at": "2026-12-21T06:45:00Z",
+      "collected_at": "2026-12-21T20:06:26Z"
+    },
     {
       "id": "d4237b7cd183",
       "category": "vtuber-mcn",
@@ -3996,575 +4563,6 @@
       ],
       "published_at": "2026-12-17T15:00:12Z",
       "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "2e6817c12c59",
-      "category": "jp-tech",
-      "title_ko": "대용량 데이터 조회 시 Firestore SDK 사용의 함정",
-      "title_orig": "大量データ取得時にFirestore SDKを利用する上での落とし穴 | Bitkey Developersのフィード",
-      "summary_bullets": [
-        "비트키의 안드로이드 앱 개발 과정에서 Firestore SDK 사용 시 예상치 못한 동작과 관련한 불량 조사 내용을 정리한 글입니다.",
-        "스마트ロック 조작 앱을 안드로이드 태블릿의 검증 환경에서 실행하는 과정에서 문제가 발생했습니다.",
-        "대량의 유저 정보를 가진 계정으로 로그인한 이후 특정 이슈가 발생하는 현상을 다루고 있습니다."
-      ],
-      "takeaway": "NoSQL 데이터베이스인 Firestore를 클라이언트 SDK로 대용량 데이터와 함께 사용할 때는 예상치 못한 성능 저하나 동작 오류에 유의해야 합니다.",
-      "url": "https://zenn.dev/bitkey_dev/articles/cb109440d9b851",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "firestore",
-        "android",
-        "database"
-      ],
-      "published_at": "2026-12-17T15:00:09Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "41125b0022a5",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] Try the Stranger than Heaven Prologue Demo on Consoles",
-      "title_orig": "Try the Stranger than Heaven Prologue Demo on Consoles",
-      "summary_bullets": [
-        "Siliconera에서 공개한 'Try the Stranger than Heaven Prologue Demo on Consoles' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: The Stranger than Heaven Prologue Demo is out now on the PS5 and Xbox Series X and covers the 1915 Kokura period.",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.siliconera.com/try-the-stranger-than-heaven-prologue-demo-on-consoles",
-      "source": "Siliconera",
-      "lang": "en",
-      "tags": [
-        "vtuber-mcn",
-        "try",
-        "stranger",
-        "than"
-      ],
-      "published_at": "2026-12-17T15:00:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "103e20218e27",
-      "category": "streaming",
-      "title_ko": "Fate/EXTRA Record 체험판 인프레션: 프로로서 첫 싸움까지 즐기는 월의 성배 전쟁",
-      "title_orig": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
-      "summary_bullets": [
-        "TYPE-MOON의 RPG 'Fate/EXTRA Record' 체험판 배포가 오늘 시작되었습니다.",
-        "이번 체험판에서는 프로롤로그부터 제1회전까지의 내용을 온전히 즐길 수 있습니다.",
-        "기사를 통해 게임의 기본적인 진행 흐름과 플레이 리포트를 확인할 수 있습니다."
-      ],
-      "takeaway": "기대작 RPG의 정식 출시 전 주요 초반 내용을 직접 검증해 볼 수 있는 좋은 기회입니다.",
-      "url": "https://www.4gamer.net/games/520/G052062/20261215001",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "fate",
-        "rpg",
-        "게임체험판",
-        "4gamer"
-      ],
-      "published_at": "2026-12-17T15:00:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "08f5432b8e44",
-      "category": "web-ai",
-      "title_ko": "[웹개발 × AI] Owning the story and outsourcing visuals to AI",
-      "title_orig": "Owning the story and outsourcing visuals to AI",
-      "summary_bullets": [
-        "Martin Fowler에서 공개한 'Owning the story and outsourcing visuals to AI' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or pie",
-        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "tags": [
-        "web-ai",
-        "owning",
-        "story",
-        "outsourcing"
-      ],
-      "published_at": "2026-12-17T14:36:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "74c32c590f5d",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催",
-      "title_orig": "にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催",
-      "summary_bullets": [
-        "PANORA에서 공개한 'にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ANYCOLOR株式会社 ANYCOLOR株式会社(本社：東京都港区 代表取締役：田角陸、以下「当社」)が運営するVTuber / バーチャルライバーグループ「にじさんじ」は、所属ライバー加賀美ハヤト、不破湊、甲斐田晴に The post にじさんじ「ROF-MAO」、再始動後初のEP「RUN IT BACK」を3/17発売 5/16に3rdライブ開催 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/167295",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "rof-mao",
-        "ep",
-        "run"
-      ],
-      "published_at": "2026-12-17T14:34:56Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "4c4bba4b09dd",
-      "category": "geeknews",
-      "title_ko": "Meta, 대량 하위 작업 병렬 처리를 위한 경량 멀티모달 모델 'Muse Ember 1.1' 공개",
-      "title_orig": "Muse Ember 1.1 - 대량의 하위 작업을 병렬 처리하는 경량 멀티모달 모델",
-      "summary_bullets": [
-        "Meta가 코드 수정, 도구 호출, 문서 요약 등을 병렬 처리하는 경량 멀티모달 모델 Muse Ember 1.1을 공개했다.",
-        "텍스트, 이미지, 오디오, 동영상을 직접 처리하며 Meta의 멀티모달 모델 중 가장 작고 비용 효율이 높다.",
-        "Muse Wonder나 Muse Spark가 수립한 계획에 따라 여러 Ember 에이전트가 동시에 대규모 작업을 수행할 수 있다.",
-        "공개된 13개 벤치마크 중 12개에서 주요 경쟁 모델인 Claude Haiku 5.5와 GPT-6 Luna를 앞섰다."
-      ],
-      "takeaway": "복잡한 대규모 AI 에이전트 워크플로우에서 비용 효율적인 경량 멀티모달 모델을 병렬로 활용하는 방식이 표준으로 자리 잡고 있습니다.",
-      "url": "https://news.hada.io/topic?id=39176",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "meta",
-        "ai에이전트",
-        "멀티모달",
-        "llm"
-      ],
-      "published_at": "2026-12-17T14:26:42Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "bf1c340071d9",
-      "category": "streaming",
-      "title_ko": "트위치 차기 CEO 스티븐 질렛, 선물 구독 기능도 몰라... 스스로 '스트리밍 뉴비' 인정",
-      "title_orig": "Incoming Twitch CEO Stephen Gillett Admits He Is A Streaming 'Noob' After Not Knowing About Gifted Subs - NDTV Sports",
-      "summary_bullets": [
-        "스티븐 질렛이 트위치의 차기 CEO로 내정된 가운데 스트리밍 문화에 대한 이해 부족을 고백했습니다.",
-        "그는 방송 중 시청자가 다른 시청자에게 구독권을 선물하는 '선물 구독(Gifted Subs)' 기능을 알지 못해 스스로를 '뉴비'라고 칭했습니다.",
-        "업계에서는 플랫폼에 대한 깊은 이해가 필요한 트위치 수장으로서 그의 전문성에 대한 우려와 관심이 동시에 나오고 있습니다."
-      ],
-      "takeaway": "커뮤니티 문화와 핵심 기능을 깊이 알아야 하는 라이브 스트리밍 플랫폼 리더십의 중요성을 보여주는 사례입니다.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZDgyVXpDV2RKZnFHOExfTFhqVlVJOFlwU09SMlRFT0wyRERUeWxKR255cXJlWHBpWEhEdlNESVpLdF9yTVB2SEVBa0xfc1FubjB1VUIwUzlrczVlMmVSbVVQTXhpWHh2ckhnRmZBSG8yazdiYXZPUzRLdllJaWtRRVJrbGllN3RjN0VvZ3V2U3JxODBKVjJiUlQ4b3pPTkZ4WnhLT2VwUDVwQ1EyVGE3OE9yTWlwRk5LMlVuYVREaF8wQ2dQSmtwbFEtRGhoYWVSSFl3RDJyaHZnam9Pbzd6a2FFNl8",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "트위치",
-        "ceo",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-17T14:24:01Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "cc5156dfb630",
-      "category": "streaming",
-      "title_ko": "신작 'STRANGER THAN HEAVEN' PS5 및 Xbox용 프롤로그 체험판 배포 개시",
-      "title_orig": "PC5/Xbox版「STRANGER THAN HEAVEN」のプロローグを遊べる体験版が配信スタート。メインテーマの配信や新キャストも明らかに",
-      "summary_bullets": [
-        "세가가 2027년 1월 15일 발매 예정인 신작 'STRANGER THAN HEAVEN'의 특별 방송을 진행했다.",
-        "이에 맞춰 PS5와 Xbox Series X|S 버전을 대상으로 게임의 프롤로그를 즐길 수 있는 체험판 배포가 시작됐다.",
-        "이번 방송을 통해 메인 테마곡의 배포 소식과 새로운 캐스트 정보도 함께 공개되었다."
-      ],
-      "takeaway": "기대작의 출시를 앞두고 프롤로그 체험판을 선공개하여 사전 유저 반응을 확보하고 기대감을 높이는 전략입니다.",
-      "url": "https://www.4gamer.net/games/865/G086590/20261217057",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "게임",
-        "세가",
-        "체험판",
-        "신작"
-      ],
-      "published_at": "2026-12-17T14:23:50Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "43a1c081fe49",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 「ストレンジャー ザン ヘブン」メインテーマのフル尺PV公開！ 配信も開始Snoop Dogg、藤原聡、Ado、Tori Kellyによる豪華コラボ楽曲",
-      "title_orig": "「ストレンジャー ザン ヘブン」メインテーマのフル尺PV公開！ 配信も開始Snoop Dogg、藤原聡、Ado、Tori Kellyによる豪華コラボ楽曲",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 '「ストレンジャー ザン ヘブン」メインテーマのフル尺PV公開！ 配信も開始Snoop Dogg、藤原聡、Ado、Tori Kellyによる豪華コラボ楽曲' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: セガは、プレイステーション 5/XBOX Series X|S/PC用アクションアドベンチャー「STRANGER THAN HEAVEN（ストレンジャー ザン ヘブン）」のメインテーマ曲フル尺バージョンのリリックビデオを公開した。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2165862.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "pv",
-        "snoop",
-        "dogg"
-      ],
-      "published_at": "2026-12-17T14:23:21Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "f82e975f9af7",
-      "category": "streaming",
-      "title_ko": "세가, 액션 어드벤처 '스트레인저 댄 헤븐' 체험판 배포 시작",
-      "title_orig": "「ストレンジャー ザン ヘブン」体験版が配信開始！製品版へ引き継ぎOK、特典も入手可能ゲーム序盤をプレイ可能",
-      "summary_bullets": [
-        "세가가 PS5 및 Xbox Series X|S용 액션 어드벤처 게임 '스트레인저 댄 헤븐'의 체험판 배포를 시작했다.",
-        "이번 체험판을 통해 게임의 초반부를 직접 플레이해볼 수 있다.",
-        "체험판의 플레이 데이터는 정식 제품판으로 연동되며, 특전 아이템도 획득할 수 있다."
-      ],
-      "takeaway": "초반부 플레이 데이터 연동과 특전 제공을 통해 정식 출시 전 유저들의 구매 전환율을 높이려는 전략입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2165861.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "게임",
-        "세가",
-        "체험판",
-        "액션어드벤처"
-      ],
-      "published_at": "2026-12-17T14:22:37Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "b0a8889772f8",
-      "category": "jp-tech",
-      "title_ko": "AWS CodePipeline V2의 3가지 실행 모드(SUPERSEDED, QUEUED, PARALLEL) 동작 비교 검증",
-      "title_orig": "CodePipelineの実行モード（SUPERSEDED / QUEUED / PARALLEL）の違いを、3回続けて起動して確かめてみた",
-      "summary_bullets": [
-        "CodePipeline V2의 실행 모드별 동작 차이를 확인하기 위해 동일한 파이프라인을 3회 연속으로 기동하여 검증했습니다.",
-        "스테이지별 시작 및 종료 시각을 실측하여 실행의 추월(SUPERSEDED)과 대기열(QUEUED) 처리 방식을 명확히 밝혔습니다.",
-        "PARALLEL 모드를 포함한 각 모드별 구체적인 파이프라인 실행 및 제어 흐름의 차이를 확인했습니다."
-      ],
-      "takeaway": "파이프라인 동시 실행 시 부하 관리와 빌드 최적화를 위해 워크로드 특성에 맞는 V2 실행 모드 선택이 필수적입니다.",
-      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-codepipeline-kensho",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "awscodepipeline",
-        "cicd",
-        "devops"
-      ],
-      "published_at": "2026-12-17T14:07:27Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "80a7322bf4bd",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目",
-      "title_orig": "VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目",
-      "summary_bullets": [
-        "PANORA에서 공개한 'VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ＊本記事はニード氏のBlogより転載したものとなります どうも！ロリかお姉さんだったらお姉さんにあこがれる男、ニードです！ 今回は、気が付けば長い付き合いになった友人のAsaLiさんからご依頼を受けて、新規イベント「Si The post VRChatのお姉さん接客イベント「Sillage シアージュ」体験レポート ヒット連発のオーナーがプロデュースする新イベントに注目 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/167240",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vrchat",
-        "sillage"
-      ],
-      "published_at": "2026-12-17T14:00:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "fb2905e4c86a",
-      "category": "geeknews",
-      "title_ko": "PHP, 치명적 취약점 수정을 위한 보안 업데이트 예고",
-      "title_orig": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
-      "summary_bullets": [
-        "PHP 보안팀이 2026년 12월 17일에 정규 릴리스 주기의 일환으로 보안 업데이트를 배포할 예정입니다.",
-        "이번 업데이트는 현재 지원되는 모든 PHP 버전에 영향을 미치는 치명적(CRITICAL) 심각도의 취약점을 수정합니다.",
-        "해당 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생하는 것으로 확인되었습니다.",
-        "PHP 보안팀은 패치 배포 즉시 신속하게 업그레이드할 수 있도록 사전 준비를 권고했습니다."
-      ],
-      "takeaway": "모든 지원 버전에서 치명적 취약점 패치가 예고되었으므로, PHP 기반 시스템 운영자는 배포 일정에 맞춰 신속한 업그레이드 준비가 필요합니다.",
-      "url": "https://news.hada.io/topic?id=39175",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "php",
-        "보안",
-        "취약점",
-        "업데이트"
-      ],
-      "published_at": "2026-12-17T13:53:25Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "4789347dde53",
-      "category": "vtuber-mcn",
-      "title_ko": "ANYCOLOR, ROF-MAO EP 'RUN IT BACK' 2027년 3월 발매 및 3rd 라이브 개최 결정",
-      "title_orig": "ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ - ANYCOLOR株式会社",
-      "summary_bullets": [
-        "ANYCOLOR / 니지산지 공식·IR (Google News)에서 공개한 'ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ - ANYCOLOR株式会社' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ ANYCOLOR株式会社",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "인기 버튜버 유닛의 장기적인 음반 발매 및 대규모 오프라인 콘서트 일정을 미리 공개하며 팬덤 비즈니스의 지속성을 확보하고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uX2dQT1AxbTlCeUFrTDNTRmRHVERfbkdKWjg2NWdXeVpPdTFkLXZ4S0JIRnI3YTVNclFFcGFjdXo4OXJFVng5YklUT3JFUjdUOHNiUUYxWQ",
-      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "nijisanji",
-        "anycolor",
-        "rof-mao"
-      ],
-      "published_at": "2026-12-17T12:02:59Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "a3ac9a117675",
-      "category": "kr-tech",
-      "title_ko": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
-      "title_orig": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
-      "summary_bullets": [
-        "지점이 없는 인터넷 은행에 매일 도착하는 종이 서류를 디지털화하는 시스템을 구축했습니다.",
-        "시스템이 종이 서류를 먼저 읽고 처리한 뒤, 사람이 최종 확인하는 방식으로 업무 프로세스를 개선했습니다.",
-        "반복적이고 수동적인 서류 처리 과정을 자동화하여 효율성을 높였습니다."
-      ],
-      "takeaway": "디지털 네이티브인 인터넷 은행에서도 피할 수 없는 오프라인 서류 업무를 기술을 통해 효율화하고 제로화에 다가가는 과정을 보여줍니다.",
-      "url": "https://toss.tech/article/paper-zero-1",
-      "source": "Toss Tech",
-      "lang": "ko",
-      "tags": [
-        "핀테크",
-        "업무자동화",
-        "토스"
-      ],
-      "published_at": "2026-12-17T10:54:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "8e87a4d2d6a5",
-      "category": "web-ai",
-      "title_ko": "바이브 코딩의 접근성 부채 문제",
-      "title_orig": "The Accessibility Debt Of Vibe Coding",
-      "summary_bullets": [
-        "AI 도구를 활용한 빠른 개발 방식인 바이브 코딩은 심각한 접근성 부채를 누적시킬 수 있습니다.",
-        "AI 도구는 종종 웹 접근성에 위배되는 디자인 패턴을 그대로 재현하는 경향이 있습니다.",
-        "자동화된 테스트만으로는 모든 접근성 문제를 감지하기 어려우므로 워크플로우 전반에 걸친 관리가 필요합니다."
-      ],
-      "takeaway": "AI 기반 개발 속도전에 밀려 간과하기 쉬운 웹 접근성 문제를 사전에 식별하고 각 개발 단계마다 체계적으로 관리해야 합니다.",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-      "source": "Smashing Magazine",
-      "lang": "en",
-      "tags": [
-        "accessibility",
-        "ai",
-        "vibe-coding",
-        "webdev"
-      ],
-      "published_at": "2026-12-17T08:00:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "8747cf3e3995",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] 【VRChat】bbno$の年越しライブに、VTuberのIronmouseが出演へ",
-      "title_orig": "【VRChat】bbno$の年越しライブに、VTuberのIronmouseが出演へ",
-      "summary_bullets": [
-        "MoguLive에서 공개한 '【VRChat】bbno$の年越しライブに、VTuberのIronmouseが出演へ' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 2027年1月1日、VRChatの「NYE27」ワールドインスタンスで、アーティストのbbno$さんと英語圏VTuberのIronmouseさんが出演する年越しパフォーマンスが開催されます。開演時間は日本時間13時40分 […] The post 【VRChat】bbno$の年越しライブに、VTuberのIronmouseが出演へ appeared first on Mogura VR .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.moguravr.com/vrchat-nye27-bbnos-ironmouse-live",
-      "source": "MoguLive",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vrchat",
-        "bbno",
-        "vtuber"
-      ],
-      "published_at": "2026-12-17T08:00:00Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "18cd41101d66",
-      "category": "vtuber-mcn",
-      "title_ko": "XR Kaigi 2026: XREAL이 제시하는 차세대 XR 경험의 미래",
-      "title_orig": "「次世代XR体験は、誰がつくるのか？」 XREALが示した答え【XR Kaigi 2026レポート】",
-      "summary_bullets": [
-        "버튜버, XR, 메타버스 영역의 업계 컨퍼런스 'XR Kaigi 2026'이 개최되었습니다.",
-        "본 리포트는 XREAL 주식회사의 발표와 비전에 집중하여 차세대 XR 체험의 방향성을 조명합니다.",
-        "XREAL이 제시하는 기술과 전략을 통해 향후 XR 콘텐츠 및 기기 생태계의 변화를 엿볼 수 있습니다."
-      ],
-      "takeaway": "하드웨어와 플랫폼을 아우르는 XREAL의 비전은 향후 XR 및 버튜버 생태계 확장 가속화에 중요한 시사점을 제공합니다.",
-      "url": "https://www.moguravr.com/xreal-xr-kaigi-2026-report",
-      "source": "MoguLive",
-      "lang": "ja",
-      "tags": [
-        "xr",
-        "xreal",
-        "메타버스",
-        "버튜버"
-      ],
-      "published_at": "2026-12-17T06:30:00Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "b6a44e74c93c",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] ホロライブ×Desktop Mate第2弾！「一伊那尓栖」が12月24日にあなたのデスクトップへ - PR TIMES",
-      "title_orig": "ホロライブ×Desktop Mate第2弾！「一伊那尓栖」が12月24日にあなたのデスクトップへ - PR TIMES",
-      "summary_bullets": [
-        "PR TIMES JP (버튜버 MCN)에서 공개한 'ホロライブ×Desktop Mate第2弾！「一伊那尓栖」が12月24日にあなたのデスクトップへ - PR TIMES' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ホロライブ×Desktop Mate第2弾！「一伊那尓栖」が12月24日にあなたのデスクトップへ PR TIMES",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiSEZCSzJVMFZWUklZMHNRRklDRWVHQUxOSnJ2alFiaXNSNWRkMi0xRFd1WThhZmtWRGxVUFZ6VFNTNEdnNEJzNUZVRWphdE9PVlpEM3VjLXJDLU00OHFBQzJaaWg0VUprMlE",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "desktop",
-        "mate",
-        "pr"
-      ],
-      "published_at": "2026-12-17T03:30:01Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "ec72ccfc5ae1",
-      "category": "vtuber-mcn",
-      "title_ko": "총 30명의 버튜버가 참여하는 'EXE ARENA: VTuber 아레나 챌린지' 개최",
-      "title_orig": "総勢30名のVTuberが『EXE ARENA』に集結！リアルタイムカードアクションの腕を競う「EXE ARENA：VTuberアリーナチャレンジ」開催！ - PR TIMES",
-      "summary_bullets": [
-        "총 30명의 버튜버가 게임 'EXE ARENA'에 집결합니다.",
-        "실시간 카드 액션 장르에서 실력을 겨루는 대회가 진행됩니다.",
-        "버튜버들이 참여하는 'EXE ARENA: VTuber 아레나 챌린지' 이벤트가 개최됩니다."
-      ],
-      "takeaway": "버튜버 IP와 실시간 멀티플레이어 게임의 결합을 통한 팬덤 참여형 e스포츠 이벤트의 좋은 사례입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWEk5VncxckNFVjBMVXQ3RXR4VnJqdmxIR1Y2UElYQi10U1c5dFJWZHJ2cklScmFwcGtPd0xUY1hubUxFNmlVa0Roc1RUX05Oek80cmNqMEtUNk4wV082T3BBQm1WZHN5clE",
-      "source": "PR TIMES JP (버튜버 MCN)",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "e스포츠",
-        "게임"
-      ],
-      "published_at": "2026-12-17T03:00:02Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "b83d32b0159f",
-      "category": "jp-tech",
-      "title_ko": "클로드 코드 개발 노우하우 대공개 스페셜 #2 오사카 행사 및 발표 후기",
-      "title_orig": "「Claude Code開発ノウハウ大公開スペシャル#2」を大阪で開催＆登壇しました！",
-      "summary_bullets": [
-        "오사카에서 'Claude Code 개발 노우하우 대공개 스페셜 #2' 행사가 개최되었습니다.",
-        "새로운 기능인 Claude Projects에 대한 발표 내용과 활용 사례를 공유했습니다.",
-        "Agent View에서 Claude Projects로 전환할 때의 변화와 실제 적용 방식을 깊이 있게 다뤘습니다."
-      ],
-      "takeaway": "클로드 코드를 활용한 개발 효율화 및 에이전트 환경 전환에 대한 실무적 인사이트를 제공합니다.",
-      "url": "https://dev.classmethod.jp/articles/claude-code-knowhow-special-2",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "claudecode",
-        "ai",
-        "개발노하우"
-      ],
-      "published_at": "2026-12-17T02:47:29Z",
-      "collected_at": "2026-12-17T02:57:26Z"
-    },
-    {
-      "id": "5028333ac505",
-      "category": "streaming",
-      "title_ko": "닌텐도, 스위치용 '피크민 4' 업데이트 Ver.2.0.1 배포 시작",
-      "title_orig": "Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 'Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 任天堂は12月17日、Nintendo Switch 2 /Nintendo Switch用リアルタイムストラテジー・アクション「ピクミン4」の更新データVer.2.0.1を配信開始した。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "게임 플레이 경험 개선을 위한 마이너 버그 및 조작감 수정 중심의 안정성 패치입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2165555.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "닌텐도",
-        "피크민4",
-        "게임업데이트"
-      ],
-      "published_at": "2026-12-17T02:30:38Z",
-      "collected_at": "2026-12-17T02:57:26Z"
-    },
-    {
-      "id": "2bd16db4d55b",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "title_orig": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "summary_bullets": [
-        "Latent Space에서 공개한 '🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics,",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://latent.space/p/dyno",
-      "source": "Latent Space",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "gpu",
-        "biology",
-        "adrian"
-      ],
-      "published_at": "2026-12-17T02:22:56Z",
-      "collected_at": "2026-12-17T02:57:26Z"
-    },
-    {
-      "id": "07511583ad07",
-      "category": "jp-tech",
-      "title_ko": "LayerX, pmconf 2026に4年連続ゴールドスポンサーとして協賛 ＆ バクラク事業から2名が登壇",
-      "title_orig": "LayerXはpmconf 2026にゴールドスポンサーとして協賛 ＆ 東京DAY1に2名が登壇します！",
-      "summary_bullets": [
-        "LayerXは「プロダクトマネージャーカンファレンス 2026（pmconf 2026）」東京開催にゴールドスポンサーとして協賛する。",
-        "2023年から4年連続でのゴールドスポンサー協賛となり、AIを前提としたプロダクト開発の知見を共有する。",
-        "東京DAY1にはバクラク事業から簗隼人と榎本悠介の2名が登壇し、AI時代におけるプロダクトづくりの課題と実践について講演する。"
-      ],
-      "takeaway": "AIを活用した開発の高速化が進む中、顧客の成果に直結する真に価値あるプロダクトをいかに作るかという実践知が共有されている。",
-      "url": "https://tech.layerx.co.jp/entry/pmconf2026-sponsor",
-      "source": "LayerX エンジニアブログ",
-      "lang": "ja",
-      "tags": [
-        "layerx",
-        "pmconf",
-        "プロダクトマネジメント",
-        "ai開発"
-      ],
-      "published_at": "2026-12-17T02:04:42Z",
-      "collected_at": "2026-12-17T02:57:26Z"
-    },
-    {
-      "id": "69d61964372f",
-      "category": "jp-tech",
-      "title_ko": "AI 개발 맥락에서 스크럼을 정리해 보니: AI 시대야말로 스크럼 이벤트가 필요하다",
-      "title_orig": "スクラムをAI開発文脈で整理してみたら、AI開発時代こそスクラムイベント行うべきかも",
-      "summary_bullets": [
-        "사이버에이전트의 AI 사업본부에서 AI 개발 맥락에 맞춰 스크럼 방법론을 재해석함",
-        "예측 불가능성이 높은 AI 개발 시대일수록 스크럼 이벤트의 중요성이 더욱 커짐을 주장함",
-        "변화하는 환경에 유연하게 대응하기 위한 애자일 프레임워크의 가치를 조명함"
-      ],
-      "takeaway": "불확실성이 높은 AI 개발 프로젝트일수록 전통적인 관리 방식보다 스크럼을 통한 빈 빠른 피드백과 적응이 필수적입니다.",
-      "url": "https://developers.cyberagent.co.jp/blog/archives/68418",
-      "source": "CyberAgent Developers",
-      "lang": "ja",
-      "tags": [
-        "scrum",
-        "ai개발",
-        "애자일",
-        "사이베에이전트"
-      ],
-      "published_at": "2026-12-17T02:02:14Z",
-      "collected_at": "2026-12-17T02:57:26Z"
     }
   ]
 }
