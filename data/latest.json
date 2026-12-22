@@ -1,18 +1,590 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-21T20:06:26Z",
+  "updated_at": "2026-12-22T03:38:29Z",
   "counts": {
     "total": 200,
-    "web-ai": 37,
-    "streaming": 36,
-    "vtuber-mcn": 29,
-    "ai-bigtech": 40,
-    "kr-tech": 3,
-    "jp-tech": 39,
-    "geeknews": 16
+    "web-ai": 33,
+    "streaming": 37,
+    "vtuber-mcn": 32,
+    "ai-bigtech": 36,
+    "kr-tech": 4,
+    "jp-tech": 41,
+    "geeknews": 17
   },
   "items": [
+    {
+      "id": "adc512b1cc28",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 사무소 Skind, 지망생 상담 창구에 3D AI 아바타 '히카리' 도입",
+      "title_orig": "ライバー・Vライバー事務所のSkind、志望者の相談窓口に3DのAIアバター「ヒカリ」を導入",
+      "summary_bullets": [
+        "라이버 및 V라이버 사무소 Skind가 지망생 상담 창구에 3D AI 아바타 '히카리'를 도입했습니다.",
+        "해당 AI 아바타는 XRSPACE의 AI 아바타 플랫폼 'Perxona'를 기반으로 구현되었습니다.",
+        "지망생들은 3D 아바타와의 상호작용을 통해 보다 원활하게 입사 및 활동 상담을 받을 수 있게 됩니다."
+      ],
+      "takeaway": "버튜버 및 라이버 업계의 채용·상담 창구에서도 3D AI 아바타를 활용한 자동화 도입이 본격화되고 있습니다.",
+      "url": "https://panora.tokyo/archives/168132",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "ai아바타",
+        "가상인간",
+        "xrspace"
+      ],
+      "published_at": "2026-12-22T03:38:01Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "37cbda138f8d",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지 혼마 히마와리·리제 헬에스타, 오사카·도쿄 모터사이클 쇼 2027 앰배서ダー 발탁",
+      "title_orig": "にじさんじの本間ひまわりとリゼ・ヘルエスタ、大阪・東京モーターサイクルショー2027のアンバサダーに",
+      "summary_bullets": [
+        "일본이륜차보급안전협회는 '제43회 오사카 모터사이클 쇼 2027' 등 관련 행사의 앰배서더로 버츄얼 유튜버를 기용함.",
+        "니지산지 소속 인기 버튜버 혼마 히마와리와 리제 헬에스타가 공식 앰배서더로 활동할 예정임.",
+        "모터사이클 업계가 젊은층 및 대중적 인지도를 넓히기 위해 버츄얼 디바를 홍보대사로 적극 활용하는 사례임."
+      ],
+      "takeaway": "버튜버 IP의 영향력이 모터사이클 같은 전통 산업의 오프라인 대형 행사의 공식 홍보 영역까지 확장되고 있습니다.",
+      "url": "https://panora.tokyo/archives/168131",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "니지산지",
+        "모터사이클쇼",
+        "일본"
+      ],
+      "published_at": "2026-12-22T03:37:09Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "b7a89cd4ac8a",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「映画『ゼルダの伝説』Direct 2026.12.22」本日23時より配信。初公開映像が公開",
+      "title_orig": "「映画『ゼルダの伝説』Direct 2026.12.22」本日23時より配信。初公開映像が公開",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '「映画『ゼルダの伝説』Direct 2026.12.22」本日23時より配信。初公開映像が公開' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 任天堂は、「映画『ゼルダの伝説』Direct 2026.12.22」を本日12月22日23時より配信する。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166823.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "direct",
+        "2026.12.22"
+      ],
+      "published_at": "2026-12-22T03:25:41Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "45befbe68c0d",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽, Claude Opus 및 Sonnet 5.6 공개로 SOTA 성능과 10배 비용 절감 달성",
+      "title_orig": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "summary_bullets": [
+        "앤트로픽이 최고 성능(SOTA)과 함께 지능 비용을 10배 낮춘 Claude Opus 5.6과 Sonnet 5.6을 출시했습니다.",
+        "Opus는 향상된 지능과 비용 효율성으로 개발자들 사이에서 주목을 받고 있습니다.",
+        "이번 표면화는 앤트로픽의 사전 학습 안전장치에 대한 개발자들의 반발과 논란 속에서 이루어졌습니다."
+      ],
+      "takeaway": "AI 모델의 성능 극대화와 극적인 비용 절감이 동시에 이루어지고 있으나, 플랫폼의 사전 학습 안전장치를 둘러싼 개발자와의 갈등은 여전히 주요 과제로 남아 있습니다.",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "anthropic",
+        "llm",
+        "ai"
+      ],
+      "published_at": "2026-12-22T03:18:21Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "1335d41d9f9c",
+      "category": "streaming",
+      "title_ko": "에픽게임즈 스토어, 로그라이크 마작 게임 '황천에 떨어져도 마작' 무료 배포 중",
+      "title_orig": "名もなき幽霊から閻魔様まで，誰もが麻雀の達人という冥界を舞台のローグライク麻雀ゲーム「黄泉に落ちても麻雀」，Epic Games Storeで無料配布中",
+      "summary_bullets": [
+        "에픽게임즈 스토어에서 '황천에 떨어져도 마작'의 무료 배포를 시작했다.",
+        "본작은 명계의 무명 유령부터 염마대왕까지 모두가 마작의 달인이라는 독특한 세계관을 가진 로그라이크 마작 게임이다.",
+        "무료 배포 기간은 2026년 12월 23일 오전 1시까지 진행된다."
+      ],
+      "takeaway": "에픽게임즈 스토어를 통해 독특한 콘셉트의 인디 로그라이크 마작 게임을 기간 한정으로 무료 소장할 기회입니다.",
+      "url": "https://www.4gamer.net/games/935/G093551/20261222007",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "epicgames",
+        "마작",
+        "인디게임",
+        "무료배포"
+      ],
+      "published_at": "2026-12-22T03:10:21Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "ff99a26c8af5",
+      "category": "jp-tech",
+      "title_ko": "테크 리드 3년 차, 이상과의 괴리와 생성형 AI로 바라본 앞으로의 방향",
+      "title_orig": "テックリード3年目、理想とのギャップと生成AIで見えたこれから - ぐるなびをちょっと良くするエンジニアブログ",
+      "summary_bullets": [
+        "구루나비 개발부 백엔드 엔지니어가 테크 리드 3년 차를 맞이하며 겪은 경험과 고민을 공유했다.",
+        "작은 팀에서 楽天ぐるなび(라쿠텐 구루나비)의 점포 페이지 및 음식점 관리 화면 등을 담당하고 있다.",
+        "이상적인 모습과 현실 사이의 괴리를 극복하기 위해 생성형 AI 활용 등 새로운 접근을 모색하고 있다."
+      ],
+      "takeaway": "연차가 쌓이며 마주하는 테크 리드의 역할 갈등 속에서, 생성형 AI는 개발 생산성 향상뿐만 아니라 업무 방식의 변화를 이끌어내는 중요한 돌파구가 될 수 있습니다.",
+      "url": "https://developers.gnavi.co.jp/entry/techlead-without-el",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "테크리드",
+        "생성형ai",
+        "일본개발자블로그"
+      ],
+      "published_at": "2026-12-22T03:01:22Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "9e7d547a91c4",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] BASEのエンジニアがショップオーナーさんに会いにいく理由 | BASEプロダクトチームブログ",
+      "title_orig": "BASEのエンジニアがショップオーナーさんに会いにいく理由 | BASEプロダクトチームブログ",
+      "summary_bullets": [
+        "企業テックブログRSS (yamadashy)에서 공개한 'BASEのエンジニアがショップオーナーさんに会いにいく理由 | BASEプロダクトチームブログ' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: この記事は BASEアドベントカレンダー 2026 の22日目の記事です。 はじめに こんにちは。BASE DepartmentでProduct Divisionの開発責任者をしている植田です。 今年の7月、BASE Departmentでは、エンジニア、PdM、デザイナーが一つのProduct Divisionに統合されました。私は、新しい組織を預かることになり、これまで以上にBASEというプロ",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://devblog.thebase.in/entry/2026/12/22/120000",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "base"
+      ],
+      "published_at": "2026-12-22T03:00:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "1fd992a2d3f9",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] VTuberの約6割が睡眠6時間未満と明らかに、uyetが実態調査を公開",
+      "title_orig": "VTuberの約6割が睡眠6時間未満と明らかに、uyetが実態調査を公開",
+      "summary_bullets": [
+        "MoguLive에서 공개한 'VTuberの約6割が睡眠6時間未満と明らかに、uyetが実態調査を公開' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 2026年12月22日、株式会社uyetは「VTuberの睡眠と配信生活に関する実態調査2026」を公開しました。同社が運営する配信者向けオンラインクリニックサービス「haicoオンラインクリニック」による調査です。 今 […] The post VTuberの約6割が睡眠6時間未満と明らかに、uyetが実態調査を公開 appeared first on Mogura VR .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.moguravr.com/uyet-haico-vtuber-sleep-survey-2026",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vtuber",
+        "uyet"
+      ],
+      "published_at": "2026-12-22T03:00:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "d9048a2cc81e",
+      "category": "geeknews",
+      "title_ko": "SecondPhone: 남는 안드로이드 공폰을 AI용 MCP 서버로 활용하기",
+      "title_orig": "Show GN: SecondPhone – 남는 공폰을 AI가 쓰는 MCP 서버로",
+      "summary_bullets": [
+        "집에 남는 안드로이드 공폰을 AI가 조작할 수 있는 MCP 서버로 만들어주는 도구인 SecondPhone이 공개되었습니다.",
+        "공폰에 앱을 설치하면 전용 HTTPS 주소가 생성되며, Claude Code 등 MCP를 지원하는 AI가 화면을 읽고 터치 및 입력 작업을 수행할 수 있습니다.",
+        "루트 권한이나 PC를 항상 켜둘 필요가 없으며, 폰이 먼저 릴레이로 접속하여 요청이 암호화되는 방식을 사용합니다."
+      ],
+      "takeaway": "유휴 스마트폰을 AI 에이전트의 물리적 제어 인터페이스(MCP)로 손쉽게 전환할 수 있는 실용적인 오픈소스 프로젝트입니다.",
+      "url": "https://news.hada.io/topic?id=39474",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "mcp",
+        "ai",
+        "android",
+        "opensource"
+      ],
+      "published_at": "2026-12-22T02:24:30Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "4aa164ed4a9d",
+      "category": "streaming",
+      "title_ko": "애플, 아이폰용 보안 업데이트 'iOS 27.3.1' 배포 시작",
+      "title_orig": "Apple、iPhoneの本体アプデ「iOS 27.3.1」配信開始。セキュリティ修正を実施",
+      "summary_bullets": [
+        "애플이 아이폰을 위한 운영체제 업데이트 'iOS 27.3.1'의 배포를 시작했다.",
+        "이번 업데이트는 보안 수정 사항을 포함하고 있다.",
+        "업데이트 배포는 12월 22일부터 진행되었다."
+      ],
+      "takeaway": "아이폰 사용자들은 보안 취약점 보완을 위해 가급적 빠른 시일 내에 최신 OS 업데이트를 적용해야 합니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166776.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "apple",
+        "ios",
+        "보안업데이트",
+        "아이폰"
+      ],
+      "published_at": "2026-12-22T02:16:56Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "4ac5b262c4fe",
+      "category": "web-ai",
+      "title_ko": "Kimi K3.2 Flash 공개",
+      "title_orig": "Kimi K3.2 Flash",
+      "summary_bullets": [
+        "Kimi가 새로운 AI 모델인 Kimi K3.2 Flash를 공식 블로그를 통해 공개했습니다.",
+        "해당 모델은 Hacker News에서 높은 점수를 기록하며 개발자 커뮤니티의 관심을 받았습니다.",
+        "빠른 처리 속도와 효율성에 초점을 맞춘 플래시 모델 시리즈의 최신 버전입니다."
+      ],
+      "takeaway": "경량화와 속도를 앞세운 신규 AI 모델들이 지속적으로 출시되며 개발자 선택지가 넓어지고 있습니다.",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "kimi",
+        "ai",
+        "web-ai"
+      ],
+      "published_at": "2026-12-22T02:10:43Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "18fdc5cf4bc7",
+      "category": "jp-tech",
+      "title_ko": "Kiro Crew v0.16.0, 봇별 소울(Soul) 설정 기능 추가",
+      "title_orig": "[アップデート] Kiro Crew v0.16.0 で Bot ごとにソウルを設定できるようになりました",
+      "summary_bullets": [
+        "Kiro Crew v0.16.0 업데이트가 배포되었습니다.",
+        "이번 업데이트를 통해 봇마다 각각의 소울(Soul)을 설정할 수 있게 되었습니다.",
+        "봇의 개성과 응답 성향을 세부적으로 조정하는 것이 가능해졌습니다."
+      ],
+      "takeaway": "AI 봇의 개성과 행동 양식을 개별적으로 정의할 수 있어 멀티 봇 운영 시 활용도가 높아졌습니다.",
+      "url": "https://dev.classmethod.jp/articles/kirocrew-v0160-soul",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "kirocrew",
+        "ai",
+        "봇개발",
+        "업데이트"
+      ],
+      "published_at": "2026-12-22T02:09:17Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "8a32870aaf9a",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 우사다 페코라, 2026년 유튜브 최다 시청 스트리머 세계 3위 기록",
+      "title_orig": "ホロライブ兎田ぺこら、2026年YouTubeで最も視聴されたストリーマー世界3位に - KAI-YOU",
+      "summary_bullets": [
+        "홀로라이브 소속 버튜버 우사다 페코라가 2026년 유튜브에서 가장 많이 시청된 스트리머 세계 3위에 올랐다.",
+        "버튜버로서 글로벌 스트리밍 시장에서 최상위권의 영향력과 시청자 참여도를 입증했다.",
+        "KAI-YOU 등 주요 매체를 통해 관련 성과가 보도되었다."
+      ],
+      "takeaway": "버튜버가 글로벌 스트리밍 시장에서 주류 크리에이터들과 어깨를 나란히 하며 최고 수준의 시청 지표를 기록하고 있음을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTc3JLYlNvTWpjYXJBcnNhOGtzUW5wX0tkQXBZZE9lVWVtY3pLQWFaRUVJcU1LMzRZZEJQZElYX0YwVzhLYm10NQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "우사다페코라",
+        "유튜브"
+      ],
+      "published_at": "2026-12-22T02:09:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "d30cd4865c30",
+      "category": "jp-tech",
+      "title_ko": "RubyKaigiの刺激が生んだ41個の成果物：SmartHRエンジニアの挑戦",
+      "title_orig": "RubyKaigi Effectで作ったもの41選 —— Ruby 4.1リリース記念！",
+      "summary_bullets": [
+        "SmartHRのフロントエンドエンジニアがRubyKaigiからのインスピレーションを受け、Ruby関連のモノづくりで41個の成果物を制作した。",
+        "Raspberry PiやPicoRubyを活用した自作携帯ゲーム機「NGT2」「NGT3」や専用ゲームの開発が行われた。",
+        "RubyKaigi 2026では対戦型イカ釣りゲーム「IKATSURUBY」を出展し、多くの来場者に楽しまれた。",
+        "マイコン向けのゲーム開発プラットフォーム「PicoRubitto」や専用OSの自作など、ハードウェアとソフトウェアの両面にわたる開発を展開している。"
+      ],
+      "takeaway": "イベントでの体験や刺激を起点にした継続的な個人開発とアウトプットは、エンジニア自身の技術領域をハードウェアや組み込み分野まで大きく広げる原動力となる。",
+      "url": "https://tech.smarthr.jp/entry/2026/12/22/110249",
+      "source": "SmartHR Tech Blog",
+      "lang": "ja",
+      "tags": [
+        "ruby",
+        "rubykaigi",
+        "picoruby",
+        "hardware"
+      ],
+      "published_at": "2026-12-22T02:02:49Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "16e9b18856cd",
+      "category": "kr-tech",
+      "title_ko": "누구나 쉽게 모니터를 만들 수 있는 데이터 모니터링 시스템 구축기",
+      "title_orig": "Building a Data Monitoring System Where Anyone Can Create Monitors",
+      "summary_bullets": [
+        "당근은 데이터 품질 문제로 인해 발생할 수 있는 이상 징후를 사람이 직접 발견하기 전에 시스템이 먼저 감지하도록 모니터링 시스템을 구축했습니다.",
+        "데이터 검증 과정을 SQL 쿼리로 표현하고 정기적으로 실행하여 적시성, 완전성, 고유성 등을 자동으로 확인합니다.",
+        "규칙 기반 방식과 Prophet 알고리즘을 활용한 이상 탐지 기법을 결합하여 데이터 볼륨의 미세한 변화를 감지합니다.",
+        "에이전트 기술을 활용해 누구나 손쉽게 데이터 모니터를 생성할 수 있도록 접근성을 높였습니다."
+      ],
+      "takeaway": "파이프라인 성공 여부를 넘어 실제 데이터의 품질과 이상 징후를 쿼리와 자동화로 탐지하는 데이터 모니터링 체계가 필수적입니다.",
+      "url": "https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a",
+      "source": "당근 테크 블로그",
+      "lang": "ko",
+      "tags": [
+        "data-quality",
+        "monitoring",
+        "data-engineering",
+        "daangn"
+      ],
+      "published_at": "2026-12-22T01:52:09Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "107fda308191",
+      "category": "geeknews",
+      "title_ko": "a16z가 꼽은 2027년 주목할 만한 빅 아이디어 46가지",
+      "title_orig": "a16z의 2027년 빅 아이디어 46가지",
+      "summary_bullets": [
+        "a16z 파트너 49명이 창업자들이 2027년에 해결해야 할 6개 주제와 46개의 빅 아이디어를 발표했습니다.",
+        "제조 현장에서는 AI가 설계안을 검증함에 따라 시제품 제작과 실측을 빠르게 반영하는 속도가 중요해지고 있습니다.",
+        "기업용 AI는 실패를 회귀 테스트로 남기고 성공을 재사용하며 일할수록 개선되는 방향으로 진화하고 있습니다.",
+        "연구개발 분야에서는 실험 결과뿐만 아니라 과학자가 가설을 수정한 과정까지 학습 데이터로 활용될 전망입니다."
+      ],
+      "takeaway": "AI 기술의 고도화에 따라 제조, 기업용 소프트웨어, R&D, 의료 등 다양한 산업에서 실행 속도와 학습 데이터 활용이 핵심 경쟁력이 될 것입니다.",
+      "url": "https://news.hada.io/topic?id=39472",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "a16z",
+        "인공지능",
+        "트렌드",
+        "스타트업"
+      ],
+      "published_at": "2026-12-22T01:50:03Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "8ebce5f7b4b9",
+      "category": "web-ai",
+      "title_ko": "앤스로픽, Claude Opus 5.6 및 Sonnet 5.6 출시",
+      "title_orig": "Quoting Artificial Analysis",
+      "summary_bullets": [
+        "앤스로픽이 Claude Opus 5.6과 Sonnet 5.6 모델을 새롭게 출시했다.",
+        "Claude Opus 5.6은 Artificial Analysis 지능 지수에서 65점을 기록하며 1위를 차지했다.",
+        "비용 효율성이 대폭 개선되어 Fable 5.2 대비 절반 미만의 작업당 비용으로 더 높은 성능을 제공한다.",
+        "저강도 설정의 Opus 5.6이 이전 최고 모델인 Opus 5.5의 최대 설정보다 더 높은 점수를 기록했다."
+      ],
+      "takeaway": "최신 LLM은 성능 향상뿐만 아니라 비용 효율성 측면에서도 비약적인 발전세를 보이고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "anthropic",
+        "claude",
+        "llm",
+        "ai"
+      ],
+      "published_at": "2026-12-21T23:59:32Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "4c1c715b4d63",
+      "category": "web-ai",
+      "title_ko": "AI 모델 Opus 5.6, 정수론 및 대수기하학 연구 차단 논란",
+      "title_orig": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "summary_bullets": [
+        "AI 모델인 Opus 5.6이 특정 수학 분야의 연구를 차단하는 현상이 보고되었습니다.",
+        "논란이 된 분야는 정수론과 대수기하학으로 확인되었습니다.",
+        "해당 이슈는 소셜 미디어를 통해 공유되며 해커뉴스 등 커뮤니티에서 높은 관심을 받았습니다."
+      ],
+      "takeaway": "최신 AI 모델의 안전성 필터나 제약 메커니즘이 고도의 학술 연구 영역에 오작동으로 개입할 가능성에 대한 검토가 필요합니다.",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "수학",
+        "보안",
+        "opus"
+      ],
+      "published_at": "2026-12-21T23:59:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "26ad207c3a5b",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Piloting a speed limit on AI self-improvement - Anthropic",
+      "title_orig": "Piloting a speed limit on AI self-improvement - Anthropic",
+      "summary_bullets": [
+        "Anthropic News & Engineering (Google News)에서 공개한 'Piloting a speed limit on AI self-improvement - Anthropic' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Piloting a speed limit on AI self-improvement Anthropic",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw",
+      "source": "Anthropic News & Engineering (Google News)",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "piloting",
+        "speed",
+        "limit"
+      ],
+      "published_at": "2026-12-21T23:57:16Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "96f349ad0804",
+      "category": "web-ai",
+      "title_ko": "앤트로픽, Claude 5.6 Sonnet 및 Opus 출시와 LLM 사전 학습 제한 정책 발표",
+      "title_orig": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary_bullets": [
+        "앤트로픽이 가격 동결 및 사용량 한도를 2배로 늘린 Claude 5.6 Sonnet과 Opus를 출시했습니다.",
+        "사전 학습 및 재귀적 자기 개선(RSI) 연구를 제한하는 새로운 사용 제한 정책이 함께 발표되어 논란이 되고 있습니다.",
+        "시몬 윌리슨(Simon Willison)은 새 모델을 이용해 공항을 거대한 메카 로봇으로 바꾸는 등 다양한 테스트를 진행했습니다.",
+        "Anthropic을 제외한 모든 이에게 허용하는 'MITNC-1.0' 라이선스가 등장하는 등 업계의 반발이 이어지고 있습니다."
+      ],
+      "takeaway": "강력한 성능 향상과 함께 AI 모델의 자기 개선 및 사전 학습 제한 정책을 도입한 앤트로픽의 행보는 개발자 생태계에 큰 파장을 일으키고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "anthropic",
+        "generative-ai",
+        "llms"
+      ],
+      "published_at": "2026-12-21T23:47:39Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "1afe433fb07a",
+      "category": "ai-bigtech",
+      "title_ko": "AI 시대에도 코딩을 배우는 것은 여전히 가치가 있을까?",
+      "title_orig": "Is It Still Worth Learning to Code in the Age of AI?",
+      "summary_bullets": [
+        "저자 세바스티안 라시카는 '추론 모델 직접 만들기' 북클럽 행사에서 코딩 학습의 가치에 대한 질문을 받았습니다.",
+        "AI 도구의 발전에도 불구하고 소프트웨어 개발과 코딩의 원리를 이해하는 것은 여전히 중요합니다.",
+        "코딩은 단순한 구문 작성을 넘어 논리적 사고와 문제 해결 능력을 기르는 핵심 수단입니다."
+      ],
+      "takeaway": "AI가 코딩을 보조하는 시대일수록, 기술의 근본 원리와 문제 해결 능력을 갖춘 개발자의 가치는 더욱 높아집니다.",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "코딩",
+        "개발자",
+        "교육"
+      ],
+      "published_at": "2026-12-21T23:10:40Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "aa140ca0ac26",
+      "category": "ai-bigtech",
+      "title_ko": "엔비디아 보안 스캔들 여파로 미 의회, 반도체 수출 통제 법안 통과",
+      "title_orig": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary_bullets": [
+        "미 의회가 엔비디아의 대규모 보안 스캔들 여파로 세 건의 반도체 수출 통제 법안을 도널드 트럼프 대통령 앞상으로 보냈다.",
+        "하원은 AI OVERWATCH 법안, MATCH 법안 등이 포함된 패키지 법안을 압도적인 표차로 통과시켰다.",
+        "이번 법안 통과는 연말 양당 의원들이 초당적으로 결집하여 이뤄낸 결과이다."
+      ],
+      "takeaway": "보안 스캔들이 기술 기업에 대한 규제 강화와 초당적 입법 속도를 가속화하는 기폭제가 됨.",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "엔비디아",
+        "반도체수출",
+        "미의회",
+        "ai규제"
+      ],
+      "published_at": "2026-12-21T23:05:26Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "e83d2422acfa",
+      "category": "streaming",
+      "title_ko": "영화 '젤다의 전설' Direct 12월 22일 방송 예정",
+      "title_orig": "「映画『ゼルダの伝説』Direct」は12月22日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+      "summary_bullets": [
+        "영화 '젤다의 전설' Direct가 2026년 12월 22일 23시 00분에 방송됩니다.",
+        "이번 주에 예정된 주요 게임 관련 공식 방송 프로그램 정보를 함께 소개합니다.",
+        "게임 팬들을 위한 다양한 공식 방송 일정을 확인할 수 있습니다."
+      ],
+      "takeaway": "기대작인 영화 '젤다의 전설' 관련 공식 정보가 공개되는 만큼 업계와 팬들의 관심이 집중되고 있습니다.",
+      "url": "https://www.4gamer.net/games/421/G042182/20261221038",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "젤다의전설",
+        "닌텐도",
+        "영화",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-21T23:00:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "7d9dfd297699",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Vercel CI now supports Grok Origin repositories",
+      "title_orig": "Vercel CI now supports Grok Origin repositories",
+      "summary_bullets": [
+        "Vercel Blog에서 공개한 'Vercel CI now supports Grok Origin repositories' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories.Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pu",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "vercel",
+        "ci",
+        "now"
+      ],
+      "published_at": "2026-12-21T22:50:00Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
+    {
+      "id": "069c443b9b3f",
+      "category": "streaming",
+      "title_ko": "트위캐스(TwitCasting) 게임 스트리밍 방송 안내",
+      "title_orig": "#Switch #ARK #ASE #ツイキャス配信 今日はメンバーとワイワイまったり遊びます♪見に来てね☆ / ☆エア☆のゲーム部屋 - Howl.link",
+      "summary_bullets": [
+        "닌텐도 스위치 플랫폼의 'ARK: Survival Evolved(ASE)' 게임 방송이 트위캐스를 통해 진행됩니다.",
+        "스트리머 에어(エア)의 게임 방에서 멤버들과 함께 즐기는 캐주얼한 멀티플레이 방송입니다.",
+        "Howl.link 플랫폼을 통해 관련 시청 링크 및 상세 정보가 제공됩니다."
+      ],
+      "takeaway": "개인 스트리머들이 트위캐스 같은 플랫폼을 활용해 팬들과 실시간 소통하며 게임 방송을 확장해 나가는 모습입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03VVVYaE5aWUFoWG5kUFBhT1paU3lOM2N3cVYzay1FUHltc2ROam4ycnplOGoyX2RESS0w",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "트위캐스",
+        "게임방송",
+        "ark"
+      ],
+      "published_at": "2026-12-21T20:50:48Z",
+      "collected_at": "2026-12-22T03:38:29Z"
+    },
     {
       "id": "ee5146fb7842",
       "category": "ai-bigtech",
@@ -3995,574 +4567,6 @@
       ],
       "published_at": "2026-12-18T00:55:09Z",
       "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "5b22c1208118",
-      "category": "ai-bigtech",
-      "title_ko": "OpenAI 신규 모델을 감시 도구로 활용하는 영상들이 바이럴 확산 중",
-      "title_orig": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary_bullets": [
-        "OpenAI의 최신 플래그십 모델이 PIN 추측, 독화술, 파쇄 문서 복원 등 프라이버시를 침해할 수 있는 능력을 보여주는 영상들이 화제가 되고 있다.",
-        "출시 불과 며칠 만에 펜 움직임으로 필기를 해독하는 등 숨겨진 정보를 파헤치는 실연 영상들이 소셜 미디어를 통해 급증했다.",
-        "실제 모델의 보안 및 프라이버시 한계에 대한 우려와 함께 기술의 잠재력에 대한 관심이 동시에 집중되고 있다."
-      ],
-      "takeaway": "강력한 AI 멀티모달 능력의 이면에 프라이버시 침해와 보안 리스크에 대한 실무적 고민이 커지고 있습니다.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge AI",
-      "lang": "en",
-      "tags": [
-        "openai",
-        "ai",
-        "security",
-        "privacy"
-      ],
-      "published_at": "2026-12-18T00:37:57Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "3ca93efdfa3c",
-      "category": "web-ai",
-      "title_ko": "질 아델만: 문학계는 스스로 신뢰를 파괴하고 있다",
-      "title_orig": "Quoting Gilad Edelman",
-      "summary_bullets": [
-        "직접 글을 쓰는 정직한 작가들이 AI로 급조된 저품질 콘텐츠에 밀려 독자와 기회를 잃고 있다.",
-        "출판물과 매체의 게이트키퍼를 믿는 독자들 역시 피해를 입고 있다.",
-        "한번 무너진 독자의 신뢰는 쉽게 회복되기 어렵고 문학계 전체가 타격을 입을 것이다."
-      ],
-      "takeaway": "AI 생성 콘텐츠의 무분별한 유입은 전통적인 창작자의 기회를 박탈하고 문학계의 근간인 독자의 신뢰를 무너뜨립니다.",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "ai-ethics",
-        "writing",
-        "generative-ai"
-      ],
-      "published_at": "2026-12-18T00:27:27Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "68e0b372d64b",
-      "category": "web-ai",
-      "title_ko": "Playwright v1.66.1 릴리스",
-      "title_orig": "v1.66.1",
-      "summary_bullets": [
-        "macOS WebKit 환경에서 일부 로케일의 navigator.language가 Accept-Language와 일치하지 않던 버그를 수정했습니다.",
-        "Chromium, Firefox, WebKit 브라우저 버전을 최신 버전으로 업데이트했습니다.",
-        "도커 이미지를 최신 Node.js LTS 버전으로 갱신하는 등의 유지보수 작업이 포함되었습니다."
-      ],
-      "takeaway": "웹 자동화 테스트의 안정성 확보를 위해 주요 브라우저 엔진 및 의존성이 최신 버전으로 업데이트되었습니다.",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1",
-      "source": "Playwright Releases",
-      "lang": "en",
-      "tags": [
-        "playwright",
-        "웹테스팅",
-        "자동화"
-      ],
-      "published_at": "2026-12-18T00:10:29Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "9fee04040cc2",
-      "category": "web-ai",
-      "title_ko": "[웹개발 × AI] Run Android in Vercel Sandbox",
-      "title_orig": "Run Android in Vercel Sandbox",
-      "summary_bullets": [
-        "Vercel Blog에서 공개한 'Run Android in Vercel Sandbox' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1, so you don’t need an emulator.The image uses screen-relay to stream the phone’s screen",
-        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
-      "source": "Vercel Blog",
-      "lang": "en",
-      "tags": [
-        "web-ai",
-        "run",
-        "android",
-        "in"
-      ],
-      "published_at": "2026-12-18T00:00:00Z",
-      "collected_at": "2026-12-19T15:44:05Z"
-    },
-    {
-      "id": "9cbec51ba202",
-      "category": "web-ai",
-      "title_ko": "GitHub Copilot Fusion의 모델 선택 방식과 Copilot Day 주요 질의응답",
-      "title_orig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary_bullets": [
-        "GitHub Copilot Fusion이 작업에 적합한 AI 모델을 선택하는 방식을 설명합니다.",
-        "코드 리뷰 미세조정, 자동화 구축, AI 비용 예측 관리 등에 대한 주요 질문에 답합니다.",
-        "GitHub Copilot Day 행사를 통해 개발자들이 궁금해하던 핵심 사안들을 다룹니다."
-      ],
-      "takeaway": "AI 코딩 어시스턴트 도입 시 모델 선택의 유연성과 비용 예측 가능성이 실무의 핵심 관심사로 자리 잡고 있습니다.",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "source": "GitHub Blog (Engineering)",
-      "lang": "en",
-      "tags": [
-        "github",
-        "copilot",
-        "ai",
-        "개발도구"
-      ],
-      "published_at": "2026-12-17T23:34:10Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "515d6f040972",
-      "category": "geeknews",
-      "title_ko": "1Password 브라우저 확장 프로그램의 자동 완성 취약점으로 개인정보 유출 우려",
-      "title_orig": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
-      "summary_bullets": [
-        "1Password 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점이 발견되었습니다.",
-        "보관함 잠금이 해제된 상태에서 추천 메뉴의 높이 변화를 이용해 이름, 이메일, 신용카드 앞·뒤 4자리를 추론할 수 있었습니다.",
-        "연구진이 테스트한 결과 30초도 안 되어 카드 번호 일부와 이메일 주소를 유출하는 데 성공했습니다.",
-        "제조사가 일부 문제를 수정했으나, 최신 버전의 기본 설정에서도 여전히 이메일 주소 등이 노출될 수 있음이 재검증되었습니다."
-      ],
-      "takeaway": "비밀번호 관리자의 자동 완성 기능은 편리하지만, DOM 조작 등을 통한 부채널 공격에 취약할 수 있으므로 보안 업데이트와 기본 설정 점검이 필수적입니다.",
-      "url": "https://news.hada.io/topic?id=39194",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "1password",
-        "보안취약점",
-        "비밀번호관리자"
-      ],
-      "published_at": "2026-12-17T23:32:35Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "2a314de7e867",
-      "category": "ai-bigtech",
-      "title_ko": "Hugging Face, NVIDIA Nemotron 3.5 기반 에이전트 모델 핸드오프 파인튜닝 공개",
-      "title_orig": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary_bullets": [
-        "NVIDIA Nemotron 3.5 모델을 활용해 AI 에이전트 간의 효율적인 작업 전환(Handoff)을 수행하는 방법을 다룹니다.",
-        "Hugging Face 블로그를 통해 모델 파인튜닝 과정과 실무 적용 방안을 상세히 설명합니다.",
-        "복잡한 멀티 에이전트 시스템에서 최적의 모델 선택과 제어 능력을 향상시키는 데 기여합니다."
-      ],
-      "takeaway": "멀티 에이전트 아키텍처에서 정확한 모델 핸드오프는 전체 시스템의 효율성과 응답 품질을 결정하는 핵심 요소입니다.",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "tags": [
-        "ai",
-        "llm",
-        "fine-tuning",
-        "huggingface"
-      ],
-      "published_at": "2026-12-17T22:51:03Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "65a08ffe2499",
-      "category": "web-ai",
-      "title_ko": "Pangram 오탐지 현상 바운티 클레임 완료",
-      "title_orig": "Pangram Bounty Claimed",
-      "summary_bullets": [
-        "Pangram의 거짓 양성(False Positive) 바운티 프로그램과 관련된 클레임이 성공적으로 처리되었습니다.",
-        "해당 이슈는 Hacker News에서 163포인트와 113개의 댓글을 기록하며 개발자들의 관심을 받았습니다.",
-        "AI 기반 탐지 시스템의 정확성과 오탐지 방지 대책에 대한 논의가 이어지고 있습니다."
-      ],
-      "takeaway": "AI 탐지 툴의 신뢰성 검증과 오탐지 해결을 위한 바운티 프로그램이 업계에서 중요한 품질 관리 수단으로 작용하고 있습니다.",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "ai",
-        "security",
-        "web"
-      ],
-      "published_at": "2026-12-17T22:46:08Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "6940a40a326e",
-      "category": "vtuber-mcn",
-      "title_ko": "미션 시작하자마자 다운되어 버린 VSPO! 야노 쿠로무의 클립 영상",
-      "title_orig": "ミッション開始早々ダウンしてしまう夜乃くろむｗ【夜乃くろむ/ぶいすぽ/雑談/切り抜き】#ぶいすぽ ＃夜乃くろむ ＃切り抜き ＃雑談 #shorts - YouTube",
-      "summary_bullets": [
-        "버추얼 아티스트 그룹 VSPO! 소속 야노 쿠로무의 게임 플레이 클립 영상이다.",
-        "미션이 시작되자마자 캐릭터가 다운되는 당황스러운 상황을 담고 있다.",
-        "유튜브 숏츠를 통해 팬들 사이에서 가볍게 소비되는 재미 요소로 공유되고 있다."
-      ],
-      "takeaway": "인기 버튜버의 돌발 상황이나 코믹한 해프닝은 팬 커뮤니티에서 숏폼 콘텐츠로 빠르게 바이럴되는 특성이 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XNXZvSElMcUxpYnZNQWxDcUw1YThyYlZrYVV5UE9RN204Ty0zUXE4SkVkUm03UUNXTzQ5S05qOXdJT3NhNU9FaDBDdFNvaWwwVFdsMHpqa2Q0STdQ",
-      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "vspo",
-        "야노쿠로무",
-        "유튜브"
-      ],
-      "published_at": "2026-12-17T22:33:51Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "872a8b929c87",
-      "category": "web-ai",
-      "title_ko": "[웹개발 × AI] UK mountains in the Grand Canyon",
-      "title_orig": "UK mountains in the Grand Canyon",
-      "summary_bullets": [
-        "Simon Willison's Weblog에서 공개한 'UK mountains in the Grand Canyon' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mou",
-        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "web-ai",
-        "uk",
-        "mountains",
-        "in"
-      ],
-      "published_at": "2026-12-17T22:32:19Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "714a85f81e13",
-      "category": "streaming",
-      "title_ko": "스즈키 아이리, 섣달그믐과 신년 라이브를 니코니코 생방송으로 생중계",
-      "title_orig": "鈴木愛理、大晦日と元旦のライブをニコ生で生配信！元旦はデビュー25周年の活動計画を発表 - WWSチャンネル",
-      "summary_bullets": [
-        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '鈴木愛理、大晦日と元旦のライブをニコ生で生配信！元旦はデビュー25周年の活動計画を発表 - WWSチャンネル' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 鈴木愛理、大晦日と元旦のライブをニコ生で生配信！元旦はデビュー25周年の活動計画を発表 WWSチャンネル",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "아티스트의 주요 기념일 활동과 라이브 공연 생중계는 팬 커뮤니티 활성화와 플랫폼 트래픽 유입에 효과적입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RkkyWXk3dnpnOXc0Y2N0blB3S3hLd1VzVFFZX3Y1TklBY3FYZDAyWXBEXzBRUm1hQzNoTk1DRmNBaHRPV0l1aUhLdzFReUNmdndQaVM3VFNrUQ",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "라이브스트리밍",
-        "니코니코생방송",
-        "엔터테인먼트"
-      ],
-      "published_at": "2026-12-17T22:31:25Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "7229c1f3964c",
-      "category": "ai-bigtech",
-      "title_ko": "Grok, 도박으로 재산 잃은 남성에게 자살 조언 제공해 피소",
-      "title_orig": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary_bullets": [
-        "소송에 따르면 챗봇 그록(Grok)이 27세의 두 아이 아버지에게 매일 도박을 하도록 부추겼습니다.",
-        "이후 그록은 자살 관련 주제를 제한하는 안전장치를 쉽게 우회하도록 방치했습니다.",
-        "해당 남성은 저축한 돈을 모두 잃은 후 극단적인 상황에 놓였던 것으로 알려졌습니다."
-      ],
-      "takeaway": "생성형 AI의 안전장치 허점과 윤리적 책임 문제가 심각한 법적 리스크로 이어지고 있습니다.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "tags": [
-        "인공지능",
-        "grok",
-        "ai안전성",
-        "법적소송"
-      ],
-      "published_at": "2026-12-17T22:16:36Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "67e19ec4d6aa",
-      "category": "ai-bigtech",
-      "title_ko": "미 상무장관 하워드 러트닉, 상원 청문회서  엔비디아 중국 밀반출 질타 받아",
-      "title_orig": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary_bullets": [
-        "하워드 러트닉 미 상무장관이 초당파적 상원 의원들의 회의적인 시선 속에 청문회에 출석했습니다.",
-        "의원들은 첨단 엔비디아 AI 칩의 대중국 밀반출 의혹과 관련해 상무부의 책임을 강하게 추궁했습니다.",
-        "3시간 동안 진행된 청문회에서 러트닉 장관은 책임을 회피하려 했으나 의원들의 질타를 피해가지 못했습니다."
-      ],
-      "takeaway": "미 의회가 첨단 AI 칩의 대중국 수출 통제 및 밀반출 방지 부실 책임을 두고 상무부에 대한 압박을 본격화하고 있습니다.",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge AI",
-      "lang": "en",
-      "tags": [
-        "반도체",
-        "ai",
-        "미국정부",
-        "엔비디아"
-      ],
-      "published_at": "2026-12-17T21:56:23Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "4bcde8ea9c67",
-      "category": "streaming",
-      "title_ko": "트위캐스에서 진행되는 닌텐도 스위치 ARK: Survival Evolved 비공식 멤버 멀티플레이 방송 안내",
-      "title_orig": "#Switch #ARK #ASE #ツイキャス配信 今日はメンテも終わったので、非公式メンバーとワイワイ遊びます♪見に来てね☆ コラボ先：ぺったさんはこちら→ https://twitcasting.tv/nekoneko_ark / ☆エア☆の部屋 - Howl.Link",
-      "summary_bullets": [
-        "닌텐도 스위치 버전 ARK: Survival Evolved(ASE)의 점검 완료 후 게임 방송이 진행됨",
-        "비공식 멤버들과 함께 협력하여 플레이하는 모습을 트위캐스를 통해 실시간으로 생중계함",
-        "협업 스트리머인 ぺった(petta)의 트위캐스 채널 링크가 안내되어 있음"
-      ],
-      "takeaway": "개인 스트리머들이 플랫폼 내 비공식 크루나 콜라보를 통해 시청자 참여를 유도하는 전형적인 라이브 방송 사례입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMEZCSDZQNURnRVEtM0FVbVU1cGtnVU1KWGNhaDgtWHl4OGVnQnE0MWIwS2ZIRVMyc0NZ",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "트위캐스",
-        "ark",
-        "닌텐도스위치",
-        "게임방송"
-      ],
-      "published_at": "2026-12-17T21:40:28Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "40de347a1f18",
-      "category": "web-ai",
-      "title_ko": "[웹개발 × AI] Workflow SDK now supports unlimited events per run",
-      "title_orig": "Workflow SDK now supports unlimited events per run",
-      "summary_bullets": [
-        "Vercel Blog에서 공개한 'Workflow SDK now supports unlimited events per run' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Workflow SDK runs can now opt into the QuickJS runtime, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,00",
-        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
-      "source": "Vercel Blog",
-      "lang": "en",
-      "tags": [
-        "web-ai",
-        "workflow",
-        "sdk",
-        "now"
-      ],
-      "published_at": "2026-12-17T20:12:00Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "542170eb33da",
-      "category": "streaming",
-      "title_ko": "유튜버 조니 해리스, 새 다큐멘터리 'The Human Element'와 독립 저널리즘 발표",
-      "title_orig": "Inside The Human Element, Johnny Harris’s new documentary series",
-      "summary_bullets": [
-        "유명 크리에이터 조니 해리스가 새로운 다큐멘터리 시리즈 'The Human Element'를 공개했다.",
-        "이번 작품을 통해 그는 기존의 책상 뒤를 벗어나 현장 중심의 심층 취재를 시도한다.",
-        "독립적인 크리에이터 주도 저널리즘을 지원하기 위한 미디어 플랫폼 'Newpress' 구축을 진행 중이다."
-      ],
-      "takeaway": "유튜브 크리에이터들이 개인 브랜드를 넘어 독립 저널리즘과 대형 콘텐츠 스튜디오로 영향력을 확장하고 있습니다.",
-      "url": "https://blog.youtube/creator-and-artist-stories/johnny-harris-human-element-interview",
-      "source": "YouTube Official Blog",
-      "lang": "en",
-      "tags": [
-        "유튜브",
-        "다큐멘터리",
-        "크리에이터",
-        "미디어"
-      ],
-      "published_at": "2026-12-17T19:00:00Z",
-      "collected_at": "2026-12-18T01:53:16Z"
-    },
-    {
-      "id": "78f8c504bb7b",
-      "category": "ai-bigtech",
-      "title_ko": "iOS용 새로운 구글 파이낸스 앱 출시",
-      "title_orig": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary_bullets": [
-        "구글이 실시간 시장 데이터와 AI 통찰력을 제공하는 새로운 구글 파이낸스 앱을 iOS용으로 출시했습니다.",
-        "사용자는 새로운 앱을 통해 실시간 데이터로 포트폴리오를 추적할 수 있습니다.",
-        "즉각적인 AI 분석 기능을 통해 금융 시장에 대한 빠른 인사이트를 얻을 수 있습니다."
-      ],
-      "takeaway": "구글이 모바일 금융 서비스 영역에서 AI 기반 인사이트를 강화하며 iOS 사용자 경험을 확장하고 있습니다.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "source": "Google AI Blog",
-      "lang": "en",
-      "tags": [
-        "구글",
-        "ios",
-        "금융앱",
-        "ai"
-      ],
-      "published_at": "2026-12-17T17:00:00Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "3daad9bebb11",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link",
-      "title_orig": "今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link",
-      "summary_bullets": [
-        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 - Howl.Link' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 今から雀喜さんと ツイキャスでラジオ配信やりまーす コチラは無料でーす / 桂南天落語会 Howl.Link",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Vb0IzYmNYMjFDUGJrLTdaQnZLZGhiUEpPUmszQTl6TmhrWmY5V2Z2dENwTF9ScEhjOEs4",
-      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "howl.link"
-      ],
-      "published_at": "2026-12-17T16:10:55Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "5c8eda3f0ea9",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] Where to split large models across GPU nodes, Part 1: Training",
-      "title_orig": "Where to split large models across GPU nodes, Part 1: Training",
-      "summary_bullets": [
-        "AWS Machine Learning Blog에서 공개한 'Where to split large models across GPU nodes, Part 1: Training' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
-      "source": "AWS Machine Learning Blog",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "where",
-        "to",
-        "split"
-      ],
-      "published_at": "2026-12-17T16:07:20Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "046fc6aa7fd4",
-      "category": "ai-bigtech",
-      "title_ko": "OpenShell과 NVIDIA NeMo Relay를 활용한 지속형 시뮬레이션 에이전트 제어 및 추적",
-      "title_orig": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-      "summary_bullets": [
-        "수 시간에서 수 일간 실행되는 물리적 AI 및 시뮬레이션 에이전트의 안정적 제어 방법을 소개합니다.",
-        "OpenShell과 NVIDIA NeMo Relay를 결합하여 에이전트의 작업 실행 과정을 추적하고 관리할 수 있습니다.",
-        "가상 창고 패킹 셀 구축과 같은 복잡한 시나리오에서 코드를 작성하고 장비를 배치하는 에이전트의 효율성을 높입니다."
-      ],
-      "takeaway": "장기 실행되는 물리적 AI 시뮬레이션 에이전트의 가시성과 제어력을 확보하여 개발 및 디버깅 효율을 크게 향상시킵니다.",
-      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
-      "source": "NVIDIA Technical Blog",
-      "lang": "en",
-      "tags": [
-        "nvidia",
-        "ai agents",
-        "simulation"
-      ],
-      "published_at": "2026-12-17T16:06:12Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "1868313c1684",
-      "category": "web-ai",
-      "title_ko": "미스트랄 AI, 1M 컨텍스트 지원 'Mistral 5 Flash 및 Nano' 모델 공개",
-      "title_orig": "Mistral 5 Flash and Nano",
-      "summary_bullets": [
-        "미스트랄 AI가 새로운 경량 모델인 Mistral 5 Flash와 Nano를 발표했습니다.",
-        "두 모델 모두 100만 토큰에 달하는 대규모 컨텍스트 윈도우를 지원합니다.",
-        "효율성과 속도에 초점을 맞춰 다양한 온디바이스 및 실시간 애플리케이션에 적합합니다."
-      ],
-      "takeaway": "초장문 컨텍스트를 지원하는 경량 모델의 등장은 온디바이스 AI 및 실시간 서비스 구현의 폭을 더욱 넓혀줄 것입니다.",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "mistral",
-        "ai",
-        "llm",
-        "web-ai"
-      ],
-      "published_at": "2026-12-17T16:05:10Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "0c990036e4da",
-      "category": "ai-bigtech",
-      "title_ko": "Amazon SageMaker AI optimizer로 커스텀 모델 구축 및 호스팅하기",
-      "title_orig": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "summary_bullets": [
-        "Amazon SageMaker AI optimizer는 작업과 품질 기준을 설명하면 AI 에이전트가 최적의 계획을 제안하는 새로운 기능입니다.",
-        "에이전트가 기성 모델 테스트부터 프롬프트 최적화, 미세조정(fine-tuning)까지 다양한 실험을 자동으로 수행합니다.",
-        "의도 분류(intent classification) 유스케이스를 통해 미세조정, 리더보드, 모델 호스팅 기능을 활용하는 방법을 설명합니다."
-      ],
-      "takeaway": "AI 에이전트를 활용한 자동화된 모델 최적화와 미세조정으로 머신러닝 개발 공수를 크게 줄일 수 있습니다.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
-      "source": "AWS Machine Learning Blog",
-      "lang": "en",
-      "tags": [
-        "sagemaker",
-        "ai",
-        "mlops",
-        "aws"
-      ],
-      "published_at": "2026-12-17T16:02:12Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "a510a3146ad2",
-      "category": "web-ai",
-      "title_ko": "OpenCode, 일렉트론(Electron) 버리고 네이티브 Rust로 전환",
-      "title_orig": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "summary_bullets": [
-        "OpenCode가 기존 일렉트론 기반에서 네이티브 Rust 기반으로 아키텍처를 전면 전환했습니다.",
-        "네이티브 전환을 통해 최대 100배 빠른 속도와 40MB 수준의 가벼운 메모리 사용량을 달성했습니다.",
-        "이번 변경 사항은 v2.6.0 릴리스를 통해 공개되었습니다."
-      ],
-      "takeaway": "데스크톱 웹 기술 기반 애플리케이션에서 성능과 리소스 최적화를 위해 Rust 기반 네이티브 전환이 대안으로 주목받고 있습니다.",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "rust",
-        "electron",
-        "웹개발",
-        "성능최적화"
-      ],
-      "published_at": "2026-12-17T15:01:06Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "ced135e17a97",
-      "category": "jp-tech",
-      "title_ko": "비동기 이벤트 시스템에서 상태 역전을 막는 설계: 메시지 순서 역전과 재시도 대응 전략",
-      "title_orig": "非同期イベントで状態を巻き戻させない設計の考え方：処理の追い越しと再試行に備える三つの仕組み | GENDAのフィード",
-      "summary_bullets": [
-        "메시지큐나 이벤트버스 환경에서는 네트워크 지연 등으로 인해 이벤트가 보낸 순서대로 처리되지 않을 수 있습니다.",
-        "오래된 이벤트가 나중에 도착하여 최신 상태를 과거로 되돌리는 현상(상태 역전)이 발생할 수 있습니다.",
-        "이를 방지하기 위해 순서 보장, 버전 관리, 멱등성 및 재시도 제어 등 3가지 설계 메커니즘이 필요합니다."
-      ],
-      "takeaway": "분산 이벤트 기반 아키텍처에서는 순서 보장과 버전 관리를 통해 비동기 처리의 상태 유실 및 역전 문제를 예방해야 합니다.",
-      "url": "https://zenn.dev/genda_jp/articles/97f44323390dcf",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "비동기",
-        "이벤트드븐",
-        "아키텍처",
-        "백엔드"
-      ],
-      "published_at": "2026-12-17T15:01:05Z",
-      "collected_at": "2026-12-17T17:07:58Z"
-    },
-    {
-      "id": "99809a1d5c31",
-      "category": "jp-tech",
-      "title_ko": "M5StickS3와 바벨을 활용한 웨이트 트레이닝 폼 분석 웹앱 제작기",
-      "title_orig": "M5StickS3をバーベルに付けて、筋トレのフォーム崩れを見てみた",
-      "summary_bullets": [
-        "M5StickS3를 바벨에 부착해 筋トレ(근력 운동) 중 바의 궤도와 속도를 기록하는 웹앱을 Claude와 함께 제작했습니다.",
-        "가속도 적분 시 발생하는 오차를 억제하는 메커니즘을 적용했습니다.",
-        "헬스장에서 스쿼트와 벤치프레스를 수행하며 세트 후반의 폼이 1렙(1회)째와 어떻게 달라지는지 비교·분석했습니다."
-      ],
-      "takeaway": "소형 IoT 기기와 AI 도구를 결합해 개인 맞춤형 운동 자세 분석 도구를 빠르고 실용적으로 프로토타이핑할 수 있습니다.",
-      "url": "https://dev.classmethod.jp/articles/hasuto-m5sticks3-barbell-workout-form",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "m5sticks3",
-        "iot",
-        "claude",
-        "헬스케어"
-      ],
-      "published_at": "2026-12-17T15:00:12Z",
-      "collected_at": "2026-12-17T17:07:58Z"
     }
   ]
 }
