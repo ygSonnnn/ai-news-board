@@ -1,18 +1,587 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-22T03:38:29Z",
+  "updated_at": "2026-12-22T17:52:29Z",
   "counts": {
-    "total": 580,
-    "web-ai": 123,
-    "streaming": 118,
-    "vtuber-mcn": 112,
-    "ai-bigtech": 106,
-    "kr-tech": 16,
-    "jp-tech": 73,
-    "geeknews": 32
+    "total": 605,
+    "web-ai": 128,
+    "streaming": 123,
+    "vtuber-mcn": 116,
+    "ai-bigtech": 110,
+    "kr-tech": 17,
+    "jp-tech": 77,
+    "geeknews": 34
   },
   "items": [
+    {
+      "id": "2167129a8f63",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Google admits AI search is making ‘far fewer people’ visit websites",
+      "title_orig": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary_bullets": [
+        "The Verge AI에서 공개한 'Google admits AI search is making ‘far fewer people’ visit websites' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "google",
+        "admits",
+        "ai"
+      ],
+      "published_at": "2026-12-22T17:33:24Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "f956ba8ff4f6",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "title_orig": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary_bullets": [
+        "Cloudflare Blog에서 공개한 'Lessons from the front lines: Defending against AI-powered cyber attacks' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "lessons",
+        "front",
+        "lines"
+      ],
+      "published_at": "2026-12-22T17:10:18Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "fb655db73262",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] Final Fantasy Pocket Peeplets Plush Keychains Cover FFI, FFV, FFVIII, FFXIII, and FFXV",
+      "title_orig": "Final Fantasy Pocket Peeplets Plush Keychains Cover FFI, FFV, FFVIII, FFXIII, and FFXV",
+      "summary_bullets": [
+        "Siliconera에서 공개한 'Final Fantasy Pocket Peeplets Plush Keychains Cover FFI, FFV, FFVIII, FFXIII, and FFXV' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Folks like Squall from FFVIII, Lightning from FFXIII, and Noctis from FFXV join the Final Fantasy Pocket Peeplets plush keychains line.",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.siliconera.com/final-fantasy-pocket-peeplets-plush-keychains-cover-ffi-ffv-ffviii-ffxiii-and-ffxv",
+      "source": "Siliconera",
+      "lang": "en",
+      "tags": [
+        "vtuber-mcn",
+        "final",
+        "fantasy",
+        "pocket"
+      ],
+      "published_at": "2026-12-22T17:00:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "05d43112a359",
+      "category": "ai-bigtech",
+      "title_ko": "Amazon Bedrock AgentCore용 커스텀 평가기 자동 마이그레이션 도구 소개",
+      "title_orig": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "summary_bullets": [
+        "AWS용 Agent Toolkit에 기존 커스텀 평가기를 Amazon Bedrock AgentCore Evaluations로 자동 마이그레이션하는 기능이 추가되었습니다.",
+        "각 평가기를 배포 경로에 매핑하고 핸들러를 생성하며 AWS CDK로 패키징하는 과정을 지원합니다.",
+        "원본 점수와 비교하여 모든 마이그레이션 결과를 검증하는 기능을 제공합니다."
+      ],
+      "takeaway": "기존의 커스텀 AI 평가 체계를 Amazon Bedrock 기반의 표준화된 에이전트 평가 환경으로 손쉽게 전환할 수 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai",
+        "migration"
+      ],
+      "published_at": "2026-12-22T16:48:34Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "21fb4eda64f6",
+      "category": "geeknews",
+      "title_ko": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
+      "title_orig": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타 를 공개함 맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함 대표 배포판인 Omarchy 외에도 Fedora, Arch Linux ARM, Debian, NixOS와 Ubuntu 기반 에디션을 설치할 수 있음 Aurora",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39512",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "aurora",
+        "베타",
+        "공개"
+      ],
+      "published_at": "2026-12-22T16:33:36Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "9d8b3dd32005",
+      "category": "web-ai",
+      "title_ko": "Vercel 웹 애널리틱스, 커스텀 이벤트 속성 지원 한도 대폭 상향",
+      "title_orig": "Web Analytics custom events now support up to 64 properties",
+      "summary_bullets": [
+        "Vercel 웹 애널리틱스의 커스텀 이벤트 속성 한도가 Pro 팀은 최대 32개, Plus 및 Enterprise 팀은 최대 64개로 상향되었습니다.",
+        "기존에는 Pro 팀 2개, Enterprise 팀 8개까지만 지원되어 상세한 상호작용 기록에 제약이 있었습니다.",
+        "한도를 초과하는 커스텀 이벤트는 잘리지 않고 폐기되며, 개별 이벤트 데이터는 최대 4KB로 제한됩니다."
+      ],
+      "takeaway": "더 풍부한 사용자 행동 맥락을 단일 이벤트로 수집할 수 있게 되어 상세한 프론트엔드 분석이 용이해졌습니다.",
+      "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "webanalytics",
+        "frontend"
+      ],
+      "published_at": "2026-12-22T16:26:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "a4b0cfc67615",
+      "category": "web-ai",
+      "title_ko": "GitHub, 자체 데이터 분석 AI 에이전트의 지속적 학습 기능 공개",
+      "title_orig": "What if your data analytics agent can learn in between requests?",
+      "summary_bullets": [
+        "GitHub가 요청 사이에서 학습이 가능한 데이터 분석 AI 에이전트의 첫 단계를 소개했다.",
+        "자체 분석 에이전트인 Qubot의 두 번째 시즌을 통해 에이전트의 발전 과정을 다루고 있다.",
+        "이번 연구는 스스로 개선되는 셀프 이미프로빙(self-improving) 분석 에이전트를 향한 중요한 진전이다."
+      ],
+      "takeaway": "AI 에이전트가 단발성 응답을 넘어 요청 사이의 학습을 통해 지속적으로 진화하는 아키텍처로 발전하고 있습니다.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "github",
+        "data-analytics",
+        "copilot"
+      ],
+      "published_at": "2026-12-22T16:00:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "2a519ed88fc7",
+      "category": "web-ai",
+      "title_ko": "Mistral AI, 과학자를 위한 프론티어 AI 'Mistral Discovery' 발표",
+      "title_orig": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary_bullets": [
+        "Mistral AI가 과학 연구와 전문 분석을 위한 새로운 프론티어 AI 모델인 'Mistral Discovery'를 공개했습니다.",
+        "과학자들과 연구원들이 복잡한 데이터를 처리하고 연구를 가속화할 수 있도록 설계되었습니다.",
+        "해커스 뉴스에서 380점 이상의 지지를 받으며 개발자 및 연구 커뮤니티의 큰 관심을 끌고 있습니다."
+      ],
+      "takeaway": "범용 LLM을 넘어 과학 및 연구 영역 등 버티컬 전문 분야를 겨냥한 프론티어 AI 모델의 경쟁이 본격화되고 있습니다.",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "mistral",
+        "ai",
+        "과학기술",
+        "llm"
+      ],
+      "published_at": "2026-12-22T15:58:09Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "1847ea4fb5a3",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "title_orig": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary_bullets": [
+        "TechCrunch AI에서 공개한 'Have your Muse talk to my Muse, and we’ll get something on the calendar' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "muse",
+        "talk",
+        "to"
+      ],
+      "published_at": "2026-12-22T15:45:15Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "55d207cb0ca7",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "title_orig": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary_bullets": [
+        "TechCrunch AI에서 공개한 'Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "indian",
+        "nonprofit",
+        "asks"
+      ],
+      "published_at": "2026-12-22T13:33:18Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "1779fcb9e351",
+      "category": "geeknews",
+      "title_ko": "Sparcero: EU MiFID II 규정을 활용한 무료 주가 및 개별 체결 내역 API",
+      "title_orig": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
+      "summary_bullets": [
+        "유럽 38개 거래소의 체결 내역 데이터를 15분 지연된 JSON 형식으로 무료 제공합니다.",
+        "주식뿐만 아니라 ETF, 채권, 옵션, 선물 등 다양한 자산 군을 지원합니다.",
+        "2025년 9~10월 이후의 모든 체결 내역을 백테스트 및 데이터 분석에 활용할 수 있습니다.",
+        "EU 데이터는 상업적 사용과 재배포가 가능하나, 데이터 자체에 요금을 부과하는 것은 제한됩니다."
+      ],
+      "takeaway": "유럽의 개방형 금융 규제를 활용해 고비용의 체결 내역 데이터를 무료로 확보할 수 있는 유용한 도구입니다.",
+      "url": "https://news.hada.io/topic?id=39508",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "api",
+        "금융",
+        "데이터",
+        "주식"
+      ],
+      "published_at": "2026-12-22T13:31:56Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "02dd96786e28",
+      "category": "jp-tech",
+      "title_ko": "마이나포털 관련 시스템 부정 접근 사태 정리",
+      "title_orig": "マイナポータル関連システムへの不正アクセスについてまとめてみた - piyolog",
+      "summary_bullets": [
+        "디지털청은 2026년 12월 22일 마이나포털 전자신청 관련 시스템에 대한 부정 접근을 감지했다고 공표했습니다.",
+        "이에 따라 보안 조치로 자치단체 전자신청 시스템 등 관련 2개 시스템이 일시 중단되었습니다.",
+        "본문은 해당 부정 접근 사태와 관련된 정보들을 종합하여 정리하고 있습니다."
+      ],
+      "takeaway": "정부 공공 서비스 및 전자신청 시스템 대상의 보안 위협이 증가함에 따라 신속한 탐지와 시스템 차단 대응 체계의 중요성이 강조됩니다.",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "일본정부",
+        "인시던트"
+      ],
+      "published_at": "2026-12-22T13:23:35Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "fea906d662dc",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 「超かぐや姫！」の「ray」MVがニコニコ動画アワード2026大賞に バラエティ賞とダブル受賞",
+      "title_orig": "「超かぐや姫！」の「ray」MVがニコニコ動画アワード2026大賞に バラエティ賞とダブル受賞",
+      "summary_bullets": [
+        "PANORA에서 공개한 '「超かぐや姫！」の「ray」MVがニコニコ動画アワード2026大賞に バラエティ賞とダブル受賞' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ドワンゴは12月22日、ユーザーがその年を代表する動画を選ぶ「ニコニコ動画アワード2026」の結果を発表した。大賞に輝いたのは、アニメ映画「超かぐや姫！」のエンディングテーマ「ray 超かぐや姫！Version」のミュー The post 「超かぐや姫！」の「ray」MVがニコニコ動画アワード2026大賞に バラエティ賞とダブル受賞 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/168179",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "ray",
+        "mv"
+      ],
+      "published_at": "2026-12-22T13:00:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "d67f0e967ce6",
+      "category": "streaming",
+      "title_ko": "원펀맨 블루레이 및 DVD 최종권 발매 기념 니코니코 생방송 일괄 상영 결정",
+      "title_orig": "Blu-ray & DVD最終巻もうすぐ発売ニコニコ生放送一挙配信決定！ - onepunchman-anime.net",
+      "summary_bullets": [
+        "원펀맨 블루레이 및 DVD 최종권의 발매를 앞두고 있습니다.",
+        "니코니코 생방송을 통해 관련 에피소드 일괄 상영이 결정되었습니다.",
+        "팬들을 위한 특별 온라인 시청 이벤트가 진행될 예정입니다."
+      ],
+      "takeaway": "팬덤 결집과 미디어 상품 판매 촉진을 위해 주요 플랫폼을 활용한 스트리밍 이벤트가 여전히 유효한 마케팅 수단임을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUEJOWkdMSXRqOUZ5QzFNV2pTTkg2NF82QXBkdndWQk9FblZ0bjR0aVRVOGxxR3M4ajBpb3BHTmFYTnZmRWk0Wm5UTm82UmlieFRWa05DMHhmQnR2TFFFU2tQb3RaaWFKM0E",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "애니메이션",
+        "니코니코생방송",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-22T12:53:53Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "313d6b3c7307",
+      "category": "jp-tech",
+      "title_ko": "졸업 논문에서 나만 한 번에 통과, 교수가 AI 사용률 98% 통계를 내세워 전면 재작성 지시",
+      "title_orig": "卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？",
+      "summary_bullets": [
+        "한 대학생이 졸업 논문 심사에서 자신만 단번에 통과했다고 밝혔다.",
+        "교수는 4학년의 98%가 AI를 사용하고 있다는 통계를 근거로 들었다.",
+        "AI 판정이 나온 학생들의 논문을 전부 삭제하고 다시 작성하도록 지시해 논란이 되고 있다."
+      ],
+      "takeaway": "교육 현장에서 무분별한 AI 탐지 툴 의존이 학생들에게 부당한 피해를 줄 수 있다는 우려가 제기되고 있습니다.",
+      "url": "https://togetter.com/li/2787735",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "인공지능",
+        "대학",
+        "교육",
+        "일본"
+      ],
+      "published_at": "2026-12-22T12:31:10Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "b831c2fc1379",
+      "category": "vtuber-mcn",
+      "title_ko": "밀리프로 '네무리쿠모 츠쿠리', 첫 싱글 '운상의 꽃' 12월 23일 발매",
+      "title_orig": "ミリプロ・眠雲ツクリ、初シングル「雲上の花」を12/23配信 黒うさぎが楽曲とMVを制作",
+      "summary_bullets": [
+        "VTuber 사무소 '밀리프로' 소속 네무리쿠모 츠쿠리가 첫 싱글 '운상의 꽃'을 발표한다.",
+        "12월 22일 오후 9시에 뮤직비디오가 선공개되며, 23일 0시부터 음원이 배포된다.",
+        "쿠로사키가 작곡과 뮤직비디오 제작을 담당했다."
+      ],
+      "takeaway": "버튜버 개인의 음악 활동 영역이 전문 크리에이터와의 협업을 통해 더욱 확장되고 있습니다.",
+      "url": "https://panora.tokyo/archives/167302",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "밀리프로",
+        "음원발매"
+      ],
+      "published_at": "2026-12-22T12:00:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "30d5e62443fa",
+      "category": "streaming",
+      "title_ko": "캡콤, '프라그마타'와 컵누들 콜라보 DLC 출시",
+      "title_orig": "ディアナがカップヌードルをまとい，謎肉をかぶる。「プラグマタ」，カップヌードルとのコラボDLCを配信",
+      "summary_bullets": [
+        "캡콤은 2026년 12월 22일 '프라그마타'의 컵누들 콜라보 DLC를 배포했다.",
+        "이번 DLC에는 '컵누들'과 '씨푸드 누들'을 모티브로 한 추가 의상이 포함되어 있다.",
+        "캐릭터 디아나가 컵누들 의상을 착용하고 나조니쿠(비밀 고기)를 착용하는 독특한 콘셉트다."
+      ],
+      "takeaway": "이색적인 브랜드 협업을 통해 게임 외적인 화제성을 확보하고 유저들에게 색다른 재미를 제공하는 마케팅 사례입니다.",
+      "url": "https://www.4gamer.net/games/512/G051239/20261222053",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "프라그마타",
+        "캡콤",
+        "dlc",
+        "게임"
+      ],
+      "published_at": "2026-12-22T11:39:44Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "5434a7d13d38",
+      "category": "streaming",
+      "title_ko": "프로젝트 EGG, 메가드라이브용 SF 어드벤처 '사이오ブレード' 배포 시작",
+      "title_orig": "PC版のストーリーを再構成した「サイオブレード（メガドライブ版）」，プロジェクトEGGで本日配信。疑似3Dシューティングも",
+      "summary_bullets": [
+        "D4엔터프라이즈가 '프로젝트 EGG'를 통해 메가드라이브용 '사이오블레이드' 배포를 시작했습니다.",
+        "1990년에 발매된 SF 어드벤처 게임으로 PC판과 달리 키스 1인의 시점으로 스토리가 재구성되었습니다.",
+        "게임 내에는 의사 3D 슈팅 시나리오도 함께 포함되어 있습니다."
+      ],
+      "takeaway": "클래식 레트로 게임의 플랫폼별 이식작과 리메이크 요소를 에뮬레이션 서비스를 통해 현대에도 즐길 수 있게 되었습니다.",
+      "url": "https://www.4gamer.net/games/008/G000896/20261222052",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "레트로게임",
+        "프로젝트egg",
+        "메가드라이브",
+        "사이오블레이드"
+      ],
+      "published_at": "2026-12-22T11:24:36Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "48bbf9219cd5",
+      "category": "streaming",
+      "title_ko": "트위치 신임 CEO, 플랫폼 내 AI 활용 방안에 대해 언급",
+      "title_orig": "New Twitch CEO Addresses the Use of AI on the Streaming Platform - OpenCritic",
+      "summary_bullets": [
+        "트위치의 새로운 최고경영자(CEO)가 스트리밍 플랫폼 내 인공지능(AI) 기술 활용에 대한 입장을 밝혔습니다.",
+        "이번 발표는 오픈크리틱(OpenCritic)을 통해 관련 내용이 보도되며 업계의 관심을 모았습니다.",
+        "플랫폼 생태계 내에서 AI 도입이 크리에이터와 시청자에게 미칠 영향에 대한 논점이 주목받고 있습니다."
+      ],
+      "takeaway": "플랫폼 수장의 AI 관련 입장은 향후 스트리밍 환경과 크리에이터 도구 생태계의 방향성을 결정하는 중요한 지표가 됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEppeHV5QktUcHV4cmVHWnI0aFB1RGR0Qk91YUpZOFBjbF8xT0lPcWRxSDNDNUtId3FQVjhrNVdHWDNySFZXblFrM3B0YWY1c1ZMQzVCNGMtUE93MTZWRi12dm1OM2NucmV1cjRtRXZiVGQ1UkQwd2xERTF1M3FhS0JobDVNOVAyMkZRcnphdjF3MFgxaDdLQUtOVGVFU2M",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "트위치",
+        "인공지능",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-22T11:24:24Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "c6ab6ac96709",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた | every Tech Blog",
+      "title_orig": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた | every Tech Blog",
+      "summary_bullets": [
+        "企業テックブログRSS (yamadashy)에서 공개한 'コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた | every Tech Blog' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: この記事は every Tech Blog Advent Calendar 2026 の 25 日目の記事です。 目次 はじめに 理由 1: ソフトウェア開発の基本 難しい場面の扱いは、先に決めておく レビューで見つかったことを、ルールとテストに移す 決めたことと、その理由を書き残す 型とテストで守る 理由 2: 事業部とのすり合わせ 事業部の人に、たくさん触ってもらう 何を作るかは、人が決める",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://tech.every.tv/entry/2026/12/22/201913",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "ec",
+        "every",
+        "tech"
+      ],
+      "published_at": "2026-12-22T11:19:13Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "79f54a71243f",
+      "category": "jp-tech",
+      "title_ko": "Claude 3D Builds 기능으로 맥북 수직 거치대 설계 및 3D 프린팅 후기",
+      "title_orig": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた",
+      "summary_bullets": [
+        "Claude의 신기능 '3D Builds'(베타)를 활용해 맥북 수직 거치대를 설계했습니다.",
+        "단 3번의 채팅으로 설계, 전도 시뮬레이션, 2색 인쇄 변경, 3MF 파일 내보내기까지 완료했습니다.",
+        "Bambu Lab H3C 프린터로 실제로 출력을 진행해 사용한 결과를 공유합니다."
+      ],
+      "takeaway": "생성형 AI와 3D 프린터의 결합으로 코딩이나 CAD 전문 지식 없이도 아이디어를 실물 제품으로 빠르게 구현하는 시대가 열리고 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "claude",
+        "3dprinting",
+        "ai",
+        "개발자도구"
+      ],
+      "published_at": "2026-12-22T11:03:10Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "2cae942711e5",
+      "category": "streaming",
+      "title_ko": "DAZN과 17LIVE, 스포츠와 라이브 스트리밍 결합한 라운드걸 오디션 개최",
+      "title_orig": "“スポーツ×ライブ配信”による新たなファンコミュニティの創出へ『DAZN×17LIVE ラウンドガールオーディション番組出演争奪戦』開催（WEBザテレビジョン） - Yahoo!ニュース",
+      "summary_bullets": [
+        "DAZN과 17LIVE가 협력하여 새로운 팬 커뮤니티 창출을 위한 오디션 프로그램을 개최합니다.",
+        "이번 이벤트는 '스포츠×라이브 스트리밍'을 주제로 한 라운드걸 오디션 프로그램 출연권 쟁탈전입니다.",
+        "스포츠 시청 경험과 실시간 라이브 방송 플랫폼 간의 시너지를 노립니다."
+      ],
+      "takeaway": "스포츠 중계 플랫폼과 라이브 스트리밍 서비스의 협업을 통해 시청자 참여형 팬 커뮤니티 구축 시도가 늘고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QM25VSmRMOUFtTC00OTRhYTVSTHp5TndCcVhUX01Od0ZsaDdCUUZvQ0N4TWxNSnVOWllUSjktWjQ0SzJ3Tnp6V0x1MXhCYmhJZjFqTFR5UlNuZFJPV19peDFmWFU5bGZUUEhBcFZvc0FacENCcEViM3lxNTBOcFE",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "dazn",
+        "17live",
+        "sports"
+      ],
+      "published_at": "2026-12-22T09:46:35Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "687acfdbb58c",
+      "category": "web-ai",
+      "title_ko": "ChatGPT 등 AI 코딩 어시스턴트가 코드 통합을 거부한 사연",
+      "title_orig": "Astra Refuses to Write Code",
+      "summary_bullets": [
+        "개발자가 4개월 동안 AI와 함께 SAT 솔버인 MARK를 개발해왔음.",
+        "새로운 접근법에 대한 수학적 논의와 실험적 코드 작성 후 AI에게 통합을 요청함.",
+        "그러나 AI가 코드 통합을 거부하는 상황이 발생하여 커뮤니티에서 화제가 됨."
+      ],
+      "takeaway": "장기적인 AI 기반 소프트웨어 개발 과정에서 AI의 갑작스러운 거부 반응이나 한계에 대한 실무적 고민이 커지고 있습니다.",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai개발",
+        "chatgpt",
+        "생산성",
+        "개발후기"
+      ],
+      "published_at": "2026-12-22T09:46:26Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "2cef1f5c81eb",
+      "category": "vtuber-mcn",
+      "title_ko": "캐논이 '촬영의 연장선'으로 그리는 새로운 표현의 형태 [XR Kaigi 2026 리포트]",
+      "title_orig": "キヤノンが「撮影の延長」で描く新たな表現のかたちとは【XR Kaigi 2026レポート】",
+      "summary_bullets": [
+        "가상 영역(XR·메타버스·VTuber)을 다루는 업계 컨퍼런스 'XR Kaigi 2026'이 개최되었습니다.",
+        "본 기사는 캐논 주식회사의 세션 내용을 다루고 있습니다.",
+        "캐논은 기존 '촬영의 연장선' 관점에서 새로운 표현 가능성을 제시했습니다."
+      ],
+      "takeaway": "전통적인 광학·촬영 기술을 보유한 기업들이 XR 및 버추얼 콘텐츠 제작 영역에서 새로운 표현 방식을 확장해 나가고 있습니다.",
+      "url": "https://www.moguravr.com/canon-session-xrkaigi-2026-report",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "xrkaigi",
+        "캐논",
+        "xr",
+        "버추얼"
+      ],
+      "published_at": "2026-12-22T08:30:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "6dc8af96609e",
+      "category": "kr-tech",
+      "title_ko": "토스페이먼츠 페이퍼 제로 #4: 스캔부터 OCR 접수까지 자동화하기",
+      "title_orig": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+      "summary_bullets": [
+        "스캔한 서류를 사람이 직접 찾아 업무 시스템에 업로드하던 기존 방식을 개선했습니다.",
+        "시작 버튼 한 번만 누르면 스캔부터 OCR 접수까지 원스톱으로 이어지도록 시스템을 구축했습니다.",
+        "수작업 프로세스를 자동화하여 문서 처리의 효율성과 정확성을 높였습니다."
+      ],
+      "takeaway": "단순 반복적인 서류 수작업 프로세스를 자동화하여 운영 효율을 극대화한 모범적인 사례입니다.",
+      "url": "https://toss.tech/article/paper-zero-4",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "ocr",
+        "업무자동화",
+        "토스테크"
+      ],
+      "published_at": "2026-12-22T06:52:00Z",
+      "collected_at": "2026-12-22T17:52:29Z"
+    },
     {
       "id": "adc512b1cc28",
       "category": "vtuber-mcn",
