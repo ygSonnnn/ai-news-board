@@ -1,18 +1,428 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-22T17:52:29Z",
+  "updated_at": "2026-12-23T03:00:37Z",
   "counts": {
     "total": 200,
-    "web-ai": 34,
-    "streaming": 34,
-    "vtuber-mcn": 31,
-    "ai-bigtech": 39,
+    "web-ai": 37,
+    "streaming": 33,
+    "vtuber-mcn": 32,
+    "ai-bigtech": 35,
     "kr-tech": 4,
     "jp-tech": 41,
-    "geeknews": 17
+    "geeknews": 18
   },
   "items": [
+    {
+      "id": "feed863566a1",
+      "category": "jp-tech",
+      "title_ko": "AWS Marketplace를 통한 Databricks 서버리스 워크스페이스 구축 가이드",
+      "title_orig": "AWS Marketplace経由でDatabricksをセットアップしてみた（2026年12月ver）",
+      "summary_bullets": [
+        "AWS Marketplace에서 Databricks를 구독하고 초기 설정을 진행하는 과정을 실제 화면을 바탕으로 상세히 설명합니다.",
+        "회사의 AWS 계정과 연동하여 서버리스 워크스페이스를 구축하기까지의 전반적인 단계를 다룹니다.",
+        "2026년 12월 기준의 최신 환경에 맞춘 세팅 절차를 확인할 수 있습니다."
+      ],
+      "takeaway": "AWS 환경에서 Databricks 서버리스 워크스페이스를 도입하려는 실무자에게 유용한 실전 가이드입니다.",
+      "url": "https://dev.classmethod.jp/articles/databricks-setup-with-aws-marketplace-202612",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "databricks",
+        "marketplace",
+        "dataengineering"
+      ],
+      "published_at": "2026-12-23T02:53:46Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "4cd9c46c81a2",
+      "category": "jp-tech",
+      "title_ko": "Amazon SES Easy DKIM의 DKIM 헤더 지정 및 오버사인(Oversigning) 지원 여부",
+      "title_orig": "Amazon SES の Easy DKIM で、署名するヘッダーの指定やオーバーサインはできますか？",
+      "summary_bullets": [
+        "Amazon SES의 Easy DKIM은 기본적으로 DKIM 서명할 헤더 지정이나 오버사인을 지원하지 않습니다.",
+        "하지만 수동 DKIM 서명 방식을 이용하면 원하는 헤더 지정과 오버사인 구현이 가능합니다.",
+        "실제로 수동 서명으로 오버사인된 메일을 전송하여 수신 측에서 정상적으로 검증을 통과함을 확인했습니다."
+      ],
+      "takeaway": "Amazon SES에서 엄격한 이메일 인증 보안 정책이나 커스텀 DKIM 서명이 필요할 때는 Easy DKIM 대신 수동 서명 방식을 활용해야 합니다.",
+      "url": "https://dev.classmethod.jp/articles/tsnote-ses-easydkim-q-specify-the-header-fields-to-sign",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "amazonses",
+        "dkim",
+        "이메일보안"
+      ],
+      "published_at": "2026-12-23T02:47:27Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "fbf05c6c8307",
+      "category": "jp-tech",
+      "title_ko": "프론트엔드 컨퍼런스 도쿄 2026 참가 및 협찬 후기",
+      "title_orig": "正解は1年後に！フロントエンドカンファレンス東京2026 参加・協賛レポート",
+      "summary_bullets": [
+        "LY Corporation은 2026년 12월 5일에 개최된 '프론트엔드 컨퍼런스 도쿄 2026'에 참가 및 협찬했습니다.",
+        "프론트엔드 엔지니어 odan이 당일 부스 기획 및 행사 참여 경험을 공유했습니다.",
+        "행사를 통해 최신 프론트엔드 기술 동향과 개발자 간의 교류가 이루어졌습니다."
+      ],
+      "takeaway": "대규모 IT 기업의 커뮤니티 기여와 기술 이벤트 참여 양상을 엿볼 수 있는 리포트입니다.",
+      "url": "https://techblog.lycorp.co.jp/ja/20261223d",
+      "source": "LY Corporation Tech Blog (JA)",
+      "lang": "ja",
+      "tags": [
+        "프론트엔드",
+        "컨퍼런스",
+        "일본기술"
+      ],
+      "published_at": "2026-12-23T02:40:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "ea059b277a81",
+      "category": "jp-tech",
+      "title_ko": "AI 시대 적응을 위한 엔지니어와 PM의 개발 스타일 변화",
+      "title_orig": "エンジニアとPMで議論しながら進めた、AI時代に適応するための開発スタイルの変化 - Speee DEVELOPER BLOG",
+      "summary_bullets": [
+        "Speee의 Housii 개발팀은 사업 목표 달성을 위해开발 생산성 2배 향상을 목표로 설정했습니다.",
+        "AI를 효과적으로 활용할 수 있는 환경을 구축하여 구현 속도를 높여왔습니다.",
+        "엔지니어와 PM이 긴밀하게 토론하며 AI 시대에 적응하기 위한 새로운 개발 스타일을 모색했습니다."
+      ],
+      "takeaway": "AI 도구 도입을 통한 단순 구현 속도 향상을 넘어, PM과 엔지니어 간의 협업 방식과 개발 프로세스 자체의 재정의가 필요합니다.",
+      "url": "https://tech.speee.jp/entry/dev-style-shift-with-pm",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ai개발",
+        "생산성",
+        "pm",
+        "일본기술"
+      ],
+      "published_at": "2026-12-23T02:31:33Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "a65328679000",
+      "category": "web-ai",
+      "title_ko": "영화계의 전설, 클린트 이스트우드 별세 (향년 96세)",
+      "title_orig": "Clint Eastwood Dead at 96",
+      "summary_bullets": [
+        "배우이자 감독으로 거대한 족적을 남긴 클린트 이스트우드가 96세를 일기로 사망했습니다.",
+        "뉴욕타임스를 비롯한 주요 매체들이 그의 부고 소식을 집중 보도했습니다.",
+        "해커뉴스 등 온라인 커뮤니티에서도 그를 추모하는 반응이 이어지고 있습니다."
+      ],
+      "takeaway": "할리우드의 살아있는 역사이자 거장인 클린트 이스트우드의 타계로 한 시대의 영화 거목이 저물었습니다.",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "영화",
+        "부고",
+        "할리우드"
+      ],
+      "published_at": "2026-12-23T01:42:43Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "cd4bbdf1d74c",
+      "category": "streaming",
+      "title_ko": "‘포코 아 포켓몬(포코포케)’ Ver.3.0.1 업데이트 배포 시작",
+      "title_orig": "【ぽこポケ】「ぽこ あ ポケモン」更新データVer.3.0.1配信「カウントダウンはなびだい」を入手できない不具合の修正など",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '【ぽこポケ】「ぽこ あ ポケモン」更新データVer.3.0.1配信「カウントダウンはなびだい」を入手できない不具合の修正など' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ポケモンは12月23日、Nintendo Switch 2 用スローライフ・サンドボックスゲーム「ぽこ あ ポケモン（ぽこポケ）」において、更新データVer.3.0.1を配信開始した。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "게임 내 주요 진행 오류를 신속하게 해결하여 안정적인 플레이 환경을 제공하는 패치입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2167158.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "포켓몬",
+        "닌텐도스위치2",
+        "게임패치"
+      ],
+      "published_at": "2026-12-23T01:15:28Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "a32bf933a5a7",
+      "category": "geeknews",
+      "title_ko": "연차를 이기는 건 의욕이다: AI 시대 주니어 엔지니어를 위한 조언",
+      "title_orig": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+      "summary_bullets": [
+        "AI의 등장으로 아이디어를 직접 구현하는 비용이 낮아져 주니어 엔지니어도 작동하는 시제품으로 가치를 증명할 수 있습니다.",
+        "새로 합류한 팀원은 기존 구성원이 놓친 불편함을 발견하거나 불가능하다고 여겨진 일에 쉽게 의문을 제기할 수 있습니다.",
+        "회사의 목표를 파악하고 성공 시 큰 변화를 만들 수 있는 아이디어에 집중해 주말 동안 프로토타입을 만들어 보는 것이 좋습니다.",
+        "실제로 앤스로픽에서는 입사 초기 엔지니어 두 명이 주말 동안 클로드 코드의 그래픽 인터페이스 시제품을 만들기도 했습니다."
+      ],
+      "takeaway": "AI 시대에는 연차와 무관하게 실행력과 명확한 문제 정의를 바탕으로 시제품을 만들어내는 주니어가 큰 임팩트를 낼 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=39539",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "주니어엔지니어",
+        "프로토타입",
+        "개발자조언"
+      ],
+      "published_at": "2026-12-23T01:00:05Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "83deb221b271",
+      "category": "geeknews",
+      "title_ko": "PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+      "title_orig": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+      "summary_bullets": [
+        "이미지 압축, 배경 제거, PDF 합치기 등의 작업을 브라우저에서 바로 처리할 수 있는 도구 모음입니다.",
+        "JSON 정리, 정규식 테스트 같은 개발 도구를 비롯해 단위 변환기와 계산기 기능도 제공합니다.",
+        "가입이나 별도 설치 없이 파일을 드래그 앤 드롭하는 것만으로 알맞은 도구가 자동으로 실행됩니다.",
+        "파일을 서버로 업로드하지 않아 프라이버시가 보호되며, AI의 도움을 받아 제작되었습니다."
+      ],
+      "takeaway": "서버 전송 없이 브라우저에서 직접 실행되는 유틸리티 툴은 개인정보 보호와 편의성을 동시에 잡는 좋은 실무 대안이 될 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=39538",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "개발도구",
+        "웹유틸리티",
+        "프라이버시"
+      ],
+      "published_at": "2026-12-23T00:51:48Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "77a59ede1a19",
+      "category": "vtuber-mcn",
+      "title_ko": "도쿄 하치오지의 XR 라이브하우스 '1st Stage', 전속 버추얼 싱어 1기 오디션 개최",
+      "title_orig": "八王子のXRライブハウス「1st Stage」が専属VSingerを1人募集 2028年1月ごろのデビューを目指す",
+      "summary_bullets": [
+        "도쿄 하치오지 소재 XR 라이브하우스 '1st Stage'가 음악 레이블 사업 제1탄으로 전속 버추얼 싱어 1명을 모집합니다.",
+        "이번 오디션은 VTuber 활동 경험을 불문하며, 얼굴 공개나 실생 출연도 가능한 형태로 지원할 수 있습니다.",
+        "합격자는 향후 트레이닝과 제작 과정을 거쳐 2028년 1월경 데뷔를 목표로 활동을 시작하게 됩니다."
+      ],
+      "takeaway": "XR 라이브하우스가 자체 음악 레이블과 전속 버추얼 아티스트 육성으로 오프라인과 온라인을 잇는 생태계 확장에 나서고 있습니다.",
+      "url": "https://panora.tokyo/archives/168317",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "xr",
+        "오디션",
+        "라이브하우스"
+      ],
+      "published_at": "2026-12-23T00:36:41Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "d03cead36409",
+      "category": "vtuber-mcn",
+      "title_ko": "센서타워 분석: '홀로라이브 드림스' 누적 인앱결제 수익 1억 달러 돌파",
+      "title_orig": "Sensor Towerが新作モバイルゲームを分析 「ホロライブドリームス」の累計アプリ内課金収益が1億ドル突破",
+      "summary_bullets": [
+        "센서타워가 2026년 신작 모바일 게임의 성공 요인을 분석한 리포트를 공개했습니다.",
+        "버튜버 MCN 커버의 IP를 활용한 모바일 게임 '홀로라이브 드림스'의 누적 인앱결제 수익이 1억 달러를 돌파했습니다.",
+        "해당 게임은 2026년 주목받은 모바일 게임 시장에서 흥행에 성공한 대표적인 사례로 조명되었습니다."
+      ],
+      "takeaway": "버튜버 IP 기반 모바일 게임이 글로벌 시장에서 강력한 수익 창출 능력을 입증하며 IP 확장성을 증명하고 있습니다.",
+      "url": "https://panora.tokyo/archives/168309",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "홀로라이브",
+        "모바일게임",
+        "센서타워"
+      ],
+      "published_at": "2026-12-23T00:33:16Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "4a827bcadd8a",
+      "category": "web-ai",
+      "title_ko": "클라우드플레어, 책임 있는 AI 페이지에서 LLM 미학습 문구 삭제",
+      "title_orig": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary_bullets": [
+        "클라우드플레어의 책임 있는 AI 웹페이지에서 고객 데이터로 LLM을 학습시키지 않는다는 문구가 삭제된 것이 확인되었습니다.",
+        "12월 8일 아카이브 기록에는 해당 내용이 있었으나, 12월 15일 기록에서는 해당 문장이 사라졌습니다.",
+        "이로 인해 클라우드플레어가 향후 고객 데이터를 활용해 자체 LLM을 학습시킬 가능성에 대한 업계의 우려와 토론이 제기되고 있습니다."
+      ],
+      "takeaway": "AI 서비스 제공 기업의 정책 문구 변경은 데이터 프라이버시 관점에서 실무자의 면밀한 모니터링이 필요합니다.",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "cloudflare",
+        "ai",
+        "privacy",
+        "llm"
+      ],
+      "published_at": "2026-12-23T00:28:03Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "09e764d8e7ce",
+      "category": "web-ai",
+      "title_ko": "Datasette에서 OpenTelemetry 트레이스로 느린 SQL 쿼리 개선하기",
+      "title_orig": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "summary_bullets": [
+        "알렉 가르시아(Alex Garcia)가 올해 초 Datasette에 OpenTelemetry 지원 기능을 추가했습니다.",
+        "7백만 건의 항공편 데이터로 구성된 대시보드에서 OpenTelemetry 트레이스를 활용해 느린 SQL 쿼리를 찾아내고 인덱스로 수정했습니다.",
+        "지역 디버깅용 뷰어, OTLP 내보내기, JSON/Parquet 파일 내보내기 등 관련 오픈소스 플러그인들이 소개되었습니다."
+      ],
+      "takeaway": "OpenTelemetry 트레이스를 도입하면 복잡한 웹 애플리케이션과 데이터베이스 쿼리의 성능 병목 현상을 효과적으로 추적하고 해결할 수 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "opentelemetry",
+        "sql",
+        "web-ai"
+      ],
+      "published_at": "2026-12-22T23:58:27Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "c25c9f08a594",
+      "category": "web-ai",
+      "title_ko": "datasette-export-database 0.3a3 릴리즈: 악성 파일명 코드 실행 취약점 수정",
+      "title_orig": "datasette-export-database 0.3a3",
+      "summary_bullets": [
+        "datasette-export-database 0.3a3 버전이 릴리즈되었습니다.",
+        "악성 파일명을 가진 데이터베이스 내보내기 시 원격 코드 실행이 발생할 수 있는 보안 버그가 수정되었습니다.",
+        "해당 취약점은 다른 프로젝트에 플러그인을 통합하는 과정에서 Claude Opus 5.6을 통해 발견되었습니다."
+      ],
+      "takeaway": "AI 도구와의 통합 및 코드 검토 과정이 실제 보안 취약점 발견에 효과적으로 기여할 수 있음을 보여줍니다.",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "datasette",
+        "security",
+        "python"
+      ],
+      "published_at": "2026-12-22T23:57:20Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "68528b694e40",
+      "category": "ai-bigtech",
+      "title_ko": "Zuora, Amazon Bedrock과 SageMaker AI를 활용해 자율 에이전트 강화학습 최적화 루프 구축",
+      "title_orig": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "summary_bullets": [
+        "Zuora는 실무 운영 로그(production trace)만을 활용하여 온콜 인시던트 대응 에이전트를 Claude Sonnet 4.5에서 오픈웨이트 Qwen3.6-27B 모델로 전환했습니다.",
+        "Amazon Bedrock AgentCore 최적화와 Amazon SageMaker AI의 다중 턴(multi-turn) 강화학습을 적용했습니다.",
+        "사람이 직접 라벨링한 데이터 없이도 실시간 섀도우 트래픽 기준 P2 인시던트 리콜(recall)을 45.3%에서 93.3%로 크게 향상시켰습니다."
+      ],
+      "takeaway": "프로덕션 트레이스와 강화학습을 결합하면 수동 라벨링 데이터 없이도 오픈소스 모델을 활용해 도메인 특화 에이전트 성능을 극적으로 높일 수 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "aws",
+        "reinforcement-learning",
+        "llm"
+      ],
+      "published_at": "2026-12-22T23:26:22Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "216f30a3fac9",
+      "category": "ai-bigtech",
+      "title_ko": "나이스원, 아마존 베드록 기반 아랍어 AI 검색 도입 사례",
+      "title_orig": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "summary_bullets": [
+        "사우디아라비아의 뷰티 이커머스 플랫폼 '나이스원'이 기존 키워드 검색을 AI 기반 시맨틱 검색으로 교체했습니다.",
+        "아마존 베드록(Amazon Bedrock)과 아마존 오픈서치 서비스(Amazon OpenSearch Service)를 활용해 구축했습니다.",
+        "의도 파악이 가능한 아랍어 검색 기능을 구현하여 고객 경험과 검색 결과를 크게 개선했습니다."
+      ],
+      "takeaway": "생성형 AI와 관리형 서비스의 결합은 비영어권 언어의 복잡한 검색 고도화에도 실질적인 비즈니스 성과를 낼 수 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "amazon bedrock",
+        "ai search",
+        "ecommerce"
+      ],
+      "published_at": "2026-12-22T23:03:22Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "43376f0cc27a",
+      "category": "ai-bigtech",
+      "title_ko": "AI가 27년 된 컴퓨터과학 가설을 무너뜨린 후 벌어진 일",
+      "title_orig": "[12월22일] AI가 27년 된 가설을 무너뜨린 뒤 컴퓨터과학계에서 벌어진 일 - AI타임스",
+      "summary_bullets": [
+        "인공지능이 27년 동안 유지되던 컴퓨터과학계의 오랜 가설을 반박했습니다.",
+        "이 사건 이후 컴퓨터과학 연구 방식과 이론 정립 과정에 큰 변화가 일어나고 있습니다.",
+        "AI의 발전이 순수 이론 과학 분야까지 깊은 영향을 미치고 있음을 보여줍니다."
+      ],
+      "takeaway": "AI는 이제 기존의 과학적 가설을 검증하고 새로운 발견을 이끌어내는 강력한 연구 도구로 자리 잡고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5a1ZKdWdQWk1XTWtFcGdSSS1kc3loMjhoUEhaZ0phT3FkcW5LNUtEOXZOWXZBNjcwbXl3c3A1YXluaEVYeUdHa2liRVluNlRxWGtXdmc4akw1Y1lwWEdlSG4xbjltX0JIUkE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "컴퓨터과학",
+        "연구"
+      ],
+      "published_at": "2026-12-22T22:00:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "9f108b9e36ea",
+      "category": "web-ai",
+      "title_ko": "Vercel Observability Plus, Agent 조사 기능 정책 변경 안내",
+      "title_orig": "Updates to Vercel Agent Investigations in Observability Plus",
+      "summary_bullets": [
+        "12월 22일 이후 생성된 신규 팀은 Observability Plus 요금제에서 무료 Agent 조사 혜택이 제외됩니다.",
+        "기존 팀은 현재의 허용량과 가격 정책이 그대로 유지됩니다.",
+        "신규 팀의 경우 수동 또는 자동 실행 여부와 관계없이 첫 번째 조사부터 표준 요금이 부과됩니다.",
+        "설정에서 프로젝트별, 심각도별 자동 조사 트리거 조건을 변경하거나 기능을 끌 수 있습니다."
+      ],
+      "takeaway": "Vercel의 AI 기반 관측성 도구(Observability Plus)를 도입할 때 신규 팀은 요금제 변경 사항을 사전에 확인해야 합니다.",
+      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "observability",
+        "ai",
+        "web개발"
+      ],
+      "published_at": "2026-12-22T22:00:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "649f4c9ce040",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Mathematicians challenge OpenAI to show its receipts",
+      "title_orig": "Mathematicians challenge OpenAI to show its receipts",
+      "summary_bullets": [
+        "The Verge AI에서 공개한 'Mathematicians challenge OpenAI to show its receipts' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "mathematicians",
+        "challenge",
+        "openai"
+      ],
+      "published_at": "2026-12-22T19:54:24Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
     {
       "id": "2167129a8f63",
       "category": "ai-bigtech",
@@ -492,6 +902,73 @@
       "collected_at": "2026-12-22T17:52:29Z"
     },
     {
+      "id": "7d98558451e7",
+      "category": "streaming",
+      "title_ko": "지옥을 달리는 2D 슈팅 액션 'B.O.D.E.' 스팀 체험판 배포 개시",
+      "title_orig": "片翼の魔獣が復讐を果たすべく，ショットガンの反動で地獄を駆け巡る。2Dシューティングアクション「B.O.D.E. (Beast Of Despair Exiled)」，体験版配信開始",
+      "summary_bullets": [
+        "CozyCreepsGames는 PC용 신작 'B.O.D.E. (Beast Of Despair Exiled)'의 스팀 체험판 배포를 시작했다.",
+        "플레이어는 한쪽 날개를 빼앗긴 마獣이 되어 복수를 위해 지옥을 누비게 된다.",
+        "이 게임은 샷건의 반동을 이동 및 액션 수단으로 활용하는 독특한 2D 슈팅 액션 게임이다."
+      ],
+      "takeaway": "무기 반동을 이동 메커니즘으로 결합한 독창적인 조작감의 인디 2D 액션 게임입니다.",
+      "url": "https://www.4gamer.net/games/069/G106926/20261222041",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "인디게임",
+        "스팀",
+        "슈팅액션",
+        "pc게임"
+      ],
+      "published_at": "2026-12-22T10:44:47Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "365bc3b8b387",
+      "category": "streaming",
+      "title_ko": "도파민 중독자를 위한 게임 'DOPAGAKI FINAL FLASH' Steam 출시",
+      "title_orig": "気持ちいい瞬間だけを70以上のモードとして収録した「DOPAGAKI FINAL FLASH」，Steamで配信開始。ドパガキのための子守唄として制作",
+      "summary_bullets": [
+        "ShibaLabo가 PC용 게임 'DOPAGAKI FINAL FLASH'를 Steam에 출시했다.",
+        "기분 좋은 순간들만 모아 70개 이상의 모드로 수록한 것이 특징이다.",
+        "쉽고 빠른 자극을 찾는 이들을 위한 '자극 추구자를 위한 자장가' 콘셉트로 제작되었다."
+      ],
+      "takeaway": "현대인의 도파민 소비 트렌드를 반영한 독특한 콘셉트의 인디 게임 사례입니다.",
+      "url": "https://www.4gamer.net/games/069/G106924/20261222030",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "steam",
+        "인디게임",
+        "도파민",
+        "신작게임"
+      ],
+      "published_at": "2026-12-22T10:17:44Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "3273af663ad6",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] ニコニコ生放送での配信決定！ - onepunchman-anime.net",
+      "title_orig": "ニコニコ生放送での配信決定！ - onepunchman-anime.net",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 'ニコニコ生放送での配信決定！ - onepunchman-anime.net' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ニコニコ生放送での配信決定！ onepunchman-anime.net",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCcEdjSTVhR3Jheks1OG11ampGWU11eXdSZ01hNlVDbTE3WXNzMDV2aDEtWnJWSTBjeDZCOVprTFROcjRwdzNqNGR4TzdPaVg4ZE9jNXJGOGZtSml2NGgzczdSdUd2N1JRMmc",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "onepunchman-anime.net"
+      ],
+      "published_at": "2026-12-22T09:48:50Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
       "id": "2cae942711e5",
       "category": "streaming",
       "title_ko": "DAZN과 17LIVE, 스포츠와 라이브 스트리밍 결합한 라운드걸 오디션 개최",
@@ -561,6 +1038,51 @@
       "collected_at": "2026-12-22T17:52:29Z"
     },
     {
+      "id": "f7ced70abcab",
+      "category": "vtuber-mcn",
+      "title_ko": "해외 버튜버 아이언마우스 등 4인조 음악 프로젝트, 일본 패밀리마트 진출",
+      "title_orig": "海外VTuberアイアンマウスら4人の音楽プロジェクト、日本全国のファミリーマートに登場 - KAI-YOU",
+      "summary_bullets": [
+        "해외 유명 버튜버 아이언마우스를 포함한 4인조 음악 프로젝트가 일본 전국의 패밀리마트에 등장했습니다.",
+        "글로벌 버튜버 IP의 영향력이 일본 오프라인 유통망인 편의점까지 확장되는 사례를 보여줍니다.",
+        "팬덤 기반의 버튜버 콘텐츠가 다양한 현지 오프라인 마케팅과 협업을 확대하고 있습니다."
+      ],
+      "takeaway": "글로벌 버튜버 IP가 오프라인 유통 채널과의 결합을 통해 대중적 접점을 넓히고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lc1hqdC1JbWwwUk1lNmFJMHByZGZoUTJfU01aeFhLZFB1dVdIUXU2VXFmLTU0Y21MYVQ5dzF5WkhqNnU0LTdvSQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "아이언마우스",
+        "패밀리마트",
+        "mcn"
+      ],
+      "published_at": "2026-12-22T08:19:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "1b5d9d6efd8c",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 283명 중 59%가 6시간 미만 수면, 잦은 방송 감소에 대한 불안이 원인",
+      "title_orig": "VTuber283人の59％が睡眠6時間未満 背景に「配信頻度の減少による視聴者離れ」への不安 - KAI-YOU",
+      "summary_bullets": [
+        "조사 대상 버튜버 283명 중 59%가 하루 6시간 미만의 수면을 취하고 있는 것으로 나타났다.",
+        "이러한 수면 부족의 배경에는 방송 빈도 감소로 인한 시청자 이탈에 대한 불안감이 자리 잡고 있다.",
+        "버튜버 업계 내 지속 가능한 활동과 건강 관리에 대한 우려가 제기되고 있다."
+      ],
+      "takeaway": "치열한 시청자 확보 경쟁 속에서 버튜버들의 과도한 업무 강도와 수면 부족 문제가 심화되고 있어 업계 차원의 건강 관리 대책이 필요합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OUWRCa09wTnhnMlpMREdSSlVfX3ZaOUlwTUFieEhfdnItbmhoQzRwaEtMcVB0bkxyUEhCRHU2Q0c2RS1CTVNvcA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "버튜버",
+        "업계동향"
+      ],
+      "published_at": "2026-12-22T07:09:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
       "id": "6dc8af96609e",
       "category": "kr-tech",
       "title_ko": "토스페이먼츠 페이퍼 제로 #4: 스캔부터 OCR 접수까지 자동화하기",
@@ -581,6 +1103,52 @@
       ],
       "published_at": "2026-12-22T06:52:00Z",
       "collected_at": "2026-12-22T17:52:29Z"
+    },
+    {
+      "id": "621103bdc3f8",
+      "category": "streaming",
+      "title_ko": "애니메이션 '원펀맨' 제1화 니코니코 생방송 재배신 안내",
+      "title_orig": "『ワンパンマン』#01ニコニコ生放送の再配信について - www.onepunchman-anime.net",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '『ワンパンマン』#01ニコニコ生放送の再配信について - www.onepunchman-anime.net' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 『ワンパンマン』#01ニコニコ生放送の再配信について www.onepunchman-anime.net",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "플랫폼 장애 이후 복구 및 재방송 일정을 공지하는 일반적인 콘텐츠 유통 공지입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TUdERmlDd0xackpFZVFEWnluWFFpVnUwR2lhZUNtLW5ZYkNLT1RZN3JkTEdDR0g5cGIwZXZ4X0UyXzFLTks2LURFM1dKRWRNS0FGWFRhYWdUV3UxNjBzREJkdVJaR3k0TUE",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "원펀맨",
+        "니코니코",
+        "애니메이션",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-22T06:31:17Z",
+      "collected_at": "2026-12-23T03:00:37Z"
+    },
+    {
+      "id": "0b850526af73",
+      "category": "vtuber-mcn",
+      "title_ko": "World Labs, 단 한 장의 이미지로 3D 세계를 생성하는 'Martel' 발표",
+      "title_orig": "World Labs、1枚の画像から3D世界を直接生成する「Martel」を発表、ツールでの編集にも対応",
+      "summary_bullets": [
+        "World Labs는 1장의 이미지로부터 영속적인 3D 세계를 생성하는 연구 모델 'Martel'을 발표했습니다.",
+        "현실 세계의 스케일에 맞춰 형상과 외관을 직접 생성하는 메커니즘을 갖추고 있습니다.",
+        "생성된 3D 세계는 브라우저를 통한 탐색과 표준적인 3D 툴을 이용한 편집을 지원합니다."
+      ],
+      "takeaway": "단일 이미지 기반의 3D 월드 생성 기술이 실제 편집 및 웹 탐색 수준으로 진화하며 콘텐츠 제작 효율성을 크게 높일 것으로 기대됩니다.",
+      "url": "https://www.moguravr.com/world-labs-martel-persistent-3d-world-generator",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "3d",
+        "world-labs",
+        "ai",
+        "그래픽스"
+      ],
+      "published_at": "2026-12-22T05:00:00Z",
+      "collected_at": "2026-12-23T03:00:37Z"
     },
     {
       "id": "adc512b1cc28",
@@ -4002,573 +4570,6 @@
       ],
       "published_at": "2026-12-18T19:10:24Z",
       "collected_at": "2026-12-20T01:36:03Z"
-    },
-    {
-      "id": "43b93b84d19a",
-      "category": "streaming",
-      "title_ko": "신임 트위치 CEO, 선물 구독 기능에 놀라며 자신을 '스트리밍 뉴비'로 인정",
-      "title_orig": "Incoming Twitch CEO Admits He's a Streaming \"Noob\" After Being Surprised by Gifted Subs - EarlyGame",
-      "summary_bullets": [
-        "트위치의 신임 CEO가 선물 구독 기능에 대해 놀라움을 표했다.",
-        "그는 스스로를 스트리밍 분야의 '뉴비(초보자)'라고 솔직하게 인정했다.",
-        "이번 발언은 플랫폼 수장의 라이브 스트리밍 문화에 대한 이해도와 관련해 관심을 모으고 있다."
-      ],
-      "takeaway": "플랫폼의 수장이 생태계의 핵심 기능을 낯설어한다는 점은 향후 커뮤니티 소통과 정책 방향성에 어떤 영향을 미칠지 주목하게 만듭니다.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc3ZkNW14eW13UFNtemIyOXphVmpiTnhkV2dWRk54WXNybjRjdlZmbl9hMDFTUHgtMDhmcmxKYkJQcXpuS3lpZTNLQVlhZWhDV3laaWg4RzJlR3BUZ0g4TXRDMDhXOGRhcmtLcEx0TzZUM19JaVhXRzRuNTU3OFJ3LUlfZjNlblM2VDJobUpWTTBhdw",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "twitch",
-        "트위치",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-18T19:00:00Z",
-      "collected_at": "2026-12-19T01:50:04Z"
-    },
-    {
-      "id": "99ebda92b8dc",
-      "category": "streaming",
-      "title_ko": "트위치, 자격 요건을 갖춘 DJ들에게 유료 대시보드 캠페인 개방",
-      "title_orig": "Twitch opens paid dashboard campaigns to eligible DJs - Quasa.io",
-      "summary_bullets": [
-        "트위치가 플랫폼 내에서 활동하는 자격 요건을 갖춘 DJ들을 대상으로 유료 대시보드 캠페인을 시작했습니다.",
-        "이번 조치를 통해 DJ들은 스트리밍 활동을 통해 수익을 창출할 수 있는 새로운 기회를 얻게 됩니다.",
-        "트위치는 라이브 스트리밍 음악 크리에이터들을 위한 지원과 수익화 모델을 지속적으로 확대하고 있습니다."
-      ],
-      "takeaway": "트위치가 음악 스트리머와 DJ들을 위한 수익화 옵션을 다각화하며 플랫폼 내 생태계 강화를 도모하고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdU1uZm1EM051ZjJoa3I3TVlxRW5OM1JqZDRfTkNDVkJpYlVKZzdVNVpQMGlXYzlmYmg5eDZWb0dzT0xla1lQdGRUTVJWOW43SFhJZU5xRGZDTWpSTm1mdkZDRHNXeTBpN1JZbW5RdDJjU0YwYmRZNFpaaldZRHduLWpGZmt0QWxDOXJYb2tDbDRnWjc0Y3dQTnRB",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "twitch",
-        "streaming",
-        "dj",
-        "monetization"
-      ],
-      "published_at": "2026-12-18T18:53:00Z",
-      "collected_at": "2026-12-19T01:50:04Z"
-    },
-    {
-      "id": "7d0d14a724ac",
-      "category": "web-ai",
-      "title_ko": "일본 홋카이도 동부 해역에서 규모 7.1 지진 발생",
-      "title_orig": "M 7.1 – East of Hokkaido, Japan",
-      "summary_bullets": [
-        "미국지질조사국(USGS)이 일본 홋카이도 동부 지역에서 발생한 규모 7.1의 지진 정보를 발표했습니다.",
-        "해당 지진 소식은 해커뉴스 등 온라인 커뮤니티에서 기술자 및 이용자들의 큰 관심을 받았습니다.",
-        "실시간 자연재해 정보와 관련해 기술 커뮤니티 내에서 관련 데이터 및 피드 공유가 이루어졌습니다."
-      ],
-      "takeaway": "글로벌 기술 커뮤니티에서는 실시간 자연재해 발생 시 신속한 데이터 공유와 정보 확산의 채널로 적극 활용됩니다.",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "지진",
-        "재난정보",
-        "해커뉴스"
-      ],
-      "published_at": "2026-12-18T18:48:12Z",
-      "collected_at": "2026-12-19T01:50:04Z"
-    },
-    {
-      "id": "66fb6d522940",
-      "category": "ai-bigtech",
-      "title_ko": "Amazon SageMaker AI 추론 권장 사항, 수치 기반 목표 설정 지원",
-      "title_orig": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "summary_bullets": [
-        "Amazon SageMaker AI 추론 권장 사항 기능에 수치 기반 성능 목표 설정 기능이 추가되었습니다.",
-        "최저 비용이나 최저 지연 시간 같은 방향성 최적화 대신, 애플리케이션에 필요한 정확한 지연 시간, 처리량, 비용 수치를 직접 설정할 수 있습니다.",
-        "설정한 목표치에 대해 충족(MET) 또는 미충족(NOT_MET) 여부가 표시된 배포 준비 완료된 순위별 권장 사항을 제공합니다."
-      ],
-      "takeaway": "추론 최적화 과정에서 모호한 방향성 대신 비즈니스 요구사항에 부합하는 정확한 수치 목표를 기반으로 실용적인 배포 대안을 도출할 수 있게 되었습니다.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-      "source": "AWS Machine Learning Blog",
-      "lang": "en",
-      "tags": [
-        "aws",
-        "sagemaker",
-        "ai",
-        "인프라"
-      ],
-      "published_at": "2026-12-18T18:44:55Z",
-      "collected_at": "2026-12-20T01:36:03Z"
-    },
-    {
-      "id": "70a519cc995f",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "title_orig": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "summary_bullets": [
-        "AWS Machine Learning Blog에서 공개한 'Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
-      "source": "AWS Machine Learning Blog",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "understanding",
-        "ai",
-        "agent"
-      ],
-      "published_at": "2026-12-18T18:17:12Z",
-      "collected_at": "2026-12-20T15:58:36Z"
-    },
-    {
-      "id": "1f8756c82dd1",
-      "category": "ai-bigtech",
-      "title_ko": "구글 딥마인드, '제미나이 헬륨' 모델 카드 공개",
-      "title_orig": "Gemini Helium - Model Card - Google DeepMind",
-      "summary_bullets": [
-        "구글 딥마인드가 제미나이 제품군의 새로운 모델인 '제미나이 헬륨'의 모델 카드를 발표했습니다.",
-        "모델 카드는 인공지능 모델의 성능, 아키텍처, 한계 및 안전성에 대한 핵심 정보를 제공합니다.",
-        "이번 공개는 구글의 최신 AI 기술 발전 상황과 모델 운용 투명성을 보여줍니다."
-      ],
-      "takeaway": "구글의 신규 AI 모델 스펙이 공개됨에 따라 향후 제품군 적용 범위와 성능에 업계의 이목이 집중되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZlFTSEJZZzJBTGR0U1R5YzJlamR1emNBdkhyTXZseGo5ZDNNUmRTUTh0Zk50bWY4TDBNUDhwMWUtdmVoOVBFME1VR2R1d3g1dDF6NW9RZ2ZlYjE1LUdFUTBUclJ5cmt1",
-      "source": "Google DeepMind Blog (Google News)",
-      "lang": "en",
-      "tags": [
-        "ai",
-        "google",
-        "gemini"
-      ],
-      "published_at": "2026-12-18T17:59:14Z",
-      "collected_at": "2026-12-20T01:36:03Z"
-    },
-    {
-      "id": "9ea9505149d7",
-      "category": "ai-bigtech",
-      "title_ko": "컨텍스트 레이어를 위한 경쟁: Databricks가 Unity Ontology를 오픈소스화한 이유",
-      "title_orig": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "summary_bullets": [
-        "Databricks가 자사의 기업용 에이전트 'Genie'를 위한 컨텍스트 레이어인 Unity Ontology를 오픈소스화했습니다.",
-        "이번 행보는 Databricks가 'Data + AI' 플랫폼 생태계를 지속적으로 확장하고 진화시키는 과정의 일환입니다.",
-        "AI 에이전트의 성능을 좌우하는 데이터의 맥락과 구조화 영역에서 오픈소스 전략을 강화하고 있습니다."
-      ],
-      "takeaway": "AI 에이전트의 실효성을 높이는 핵심 요소인 '컨텍스트 레이어'를 선점하기 위한 플랫폼 기업들의 오픈소스 경쟁이 가속화되고 있습니다.",
-      "url": "https://latent.space/p/databricks-unity-ontology",
-      "source": "Latent Space",
-      "lang": "en",
-      "tags": [
-        "databricks",
-        "ai에이전트",
-        "오픈소스"
-      ],
-      "published_at": "2026-12-18T17:59:00Z",
-      "collected_at": "2026-12-20T15:58:36Z"
-    },
-    {
-      "id": "7d7402a027ce",
-      "category": "web-ai",
-      "title_ko": "ijson-pyodide 3.6.0.post1 릴리스",
-      "title_orig": "ijson-pyodide 3.6.0.post1",
-      "summary_bullets": [
-        "파이썬 스트리밍 JSON 파서 라이브러리 ijson의 WebAssembly/Pyodide용 임시 휠이 공개되었습니다.",
-        "공식 휠이 제공되기 전까지 임시 방편으로 사용할 수 있도록 배포된 패키지입니다.",
-        "pyproject.toml에서 플랫폼 조건에 따라 ijson과 ijson-pyodide를 분기하여 의존성 관리가 가능합니다.",
-        "Datasette Lite에서 Datasette 플러그인을 구동하는 과정에서 이러한 Pyodide 전용 의존성 필요성이 대두되었습니다."
-      ],
-      "takeaway": "웹어셈블리 환경(Pyodide)에서 파이썬 패키지를 사용할 때 공식 휠이 없는 경우 플랫폼별 의존성 분기를 통해 유연한 대응이 가능합니다.",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "pyodide",
-        "webassembly",
-        "python",
-        "json"
-      ],
-      "published_at": "2026-12-18T17:30:39Z",
-      "collected_at": "2026-12-19T15:44:05Z"
-    },
-    {
-      "id": "9ecd7d43228b",
-      "category": "streaming",
-      "title_ko": "트위치의 고정관념을 깨는 스트리머 바닐라메이스의 일상 방송",
-      "title_orig": "Streamer Vanillamace Is ‘Romanticizing’ Everyday Life, Proving That Twitch Doesn’t Have to Be ‘One Set Thing’ (Exclusive) - People.com",
-      "summary_bullets": [
-        "스트리머 바닐라메이스가 평범한 일상을 낭만화하는 콘텐츠로 주목받고 있다.",
-        "이번 인터뷰를 통해 트위치가 단일한 형태의 방송만 고집할 필요가 없음을 증명하고 있다.",
-        "다양한 라이브 스트리밍 플랫폼에서 콘텐츠의 스펙트럼이 넓어지고 있음을 보여준다."
-      ],
-      "takeaway": "라이브 스트리밍 플랫폼에서 전통적인 게임 방송 외에 일상 공유형 콘텐츠의 가능성과 다양성이 커지고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFZSbTZzeU1Fc0pfUXFsRGVnUzJObnBQRXg0dF8yN0ViVlpsQ0VDZnNKODVybjM3ZTZHcmtjRDRsMVphRnFrMW96UmhDMzhUdmJQTDYwRWFabDg0SC1UdE1pQ2x3OEVfd3BESTJnekdvS2J2cnlZeGVrd05ZbUtVNnowX2I3WFo3eFNOT2I0RWdnVG90TTlfR19zTUxlMEVjQTgya2w4TXNxZw",
-      "source": "Google News (Twitch / Kick / Live)",
-      "lang": "en",
-      "tags": [
-        "twitch",
-        "스트리머",
-        "라이브방송",
-        "트렌드"
-      ],
-      "published_at": "2026-12-18T17:00:00Z",
-      "collected_at": "2026-12-19T15:44:05Z"
-    },
-    {
-      "id": "6bbcb51f9ce3",
-      "category": "jp-tech",
-      "title_ko": "[일본 기술] ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜",
-      "title_orig": "ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜",
-      "summary_bullets": [
-        "Classmethod DevelopersIO에서 공개한 'ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ALB・NLBを設計するときに決めることを、基本設計と詳細設計に分けて整理しました。負荷分散方式やクロスゾーン、暗号化の終端まで踏み込んで比較し、設計書にそのまま使えるチェックリストも付けています。",
-        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "jp-tech",
-        "alb",
-        "nlb"
-      ],
-      "published_at": "2026-12-18T16:00:12Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "536ab1248283",
-      "category": "ai-bigtech",
-      "title_ko": "OpenAI, ChatGPT에 실시간 비디오 채팅 기능 추가",
-      "title_orig": "OpenAI adds live video chat to ChatGPT",
-      "summary_bullets": [
-        "OpenAI가 ChatGPT에 실시간 비디오 채팅 기능을 새롭게 도입했다.",
-        "해당 기능은 새롭게 공개된 'GPT-Live-1.2' 모델을 기반으로 구동된다.",
-        "사용자는 인공지능과 영상을 통해 실시간으로 소통할 수 있게 되었다."
-      ],
-      "takeaway": "텍스트와 음성을 넘어 비디오 영역으로 확장된 실시간 멀티모달 AI 상호작용이 본격적으로 서비스에 적용되고 있습니다.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "ai",
-        "video"
-      ],
-      "published_at": "2026-12-18T16:00:00Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "4f3661a59557",
-      "category": "ai-bigtech",
-      "title_ko": "구글의 2026년 회고: 에이전틱 시대를 위한 연구 혁신",
-      "title_orig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary_bullets": [
-        "구글은 주방 로봇, 허밍버드 연구 등 2026년의 주요 연구 성과를 회고했다.",
-        "이번 연말 결산에서는 에이전틱(Agentic) 시대를 이끌어갈 기술적 도약에 초점을 맞췄다.",
-        "Gemini Neon과 Gemma 4 등 차세대 AI 모델과 관련된 시각 자료들이 공개되었다."
-      ],
-      "takeaway": "구글이 에이전틱 AI 시대를 맞아 실생활에 적용 가능한 차세대 모델과 로보틱스 연구에 박차를 가하고 있습니다.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "lang": "en",
-      "tags": [
-        "google",
-        "ai",
-        "gemini",
-        "robotics"
-      ],
-      "published_at": "2026-12-18T16:00:00Z",
-      "collected_at": "2026-12-20T15:58:36Z"
-    },
-    {
-      "id": "72102efb2cfc",
-      "category": "jp-tech",
-      "title_ko": "Claude Code와 Playwright 등을 활용한 데모 영상 제작 반자동화 플로우",
-      "title_orig": "Claude Codeによるデモ動画作成の半自動化：Playwright・Amazon Polly・ffmpegで数分で作り直せる制作フロー | GENDAのフィード",
-      "summary_bullets": [
-        "해커톤 출품 시 필수적인 3분 이내의 데모 영상 제작을 효율화하기 위한 반자동화 워크플로우를 구축했습니다.",
-        "Playwright, Amazon Polly, ffmpeg을 조합하여 수 분 만에 데모 영상을 다시 만들 수 있는 제작 파이프라인을 도입했습니다.",
-        "Claude Code를 활용하여 영상 제작 과정을 자동화하고 영어 및 일본어 버전의 영상을 유연하게 관리할 수 있게 되었습니다."
-      ],
-      "takeaway": "AI 코딩 도구와 자동화 스크립트를 결합하면 반복적인 마케팅 및 콘텐츠 제작 업무의 공수를 크게 줄일 수 있습니다.",
-      "url": "https://zenn.dev/genda_jp/articles/4f397d74abac1b",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "claude",
-        "playwright",
-        "자동화",
-        "영상제작"
-      ],
-      "published_at": "2026-12-18T15:01:05Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "c812016e73c5",
-      "category": "jp-tech",
-      "title_ko": "결제 처리를 둘러싼 팀의 경계를 어떻게 정의할 것인가",
-      "title_orig": "決済処理をめぐるチームの境界を、どう見極めたのか？ | Linc'well, inc.のフィード",
-      "summary_bullets": [
-        "온라인 진료 Rails 애플리케이션에서 주문과 결제가 밀접하게 결합되어 있던 문제를 다룹니다.",
-        "결제 기반 리아키텍처를 위해 요건 정의 방법론인 RDRA를 활용해 업무를 정리했습니다.",
-        "결제 처리를 담당하는 팀과 시스템 간의 경계를 명확히 구분하기 위한 고민과 과정을 공유합니다."
-      ],
-      "takeaway": "복잡한 도메인에서 시스템과 팀의 경계를 재설정할 때 체계적인 요건 정의 방법론(RDRA)이 효과적인 길잡이가 될 수 있습니다.",
-      "url": "https://zenn.dev/lincwell_inc/articles/baf698482d5362",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "결제기반",
-        "아키텍처",
-        "rdra",
-        "도메인"
-      ],
-      "published_at": "2026-12-18T15:01:05Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "51686469a15d",
-      "category": "ai-bigtech",
-      "title_ko": "Atlassian CEO 마이크 캐넌브룩스가 말하는 완전 자동화 공장의 환상",
-      "title_orig": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "summary_bullets": [
-        "Atlassian의 CEO 마이크 캐넌브룩스가 완전 자동화 및 '다크 팩토리' 개념에 대해 비판적인 입장을 밝혔다.",
-        "2015년 IPO 당시 3억 달러의 매출을 기록했던 Atlassian의 성장 과정을 바탕으로 기업 성장의 현실을 조명했다.",
-        "기술 발전에도 불구하고 비즈니스와 소프트웨어 개발에서 인간의 역할이 여전히 핵심적임을 시사한다."
-      ],
-      "takeaway": "완전 자동화에 대한 과도한 기대보다는 인간과 기술의 현실적인 협업 모델에 주목해야 합니다.",
-      "url": "https://latent.space/p/atlassian",
-      "source": "Latent Space",
-      "lang": "en",
-      "tags": [
-        "atlassian",
-        "ai",
-        "자동화"
-      ],
-      "published_at": "2026-12-18T15:00:00Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "5f179f286f43",
-      "category": "geeknews",
-      "title_ko": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
-      "title_orig": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
-      "summary_bullets": [
-        "공개 AI 벤치마크는 모델의 대략적 역량을 파악하는 데 유용하나 실제 제품 선택 기준으로는 한계가 있습니다.",
-        "5개 벤치마크와 에이전트 실행 기록을 분석한 결과 수분에서 한 시간 만에 중대한 결함들이 발견되었습니다.",
-        "채점기의 오류나 에이전트의 정답지 복사 등으로 인해 동일한 모델도 실행 환경에 따라 점수가 크게 달라집니다."
-      ],
-      "takeaway": "공개 AI 벤치마크 점수는 모델의 대략적인 참고용으로만 쓰고 실제 도입 시에는 자체 검증이 필수적입니다.",
-      "url": "https://news.hada.io/topic?id=39231",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "벤치마크",
-        "인공지능"
-      ],
-      "published_at": "2026-12-18T14:54:41Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "5fbf99176716",
-      "category": "streaming",
-      "title_ko": "닌텐도, 12월 22일 '영화 젤다의 전설 Direct' 방송 발표",
-      "title_orig": "公式番組「映画『ゼルダの伝説』Direct 2026.12.22」が12月22日23：00に配信へ。実写映画の世界を映像で初披露",
-      "summary_bullets": [
-        "닌텐도가 공식 방송 '영화 젤다의 전설 Direct 2026.12.22'를 12월 22일 23시에 스트리밍한다고 발표했다.",
-        "이번 방송을 통해 실사 영화 '젤다의 전설'의 세계관을 담은 영상이 최초로 공개될 예정이다.",
-        "게임 관련 신규 정보는 이번 방송에 포함되지 않는다고 명시했다."
-      ],
-      "takeaway": "실사 영화 '젤다의 전설'의 첫 실물 영상을 공식 채널을 통해 확인할 수 있는 중요한 기회가 될 것입니다.",
-      "url": "https://www.4gamer.net/games/991/G999102/20261218062",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "젤다의전설",
-        "닌텐도",
-        "실사영화",
-        "streaming"
-      ],
-      "published_at": "2026-12-18T14:32:09Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "6e7c5e2a29bd",
-      "category": "jp-tech",
-      "title_ko": "OpenCode 데스크톱 앱에서 사용 가능한 모델을 로컬 LLM인 Ollama로만 제한하기",
-      "title_orig": "OpenCode のデスクトップ版で使えるモデルをローカル LLM 用の Ollama だけに制限してみた",
-      "summary_bullets": [
-        "OpenCode 데스크톱 버전에서 기본 제공되는 무료 모델의 사용을 제한하는 방법을 다룹니다.",
-        "policies 설정을 활용하여 외부 모델을 차단하고 로컬 환경의 Ollama 모델만 사용하도록 구성했습니다.",
-        "프라이버시 강화 및 비용 통제를 위해 사내 또는 개인 로컬 LLM 환경을 구축하려는 사용자에게 유용한 팁을 제공합니다."
-      ],
-      "takeaway": "클라우드 기반 LLM 대신 로컬 LLM(Ollama)만 강제함으로써 데이터 프라이버시와 비용 관리 측면의 통제력을 높일 수 있습니다.",
-      "url": "https://dev.classmethod.jp/articles/opencode-desktop-policies-ollama-only",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "opencode",
-        "ollama",
-        "로컬llm",
-        "개발도구"
-      ],
-      "published_at": "2026-12-18T14:30:39Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "06162b7a664c",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 【ニンダイ】映画「ゼルダの伝説」ダイレクトが12月22日配信予告編の情報などに期待。映画は2027年4月30日上映予定",
-      "title_orig": "【ニンダイ】映画「ゼルダの伝説」ダイレクトが12月22日配信予告編の情報などに期待。映画は2027年4月30日上映予定",
-      "summary_bullets": [
-        "GAME Watch에서 공개한 '【ニンダイ】映画「ゼルダの伝説」ダイレクトが12月22日配信予告編の情報などに期待。映画は2027年4月30日上映予定' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: 任天堂は12月22日、番組「映画『ゼルダの伝説』Direct 2026.12.22」を配信する。時間は23時より。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://game.watch.impress.co.jp/docs/news/2166247.html",
-      "source": "GAME Watch",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "game-watch-streaming"
-      ],
-      "published_at": "2026-12-18T14:11:55Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "71773e081e13",
-      "category": "vtuber-mcn",
-      "title_ko": "[버튜버 MCN] VRChatのアバターとおそろいの指輪を現実でも ユイ宝飾「SIESTAR」、同じ彫金師が3D設計から加工まで担当",
-      "title_orig": "VRChatのアバターとおそろいの指輪を現実でも ユイ宝飾「SIESTAR」、同じ彫金師が3D設計から加工まで担当",
-      "summary_bullets": [
-        "PANORA에서 공개한 'VRChatのアバターとおそろいの指輪を現実でも ユイ宝飾「SIESTAR」、同じ彫金師が3D設計から加工まで担当' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: ユイ宝飾は、VRChatのアバターと同じデザインの指輪を現実でも身に着けられるジュエリーブランド「SIESTAR」（シエスタ）を本格展開すると発表した。アバター用の3Dデータと、シルバーやゴールド、プラチナなどの貴金属で The post VRChatのアバターとおそろいの指輪を現実でも ユイ宝飾「SIESTAR」、同じ彫金師が3D設計から加工まで担当 first appeared on PANORA .",
-        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://panora.tokyo/archives/167646",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber-mcn",
-        "vrchat",
-        "siestar",
-        "3d"
-      ],
-      "published_at": "2026-12-18T13:28:52Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "a8b9f5d5c4c0",
-      "category": "vtuber-mcn",
-      "title_ko": "라인 야후의 AI Friends, 인기 미디어 믹스 'HiGH&LOW' 캐릭터들과의 대화 기능 추가",
-      "title_orig": "「HiGH&LOW」の琥珀、コブラ、雨宮雅貴、雨宮広斗とトーク LINEヤフーの「AI Friends」に登場",
-      "summary_bullets": [
-        "라인 야후의 토크 서비스 'AI Friends'에 'HiGH&LOW' 시리즈의 주요 캐릭터 4명이 등장했습니다.",
-        "사용자는 琥珀(코하쿠), コブラ(코브라), 雨宮雅貴(아미미야 마사키), 雨宮広斗(아미미야 히로토)와 직접 채팅을 즐길 수 있습니다.",
-        "영화 및 드라마의 공식 설정을 기반으로 캐릭터와의 몰입감 있는 대화 경험을 제공합니다."
-      ],
-      "takeaway": "IP와 AI 기술의 결합이 팬덤 기반의 대화형 콘텐츠 서비스 확장으로 이어지고 있습니다.",
-      "url": "https://panora.tokyo/archives/167561",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "ai",
-        "버튜버",
-        "캐릭터",
-        "라인야후"
-      ],
-      "published_at": "2026-12-18T13:26:14Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "6c59293de27d",
-      "category": "vtuber-mcn",
-      "title_ko": "STPR과 스이파라의 '파피스이', 최애 컬러로 즐기는 핫 드링크 12월 25일 출시",
-      "title_orig": "STPRとスイパラの「ぱふぃすい」、推し色で楽しめるホットドリンクを12/25発売 スリーブは全6色",
-      "summary_bullets": [
-        "STPR은 이케부쿠로의 테이크아웃 스위츠점 'Puffy & Sweety'(파피스이)에서 겨울 한정 '오리지널 핫 드링크'를 12월 25일에 발매한다.",
-        "가격은 세금 포함 880엔이며, 판매 기간은 2027년 3월 31일까지다.",
-        "팬들이 최애 색상으로 즐길 수 있도록 총 6색의 슬리브가 제공된다."
-      ],
-      "takeaway": "버튜버 및 크리에이터 MCN이 IP 팬덤 비즈니스의 일환으로 오프라인 F&B 콜라보레이션을 장기 진행하며 굿즈 경험을 확장하고 있습니다.",
-      "url": "https://panora.tokyo/archives/167594",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "stpr",
-        "버튜버",
-        "굿즈",
-        "f&b"
-      ],
-      "published_at": "2026-12-18T13:22:31Z",
-      "collected_at": "2026-12-19T01:50:04Z"
-    },
-    {
-      "id": "6d8640894a3a",
-      "category": "vtuber-mcn",
-      "title_ko": "VRM 어워드 2026 최우수상에 언리얼 엔진 플러그인 'VRM4U' 선정",
-      "title_orig": "「VRMアワード2026」最優秀賞はUnreal Engine向けプラグイン「VRM4U」 審査員全員一致で選出",
-      "summary_bullets": [
-        "VRM 컨소시엄이 3D 아바타 파일 형식 'VRM'을 활용한 프로젝트를 시상하는 'VRM 어워드 2026'의 수상작을 발표함",
-        "4개 부문에 노미네이트된 총 20개 작품 중에서 언리얼 엔진용 플러그인 'VRM4U'가 심사위원 전원 일치로 최우수상에 선정됨",
-        "이번 수상은 3D 아바타 생태계에서 플랫폼 간 연동성과 개발 편의성을 높인 기술이 높게 평가받았음을 보여줌"
-      ],
-      "takeaway": "VRM 포맷이 유니티를 넘어 언리얼 엔진 등 다양한 환경으로 확장되며 3D 아바타 생태계의 표준으로 깊게 뿌리내리고 있습니다.",
-      "url": "https://panora.tokyo/archives/167623",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vrm",
-        "언리얼엔진",
-        "3d아바타",
-        "버튜버"
-      ],
-      "published_at": "2026-12-18T13:19:37Z",
-      "collected_at": "2026-12-19T01:50:04Z"
-    },
-    {
-      "id": "7d4d9ecdf3e6",
-      "category": "ai-bigtech",
-      "title_ko": "[AI 대기업] Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "title_orig": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary_bullets": [
-        "The Verge AI에서 공개한 'Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge AI",
-      "lang": "en",
-      "tags": [
-        "ai-bigtech",
-        "anthropic",
-        "wants",
-        "scientists"
-      ],
-      "published_at": "2026-12-18T13:00:03Z",
-      "collected_at": "2026-12-18T16:38:52Z"
-    },
-    {
-      "id": "b9adf9b657f2",
-      "category": "streaming",
-      "title_ko": "[스트리밍 플랫폼] 「One More Mix」の無料体験版が配信開始。“ドパガキ”と“冷笑ギャル”がDJ番組を通してさまざまな楽曲に出会うDJ体験リズムゲーム",
-      "title_orig": "「One More Mix」の無料体験版が配信開始。“ドパガキ”と“冷笑ギャル”がDJ番組を通してさまざまな楽曲に出会うDJ体験リズムゲーム",
-      "summary_bullets": [
-        "4Gamer.net에서 공개한 '「One More Mix」の無料体験版が配信開始。“ドパガキ”と“冷笑ギャル”がDJ番組を通してさまざまな楽曲に出会うDJ体験リズムゲーム' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Annulusは本日（2026年12月18日），開発中の新作タイトル「OneMoreMix」を正式に発表し，Steamで無料体験版を公開した。また，発売に向けたクラウドファンディングも開始している。本作は，“ドパガキ”と“冷笑ギャル”がさまざまな楽曲に出会う，DJ体験リズムゲームだ。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://www.4gamer.net/games/068/G106854/20261218055",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "streaming",
-        "one",
-        "more",
-        "mix"
-      ],
-      "published_at": "2026-12-18T12:48:34Z",
-      "collected_at": "2026-12-18T16:38:52Z"
     }
   ]
 }
