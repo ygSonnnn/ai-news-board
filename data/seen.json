@@ -89,6 +89,12 @@
     "id": "04f19d4c56d9",
     "source": "Vercel Blog"
   },
+  "053832cd3f9c1ba1b4ad6ec1041e8a5d2cec0b98bb114d7c8ae10effb8219a78": {
+    "category": "jp-tech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "053832cd3f9c",
+    "source": "Classmethod DevelopersIO"
+  },
   "05d43112a359f656bda6ca9d4fed0222e6537ce938af21930044557f2857e94f": {
     "category": "ai-bigtech",
     "first_seen": "2026-12-22T17:52:29Z",
@@ -269,6 +275,12 @@
     "id": "0da8ffc84e7f",
     "source": "MoguLive"
   },
+  "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "0e22d903f4b1",
+    "source": "Latent Space"
+  },
   "0ec099714d4d95119431eeee40c4e799d2762eb1eb11fe7d1782fdf6ba5c7a99": {
     "category": "streaming",
     "first_seen": "2026-12-20T01:36:03Z",
@@ -329,11 +341,29 @@
     "id": "115ec7a0cef8",
     "source": "Simon Willison's Weblog"
   },
+  "116cda85d4f18f623c1bcf26a5cfcb87a4593d4b0679aeccd44985c855871fbd": {
+    "category": "jp-tech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "116cda85d4f1",
+    "source": "Hatena Bookmark IT"
+  },
+  "1173892bcad9e8939dcd93b0da8cb4cbcfd5627adb8e9e070d0e3b7c21158a78": {
+    "category": "geeknews",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "1173892bcad9",
+    "source": "GeekNews"
+  },
   "11c19467314db7eb049677fdd099660f6f8dfff8928eb5c3fc5114dc674f5bcd": {
     "category": "web-ai",
     "first_seen": "2026-12-15T08:22:19Z",
     "id": "11c19467314d",
     "source": "Vercel Blog"
+  },
+  "125c1291bcb99fb7c0fe3b0736c85603e8bf37c41ed6f0adc80d2d06bfeb5c2b": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "125c1291bcb9",
+    "source": "TechCrunch AI"
   },
   "130f487784e4c358c601b26e6a70f5a7ff907a30ed023a11de3a274860fa0661": {
     "category": "jp-tech",
@@ -377,6 +407,12 @@
     "id": "14b1ce4c3783",
     "source": "GeekNews"
   },
+  "15b59ccafe26f357688b9d67a251cd5be30679f3471af79006be98a94783969c": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "15b59ccafe26",
+    "source": "PANORA"
+  },
   "164638029e1d7aec4ee8e4f602cf6fd9ceb14e5b86656bad367bd161237aa360": {
     "category": "geeknews",
     "first_seen": "2026-12-18T01:53:16Z",
@@ -406,6 +442,12 @@
     "first_seen": "2026-12-22T17:52:29Z",
     "id": "1779fcb9e351",
     "source": "GeekNews"
+  },
+  "179e6b4e36091a02e021caf879cbf30fe6a607c190dd0cf8bd911992bfaba160": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "179e6b4e3609",
+    "source": "Latent Space"
   },
   "17c181c6286ee3ace6e5f1bb155f8995935136f5cea880b5269ea08ee048e31b": {
     "category": "web-ai",
@@ -671,6 +713,12 @@
     "id": "26ad207c3a5b",
     "source": "Anthropic News & Engineering (Google News)"
   },
+  "281f0ff0d2ab0075cee168131716b70b262207fc0125d1726378663052bdf867": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "281f0ff0d2ab",
+    "source": "AI타임스 (Google News)"
+  },
   "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada": {
     "category": "web-ai",
     "first_seen": "2026-12-17T02:57:26Z",
@@ -736,6 +784,12 @@
     "first_seen": "2026-12-15T16:22:02Z",
     "id": "2ad5d94f1e22",
     "source": "Hatena Bookmark IT"
+  },
+  "2b688d6ff148b5adafa6b8b9d204fdaf21437a3fb4a497e241731cdb11bc6be4": {
+    "category": "streaming",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "2b688d6ff148",
+    "source": "4Gamer.net"
   },
   "2b7b2fba8b258944d9f6eada6d35416c3596549f2f63cfe3008fcd961063db90": {
     "category": "vtuber-mcn",
@@ -1439,6 +1493,12 @@
     "id": "51a741208226",
     "source": "The Verge AI"
   },
+  "525c6cccb8035dcb6d66c15da61af62a5396762b49b361795556914f59c22ab0": {
+    "category": "web-ai",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "525c6cccb803",
+    "source": "Hacker News (100+)"
+  },
   "52a4592623f277945a09a0c273ebe817abf98cf5556163b0cd8dde0950b836c1": {
     "category": "streaming",
     "first_seen": "2026-12-12T01:38:32Z",
@@ -1738,6 +1798,12 @@
     "first_seen": "2026-12-12T01:38:32Z",
     "id": "60b4133a29b3",
     "source": "4Gamer.net"
+  },
+  "6113063979c40285481ac4a3e96cdc6d0586401fc8be91960e936516f55696cd": {
+    "category": "web-ai",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "6113063979c4",
+    "source": "Vercel Blog"
   },
   "61414758e9cf1a74e93e41cdde8721faaeac006d8fc93455029683afca91b8a8": {
     "category": "kr-tech",
@@ -2152,6 +2218,12 @@
     "first_seen": "2026-12-15T01:08:17Z",
     "id": "73f58d5e4c09",
     "source": "Siliconera"
+  },
+  "73f8a39d2ef68b13ef1298f2422892c8f8d1020ba6286632994aaaa04f5619e6": {
+    "category": "web-ai",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "73f8a39d2ef6",
+    "source": "Vercel Blog"
   },
   "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50": {
     "category": "web-ai",
@@ -2669,6 +2741,12 @@
     "id": "8f06400de7d5",
     "source": "AI타임스 (Google News)"
   },
+  "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6": {
+    "category": "web-ai",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "8fa5dc654745",
+    "source": "Simon Willison's Weblog"
+  },
   "8fd89b64699ade0eaead5b531d20b4179dd0875bfd8ef59b7c6a8c29bb9b597f": {
     "category": "jp-tech",
     "first_seen": "2026-12-15T01:08:17Z",
@@ -2705,6 +2783,12 @@
     "id": "91426daa8e27",
     "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)"
   },
+  "925254cb8f7edc5844e1d679e9149bc3a5b0dd3a7d6668cfd32528f4308f5ba1": {
+    "category": "jp-tech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "925254cb8f7e",
+    "source": "ZOZO TECH BLOG"
+  },
   "9277aedb235e6c990dc8ae274285d9691ea21a5058670c1e9cee2638e665f98e": {
     "category": "kr-tech",
     "first_seen": "2026-12-17T17:07:58Z",
@@ -2740,6 +2824,12 @@
     "first_seen": "2026-12-15T01:08:17Z",
     "id": "9451667f0a85",
     "source": "AI타임스 (Google News)"
+  },
+  "94c60ac2af2a5e023de5994ebbd86b18da5b2160a530a9f79bf684c90323d3c7": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "94c60ac2af2a",
+    "source": "KAI-YOU (Google News)"
   },
   "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3": {
     "category": "web-ai",
@@ -2903,6 +2993,12 @@
     "id": "a185b8617d74",
     "source": "TechCrunch AI"
   },
+  "a19375322a35ee383c0f6639198a8ff9b8441bd118145d5b219b7c30379188dd": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "a19375322a35",
+    "source": "MoguLive"
+  },
   "a1f8227daf2cba305d6c16781abe83dadf5f54468f3826c0702f5e26eb1c43bc": {
     "category": "vtuber-mcn",
     "first_seen": "2026-12-13T02:37:15Z",
@@ -2993,10 +3089,22 @@
     "id": "a58c9b0e9cd2",
     "source": "Latent Space"
   },
+  "a629d28e2a3c73e410904130acabadf373fea5c71793e1c51dcca8b67e6a7eb8": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "a629d28e2a3c",
+    "source": "Brave group / VSPO! / Neo-Porte (Google News JP)"
+  },
   "a65328679000da74be7b2508cd3106ad3fb63eb0f9f256139314a1541ccffa6a": {
     "category": "web-ai",
     "first_seen": "2026-12-23T03:00:37Z",
     "id": "a65328679000",
+    "source": "Hacker News (100+)"
+  },
+  "a68b979a309eed3e780e0796533a02e571a4cb8e5102a058bd36c4e8289a21a2": {
+    "category": "web-ai",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "a68b979a309e",
     "source": "Hacker News (100+)"
   },
   "a6e5a764e5dc6f4a235d5d4dbebae3e57ecc7f450ebd4b5b9fadad5d27fcd3fe": {
@@ -3317,6 +3425,12 @@
     "id": "bdb70126f487",
     "source": "Google News (Twitch / Kick / Live)"
   },
+  "bf147020a0e2069e04026fa0271a3773df6d44482b126b617ec643933cdc4ae6": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "bf147020a0e2",
+    "source": "KAI-YOU (Google News)"
+  },
   "bf1c340071d9d31863143e404c03401d5a0851439159c9726d6e54893a3dee45": {
     "category": "streaming",
     "first_seen": "2026-12-17T17:07:58Z",
@@ -3412,6 +3526,12 @@
     "first_seen": "2026-12-12T01:38:32Z",
     "id": "c530ccf18939",
     "source": "OpenAI News"
+  },
+  "c5f8e107bba3b246bebf3360d711a53cc9607bb3cf627964acd71d7d33d948df": {
+    "category": "ai-bigtech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "c5f8e107bba3",
+    "source": "AI타임스 (Google News)"
   },
   "c66494a85cb9ace9c7bf3bb266008d3d19b307f94ff087a9632c4788ab14b92f": {
     "category": "streaming",
@@ -3611,6 +3731,12 @@
     "id": "d25d084bd00d",
     "source": "MoguLive"
   },
+  "d2b553ebde9c3a5d0249c56e2ed6fe11eeb706122edf4507d4af37393cea6edc": {
+    "category": "streaming",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "d2b553ebde9c",
+    "source": "4Gamer.net"
+  },
   "d2bb781eec0dcbb0b62df5c7353d3d76677279ea1de93ecbd9ac852675872a9e": {
     "category": "vtuber-mcn",
     "first_seen": "2026-12-15T01:08:17Z",
@@ -3785,6 +3911,12 @@
     "id": "e1f1bfc953fb",
     "source": "GeekNews"
   },
+  "e271b5c6aacfdaa51d3f7993f0d661066e29fdf1783569c094acbe8c0ca2243a": {
+    "category": "jp-tech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "e271b5c6aacf",
+    "source": "Hatena Bookmark IT"
+  },
   "e2762bbbdca767c62fb46760fab8e9838ec8059d1de7f41917de1ec491e46f12": {
     "category": "streaming",
     "first_seen": "2026-12-20T15:58:36Z",
@@ -3862,6 +3994,12 @@
     "first_seen": "2026-12-24T02:58:51Z",
     "id": "e6b031edacd4",
     "source": "TechCrunch AI"
+  },
+  "e722cc9ab09d6d181585f35dc916ddd180123004e5eb9c8edcee365ccada91eb": {
+    "category": "jp-tech",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "e722cc9ab09d",
+    "source": "SmartHR Tech Blog"
   },
   "e77b64fd43265927c0212ee1329784bc7bb8389c45ab2f96577ad52f0e66e92e": {
     "category": "web-ai",
@@ -4054,6 +4192,18 @@
     "first_seen": "2026-12-23T17:46:22Z",
     "id": "f696ffde3cd4",
     "source": "企業テックブログRSS (yamadashy)"
+  },
+  "f6f6a4d0a8c010c2a323b37373b3d7021df561b9ca6135b356bbe810eb980d7d": {
+    "category": "vtuber-mcn",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "f6f6a4d0a8c0",
+    "source": "PANORA"
+  },
+  "f7140324347fb532c810d058d53d30da31ab7c74d5c41e2df40167b063c45087": {
+    "category": "geeknews",
+    "first_seen": "2026-12-25T02:52:27Z",
+    "id": "f7140324347f",
+    "source": "GeekNews"
   },
   "f7ced70abcab0d6b82ff8e3353c76f438e0091c0b0d72d2a52794b25f0eaed30": {
     "category": "vtuber-mcn",

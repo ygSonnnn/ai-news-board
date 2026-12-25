@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T17:35:37Z",
+  "updated_at": "2026-12-25T02:52:27Z",
   "summary": {
     "total_categories": 7,
     "total_sources": 75,
@@ -101,10 +101,10 @@
             "ask hn: who is hiring"
           ],
           "note": "HN 100pt 이상 인기 글 중 웹·AI·코딩 에이전트·테스트 관련만 선별",
-          "last_status": "error",
-          "last_count": 0,
-          "last_error": "<urlopen error timed out>",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "last_status": "ok",
+          "last_count": 20,
+          "last_error": "",
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "simon-willison",
@@ -120,7 +120,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "martin-fowler",
@@ -136,7 +136,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "vercel-blog",
@@ -152,7 +152,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "cloudflare-blog",
@@ -178,7 +178,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "github-engineering",
@@ -205,7 +205,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "web-dev",
@@ -221,7 +221,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "smashing-magazine",
@@ -249,7 +249,7 @@
           "last_status": "ok",
           "last_count": 40,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "playwright-releases",
@@ -269,7 +269,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "zed-blog",
@@ -285,7 +285,7 @@
           "last_status": "ok",
           "last_count": 146,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -365,7 +365,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-twitch-global",
@@ -390,7 +390,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "4gamer-streaming",
@@ -419,7 +419,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "game-watch-streaming",
@@ -447,7 +447,7 @@
           "last_status": "ok",
           "last_count": 29,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "itmedia-news-streaming",
@@ -474,7 +474,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-streaming-kr",
@@ -501,7 +501,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-streaming-jp",
@@ -525,7 +525,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "automaton-west-streaming",
@@ -551,7 +551,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-prtimes-streaming",
@@ -576,7 +576,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -633,7 +633,7 @@
           "last_status": "ok",
           "last_count": 12,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "mogulive-vtuber",
@@ -660,7 +660,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "kai-you-vtuber",
@@ -686,7 +686,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-cover-hololive",
@@ -707,7 +707,7 @@
           "last_status": "ok",
           "last_count": 21,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-anycolor-nijisanji",
@@ -727,7 +727,7 @@
           "last_status": "ok",
           "last_count": 25,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-brave-vspo-jp",
@@ -749,7 +749,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-vtuber-kr",
@@ -769,10 +769,10 @@
           ],
           "exclude_keywords": [],
           "note": "국내 대형 버튜버 MCN·프로젝트 뉴스 보강",
-          "last_status": "error",
-          "last_count": 0,
-          "last_error": "HTTP Error 429: Too Many Requests",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "last_status": "ok",
+          "last_count": 10,
+          "last_error": "",
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "siliconera-vtuber",
@@ -796,7 +796,7 @@
           "last_status": "ok",
           "last_count": 15,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-vtuber-en",
@@ -818,7 +818,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-prtimes-vtuber",
@@ -843,7 +843,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -894,7 +894,7 @@
           "last_status": "ok",
           "last_count": 1492,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-anthropic",
@@ -910,7 +910,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "deepmind-blog",
@@ -926,7 +926,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "google-ai-blog",
@@ -942,7 +942,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "meta-engineering",
@@ -967,7 +967,7 @@
           "last_status": "ok",
           "last_count": 9,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "microsoft-ai-blog",
@@ -983,7 +983,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "nvidia-tech-blog",
@@ -1010,7 +1010,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-xai",
@@ -1030,7 +1030,7 @@
           "last_status": "ok",
           "last_count": 3,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "the-verge-ai",
@@ -1059,7 +1059,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "techcrunch-ai",
@@ -1088,7 +1088,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "huggingface-blog",
@@ -1104,7 +1104,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "aws-ml-blog",
@@ -1120,7 +1120,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "latent-space",
@@ -1136,7 +1136,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "ahead-of-ai",
@@ -1152,7 +1152,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gnews-aitimes-kr",
@@ -1180,7 +1180,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -1211,7 +1211,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "woowahan-tech",
@@ -1227,7 +1227,7 @@
           "last_status": "error",
           "last_count": 0,
           "last_error": "HTTP Error 403: Forbidden",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "kakao-tech",
@@ -1243,7 +1243,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "naver-d2",
@@ -1259,7 +1259,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "lycorp-tech-ko",
@@ -1275,7 +1275,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "daangn-tech",
@@ -1291,7 +1291,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "kurly-tech",
@@ -1307,7 +1307,7 @@
           "last_status": "ok",
           "last_count": 123,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -1339,7 +1339,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "cyberagent-dev",
@@ -1355,7 +1355,7 @@
           "last_status": "ok",
           "last_count": 6,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "mercari-eng",
@@ -1371,7 +1371,7 @@
           "last_status": "ok",
           "last_count": 100,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "dena-eng",
@@ -1387,7 +1387,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "cybozu-insideout",
@@ -1403,7 +1403,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "layerx-tech",
@@ -1419,7 +1419,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "smarthr-tech",
@@ -1435,7 +1435,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "hatena-dev",
@@ -1451,7 +1451,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "zozo-tech",
@@ -1467,7 +1467,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "moneyforward-dev",
@@ -1483,7 +1483,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "freee-dev",
@@ -1499,7 +1499,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "sansan-buildersbox",
@@ -1515,7 +1515,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "findy-tech",
@@ -1531,7 +1531,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "pixiv-inside",
@@ -1547,7 +1547,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "dwango-nnn",
@@ -1563,7 +1563,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "gree-tech",
@@ -1579,7 +1579,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "cover-corp-note",
@@ -1595,7 +1595,7 @@
           "last_status": "ok",
           "last_count": 50,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "classmethod-devio",
@@ -1611,7 +1611,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "sakura-knowledge",
@@ -1627,7 +1627,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "ubie-tech",
@@ -1643,7 +1643,7 @@
           "last_status": "ok",
           "last_count": 10,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "zenn-trending",
@@ -1659,7 +1659,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "hatena-bookmark-it",
@@ -1675,7 +1675,7 @@
           "last_status": "ok",
           "last_count": 30,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         },
         {
           "id": "yamadashy-jp-tech",
@@ -1689,9 +1689,9 @@
           "exclude_keywords": [],
           "note": "일본 주요 IT 기업 약 500개 테크 블로그 통합 RSS 피드",
           "last_status": "ok",
-          "last_count": 1208,
+          "last_count": 1218,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     },
@@ -1779,7 +1779,7 @@
           "last_status": "ok",
           "last_count": 20,
           "last_error": "",
-          "checked_at": "2026-12-24T17:35:37Z"
+          "checked_at": "2026-12-25T02:52:27Z"
         }
       ]
     }

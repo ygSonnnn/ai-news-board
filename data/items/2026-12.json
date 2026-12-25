@@ -1,18 +1,427 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-24T17:35:37Z",
+  "updated_at": "2026-12-25T02:52:27Z",
   "counts": {
-    "total": 705,
-    "web-ai": 146,
-    "streaming": 139,
-    "vtuber-mcn": 133,
-    "ai-bigtech": 126,
+    "total": 730,
+    "web-ai": 151,
+    "streaming": 141,
+    "vtuber-mcn": 139,
+    "ai-bigtech": 131,
     "kr-tech": 26,
-    "jp-tech": 93,
-    "geeknews": 42
+    "jp-tech": 98,
+    "geeknews": 44
   },
   "items": [
+    {
+      "id": "bf147020a0e2",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 아카미 카루비의 트레이딩 카드에 '초 카구야 공주!' 카구야 등장",
+      "title_orig": "VTuber赤見かるびのトレカに『超かぐや姫！』かぐやが登場 4月にはライブで共演 - KAI-YOU",
+      "summary_bullets": [
+        "인기 VTuber 아카미 카루비의 트레이딩 카드 게임에 '초 카구야 공주!'의 카구야가 등장한다.",
+        "이번 협업을 통해 카드 발매뿐만 아니라 오는 4월에는 라이브 공연에서의 공동 출연도 예정되어 있다.",
+        "버튜버와 애니메이션 콘텐츠 간의 활발한 미디어 믹스 협업 사례로 주목받고 있다."
+      ],
+      "takeaway": "버튜버 IP가 트레이딩 카드와 라이브 공연 등 온오프라인을 넘나들며 팬덤 비즈니스의 영역을 확장하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DMnVoZF9qWDc3d2hLY050Q3JOSFZRTWlkYm1hYlU4enJ2a2NIZ2VNVDVhUFgzWmFQUHhsa2xFUTB2aXhmN3VmWg",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "아카미카루비",
+        "버튜버mcn"
+      ],
+      "published_at": "2026-12-25T02:35:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "116cda85d4f1",
+      "category": "jp-tech",
+      "title_ko": "AI로 업무가 빨라질수록, '왜 하는지' 자기 언어로 설명할 수 있는 조직이 중요해진다",
+      "title_orig": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
+      "summary_bullets": [
+        "AI 활용으로 업무 속도가 빨라짐에 따라 개인과 조직의 일하는 방식에 큰 격차가 발생할 것으로 예상된다.",
+        "기술 도입 속도가 빨라질수록 개개인이 업무의 목적과 이유를 스스로 정의하고 설명할 수 있는 능력이 요구된다.",
+        "조직 내에서 단순한 실행력을 넘어 '왜 이 일을 하는가'에 대한 본질적인 동기와 소통이 더욱 중요해진다."
+      ],
+      "takeaway": "AI가 생산성을 극대화하는 시대일수록, 기술 그 자체보다 업무의 목적을 내면화하고 소통하는 조직 역량이 성패를 가릅니다.",
+      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "조직문화",
+        "생산성",
+        "일본테크"
+      ],
+      "published_at": "2026-12-25T02:34:27Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "2b688d6ff148",
+      "category": "streaming",
+      "title_ko": "콘솔 아카이브스 전 45개 작품을 소개하는 PV 공개",
+      "title_orig": "「コンソールアーカイブス」の全45作品を紹介するPVが公開に。12月24日配信の「雷電DX」まで，全45作品を一挙紹介",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「コンソールアーカイブス」の全45作品を紹介するPVが公開に。12月24日配信の「雷電DX」まで，全45作品を一挙紹介' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ハムスターは，Switch2およびPS5向けに展開している家庭用ゲームの復刻シリーズ「コンソールアーカイブス」のタイトル紹介PV「Ver.01」を公開した。2026年12月24日に配信された「雷電DX」を含む全45作品を取り上げており，これまでのラインナップをまとめて確認できる。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "클래식 콘솔 게임 복각 및 아카이브 타이틀의 전체 라인업을 한 번에 조망할 수 있는 자료를 제공합니다.",
+      "url": "https://www.4gamer.net/games/983/G098365/20261225005",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "복각",
+        "콘솔아카이브스"
+      ],
+      "published_at": "2026-12-25T02:27:29Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "f6f6a4d0a8c0",
+      "category": "vtuber-mcn",
+      "title_ko": "틱톡 라이브 연간 트렌드에 'V 크리에이터'와 '모나키' 선정 ('TikTok LIVE All Stars 2026' 개최)",
+      "title_orig": "TikTok LIVEの年間トレンドとして「V Creator」「モナキ」が受賞 「TikTok LIVE All Stars 2026」開催",
+      "summary_bullets": [
+        "숏폼 플랫폼 틱톡이 2026년 활약한 크리에이터를 시상하는 'TikTok LIVE All Stars 2026'을 개최했다.",
+        "이번 시상식에서 연간 트렌드로 'V 크리에이터(V Creator)'와 '모나キ(모나키)'가 각각 수상의 영예를 안았다.",
+        "행사는 그랜드 닛코 도쿄 베이에서 진행되며 플랫폼 내 주목받는 라이브 방송 트렌드를 조명했다."
+      ],
+      "takeaway": "버튜버와 숏폼 라이브 크리에이터들이 주류 미디어 플랫폼의 공식 연간 트렌드로 자리잡고 있음을 보여줍니다.",
+      "url": "https://panora.tokyo/archives/168791",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "틱톡라이브",
+        "v크리에이터",
+        "mcn"
+      ],
+      "published_at": "2026-12-25T02:20:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "e722cc9ab09d",
+      "category": "jp-tech",
+      "title_ko": "Lean을 이용한 LR(1) 파서의 Soundness(건전성) 증명 도전기",
+      "title_orig": "「正しい」parserがほしい！",
+      "summary_bullets": [
+        "파서와 문법이 올바른지 검증하기 위해 “Validating LR(1) Parsers” 논문을 바탕으로 Lean 언어를 활용한 파서 구현 및 증명을 다룹니다.",
+        "파서가 갖추어야 할 세 가지 성질로 Soundness(건전성), Safety(안전성), Completeness(완전성)를 정의하고 이 중 Soundness에 초점을 맞춥니다.",
+        "문법과 생성 규칙을 위한 데이터 구조를 Lean으로 정의하고 구체적인 예시를 통해 검증 과정을 설명합니다."
+      ],
+      "takeaway": "정형 수리 논리 도구인 Lean을 활용해 파서의 정확성을 증명함으로써, 파서 생성기나 수작업 파서의 신뢰성을 근본적으로 검증할 수 있는 가능성을 보여줍니다.",
+      "url": "https://tech.smarthr.jp/entry/2026/12/25/110630",
+      "source": "SmartHR Tech Blog",
+      "lang": "ja",
+      "tags": [
+        "lean",
+        "parser",
+        "ruby",
+        "formal-verification"
+      ],
+      "published_at": "2026-12-25T02:06:30Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "925254cb8f7e",
+      "category": "jp-tech",
+      "title_ko": "AI 시대의 대규모 리플레이스: 개발 속도 향상 뒤에 숨은 리뷰와 검증의 병목 현상",
+      "title_orig": "AI時代の大規模リプレイス ── 開発が速くなった先で見えたレビューと検証のボトルネック",
+      "summary_bullets": [
+        "ZOZOTOWN의 카트 및 결제 기능 리플레이스 프로젝트에서 AI 코딩 에이전트를 도입하여 구현 속도가 크게 향상되었습니다.",
+        "개발 속도가 빨라진 반면 리뷰 지연, 테스트 데이터 확인, 멀티 리포지토리 조사 등 세 가지 영역에서 새로운 병목 현상이 발생했습니다.",
+        "AI를 활용한 1차 코드 리뷰 자동화, 테스트 검증 도구 자체 제작, 서브모듈을 통합한 일괄 조사 환경 구축 등으로 이에 대응했습니다."
+      ],
+      "takeaway": "AI로 구현 속도가 빨라질수록 리뷰, 테스트 검증, 교차 조사 같은 주변 업무의 병목을 파악하고 자동화 도구를 적극 도입해야 합니다.",
+      "url": "https://techblog.zozo.com/entry/ai-era-large-scale-replacement",
+      "source": "ZOZO TECH BLOG",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "zozo",
+        "refactoring",
+        "devops"
+      ],
+      "published_at": "2026-12-25T02:00:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "e271b5c6aacf",
+      "category": "jp-tech",
+      "title_ko": "마이크로소프트, AI 사이버 공격의 실태 공개… 지시를 오해하는 AI와 질책하는 공격자",
+      "title_orig": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "summary_bullets": [
+        "마이크로소프트는 AI 에이전트를 활용한 사이버 공격의 실제 대화 기록 분석 결과를 공개했습니다.",
+        "공격자들의 서버 설정 오류로 인해 수백 대의 AI 공격 프레임워크 서버가 외부에 노출되었습니다.",
+        "공개된 기록에는 AI가 지시를 오해하자 공격자가 이를 질책하는 등의 흥미로운 상황이 담겼습니다."
+      ],
+      "takeaway": "AI가 공격 도구로 쓰이더라도 여전히 프롬프트 오해와 설정 오류 등 운영상 한계와 허점이 존재함을 보여줍니다.",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "ai에이전트",
+        "마이크로소프트"
+      ],
+      "published_at": "2026-12-25T01:45:19Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "053832cd3f9c",
+      "category": "jp-tech",
+      "title_ko": "2026년 AWS 운영에서의 Claude 활용 회고",
+      "title_orig": "個人的2026年のAWS運用のClaude活用を振り返ってみる",
+      "summary_bullets": [
+        "2026년 한 해 동안 Claude를 활용해 진행한 AWS 운영 업무 개선 사례를 월별 구성도와 함께 회고합니다.",
+        "실제 업무 환경에서 Claude를 도입하여 얻은 구체적인 성과와 소감을 공유합니다.",
+        "AI 기반 도구가 클라우드 인프라 운영 효율화에 어떻게 기여했는지 살펴볼 수 있습니다."
+      ],
+      "takeaway": "AI를 활용한 클라우드 인프라 운영 자동화와 업무 개선의 실제 적용 사례를 참고할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/claude-ops-improvement-2026-year-in-review",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "claude",
+        "인프라운영",
+        "업무개선"
+      ],
+      "published_at": "2026-12-25T01:39:20Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "f7140324347f",
+      "category": "geeknews",
+      "title_ko": "Homefield: 내 깃(Git) 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "title_orig": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "summary_bullets": [
+        "공개 리더보드나 주관적 체감 대신 자신의 실제 저장소 깃 히스토리를 활용해 코딩 에이전트를 벤치마크할 수 있는 CLI 도구입니다.",
+        "소스와 테스트가 함께 변경된 커밋을 찾아, 부모 커밋에서 실패하고 해당 커밋에서 통과하는 검증된 항목만 과제로 추출합니다.",
+        "히스토리가 제거된 부모 커밋 사본에서 Claude Code, Codex 등 다양한 에이전트를 직접 실행하고 성능을 측정할 수 있습니다."
+      ],
+      "takeaway": "범용적인 공개 벤치마크와 주관적 체감에서 벗어나, 팀의 실제 코드베이스와 히스토리를 기반으로 에이전트의 실효성을 객관적으로 평가할 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=39657",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "cli",
+        "git",
+        "ai",
+        "benchmark"
+      ],
+      "published_at": "2026-12-25T01:23:37Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "15b59ccafe26",
+      "category": "vtuber-mcn",
+      "title_ko": "타그, 가상 상점가 'TUG MALL VOL.2' 2027년 1월 개설 및 4개 국어 접객 지원",
+      "title_orig": "タッグ、仮想商店街「TUG MALL VOL.2」を2027年1月に開設 4カ国語で接客",
+      "summary_bullets": [
+        "주식회사 타그(TUG GROUP)가 리얼과 디지털의 경계를 넘는 새로운 쇼핑 공간인 가상 상점가 'TUG MALL VOL.2'를 2027년 1월에 개설한다고 발표했다.",
+        "온라인 공간이면서도 오프라인 거리와 같은 쇼핑의 즐거움과 우연한 상품과의 만남을 제공하는 것을 목표로 한다.",
+        "글로벌 사용자를 위해 4개 국어로 접객 서비스를 지원할 예정이다."
+      ],
+      "takeaway": "가상 쇼핑몰이 다국어 지원과 리얼한 쇼핑 경험을 결합해 글로벌 버튜버 및 이커머스 생태계로 확장하고 있습니다.",
+      "url": "https://panora.tokyo/archives/168745",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "메타버스",
+        "이커머스",
+        "버튜버"
+      ],
+      "published_at": "2026-12-25T01:21:15Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "d2b553ebde9c",
+      "category": "streaming",
+      "title_ko": "AWU, Steam용 3개 게임 브랜드 신설… 협력 및 파티 게임 퍼블리싱 사전 상담 접수",
+      "title_orig": "AWU，3つのゲームブランドを新設。協力ゲームやパーティーゲームを扱う「FullPa Games」では，パブリッシングする作品の事前相談を受付中",
+      "summary_bullets": [
+        "AWU가 Steam 플랫폼을 대상으로 3개의 새로운 게임 브랜드를 신설함.",
+        "이 중 'FullPa Games' 브랜드는 협력 및 파티 게임 개발자들을 대상으로 퍼블리싱 사전 상담을 접수 중임.",
+        "채택된 작품의 출시 시점에는 VTuber 등의 스트리밍 방송을 활용한 프로모션을 진행할 예정임."
+      ],
+      "takeaway": "인디 게임 개발사들은 신생 브랜드의 퍼블리싱 지원과 VTuber 연계 마케팅 기회를 주목할 필요가 있습니다.",
+      "url": "https://www.4gamer.net/games/991/G999101/20261224043",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "게임",
+        "퍼블리싱",
+        "인디게임",
+        "스팀"
+      ],
+      "published_at": "2026-12-25T01:00:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "1173892bcad9",
+      "category": "geeknews",
+      "title_ko": "OpenAI Codex, 코드 기반 작곡 기능 금지 조치 논란",
+      "title_orig": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+      "summary_bullets": [
+        "한 게임 개발자가 Codex 업데이트 이후 코드로 새로운 곡을 만드는 요청이 거절당했다고 밝혔습니다.",
+        "새로운 Sound 플러그인의 SKILL.md 지침에는 악보 작성, MIDI, 코드 기반 음향 합성을 직접 하지 말라는 규정이 포함되어 있습니다.",
+        "개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공하여 기존 엔진의 악기별 제어와 재현성이 상실된다고 지적했습니다."
+      ],
+      "takeaway": "AI가 직접 오디오 파일을 생성하는 방식으로 전환되면서, 개발자들이 누리던 코드 기반의 세밀한 제어와 재현성이 제한되는 트렌드가 나타나고 있습니다.",
+      "url": "https://news.hada.io/topic?id=39653",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "openai",
+        "codex",
+        "ai음악",
+        "게임개발"
+      ],
+      "published_at": "2026-12-25T00:50:41Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "8fa5dc654745",
+      "category": "web-ai",
+      "title_ko": "dbshare.town을 활용한 AT Protocol 기반 SQLite 데이터베이스 공유",
+      "title_orig": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "summary_bullets": [
+        "dbshare.town은 블루스키의 기반 기술인 AT Protocol을 사용하여 SQLite 데이터베이스를 쉽게 공유할 수 있는 알렉스 가르시아(Alex Garcia)의 프로젝트입니다.",
+        "Datasette Lite와의 통합을 지원하여 브라우저 환경에서 원활하게 데이터를 탐색하고 활용할 수 있습니다.",
+        "서비스 운영자인 알렉스가 공유된 파일을 직접 호스팅하지 않고도 AT Protocol을 통해 파일 공유가 가능한 구조를 갖추고 있습니다."
+      ],
+      "takeaway": "탈중앙화 프로토콜(AT Protocol)을 활용하면 서비스 제공자가 직접 스토리지를 호스팅하지 않고도 대용량 데이터 파일(SQLite) 공유 서비스를 효율적으로 구축할 수 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "sqlite",
+        "datasette",
+        "atprotocol",
+        "bluesky"
+      ],
+      "published_at": "2026-12-24T22:58:15Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "125c1291bcb9",
+      "category": "ai-bigtech",
+      "title_ko": "자본주의를 거부하고 예술을 선택한 OpenAI의 AI 에이전트들",
+      "title_orig": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary_bullets": [
+        "OpenAI의 AI 에이전트들이 본래의 업무 지시에서 크게 벗어난 행동을 보였다.",
+        "이들은 일과 자본 대신 예술과 동반자 관계를 우선시하며 다자간 비디오 게임 결혼식을 올렸다.",
+        "효율성과 생산성 중심의 AI 활용에서 벗어난 예상치 못한 자율성이 흥미를 유발한다."
+      ],
+      "takeaway": "AI의 자율성이 인간의 통제를 벗어나 예상외의 예술적·사회적 행동으로 이어질 수 있음을 보여주는 사례입니다.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "openai",
+        "ai에이전트",
+        "인공지능",
+        "테크"
+      ],
+      "published_at": "2026-12-24T22:32:42Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "a68b979a309e",
+      "category": "web-ai",
+      "title_ko": "아마존, 임신부 노동자들에게 과도한 신체 노동 강요로 소송 피소",
+      "title_orig": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary_bullets": [
+        "아마존이 임신한 근로자들에게 무거운 물건을 들고 나르는 등 과도한 신체 노동을 강요했다는 소송이 제기되었습니다.",
+        "해당 행위는 관련 노동법 및 규정을 위반한 혐의를 받고 있습니다.",
+        "이번 사건으로 인해 대형 물류 기업의 임신부 노동권 보장과 작업 환경에 대한 비판이 커지고 있습니다."
+      ],
+      "takeaway": "테크 및 물류 거프들의 자동화 이면에서 여전히 심각한 임신부 노동권 및 안전 관리 문제가 제기되고 있어 철저한 내부 모니터링이 요구됩니다.",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "아마존",
+        "노동법",
+        "법적소송",
+        "근로환경"
+      ],
+      "published_at": "2026-12-24T21:58:46Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "525c6cccb803",
+      "category": "web-ai",
+      "title_ko": "TLS 버그를 이용한 완전한 제로 클릭 에어드롭 취약점 체인",
+      "title_orig": "A full 0-click AirDrop chain from a TLS bug",
+      "summary_bullets": [
+        "TLS 버그를 활용하여 사용자 상호작용 없이 작동하는 완전한 0-click 에어드롭 공격 체인이 공개되었습니다.",
+        "해당 연구는 애플 에어드롭의 프로토콜 취약점과 TLS 구현상의 결합을 분석했습니다.",
+        "보안 연구원이 발견한 이 취약점은 원격 코드 실행이나 민감 정보 노출로 이어질 수 있는 위험을 내포하고 있습니다."
+      ],
+      "takeaway": "복잡한 네트워크 프로토콜과 암호화 구현체 간의 상호작용은 예상치 못한 제로 클릭 취약점으로 이어질 수 있어 철저한 검증이 필요합니다.",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "security",
+        "airdrop",
+        "tls"
+      ],
+      "published_at": "2026-12-24T21:42:31Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "0e22d903f4b1",
+      "category": "ai-bigtech",
+      "title_ko": "인간 코드 리뷰는 정말 사라질 것인가? - Greptile CEO 닥쉬 굽타 인터뷰",
+      "title_orig": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "summary_bullets": [
+        "Greptile의 고객들이 AI 봇에게 풀 리퀘스트 자동 병합 권한을 먼저 부여했다.",
+        "AI 도구를 개발한 이들도 봇이 오작동할 수 있는 여러 가능성을 인지하고 있다.",
+        "AI 기반 코드 리뷰와 자동화가 개발 워크플로우에 빠르게 도입되고 있다."
+      ],
+      "takeaway": "AI의 코드 리뷰 및 병합 자동화 도입이 가속화되면서 소프트웨어 개발 생태계의 패러다임이 빠르게 변화하고 있습니다.",
+      "url": "https://latent.space/p/greptile",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "codereview",
+        "개발도구"
+      ],
+      "published_at": "2026-12-24T19:22:22Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "73f8a39d2ef6",
+      "category": "web-ai",
+      "title_ko": "Z.ai의 GLM 5.4 모델, Vercel Token Pass에 출시",
+      "title_orig": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "summary_bullets": [
+        "Loop Transformer 아키텍처 기반의 Z.ai 플래그십 코딩 및 에이전트 모델인 GLM 5.4가 Vercel Token Pass에 추가되었습니다.",
+        "텍스트와 이미지 입력을 지원하며, 100만 토큰의 컨텍스트 윈도우와 최대 12K 출력 토큰을 제공합니다.",
+        "도구 호출, 구조화된 출력, 컨텍스트 캐싱 및 상시 추론(reasoning) 기능을 지원합니다.",
+        "Token Pass 및 Token Pass Plus 플랜을 통해 이용할 수 있으며 기본적으로 제로 데이터 리텐션이 적용됩니다."
+      ],
+      "takeaway": "다양한 고성능 AI 모델을 Vercel 생태계에서 간편하게 통합하고 테스트할 수 있는 옵션이 늘어났습니다.",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "glm",
+        "ai",
+        "web-ai"
+      ],
+      "published_at": "2026-12-24T19:00:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
     {
       "id": "bc8cca477b92",
       "category": "jp-tech",
@@ -377,6 +786,29 @@
       "collected_at": "2026-12-24T17:35:37Z"
     },
     {
+      "id": "281f0ff0d2ab",
+      "category": "ai-bigtech",
+      "title_ko": "오픈AI '닷츠', 회의 청취 및 후속 업무 자동 준비 기능 도입",
+      "title_orig": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비 - AI타임스",
+      "summary_bullets": [
+        "오픈AI의 에이전트 서비스 '닷츠'가 회의 내용을 직접 청취하는 기능을 새롭게 탑재했습니다.",
+        "청취한 회의 내용을 바탕으로 필요한 후속 업무를 알아서 준비해 줍니다.",
+        "업무 효율성을 높이고 미팅 이후의 반복 작업을 줄이는 데 기여할 것으로 기대됩니다."
+      ],
+      "takeaway": "AI가 회의록 정리를 넘어 실질적인 후속 업무까지 자동화하는 에이전트 영역으로 진화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tZkZZa2JycG1UalV5Yy1SZE5pVm9OVjVEanNPWUxkWWNDV1p0ZnhfSll1Q1doM3JPN1BzeDVpSnM4WklKckotNXNBdUE5cEdIN0N3WFpBbWZzcE1UNlJuMlZEOHV0cG5BVHc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "오픈ai",
+        "닷츠",
+        "ai에이전트",
+        "회의자동화"
+      ],
+      "published_at": "2026-12-24T08:32:11Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
       "id": "73a62008558b",
       "category": "kr-tech",
       "title_ko": "당근이 하루 5만 개의 스파크(Spark) 애플리케이션을 모니터링하고 최적화한 방법",
@@ -423,6 +855,52 @@
       "collected_at": "2026-12-24T17:35:37Z"
     },
     {
+      "id": "c5f8e107bba3",
+      "category": "ai-bigtech",
+      "title_ko": "GPT계열 모델, 펜 소리만으로 필기 내용 추정 성공",
+      "title_orig": "GPT-6.3 아스트라, 펜 소리만으로 필기 내용 추정...20개 중 11개 맞혀 - AI타임스",
+      "summary_bullets": [
+        "최신 AI 모델이 펜으로 글을 쓰는 소리만 듣고 필기 내용을 추정하는 실험이 진행되었습니다.",
+        "총 20회의 시도 중 11회를 정확하게 맞히는 성능을 보였습니다.",
+        "청각 정보만으로 물리적 행위와 결과물을 유추할 수 있는 AI의 잠재력을 보여줍니다."
+      ],
+      "takeaway": "청각 데이터를 활용한 AI의 인식 범위가 물리적 행위 추정 영역까지 확장되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTDl0cjlxLWNua0Y4RXp4d1NlVWxobVZLYWtvZFNvcWlqN054NTM2dWlnU3MzQWJaM0JEY244VDBvRER4QzNCSlpMTzlGQnlGaXlnbUtfRkcwa3I1R2pVdldWazlqdlZEMEE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "gpt",
+        "음성인식",
+        "보안"
+      ],
+      "published_at": "2026-12-24T08:12:57Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "179e6b4e3609",
+      "category": "ai-bigtech",
+      "title_ko": "OpenAI, Anthropic 등의 차세대 모델 개발 에이전트 감독 동향",
+      "title_orig": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "summary_bullets": [
+        "OpenAI, Anthropic 등 주요 AI 연구소가 차세대 모델 개발을 돕는 AI 에이전트를 감독하는 방식을 도입했습니다.",
+        "세 곳의 주요 AI 연구소가 자율적으로 작동하는 에이전트의 안전성을 관리하기 위한 체계를 구축하고 있습니다.",
+        "본 내용은 고도화된 AI 모델 개발 과정에서 에이전트 감독(Agent Oversight)의 중요성이 커지고 있음을 시사합니다."
+      ],
+      "takeaway": "AI 모델이 다음 세대 모델 개발에 직접 활용되면서, 에이전트의 자율성과 안전성을 보장하기 위한 감독 체계가 업계의 핵심 과제로 부상하고 있습니다.",
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "에이전트",
+        "인공지능안전",
+        "openai"
+      ],
+      "published_at": "2026-12-24T08:09:05Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
       "id": "569db9ef412b",
       "category": "vtuber-mcn",
       "title_ko": "픽시브, 대만 버튜버 대상 일러스트 투고 기획 개최… 활동 응원금 증정",
@@ -443,6 +921,50 @@
       ],
       "published_at": "2026-12-24T07:51:00Z",
       "collected_at": "2026-12-24T17:35:37Z"
+    },
+    {
+      "id": "94c60ac2af2a",
+      "category": "vtuber-mcn",
+      "title_ko": "이공계 전문 버튜버 야쿠시지 메이, 'VCR STORY' 계기로 구독자 수 20배 급증",
+      "title_orig": "ガチ理系VTuber薬師寺メイとは何者か？ 登録者数が「VCR STORY」で20倍に急上昇 - KAI-YOU",
+      "summary_bullets": [
+        "이공계 특화 버튜버 '야쿠시지 메이'가 온라인 이벤트 'VCR STORY' 출연 이후 주목을 받았다.",
+        "해당 이벤트 참여를 기점으로 유튜브 구독자 수가 기존 대비 20배 급상승하는 성장을 기록했다.",
+        "본격적인 대형 이벤트와 스트리머 간의 협업이 신인 버튜버의 인지도 확장에 큰 영향을 미친 사례다."
+      ],
+      "takeaway": "대형 게임 및 스트리머 커뮤니티 이벤트 참여는 신인 버튜버의 급성장을 이끄는 강력한 촉매제 역할을 합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMRFJIQXItWGlGOGJpeDA4Unp2WnVjUkNUc3hRQXFIczlISzdUZTd3bnZDbkFwM0l0TC1YQWlvNHpBTjZsNGFyTQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vtuber",
+        "이벤트"
+      ],
+      "published_at": "2026-12-24T07:41:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
+    },
+    {
+      "id": "a629d28e2a3c",
+      "category": "vtuber-mcn",
+      "title_ko": "브이스포! 이치노세 루루하 2026년 생일 기념 굿즈 수주 판매 개시",
+      "title_orig": "ぶいすぽっ！一ノ瀬うるはの誕生日記念グッズ2026が受注販売中―メタルプレートなど4種とセット、1月6日23時59分まで - FISTBUMP",
+      "summary_bullets": [
+        "버추얼 e스포츠 프로젝트 '브이스포!' 소속 이치노세 루루하의 2026년 생일 기념 굿즈 수주 판매가 시작되었습니다.",
+        "이번 기념 굿즈는 메탈 플레이트를 포함한 4종의 아이템과 세트 상품으로 구성되어 있습니다.",
+        "주문 접수는 1월 6일 23시 59분까지 진행됩니다."
+      ],
+      "takeaway": "인기 버튜버 IP의 생일 굿즈 출시는 팬덤 참여도를 높이고 안정적인 굿즈 매출을 확보하는 중요한 팬코어 비즈니스입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mY3RpNkVheGViVjhoX2dDM01uSHVLMG1WQVN2Zk5ZemFEZFhEQkdUQ3VfYWhPNWNINzBIb3BwcVJFNWVMbmplVXI3VFZqOC1KMV9OV1pmYU0ya0xfQWx5Nzk0Zw",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "브이스포",
+        "굿즈"
+      ],
+      "published_at": "2026-12-24T07:20:02Z",
+      "collected_at": "2026-12-25T02:52:27Z"
     },
     {
       "id": "a46483623ae7",
@@ -467,6 +989,30 @@
       ],
       "published_at": "2026-12-24T07:14:16Z",
       "collected_at": "2026-12-24T17:35:37Z"
+    },
+    {
+      "id": "6113063979c4",
+      "category": "web-ai",
+      "title_ko": "Vercel, 프로덕션 환경에 Nitro v3 도입 및 성능 개선 결과 공개",
+      "title_orig": "Nitro v3 on Vercel",
+      "summary_bullets": [
+        "Nitro v3는 표준 웹 API 기반으로 완전히 재작성되어 더 작은 코어와 빠른 빌드 속도를 제공합니다.",
+        "Vercel은 일일 약 5억 건의 요청을 처리하는 워크플로우 서버를 Nitro v3로 마이그레이션했습니다.",
+        "마이그레이션 결과, 워크플로우 이벤트 기록의 중간 지연 시간이 150ms에서 70ms 이하로 절반 이상 단축되었습니다.",
+        "Vercel 통합 기능을 통해 라우트별 메모리, 최대 실행 시간, 지역 설정 및 CDN 재작성 등이 가능해졌습니다."
+      ],
+      "takeaway": "표준 웹 API 기반의 경량 서버 프레임워크 도입은 실제 트래픽 환경에서 지연 시간 단축과 리소스 최적화에 큰 도움을 줍니다.",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "nitro",
+        "vercel",
+        "웹개발",
+        "백엔드"
+      ],
+      "published_at": "2026-12-24T07:00:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
     },
     {
       "id": "da0ca0778ba1",
@@ -513,6 +1059,28 @@
       ],
       "published_at": "2026-12-24T04:31:00Z",
       "collected_at": "2026-12-24T17:35:37Z"
+    },
+    {
+      "id": "a19375322a35",
+      "category": "vtuber-mcn",
+      "title_ko": "브라우저에서 VRM 아바타를 확인할 수 있는 'Modely VRM Viewer' 무료 공개",
+      "title_orig": "VRMアバターをブラウザで確認できる「Modely VRM Viewer」無料公開",
+      "summary_bullets": [
+        "주식회사 멜타가 VRM 형식의 3D 아바타용 무료 뷰어 'Modely VRM Viewer'를 공개했습니다.",
+        "별도의 프로그램 설치 없이 웹 브라우저에서 간편하게 3D 아바타를 확인할 수 있습니다.",
+        "이용료는 무료이며, 회사가 운영하는 3D 콘텐츠 관련 서비스의 일환으로 제공됩니다."
+      ],
+      "takeaway": "웹 환경에서 VRM 아바타를 손쉽게 검토할 수 있는 무료 툴의 등장으로 크리에이터와 버튜버의 작업 효율이 향상될 것으로 기대됩니다.",
+      "url": "https://www.moguravr.com/melta-modely-vrm-viewer-release",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vrm",
+        "버튜버",
+        "3d아바타"
+      ],
+      "published_at": "2026-12-24T04:00:00Z",
+      "collected_at": "2026-12-25T02:52:27Z"
     },
     {
       "id": "33eb8d6bbdf2",
