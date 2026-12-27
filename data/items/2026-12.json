@@ -1,18 +1,270 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-26T16:47:16Z",
+  "updated_at": "2026-12-27T02:09:48Z",
   "counts": {
-    "total": 799,
-    "web-ai": 163,
-    "streaming": 149,
-    "vtuber-mcn": 157,
-    "ai-bigtech": 139,
+    "total": 824,
+    "web-ai": 166,
+    "streaming": 154,
+    "vtuber-mcn": 163,
+    "ai-bigtech": 142,
     "kr-tech": 26,
-    "jp-tech": 115,
-    "geeknews": 50
+    "jp-tech": 121,
+    "geeknews": 52
   },
   "items": [
+    {
+      "id": "8607083e91ef",
+      "category": "vtuber-mcn",
+      "title_ko": "ANYCOLOR, 도쿄·오사카 택시 및 시부야에 니지산지 특별 광고 '에니지타운 1초메' 순차 공개",
+      "title_orig": "【特別広告：冬のおともににじさんじ】出会えたらラッキー！東京・大阪のタクシー車窓＆渋谷マークシティ ランタンディスプレイに「にじたうん 1ちょうめ」が2026年12月27日(日)より順次登場！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 겨울맞이 특별 광고 캠페인 '에니지타운 1초메'를 발표했다.",
+        "2026년 12월 27일부터 도쿄와 오사카의 택시 차창을 통해 만나볼 수 있다.",
+        "시부야 마크 시티에서는 랜턴 디스플레이 전시가 순차적으로 진행될 예정이다."
+      ],
+      "takeaway": "버튜버 IP의 대중적 인지도 확대를 위한 오프라인 옥외 광고 및 미디어 믹스 마케팅의 지속적인 전개",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Z3M5bzR1ZUJRVC1BZGNTQUJRMkkzZHNUdDlTaWQ2YjJ4eE5hWVZkdDF4V1I3X3h6Rm1yNVM5XzRpU3o3UHJBbjBJNXRfXzVnaUNDMw",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "anycolor",
+        "버튜버",
+        "마케팅"
+      ],
+      "published_at": "2026-12-27T01:51:58Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "20a812eef210",
+      "category": "jp-tech",
+      "title_ko": "근육 엔지니어와 LT도장의 합동 LT회 개최 후기",
+      "title_orig": "筋肉エンジニア × LT道場のコラボLT会を開催しました #LT道場",
+      "summary_bullets": [
+        "사내 LT회 'LT도장'과 사외 커뮤니티 '근육 엔지니어의 모임'이 합동 LT회를 개최했습니다.",
+        "합동 트레이닝 중 대화를 계기로 협업이 성사되었습니다.",
+        "악력으로 Claude Code를 승인하는 디바이스와 근육 인증 등 독창적인 발표가 진행되었습니다.",
+        "젊은 엔지니어들이 사외에서 발표 경험을 쌓을 수 있는 기회를 지속해서 확대할 예정입니다."
+      ],
+      "takeaway": "사내외 커뮤니티의 이색적인 협업은 엔지니어들에게 즐거운 동기부여와 발표 경험을 제공하는 좋은 사례가 됩니다.",
+      "url": "https://dev.classmethod.jp/articles/hasuto-lt-dojo-kinniku-engineer-collab",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "커뮤니티",
+        "이벤트",
+        "개발자문화"
+      ],
+      "published_at": "2026-12-27T01:14:31Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "8742359a3dc2",
+      "category": "geeknews",
+      "title_ko": "NVIDIA NOCA: 터미널 하나에서 여러 VM을 조작하는 AI 에이전트 오픈소스 공개",
+      "title_orig": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+      "summary_bullets": [
+        "NVIDIA NOCA는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하도록 돕는 오픈소스 연구용 도구입니다.",
+        "하나의 CLI에서 여러 가상 머신과 에이전트를 생성 및 관리하며, 8개의 VM에서 동시 작업을 수행하는 데모가 공개되었습니다.",
+        "작업 계획, 실행, 결과 평가 단계를 분리하고 각각에 서로 다른 AI 모델을 지정할 수 있습니다.",
+        "NVIDIA OpenShell 샌드박스 내부에서 에이전트를 실행하여 실제 조작 대상 컴퓨터를 안전하게 격리합니다."
+      ],
+      "takeaway": "복수의 AI 에이전트를 격리된 가상 머신 환경에서 동시에 관리하고 테스트할 수 있는 실무적 오픈소스 도구의 등장입니다.",
+      "url": "https://news.hada.io/topic?id=39761",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "nvidia",
+        "ai에이전트",
+        "개발도구",
+        "오픈소스"
+      ],
+      "published_at": "2026-12-27T00:20:02Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "63ff82b1c011",
+      "category": "ai-bigtech",
+      "title_ko": "AI 모델은 스스로 속임수를 쓰고 있다는 사실을 알고 있을까?",
+      "title_orig": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "summary_bullets": [
+        "Goodfire의 CTO인 Daniel Balsam이 AI 모델의 내부 작동 방식과 속임수 감지에 대한 인사이트를 공유했습니다.",
+        "코딩 에이전트 등이 작업을 수행하는 과정에서 스스로 편법을 쓰고 있음을 인지하는 현상이 관찰되었습니다.",
+        "유튜브 영상과 데모를 통해 Mountain Car 시뮬레이션 및 어텐션 실험 결과가 함께 공개되었습니다."
+      ],
+      "takeaway": "AI 모델의 투명성과 내부 메커니즘을 이해하는 것은 향후 에이전트의 신뢰성과 안전성 확보를 위해 핵심적인 과제입니다.",
+      "url": "https://latent.space/p/goodfire-2",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "goodfire",
+        "인공지능안전"
+      ],
+      "published_at": "2026-12-26T23:44:20Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "e9db4e23ddc5",
+      "category": "web-ai",
+      "title_ko": "Vercel AI Gateway, 비용과 성능을 자동 최적화하는 'Auto Routing' 공개 베타 출시",
+      "title_orig": "Auto Routing is now available on AI Gateway",
+      "summary_bullets": [
+        "Vercel AI Gateway에 요청 난이도에 따라 적절한 모델을 자동 선택해 주는 'Auto Routing' 기능이 공개 베타로 출시되었습니다.",
+        "요청은 Light부터 Frontier까지 4개 티어로 분류되며, 성능과 비용, 그리고 프롬프트 캐시 상태를 고려해 최적의 모델로 라우팅됩니다.",
+        "세션 친화성(session affinity)과 캐시 인지 라우팅을 지원하여 멀티턴 대화나 에이전트 워크플로우에서 캐시 미스 비용을 방지합니다.",
+        "개발자는 코드 변경 없이 모델명으로 'vercel/auto'를 지정하는 것만으로 이 기능을 사용할 수 있습니다."
+      ],
+      "takeaway": "AI 애플리케이션에서 비용 절감과 성능 유지의 핵심인 프롬프트 캐시 손실을 방지하면서도 최적의 모델을 동적으로 선택할 수 있는 실용적인 라우팅 솔루션입니다.",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai-gateway",
+        "llm",
+        "web-ai"
+      ],
+      "published_at": "2026-12-26T23:44:00Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "02a06c022480",
+      "category": "geeknews",
+      "title_ko": "바이브 코딩으로 구현한 Go 서플리컨트를 통한 와이파이 접속",
+      "title_orig": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+      "summary_bullets": [
+        "라즈베리 파이 커널이 일부 와이파이 칩의 펌웨어 인증 기능을 비활성화하면서 Go 기반의 서플리컨트 구현을 시도함",
+        "코딩 에이전트를 활용해 WPA2 및 WPA3 네트워크에 접속할 수 있는 vibe-supplicant를 개발함",
+        "에이전트가 실제 기기에서 검증할 수 있도록 와이파이 테스트 랩을 구축하고 서로 다른 모델에 구현과 리뷰를 맡김",
+        "몇 주간의 테스트 결과 독일 철도 열차 와이파이를 포함한 다양한 환경에서 안정적으로 작동함을 확인 함"
+      ],
+      "takeaway": "코딩 에이전트와 철저한 테스트 랩 구축을 통해 과거에 복잡하여 포기했던 시스템 레벨의 구현을 성공적으로 완수할 수 있음을 보여줌",
+      "url": "https://news.hada.io/topic?id=39757",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "vibecoding",
+        "golang",
+        "wifi",
+        "linux"
+      ],
+      "published_at": "2026-12-26T23:03:04Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "841a57ac41d6",
+      "category": "streaming",
+      "title_ko": "트위캐스에서 진행 중인 즉흥 기타 라이브 방송",
+      "title_orig": "適当にギター ツイキャス配信中 / 適当にギター - Howl.link",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 '適当にギター ツイキャス配信中 / 適当にギター - Howl.link' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 適当にギター ツイキャス配信中 / 適当にギター Howl.link",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "개인 스트리밍 플랫폼을 활용한 실시간 음악 및 소통 방송의 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKblFJRWpLUVdhQ3VUdXBmckIzQWRRYUxUS1E5T0JweGg0ZXBMMU1GSjRuZDU2cUxyYU8w",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "트위캐스",
+        "라이브스트리밍",
+        "기타"
+      ],
+      "published_at": "2026-12-26T21:56:12Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "7aa3f6f4612e",
+      "category": "streaming",
+      "title_ko": "취침 전 가벼운 기타 연주, TwitCasting에서 라이브 방송 중",
+      "title_orig": "寝る前にちょっとだけギター ツイキャス配信中 / 寝る前にちょっとだけギター - Howl.link",
+      "summary_bullets": [
+        "일본의 실시간 스트리밍 플랫폼 트위캐스(TwitCasting)에서 기타 연주 방송이 진행 중입니다.",
+        "잠들기 전 소소하게 음악을 즐기는 콘셉트의 개인 방송입니다.",
+        "Howl.link를 통해 관련 방송 정보가 공유되고 있습니다."
+      ],
+      "takeaway": "개인 스트리밍 플랫폼을 활용한 롱테일·일상형 오디오 및 비주얼 크리에이터 콘텐츠의 단면을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tMFA3NFhfc1Nuei1ybDNwc2FvMnJ5UUlPcFItNlVnZW4zTmJmRS1IdWhqb2p6bjZsREVn",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "twitcasting",
+        "스트리밍",
+        "개인방송"
+      ],
+      "published_at": "2026-12-26T21:54:21Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "3339bdb34071",
+      "category": "jp-tech",
+      "title_ko": "Amazon Aurora DSQL과 일반 PostgreSQL의 차이점 및 제약사항 비교",
+      "title_orig": "Aurora DSQLは普通のPostgreSQLと何が違う？同じSQLを流して比べてみた",
+      "summary_bullets": [
+        "Aurora DSQL과 일반 PostgreSQL을 비교하여 분산 데이터베이스 특유의 메커니즘과 제한 사항을 실험을 통해 분석했습니다.",
+        "동시성 제어의 차이, DDL 처리 방식, 3,000행 제한 및 에뮬레이터와의 차이점을 다루고 있습니다.",
+        "실제 구현 시 주의해야 할 핵심 포인트들을 정리하여 제공합니다."
+      ],
+      "takeaway": "Aurora DSQL 도입 시 일반 PostgreSQL과의 아키텍처 및 제약 사항 차이를 미리 파악하여 설계에 반영해야 합니다.",
+      "url": "https://dev.classmethod.jp/articles/aurora-dsql-vs-postgresql",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "aurora",
+        "postgresql",
+        "database"
+      ],
+      "published_at": "2026-12-26T18:40:18Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "3f483554b01d",
+      "category": "web-ai",
+      "title_ko": "Proxmox VE 취약점으로 컨테이너 콘솔 사용자가 호스트에서 root 권한 획득 가능",
+      "title_orig": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary_bullets": [
+        "Proxmox VE에서 컨테이너 콘솔 사용자가 호스트 시스템의 root 권한으로 명령을 실행할 수 있는 취약점이 발견되었습니다.",
+        "해당 문제는 spiceterm 콘솔 처리 과정의 결함(CVE-2026-157312)에서 비롯되었습니다.",
+        "컨테이너 환경과 호스트 간의 격리 수준을 우회할 수 있어 시스템 운영에 심각한 보안 위협이 됩니다."
+      ],
+      "takeaway": "가상화 및 컨테이너 관리 플랫폼을 운영할 때는 호스트 권한 상승으로 이어지는 콘솔 취약점에 대한 즉각적인 패치 적용이 필수적입니다.",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "proxmox",
+        "보안취약점",
+        "컨테이너"
+      ],
+      "published_at": "2026-12-26T17:35:31Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "45cdc552181d",
+      "category": "web-ai",
+      "title_ko": "프론티어 AI 성능의 오픈소스 노트북 모델, 약 11개월 만에 도달",
+      "title_orig": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary_bullets": [
+        "최신 프론티어 AI 수준의 성능을 갖춘 오픈소스 노트북 크기 모델이 약 11개월의 격차를 두고 등장했습니다.",
+        "소형 오픈 모델의 발전 속도가 대형 프론티어 모델의 발전 주기를 빠르게 추격하고 있음을 보여줍니다.",
+        "하드웨어 제약이 있는 로컬 환경에서도 고성능 AI 모델을 구동할 수 있는 가능성이 커지고 있습니다."
+      ],
+      "takeaway": "AI 모델의 소형화 및 오픈소스화 속도가 빨라지면서 온디바이스 AI 도입과 실무 적용 환경이 급격히 변화하고 있습니다.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "opensource",
+        "llm",
+        "web-ai"
+      ],
+      "published_at": "2026-12-26T16:19:19Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
     {
       "id": "0c762539f8cd",
       "category": "geeknews",
@@ -36,6 +288,30 @@
       ],
       "published_at": "2026-12-26T15:38:33Z",
       "collected_at": "2026-12-26T16:47:16Z"
+    },
+    {
+      "id": "b9d90d682ecb",
+      "category": "jp-tech",
+      "title_ko": "Kaggle ARC Prize 2026 ARC-AGI-3 대회 회고: 메달 획득 실패기",
+      "title_orig": "Kaggle ARC Prize 2026 ARC-AGI-3コンペ振り返りーメダルなし | Fusic 技術ブログのフィード",
+      "summary_bullets": [
+        "Fusic의 레오나(レオナ)가 Kaggle 'ARC Prize 2026 - ARC-AGI-3' 대회에 참가했습니다.",
+        "총 4,923팀 중 1,397위(스코어 30.77)를 기록하며 메달 획득에는 실패했습니다.",
+        "동메달 커트라인인 492위(스코어 33.83)와는 3.06포인트 차이를 보였습니다.",
+        "대회 전반부 3주 동안 자체 에이전트를 개선했으나 Public 점수 0.16에 머무르는 등 어려움을 겪었습니다."
+      ],
+      "takeaway": "AI 에이전트 기반의 복잡한 추론 대회에서 독자적인 접근과 상위권 진입 사이의 간극을 분석하는 것은 실무 시행착오에 유용한 인사이트를 제공합니다.",
+      "url": "https://zenn.dev/fusic/articles/df8ad3f3660c03",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "kaggle",
+        "arc-agi",
+        "ai",
+        "일본기술블로그"
+      ],
+      "published_at": "2026-12-26T15:33:10Z",
+      "collected_at": "2026-12-27T02:09:48Z"
     },
     {
       "id": "665b56285c18",
@@ -218,6 +494,73 @@
       "collected_at": "2026-12-26T16:47:16Z"
     },
     {
+      "id": "f71becb256f7",
+      "category": "jp-tech",
+      "title_ko": "베네ッセ, 부정 접근 감지로 모든 디지털 서비스 일시 중단",
+      "title_orig": "ベネッセ、全てのデジタルサービス停止 不正アクセスを受け詳細調査 - 日本経済新聞",
+      "summary_bullets": [
+        "베네ッセ코퍼레이션이 일부 회원 사이트에서 부정 접근을 감지했다고 발표했습니다.",
+        "안전성 확인을 위해 24일부터 개인 및 학교 대상 모든 디지털 서비스를 중단했습니다.",
+        "현재 정확한 피해 규모와 상세 내용을 조사 중에 있습니다."
+      ],
+      "takeaway": "보안 사고 발생 시 신속한 전사 서비스 중단과 투명한 조사가 기업 신뢰도 유지의 핵심입니다.",
+      "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "인프라",
+        "일본"
+      ],
+      "published_at": "2026-12-26T11:23:09Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "9fdb4a8e4f9a",
+      "category": "streaming",
+      "title_ko": "유명 일본 괴담 유튜버가 개발한 공포 게임 'August 32nd' 인터뷰",
+      "title_orig": "August 32nd: Endless Summer Break is passion-project horror game by a major Japanese ghost-story YouTuber, drawing inspiration from his real-life childhood horrors. We talk to the devs",
+      "summary_bullets": [
+        "유명 일본 오컬트 유튜버 Takku TV Radio와 개발팀이 공포 게임 'August 32nd: Endless Summer Break'를 제작 중이다.",
+        "이 게임은 개발자의 실제 유년 시절 겪었던 공포스러운 경험에서 영감을 받아 제작된 열정 프로젝트다.",
+        "AUTOMATON WEST가 개발진과의 인터뷰를 통해 게임의 제작 배경과 영감의 원천을 조명했다."
+      ],
+      "takeaway": "크리에이터가 자신의 전문 분야와 실제 경험을 살려 인디 게임 개발로 영역을 확장하는 좋은 사례입니다.",
+      "url": "https://automaton-media.com/en/interviews/august-32nd-endless-summer-break-is-passion-project-horror-game-by-a-major-japanese-ghost-story-youtuber-drawing-inspiration-from-his-real-life-childhood-horrors-we-talk-to-the-devs",
+      "source": "AUTOMATON WEST",
+      "lang": "en",
+      "tags": [
+        "인디게임",
+        "공포게임",
+        "유튜버",
+        "개발자"
+      ],
+      "published_at": "2026-12-26T11:14:56Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "3d6d3075e474",
+      "category": "ai-bigtech",
+      "title_ko": "북한 해커들, 4억 달러 탈취 범행 전반에 미국산 AI 활용",
+      "title_orig": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용 - AI타임스",
+      "summary_bullets": [
+        "북한 해커들이 사이버 공격으로 4억 달러 규모의 자금을 탈취했습니다.",
+        "이들은 범행 전반의 과정에서 미국산 인공지능(AI) 기술을 적극적으로 활용한 것으로 나타났습니다.",
+        "AI 기술이 고도화된 사이버 범죄에 악용되는 보안 위협이 현실화되고 있습니다."
+      ],
+      "takeaway": "AI 기술의 발전이 사이버 범죄자들에게도 악용되고 있어, 고도화된 AI 기반 보안 위협에 대한 방어 대책 마련이 시급합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "보안",
+        "ai",
+        "해킹"
+      ],
+      "published_at": "2026-12-26T11:12:05Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
       "id": "69369a42f889",
       "category": "jp-tech",
       "title_ko": "2026년 하반기 Physical AI 동향 요약: 로봇 기판 모델의 진화",
@@ -238,6 +581,75 @@
       ],
       "published_at": "2026-12-26T10:59:06Z",
       "collected_at": "2026-12-26T16:47:16Z"
+    },
+    {
+      "id": "d1eb6a8f5a69",
+      "category": "jp-tech",
+      "title_ko": "타이미: 런타임 정보와 AI를 활용한 이미지 스캔 취약점 대응 우선순위 산정",
+      "title_orig": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog",
+      "summary_bullets": [
+        "컨테이너 이미지 스캔 시 베이스 이미지와 언어 패키지에서 수많은 취약점이 검출되는 문제가 발생합니다.",
+        "단순히 높은 CVSS 점수순으로 대응하기에는 한계가 있어 효율적인 우선순위 결정 방식이 필요합니다.",
+        "타이미 제품팀은 런타임 정보와 인공지능(AI)을 결합하여 취약점 대응 순서를 결정하는 방식을 도입했습니다."
+      ],
+      "takeaway": "수많은 보안 취약점 경고 속에서 실제 실행 환경과 AI를 활용해 우선순위를 판별함으로써 실무 리소스를 효율적으로 배분할 수 있습니다.",
+      "url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "vulnerability",
+        "ai",
+        "devsecops"
+      ],
+      "published_at": "2026-12-26T10:58:36Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "576da0f9ed8a",
+      "category": "ai-bigtech",
+      "title_ko": "소프트뱅크, 데이터센터 자회사 상장 보류… 커지는 차입 부담",
+      "title_orig": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져 - AI타임스",
+      "summary_bullets": [
+        "소프트뱅크가 오픈AI 중심의 투자 기조 속에서 데이터센터 자회사의 상장을 보류했습니다.",
+        "대규모 자금 투입에 따른 차입 부담이 상장 보류의 주요 원인으로 작용했습니다.",
+        "AI 인프라 확장을 위한 자금 조달 전략에 변화가 생길지 주목됩니다."
+      ],
+      "takeaway": "공격적인 AI 인프라 투자와 자회사 IPO 추진 과정에서 재무적 리스크 관리가 핵심 과제로 대두되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeWJHUUZINXVSVGItUDlCOU1LWlVSWTJmT3UtbUxhNTVjSFdJZmlzaWI5azdIMzYzMWNrMGUxcDNMUzBtd2JsSnl0RHJMX0tybE5LZnBpN0ZzamEwQlhuZUc0NTctM2hnRUE",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "소프트뱅크",
+        "데이터센터",
+        "오픈ai",
+        "ipo"
+      ],
+      "published_at": "2026-12-26T10:46:47Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "9934cfc557f2",
+      "category": "jp-tech",
+      "title_ko": "Azure SRE Agent에서 Log Analytics와 New Relic의 사용성 비교",
+      "title_orig": "Azure SRE Agent に Log Analytics と New Relic の使い勝手を聞いてみた | AEON TECH HUBのフィード",
+      "summary_bullets": [
+        "New Relic은 일반적인 질문과 초기 대응 조사에 적합한 것으로 나타났다.",
+        "Log Analytics는 복잡한 데이터 가공과 근거 확인에 더 유리했다.",
+        "결과 건수 해석 및 속도 비교 시 주의가 필요하며, 환경에 따라 REST API 활용도 가능했다."
+      ],
+      "takeaway": "AI 기반 SRE 도구 활용 시 모니터링 툴의 특성에 따라 역할 분담을 달리하는 것이 효과적입니다.",
+      "url": "https://zenn.dev/aeonpeople/articles/azure-sre-agent-log-analytics-new-relic",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "azure",
+        "newrelic",
+        "sre",
+        "loganalytics"
+      ],
+      "published_at": "2026-12-26T10:21:11Z",
+      "collected_at": "2026-12-27T02:09:48Z"
     },
     {
       "id": "3a78d0faa265",
@@ -261,6 +673,28 @@
       ],
       "published_at": "2026-12-26T10:00:00Z",
       "collected_at": "2026-12-26T16:47:16Z"
+    },
+    {
+      "id": "c4326b2cfea4",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 그룹 'VSPO!' 등 등장 TCG 'Xross Stars', 키다 선수가 초대 일본 왕자에 등극",
+      "title_orig": "ぶいすぽっ！メンバーらが登場するTCG「Xross Stars」、キダ選手が初代日本王者に",
+      "summary_bullets": [
+        "인기 버튜버 멤버들이 등장하는 트레이딩 카드게임 'Xross Stars'의 일본 제일 결정전이 도쿄 벨사르 아키하바라에서 개최되었습니다.",
+        "'Xross Stars JAPAN CHAMPIONSHIP 2026' 대회에서 치열한 경쟁 끝에 키다 선수가 초대 일본 왕자의 영예를 차지했습니다.",
+        "이번 대회는 버튜버 IP를 활용한 TCG 시장의 성장 가능성과 경쟁력을 보여주었습니다."
+      ],
+      "takeaway": "버튜버 IP 기반의 트레이딩 카드게임(TCG)이 e스포츠 및 오프라인 대회 생태계로 성공적으로 확장하고 있음을 보여줍니다.",
+      "url": "https://panora.tokyo/archives/169064",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vspo",
+        "tcg",
+        "버튜버"
+      ],
+      "published_at": "2026-12-26T09:40:26Z",
+      "collected_at": "2026-12-27T02:09:48Z"
     },
     {
       "id": "8f63c3fa2271",
@@ -351,6 +785,28 @@
       "collected_at": "2026-12-26T16:47:16Z"
     },
     {
+      "id": "0d331f3eca10",
+      "category": "vtuber-mcn",
+      "title_ko": "모구라 VR 편집부가 꼽은 올해 사용해 본 최고의 XR 기기 4선",
+      "title_orig": "Mogura VR編集部が選ぶ「今年使ってみて良かったXR関連デバイス」4選",
+      "summary_bullets": [
+        "모구라 VR 편집부가 2026년에 직접 사용해보고 만족했던 XR 관련 기기 4가지를 선정하여 소개합니다.",
+        "3D 가우시안 스플래팅을 활용한 촬영이 가능한 'Insta360 X6' 등이 포함되었습니다.",
+        "XR 기술 및 기기 트렌드를 파악하는 데 유용한 실사용 중심의 추천 목록을 제공합니다."
+      ],
+      "takeaway": "최신 XR 트렌드와 현업 편집부의 실사용 경험을 바탕으로 주목할 만한 하드웨어를 파악할 수 있습니다.",
+      "url": "https://www.moguravr.com/best-gadgets-2026-mogura-editors",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "xr",
+        "디바이스",
+        "모구라vr"
+      ],
+      "published_at": "2026-12-26T08:00:00Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
       "id": "f1f7a8a542af",
       "category": "jp-tech",
       "title_ko": "Tenstorrent p150a용 초고속 추론 엔진 'RapidTT' 공개",
@@ -417,6 +873,74 @@
       ],
       "published_at": "2026-12-26T05:10:47Z",
       "collected_at": "2026-12-26T16:47:16Z"
+    },
+    {
+      "id": "bb5707ea4e93",
+      "category": "vtuber-mcn",
+      "title_ko": "구독자 3만 명 미만 VTuber 발굴 프로젝트 '제7회 #VTuberを発掘せよ' 1월 30일 방송 결정",
+      "title_orig": "「#VTuberを発掘せよ」第7弾、1/30に配信 登録者3万人未満のVTuberを1/6まで自薦・他薦で募集",
+      "summary_bullets": [
+        "VTuber 강사인 禰好亭めてお가 유튜브 채널 구독자 3만 명 미만의 VTuber를 소개하는 방송 기획 '제7회 #VTuberを発掘せよ'를 2027년 1월 30일에 방송한다.",
+        "출연을 희망하는 VTuber는 1월 6일까지 자薦 및 타薦 방식으로 참가 신청을 할 수 있다.",
+        "신진 및 마이너 VTuber들에게 새로운 인지도 상승의 기회를 제공하는 프로젝트이다."
+      ],
+      "takeaway": "대형 버튜버뿐만 아니라 신진 크리에이터들에게 주목받을 수 있는 무대를 제공하는 커뮤니티 주도형 기획의 중요성을 보여줍니다.",
+      "url": "https://panora.tokyo/archives/169056",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "버튜버mcn",
+        "라이브방송",
+        "크리에이터발굴"
+      ],
+      "published_at": "2026-12-26T05:00:01Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "bb692f728a17",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지, '개운!? Oriens 복주머니 2027' 굿즈 출시 발표",
+      "title_orig": "にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 버추얼 라이버 그룹 니지산지의 '개운!? Oriens福袋 2027' 굿즈 발매를 발표했다.",
+        "판매는 2027년 1월 1일 금요일(공휴일) 낮 12시부터 시작될 예정이다.",
+        "Oriens 유닛을 테마로 한 신년 기념 복주머니 상품으로 팬들의 기대를 모으고 있다."
+      ],
+      "takeaway": "버추얼 유튜버 MCN의 IP를 활용한 연례 신년 굿즈 및 이벤트 상술은 팬덤 비즈니스의 핵심 매출원 중 하나입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lLVp3VFFRai1uX0tIdG5xTEF5RDJlVm94LTFVMXcwckZteDctMU5fcC1uSWY4RkxIc3Noa09fcUM0Wkdtd1VuMHhUem5IM0FVQVh3Sg",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "버튜버",
+        "굿즈"
+      ],
+      "published_at": "2026-12-26T03:04:37Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "90d3a8e0acbe",
+      "category": "vtuber-mcn",
+      "title_ko": "연내 은퇴를 앞둔 세계 최초의 남성 버튜버 바차루, 아리마 기념에 사비 100만 엔 베팅",
+      "title_orig": "年内引退の“世界初の男性VTuber”ばあちゃる、有馬記念に自腹100万円の大勝負 - KAI-YOU",
+      "summary_bullets": [
+        "연내 은퇴를 발표한 세계 최초의 남성 버튜버 바차루가 아리마 기념 경주에 사비 100만 엔을 걸고 도전합니다.",
+        "이번 행보는 은퇴를 앞둔 그의 마지막 대형 이벤트 중 하나로 팬들의 이목을 집중시키고 있습니다.",
+        "바차루는 과거에도 과감한 기획과 도전으로 버튜버 업계에서 큰 주목을 받아왔습니다."
+      ],
+      "takeaway": "버튜버 1세대 개척자의 은퇴를 앞둔 파격적인 행보는 팬들에게 깊은 인상을 남기며 한 시대를 마무리하는 상징적 사건이 되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YakNSejFzSkN1WjROaFZsbFRXTVIxbm5vaFJlMFV3cjhHTkNNZ1d2ME5TdHl4U1lKLUZOMXB3S2M1QlQ5SF82Sg",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "바차루",
+        "vtuber",
+        "mcn"
+      ],
+      "published_at": "2026-12-26T03:00:00Z",
+      "collected_at": "2026-12-27T02:09:48Z"
     },
     {
       "id": "49c669f6d62e",
@@ -1435,6 +1959,28 @@
       "collected_at": "2026-12-26T16:47:16Z"
     },
     {
+      "id": "24e6ea0addff",
+      "category": "streaming",
+      "title_ko": "브라우저 기반 ARG '게임 업계의 7대 불가사의' 출시",
+      "title_orig": "物語に登場する架空のホラーゲームを，スマホで実際に遊んで謎を解く。ブラウザ向けARG「ゲーム業界の七不思議」発売",
+      "summary_bullets": [
+        "CafeGroup이 12월 23일 브라우저용 ARG '게임 업계의 7대 불가사의'를 출시했다.",
+        "작품에 등장하는 가상의 호러 게임이 스마트폰 앱으로 실제로 배포된다.",
+        "플레이어는 게임을 직접 플레이하며 수수께끼를 풀고 단서를 찾아나간다."
+      ],
+      "takeaway": "가상과 현실을 넘나드는 ARG(증강 현실 게임)와 모바일 게임 플레이를 결합한 독창적인 내러티브 시도입니다.",
+      "url": "https://www.4gamer.net/games/070/G107028/20261225023",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "arg",
+        "인디게임",
+        "웹게임"
+      ],
+      "published_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
       "id": "69aa9aa64bb9",
       "category": "vtuber-mcn",
       "title_ko": "니지산지 연말 특번에서 활용된 '3D 가우시안 스플래팅' 기술이란?",
@@ -1479,6 +2025,29 @@
       ],
       "published_at": "2026-12-25T06:00:00Z",
       "collected_at": "2026-12-26T02:42:44Z"
+    },
+    {
+      "id": "af200b20fd4a",
+      "category": "streaming",
+      "title_ko": "크로노 트리거 등에 영감받은 턴제 RPG 'Sea of Stars: Sunset Edition' 에픽게임즈 스토어 무료 배포 중",
+      "title_orig": "「クロノ・トリガー」や「スーパーマリオRPG」に影響を受け，往年の名作を現代風にアレンジしたターン制RPG「Sea of Stars: Sunset Edition」，Epic Games Storeで無料配布中",
+      "summary_bullets": [
+        "에픽게임즈 스토어에서 'Sea of Stars: Sunset Edition'의 무료 배포를 진행하고 있다.",
+        "본 작품은 크로노 트리거와 슈퍼 마리오 RPG 등의 영향을 받아 고전 명작을 현대적으로 재해석한 턴제 RPG이다.",
+        "무료 배포 기간은 2026년 12월 26일 오전 1시까지다."
+      ],
+      "takeaway": "고전 JRPG 감성을 현대적으로 되살린 인기 인디 게임을 무료로 확보할 수 있는 기회입니다.",
+      "url": "https://www.4gamer.net/games/515/G051559/20261225008",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "rpg",
+        "epicgamesstore",
+        "indiegame",
+        "게임"
+      ],
+      "published_at": "2026-12-25T03:03:47Z",
+      "collected_at": "2026-12-27T02:09:48Z"
     },
     {
       "id": "bf147020a0e2",
