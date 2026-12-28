@@ -1,18 +1,313 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-27T17:17:21Z",
+  "updated_at": "2026-12-28T02:34:48Z",
   "counts": {
-    "total": 848,
-    "web-ai": 170,
-    "streaming": 157,
-    "vtuber-mcn": 169,
-    "ai-bigtech": 145,
+    "total": 868,
+    "web-ai": 173,
+    "streaming": 158,
+    "vtuber-mcn": 174,
+    "ai-bigtech": 148,
     "kr-tech": 26,
-    "jp-tech": 127,
-    "geeknews": 54
+    "jp-tech": 133,
+    "geeknews": 56
   },
   "items": [
+    {
+      "id": "6de7c0427c55",
+      "category": "jp-tech",
+      "title_ko": "후지쯔 코즈치 PHOTON의 진가와 확장성: 코딩 성능과 기존 VLM의 PHOTON화",
+      "title_orig": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 | fltech - 富士通研究所の技術ブログ",
+      "summary_bullets": [
+        "후지쯔의 생성형 AI 모델 개발 및 압축 연구팀이 최신 연구 성과와 개발 배경을 공개했다.",
+        "한정된 계산 자원에서 AI의 능력을 최대한 끌어내기 위한 독자적인 AI 아키텍처가 소개되었다.",
+        "코딩 성능 향상과 기존 시각-언어 모델(VLM)의 PHOTON화 기술 전개가 중점적으로 다뤄졌다."
+      ],
+      "takeaway": "한정된 컴퓨팅 자원 환경에서 대형 AI 모델의 효율성을 극대화하는 경량화 및 확장 기술 적용 사례를 보여줍니다.",
+      "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "후지쯔",
+        "생성형ai",
+        "vlm",
+        "모델압축"
+      ],
+      "published_at": "2026-12-28T02:01:00Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "f362da58cfca",
+      "category": "jp-tech",
+      "title_ko": "LayerX의 코퍼레이트 데이터 인프라 2026년 회고",
+      "title_orig": "LayerX のコーポレートデータ基盤の 2026 年を振り返る | LayerX エンジニアブログ",
+      "summary_bullets": [
+        "LayerX 코퍼레이트 엔지니어링실 플랫폼 그룹의 2026년 데이터 인프라 운영 성과를 회고함",
+        "인사, 회계 등 기업 경영과 관련된 데이터 처리를 위한 인프라 구축 및 발전 과정을 다룸",
+        "울트라 와이드 모니터 도입 등 엔지니어의 개인적인 업무 효율화 경험도 함께 소개함"
+      ],
+      "takeaway": "성장하는 기업에서 백오피스 데이터 인프라의 고도화와 플랫폼 엔지니어링의 역할이 점차 중요해지고 있습니다.",
+      "url": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "layerx",
+        "데이터인프라",
+        "엔지니어링"
+      ],
+      "published_at": "2026-12-28T02:00:19Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "80b4ebdb2ea3",
+      "category": "jp-tech",
+      "title_ko": "가짜 개인정보 유출로 진짜를 묻어버리면 어떻게 될까? 전문가가 다크웹과 대화해 알게 된 사실",
+      "title_orig": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと - レバテックLAB",
+      "summary_bullets": [
+        "요코하마 국립대학교의 인민파파 준교수가 다크웹과의 소통을 통해 얻은 사이버 보안 연구 내용을 다룬 기사입니다.",
+        "가짜 개인정보를 의도적으로 유출해 진짜 정보를 감추는 전략과 그에 따른 영행 및 실태를 분석했습니다.",
+        "IoT 및 사이버 보안 분야에서 다크웹의 위협과 대응 방안에 대한 전문가의 통찰을 제공합니다."
+      ],
+      "takeaway": "사이버 보안에서 역정보(가짜 개인정보) 활용은 정보 보호의 새로운 전술이 될 수 있으나 그 실효성과 부작용에 대한 신중한 검토가 필요합니다.",
+      "url": "https://levtech.jp/media/detail_1005",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "다크웹",
+        "개인정보",
+        "사이버위협"
+      ],
+      "published_at": "2026-12-28T01:22:42Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "74c313955c08",
+      "category": "geeknews",
+      "title_ko": "재부팅 후에도 탭과 Claude Code 대화가 복원되는 맥 터미널 'pipden'",
+      "title_orig": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+      "summary_bullets": [
+        "맥 터미널 앱 종료나 재부팅 시 기존 창, 워크스페이스, 탭, 폴더 상태가 그대로 복원됩니다.",
+        "Claude Code를 사용하던 탭은 이전 대화 내용까지 유지되어 이어서 작업할 수 있습니다.",
+        "각 탭별로 Claude의 작업 상태(일하는 중, 질문 대기 등)를 실시간으로 확인할 수 있습니다.",
+        "작업 완료나 질문 발생 시 알림을 제공하며, 클릭 시 해당 탭으로 바로 이동합니다."
+      ],
+      "takeaway": "여러 터미널 탭과 AI 코딩 세션을 동시에 관리하는 개발자의 재부팅 스트레스를 해소해 주는 유용한 도구입니다.",
+      "url": "https://news.hada.io/topic?id=39836",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "맥",
+        "터미널",
+        "claude",
+        "개발도구"
+      ],
+      "published_at": "2026-12-28T01:21:42Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "03a1ca4e9999",
+      "category": "vtuber-mcn",
+      "title_ko": "밀리프로덕션, 버튜버 '오토노노 노노' 1st CD 싱글 'Princess Viral' 발매 및 디지털 배포 개시",
+      "title_orig": "音ノ乃のの 1st CD Single「Princess Viral」CD発売・デジタル配信開始 20歳の節目にリリース",
+      "summary_bullets": [
+        "밀리프로 소속 가상 싱어 '오토노노 노노'가 20세의 절차를 맞아 첫 CD 싱글 'Princess Viral'을 발매했습니다.",
+        "이번 앨범은 CD 출시와 함께 주요 음원 플랫폼을 통한 디지털 배포도 동시에 시작되었습니다.",
+        "소속사인 밀리프로덕션을 통해 2026년 12월 25일에 공식 출시되었습니다."
+      ],
+      "takeaway": "버튜버 IP가 디지털 음원을 넘어 물리적 CD 싱글 발매로 팬덤 비즈니스의 영역을 확장하고 있습니다.",
+      "url": "https://panora.tokyo/archives/168915",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "밀리프로",
+        "버튜버"
+      ],
+      "published_at": "2026-12-28T01:00:00Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "00b592271ed9",
+      "category": "geeknews",
+      "title_ko": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "title_orig": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "summary_bullets": [
+        "AI 에이전트가 개발 전 과정을 주도하는 소프트웨어 공장에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 합니다.",
+        "PR이 100배, 1,000배로 늘어날 때 이를 어떻게 리뷰할지보다 매일 그만큼 코드를 바꿀 이유가 있는지 먼저 따져봐야 합니다.",
+        "좋은 제품을 만드는 안목과 사용자가 중요하게 여기는 가치를 파악하는 감각은 코드를 많이 쓴다고 생기지 않습니다."
+      ],
+      "takeaway": "AI 시대의 개발 생산성 향상은 코드의 양을 늘리는 것이 아니라 꼭 필요한 최소한의 변경을 선별하는 능력에 달려 있습니다.",
+      "url": "https://news.hada.io/topic?id=39833",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "소프트웨어공학",
+        "ai에이전트",
+        "개발생산성"
+      ],
+      "published_at": "2026-12-28T00:50:03Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "3032b56d056c",
+      "category": "jp-tech",
+      "title_ko": "Amazon Inspector를 통한 ECR 연속 스캔 활성화 시 모니터링 동작 방식",
+      "title_orig": "Amazon Inspector による ECR の連続スキャンが有効な場合のモニタリングの挙動について教えてください",
+      "summary_bullets": [
+        "Amazon Inspector를 사용하여 ECR 리포지토리에 대한 연속 스캔을 활성화했을 때의 모니터링 동작 방식을 설명합니다.",
+        "컨테이너 이미지 푸시 및 취약점 감지 시 발생하는 이벤트와 알림의 흐름을 다룹니다.",
+        "AWS 환경에서 보안 취약점 관리 및 모니터링 체계를 구축하는 실무적인 참고 정보를 제공합니다."
+      ],
+      "takeaway": "ECR 연속 스캔 설정 시 Inspector의 모니터링 거동을 파악하여 신속한 취약점 대응 체계를 마련할 수 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/tsnote-inspector-what-is-the-monitoring-behavior-when-continuous-scanning-of-ecr-is-enabled",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "security",
+        "inspector",
+        "ecr"
+      ],
+      "published_at": "2026-12-28T00:43:04Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "4840f683686a",
+      "category": "ai-bigtech",
+      "title_ko": "일론 머스크, '그록 4.8' 성능 공개…종합 지능 순위 26위서 6위로 급상승",
+      "title_orig": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충 - AI타임스",
+      "summary_bullets": [
+        "일론 머스크가 최신 AI 모델인 '그록 4.8'의 성능을 공개했습니다.",
+        "공개된 성능 지표에 따르면 종합 지능 순위가 기존 26위에서 6위로 대폭 상승했습니다.",
+        "xAI의 모델이 주요 AI 경쟁 구도에서 성능 개선을 증명하며 빠르게 추격하고 있습니다."
+      ],
+      "takeaway": "xAI의 그록이 급격한 성능 향상을 이루며 주요 AI 모델들과의 경쟁력을 입증하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9leGQ0XzNjR0tWaFZGZ0tfWlV6anBiRm9WTUFOaW5XRkZPaDJhX3R6X3lfQV9vejY5bUp3clMtZHR0M3VfVUpGZWhTUF8tZVdENGZQRjJOcnBXX1lBbkpwd0FNanVwR2RfUmc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "xai",
+        "그록",
+        "인공지능",
+        "머스크"
+      ],
+      "published_at": "2026-12-28T00:35:51Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "fa57fda75e44",
+      "category": "jp-tech",
+      "title_ko": "AI의 힘으로 부활한 노스탤직한 소프트웨어들: 15년 만의 업데이트 등 화제",
+      "title_orig": "あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】",
+      "summary_bullets": [
+        "AI 기술의 발전 힘입어 오랜 기간 방치되었던 유서 깊은 애플리케이션들이 2026년에 들어 대거 업데이트되었습니다.",
+        "15년 만에 갱신된 '츄츄마우스'와 26년 만에 업데이트된 'jcode.pl' 등을 포함해 총 18개의 고전 소프트웨어가 재조명받고 있습니다.",
+        "개발 환경의 변화와 생성형 AI의 도움으로 과거의 유물 같은 프로그램들이 현시대에 맞춰 다시 살아나고 있습니다."
+      ],
+      "takeaway": "AI는 신규 개발뿐만 아니라 레거시 소프트웨어와 고전 프로젝트를 현대에 부활시키는 강력한 도구로 자리 잡고 있습니다.",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "레거시",
+        "소프트웨어",
+        "일본"
+      ],
+      "published_at": "2026-12-28T00:17:52Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "20ffc8394e14",
+      "category": "ai-bigtech",
+      "title_ko": "구글, 제미나이가 암호화 취약하게 만들지 못하도록 안전장치 추가",
+      "title_orig": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary_bullets": [
+        "구글은 AI 모델의 안전성을 높이기 위해 기능 제한을 두는 조치를 시행하고 있습니다.",
+        "제미나이가 암호화 관련 작업에서 보안을 약화시키지 않도록 가드레일을 도입할 예정입니다.",
+        "기술 기업들이 AI 안전성과 모델 기능 제한 사이에서 균형을 맞추는 노력을 지속하고 있습니다."
+      ],
+      "takeaway": "AI 모델이 보안 및 암호화 영역에 미칠 수 있는 잠재적 위험을 통제하기 위한 기술적 안전장치 도입이 중요해지고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "구글",
+        "제미나이",
+        "ai안전성",
+        "암호화"
+      ],
+      "published_at": "2026-12-27T19:32:22Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "3cfe295f2302",
+      "category": "web-ai",
+      "title_ko": "AI 부채 보험 비용, 사상 최고치로 급등",
+      "title_orig": "AI debt insurance cost surges to record level",
+      "summary_bullets": [
+        "AI 관련 부채에 대한 보험 비용이 기록적인 수준으로 치솟았습니다.",
+        "급격한 AI 기술 도입과 시장 변동성이 금융 및 보험 시장에 리스크로 작용하고 있습니다.",
+        "투자자와 기업들은 AI 관련 자산의 위험 관리 비용 증가에 직면해 있습니다."
+      ],
+      "takeaway": "AI 산업의 급성장 이면에 리스크 관리 비용의 급증이라는 새로운 재무적 부담이 대두되고 있습니다.",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "finance",
+        "insurance",
+        "tech"
+      ],
+      "published_at": "2026-12-27T19:28:49Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "6610daaaca49",
+      "category": "streaming",
+      "title_ko": "트위치 신임 CEO 스티븐 질렛, 1분 간너뛰기 불가 광고 문제에 입장 밝혀",
+      "title_orig": "Twitch incoming CEO Stephen Gillett addresses one-minute unskippable ads, reveals how he plans to review - The Times of India",
+      "summary_bullets": [
+        "Google News (Twitch / Kick / Live)에서 공개한 'Twitch incoming CEO Stephen Gillett addresses one-minute unskippable ads, reveals how he plans to review - The Times of India' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Twitch incoming CEO Stephen Gillett addresses one-minute unskippable ads, reveals how he plans to review The Times of India",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "신임 CEO 체제에서 트위치가 사용자 경험을 저해하는 광고 정책을 어떻게 개선할지 주목된다.",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQT2RqTEFUWU5FR1pfendINVlrdWQyMmxGeWZ0NG80eVVMUnhRazhXSXFFdkZMTDIwV2xiQlFBQ24zUFRQcWFuakg0Wmp1ejE1RUZVYnVSTUl1THZNUFpYQkE0aUt0QWVOS01HWl92dW1jUzkxVklHMVlQdDdqVXhsYXB3eW82amwyZnUzLXh5VkRHb1pxX010S05FR05UZE9INVlWdGpqSG1YVDhIR1BoNmN2OEo5MnJIWVlTV0FNRUMwSEo4NTJFVHlQcXNPN0IwNlBWTjRfYXNJS1I3bXU1VUFFZ1JiSkFHTk9Sbjdid0pNYllMbHJlYUM1aVBWTERlZXBONVdQOGxvZkMtVHpVOG5IMWNTc2l1X3Zv0gGgAkFVX3lxTE5JdG91LVhZV3lOeFhlVW5uM1Y5dzdIM0ZWQ3JXcENuMHllMTdUc2xBcmM2a0JlYTNvU1c2VnlRMkhYOWpXYUxuaUl5eFNxeFhBMHduY2VhSzh2a2dDU2gwQzZHNDNNcU40MmtGOWV5bm9ZTTEzcWZGQ1czTm1SUVkyUUZtZ2VhR1RmTW9tMFlSYm9HSk1ZUEk1T3J6VklSbVBURW5oVDRpa1V2YlhVby1aM0FfTEJuSFhMRWNuWm95NVBhY2ZObjltQ0syTUJ6dG5mVHdhemEwTERtdmVUczlCTkVGY1VERzRIcWZ3S052ZXhCYnNDMFIwYmNRa1RuZ0FSSk5UQkxyeXhvdFdwbUNGVlQwRTA2U0xmck1CLXN5Ng",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "streaming",
+        "adpolicy"
+      ],
+      "published_at": "2026-12-27T19:15:00Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "7daf4610eadb",
+      "category": "web-ai",
+      "title_ko": "대장암의 90%를 정확히 검출하는 새로운 대변 검사법 개발",
+      "title_orig": "New stool test detects 90% of colorectal cancer cases",
+      "summary_bullets": [
+        "새로운 대변 검사법이 대장암 사례의 90%를 탐지해내는 데 성공했다.",
+        "기존 검사 방식에 비해 조기 진단율과 정확도를 크게 높인 것으로 평가받고 있다.",
+        "비침습적 방식을 통해 환자의 검사 부담을 줄이고 대장암 스크리닝 참여를 높일 것으로 기대된다."
+      ],
+      "takeaway": "비침습적이고 정확도가 높은 진단 기술의 발전은 암 조기 발견율을 높이고 의료 접근성을 혁신적으로 개선합니다.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "의료기술",
+        "대장암",
+        "바이오"
+      ],
+      "published_at": "2026-12-27T18:46:34Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
     {
       "id": "18cbb9771793",
       "category": "geeknews",
@@ -287,6 +582,29 @@
       "collected_at": "2026-12-27T17:17:21Z"
     },
     {
+      "id": "289b6d820d28",
+      "category": "jp-tech",
+      "title_ko": "Cloudflare Workers의 gRPC 지원 테스트: workers.dev 지원 범위와 양방향 스트리밍 조건",
+      "title_orig": "Cloudflare WorkersのgRPC対応を試す：workers.devで受けられる範囲と、双方向ストリーミングを全二重で呼ぶ条件",
+      "summary_bullets": [
+        "Cloudflare Workers가 4가지 gRPC 메서드를 지원하며 양방향 스트리밍도 Worker만으로 처리가 가능합니다.",
+        "Workers Free 계정 환경에서 workers.dev를 통해 gRPC를 수신할 수 있는 범위를 확인했습니다.",
+        "Worker에서 gRPC 서버를 전이중(Full-duplex)으로 호출하기 위한 조건을 검증했습니다."
+      ],
+      "takeaway": "Cloudflare Workers의 gRPC 및 양방향 스트리밍 지원을 통해 서버리스 환경에서 고성능 실시간 통신 구현이 더욱 용이해졌습니다.",
+      "url": "https://dev.classmethod.jp/articles/cloudflare-workers-grpc-streaming",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "cloudflare",
+        "grpc",
+        "workers",
+        "streaming"
+      ],
+      "published_at": "2026-12-27T11:28:36Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
       "id": "7e4de2c5936d",
       "category": "web-ai",
       "title_ko": "세계에서 가장 수배된 마약왕이 서아프리카 국가를 통째로 매입한 사건",
@@ -354,6 +672,28 @@
       "collected_at": "2026-12-27T17:17:21Z"
     },
     {
+      "id": "57aa2403c8e7",
+      "category": "web-ai",
+      "title_ko": "코딩 에이전트 도입 이후 기술 부채에 대한 관점 변화",
+      "title_orig": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary_bullets": [
+        "코딩 에이전트를 적극적으로 사용하기 시작하면서 기술 부채에 대한 개발자의 인내심이 급격히 줄어들었습니다.",
+        "과거의 기술 부채는 단기적 이점을 위해 나중에 갚아야 하는 개발 시간의 트레이드오프였습니다.",
+        "이제는 프롬프트 한 번으로 복잡한 리팩토링, 테스트 및 문서 업데이트를 에이전트에게 맡길 수 있습니다."
+      ],
+      "takeaway": "AI 코딩 에이전트의 발전으로 코드 리팩토링과 기술 부채 해결에 드는 비용이 낮아져, 개발 표준과 코드 품질 관리 방식이 빠르게 재편되고 있습니다.",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "coding-agents",
+        "technical-debt",
+        "ai"
+      ],
+      "published_at": "2026-12-27T10:05:56Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
       "id": "fa01190e8caa",
       "category": "streaming",
       "title_ko": "2026년 마지막 니코니코 생방송 일정 공개",
@@ -374,6 +714,29 @@
       ],
       "published_at": "2026-12-27T10:00:51Z",
       "collected_at": "2026-12-27T17:17:21Z"
+    },
+    {
+      "id": "9bc05f902abc",
+      "category": "ai-bigtech",
+      "title_ko": "EU 독자 AI '유로파' 수개월 내 공개… 미중 AI 패권 경쟁 도전",
+      "title_orig": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전 - AI타임스",
+      "summary_bullets": [
+        "유럽연합(EU)이 독자적인 인공지능(AI) 모델 '유로파'를 수개월 내에 공개할 예정입니다.",
+        "이번 프로젝트는 미국과 중국의 최첨단 AI 모델 간의 경쟁 구도에 도전장을 내미는 성격을 가집니다.",
+        "유럽의 기술 자립성을 높이고 글로벌 AI 시장에서 독자적인 입지를 다지기 위한 전략의 일환입니다."
+      ],
+      "takeaway": "EU의 독자 AI 모델 참전으로 향후 글로벌 AI 시장의 미·중 양강 구도에 다극화 변화가 예상됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eHNKUGlaRWFOZERBaGJydENHb0dvS1k1YUwwNEx1YmhGemZBRGlrUXdSQ3JiT2U3UWlScWFnX0YxOFRDSWJVQnBKd210cjNRQlZ4LXFiaHlBRXlqT1dUS0pWbVpEZFVmS0E",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "eu",
+        "인공지능",
+        "ai규제",
+        "글로벌경쟁"
+      ],
+      "published_at": "2026-12-27T09:46:39Z",
+      "collected_at": "2026-12-28T02:34:48Z"
     },
     {
       "id": "6ab94aaaf7bb",
@@ -488,6 +851,51 @@
       "collected_at": "2026-12-27T17:17:21Z"
     },
     {
+      "id": "9324277856f9",
+      "category": "vtuber-mcn",
+      "title_ko": "C109 코미케: 버스포(VSPO!) 관련 일러스트레이터 서클 및 배포물 목록 정리",
+      "title_orig": "【C109】ぶいすぽっ！関連イラストレーターのコミケサークル／頒布物一覧まとめ - KAI-YOU",
+      "summary_bullets": [
+        "일본의 서브컬처 전문 매체 KAI-YOU에서 C109 코미케에 참가하는 버스포(VSPO!) 관련 일러스트레이터들의 서클 정보를 정리했습니다.",
+        "행사 기간 동안 팬들이 주목할 만한 버스포 관련 신간 및 굿즈 등 주요 배포물 목록을 한눈에 확인할 수 있도록 제공합니다.",
+        "버추얼 유튜버(버튜버) MCN 및 관련 서브컬처 IP의 오프라인 동인지 즉매회 참가 동향을 파악하는 데 유용합니다."
+      ],
+      "takeaway": "인기 버튜버 IP의 팬덤 경제와 일러스트레이터 중심의 오프라인 동인 행사(코미케) 연계 트렌드를 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLWDZpcmpXNEVGcDRtc2pISzcyc0JPVFlDblB6SXIzZXpOejZmNnRIRDJXZ1pMQ0kxTTBvSFJ4TWlxSVFvN3YyQw",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vspo",
+        "vtuber",
+        "comiket",
+        "버튜버"
+      ],
+      "published_at": "2026-12-27T07:30:00Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
+      "id": "c8cfffd9fd47",
+      "category": "vtuber-mcn",
+      "title_ko": "VR 베테랑 3인이 영화 '초 카구야 히메!' 온라인 라이브를 본 소감",
+      "title_orig": "VR歴の長い3人が「超かぐや姫！」のライブを見たら、感想戦が止まらなくなった",
+      "summary_bullets": [
+        "영화 '초 카구야 히메!'의 온라인 라이브 이벤트 '츠쿠요미 감사제'가 12월 26일에 개최되었습니다.",
+        "오랫동안 VR을 경험한 전문가 3명이 라이브 직후 VRChat에 모여 뜨거운 소감전을 펼쳤습니다.",
+        "이들은 라이브가 안겨준 큰 충격과 감동에 대해 멈출 수 없는 이야기를 나눴습니다."
+      ],
+      "takeaway": "풍부한 VR 경험을 가진 유저들조차 몰입하게 만드는 고품질의 버추얼 라이브 콘텐츠 연출력이 중요해지고 있습니다.",
+      "url": "https://panora.tokyo/archives/169103",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vrchat",
+        "버튜버",
+        "라이브"
+      ],
+      "published_at": "2026-12-27T05:41:41Z",
+      "collected_at": "2026-12-28T02:34:48Z"
+    },
+    {
       "id": "035365f14008",
       "category": "vtuber-mcn",
       "title_ko": "C109 홀로라이브 관련 일러스트레이터 서클 및 코믹마켓 배포물 목록 정리",
@@ -555,6 +963,28 @@
       ],
       "published_at": "2026-12-27T03:30:00Z",
       "collected_at": "2026-12-27T17:17:21Z"
+    },
+    {
+      "id": "7d323fec282d",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지, 신규 굿즈 '니지타운 11가' 2027년 1월 1일 출시 결정",
+      "title_orig": "にじさんじから「にじたうん 11ちょうめ」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - ANYCOLOR株式会社",
+      "summary_bullets": [
+        "ANYCOLOR 주식회사가 버추얼 유튜버 그룹 니지산지의 신규 굿즈 시리즈 '니지타운 11가'를 발표했습니다.",
+        "해당 굿즈는 2027년 1월 1일 금요일 낮 12시부터 판매를 시작할 예정입니다.",
+        "니지산지 공식 및 IR 채널을 통해 관련 정보가 공개되었습니다."
+      ],
+      "takeaway": "ANYCOLOR가 인기 IP 니지산지의 신년 굿즈 라인업을 미리 공개하며 팬덤 기반 커머스 행보를 이어가고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GNW1iajlOMG5rc2FwVU9UUzBEcjM2Y3pHV1ZRTWpBMVNhb25feFl2T2JpQmhla3piZDhSVDhhRXB2T3YyalFaUmw4bGxMWlNhYU8w",
+      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "vtuber",
+        "굿즈"
+      ],
+      "published_at": "2026-12-27T03:01:58Z",
+      "collected_at": "2026-12-28T02:34:48Z"
     },
     {
       "id": "8607083e91ef",
@@ -1238,6 +1668,28 @@
       ],
       "published_at": "2026-12-26T09:40:26Z",
       "collected_at": "2026-12-27T02:09:48Z"
+    },
+    {
+      "id": "c19d214c82e4",
+      "category": "vtuber-mcn",
+      "title_ko": "버튜버 등장 TCG 'Xross Stars', 키다 선수가 초대 일본 왕자에 등극",
+      "title_orig": "ぶいすぽっ！メンバーらが登場するTCG「Xross Stars」、キダ選手が初代日本王者に - PANORA",
+      "summary_bullets": [
+        "버튜버 그룹 멤버들이 등장하는 트레이딩 카드 게임(TCG) 'Xross Stars' 대회가 개최되었다.",
+        "이번 대회에서 키다 선수가 초대 일본 왕자의 자리에 올랐다.",
+        "관련 소식은 일본의 버추얼 문화 및 미디어 전문 매체 PANORA를 통해 보도되었다."
+      ],
+      "takeaway": "버튜버 IP를 활용한 TCG 장르가 e스포츠 및 대전 게임 시장에서 본격적인 경쟁력을 입증하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4bUxrVGw4ZjFKQ3czakgxeFV6Q2Z5VlYzR0tzLUNBZ29VQzRmTjJ3OWZwMXFzeXBjQllHTGZGMzk2SXRha01xODdzS0g",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "tcg",
+        "vspo"
+      ],
+      "published_at": "2026-12-26T09:40:26Z",
+      "collected_at": "2026-12-28T02:34:48Z"
     },
     {
       "id": "8f63c3fa2271",
