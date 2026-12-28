@@ -1,18 +1,581 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-28T02:34:48Z",
+  "updated_at": "2026-12-28T21:24:23Z",
   "counts": {
-    "total": 868,
-    "web-ai": 173,
-    "streaming": 158,
-    "vtuber-mcn": 174,
-    "ai-bigtech": 148,
-    "kr-tech": 26,
-    "jp-tech": 133,
-    "geeknews": 56
+    "total": 893,
+    "web-ai": 176,
+    "streaming": 163,
+    "vtuber-mcn": 179,
+    "ai-bigtech": 153,
+    "kr-tech": 27,
+    "jp-tech": 137,
+    "geeknews": 58
   },
   "items": [
+    {
+      "id": "20ef8f16fc8b",
+      "category": "ai-bigtech",
+      "title_ko": "오픈AI가 내 로드맵을 출시할 때: 2027년 AI 창업자를 위한 5가지 교훈",
+      "title_orig": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary_bullets": [
+        "오픈AI와 앤스로픽 등 빅테크 기업들이 새로운 시장으로 빠르게 사업을 확장하고 있습니다.",
+        "VC와 테크 기업 임원들이 대형 업체의 공세 속에서 AI 스타트업이 경쟁력을 유지할 수 있는 5가지 조언을 공유했습니다.",
+        "변화하는 2027년 AI 생태계에서 살아남기 위한 전략적 대응 방안을 다루고 있습니다."
+      ],
+      "takeaway": "빅테크의 기능 확장이 가속화되는 환경에서 AI 스타트업은 자체적인 방어벽과 차별화된 실행력을 확보해야 합니다.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai스타트업",
+        "오픈ai",
+        "비즈니스전략"
+      ],
+      "published_at": "2026-12-28T20:33:01Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "37875950b85f",
+      "category": "web-ai",
+      "title_ko": "Linux man-pages, 자금 부족으로 유지보수 중단",
+      "title_orig": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary_bullets": [
+        "오랫동안 리눅스 시스템 문서 역할을 해온 Linux man-pages 프로젝트가 자금 부족으로 인해 더 이상 유지보수되지 않는다.",
+        "해당 프로젝트의 중단 소식은 개발자 커뮤니티와 해커뉴스 등에서 큰 주목을 받고 있다.",
+        "핵심 오픈소스 문서화 작업에 대한 지속 가능한 재정 지원의 필요성이 다시 한번 제기되고 있다."
+      ],
+      "takeaway": "핵심 오픈소스 인프라와 문서화 프로젝트 역시 지속적인 재정 지원 없이는 유지되기 어렵다는 점을 보여줍니다.",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "linux",
+        "opensource",
+        "funding"
+      ],
+      "published_at": "2026-12-28T20:16:25Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "f18a76e049db",
+      "category": "web-ai",
+      "title_ko": "2027년에 퍼블릭 도메인에 진입하는 저작물들",
+      "title_orig": "What will enter the public domain in 2027?",
+      "summary_bullets": [
+        "퍼블릭 도메인 리뷰(Public Domain Review)에서 2027년에 저작권이 만료되어 퍼블릭 도메인에 진입하는 주요 저작물들을 소개했습니다.",
+        "다양한 문화적, 역사적 작품들이 저작권 제약 없이 자유롭게 이용 가능해질 예정입니다.",
+        "창작자들과 개발자들이 새로운 콘텐츠나 서비스에 해당 저작물을 활용할 수 있는 기회가 확대됩니다."
+      ],
+      "takeaway": "콘텐츠 제작 및 데이터 활용 시 2027년 퍼블릭 도메인 진입 예정 저작물 목록을 미리 파악해 두면 유용합니다.",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "저작권",
+        "퍼블릭도메인",
+        "문화유산"
+      ],
+      "published_at": "2026-12-28T19:39:32Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "92c9e41e90ae",
+      "category": "geeknews",
+      "title_ko": "Lava, Ansible 공식 레지스트리 침해 사고 확인",
+      "title_orig": "Lava가 Ansible 공식 레지스트리 침해 사실을 확인",
+      "summary_bullets": [
+        "Lava는 공격자가 제로데이 취약점을 악용해 Ansible Galaxy 운영 인프라에 침입한 사실을 2026년 12월 26일 발견했습니다.",
+        "Red Hat과 Ansible 커뮤니티 팀은 보안 사고를 공식 확인하고, 조사가 완료될 때까지 Galaxy 서비스를 중단하기로 결정했습니다.",
+        "Lava는 신뢰받는 컬렉션을 통한 악성 업데이트 배포 가능성을 경고하며, 12월 7일 이후 다운로드한 컬렉션의 무결성 점검을 권고했습니다."
+      ],
+      "takeaway": "공급망 보안 강화를 위해 주요 오픈소스 레지스트리 및 패키지 다운로드 이력에 대한 철저한 무결성 검증이 요구됩니다.",
+      "url": "https://news.hada.io/topic?id=39887",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ansible",
+        "보안",
+        "인프라"
+      ],
+      "published_at": "2026-12-28T19:32:04Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "a43535e19b59",
+      "category": "geeknews",
+      "title_ko": "Three.js로 만드는 클레이 애니메이션",
+      "title_orig": "Three.js로 만드는 클레이 애니메이션",
+      "summary_bullets": [
+        "GeekNews에서 공개한 'Three.js로 만드는 클레이 애니메이션' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: claymation은 외부 3D 모델이나 영상 생성 AI 없이 모든 형상을 코드로 빚는 Three.js 기반 클레이 애니메이션 키트 브라우저에서 그림을 그리면 점토 캐릭터로 살아나고, 코딩 에이전트에 장면을 문장으로 설명하면 영상으로 제작 손가락으로 누른 자국과 지문을 표현하고 초당 12번 자세를 바꿀 때마다 표면도 조금씩 변형 해 스톱모션 특유의 질감을 재현 코드 한 줄로 원하는 부분만 수",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39885",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "three.js로",
+        "만드는",
+        "클레이"
+      ],
+      "published_at": "2026-12-28T18:37:38Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "9d21573280f4",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "title_orig": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary_bullets": [
+        "AWS Machine Learning Blog에서 공개한 'How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authent",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "wex",
+        "built",
+        "shared"
+      ],
+      "published_at": "2026-12-28T18:05:17Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "5a65675dce8c",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "title_orig": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary_bullets": [
+        "AWS Machine Learning Blog에서 공개한 'Introducing Amazon Bedrock Managed Agents for OpenAI (preview)' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "introducing",
+        "amazon",
+        "bedrock"
+      ],
+      "published_at": "2026-12-28T17:08:11Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "993cbf280033",
+      "category": "jp-tech",
+      "title_ko": "[re:Invent 2026] 팀과 AI 에이전트의 협업을 지원하는 AWS Quick 소개",
+      "title_orig": "[レポート] AWS Quick でチームとエージェントが共同作業 ― Quick Docs、Flows、マルチエージェント #AWSreInvent",
+      "summary_bullets": [
+        "AWS Quick은 문서 작성부터 정형 업무 자동화까지 팀과 AI 에이전트가 한곳에서 협업할 수 있는 환경을 제공합니다.",
+        "이번 re:Invent 2026에서는 Quick Docs(프리뷰), Flows, 멀티에ージェント 기능이 새롭게 소개되었습니다.",
+        "청구서 처리 및 법무 검토 등의 구체적인 데모를 통해 각 기능의 활용법과 제공 현황이 함께 다뤄졌습니다."
+      ],
+      "takeaway": "AI 에이전트와 인간 팀원의 협업이 문서 작성과 업무 자동화 영역으로 본격 확장되고 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/20261229-aws-reinvent-2026-biz222",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "ai에이전트",
+        "업무자동화"
+      ],
+      "published_at": "2026-12-28T17:02:40Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "aefed3aff1e4",
+      "category": "jp-tech",
+      "title_ko": "Windows에서 AI 에이전트 구동 시 마주치는 문자 코드와 셸의 함정 8가지",
+      "title_orig": "WindowsでAIに作業させて踏んだ文字コードとシェルの罠を、CP932で8つ再現した",
+      "summary_bullets": [
+        "Windows 환경에서 Claude 등 AI에게 부업 작업을 맡기며 겪은 문자 코드 및 셸 문제 8가지를 정리했습니다.",
+        "Bash, PowerShell, Python을 오가며 명령을 실행할 때 발생하는 인코딩 차이와 설정 실수를 다룹니다.",
+        "파이썬 실행 시 발생하는 문자 깨짐 현상 등 반복적으로 겪기 쉬운 트랩의 증상과 원인, 해결 방법을 제공합니다."
+      ],
+      "takeaway": "Windows 환경에서 AI 기반 자동화 파이프라인을 구축할 때는 셸 환경과 문자 코드(CP932/UTF-8) 차이로 인한 예외 처리에 특별히 주의해야 합니다.",
+      "url": "https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps",
+      "source": "Zenn Trending",
+      "lang": "ja",
+      "tags": [
+        "windows",
+        "python",
+        "encoding",
+        "ai"
+      ],
+      "published_at": "2026-12-28T17:01:05Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "2317c0d08a77",
+      "category": "ai-bigtech",
+      "title_ko": "메타, 커뮤니티와 함께 구축하는 오픈소스 디자인 시스템 'Astryx' 소개",
+      "title_orig": "Astryx: Building a Design System With the Community",
+      "summary_bullets": [
+        "메타는 지난 8년간의 내부 활용 경험을 바탕으로 구축한 디자인 시스템 'Astryx'를 오픈소스화했습니다.",
+        "Astryx는 커스텀 기능, 오픈 기여, 그리고 사람과 AI 에이전트 모두가 인터페이스를 생성할 수 있도록 설계되었습니다.",
+        "공개된 이후 새로운 기능 추가와 함께 커뮤니티 중심의 성장을 이어가고 있습니다."
+      ],
+      "takeaway": "AI 에이전트와 인간의 협업을 고려한 디자인 시스템은 향후 오픈소스 생태계와 UI/UX 개발 표준에 큰 영향을 미칠 것입니다.",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+      "source": "Engineering at Meta",
+      "lang": "en",
+      "tags": [
+        "meta",
+        "designsystem",
+        "opensource",
+        "ai"
+      ],
+      "published_at": "2026-12-28T17:00:17Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "c84e675bae6b",
+      "category": "web-ai",
+      "title_ko": "GitHub DNS 인프라 재설계: 더 단순하고 탄력적인 스택 구축",
+      "title_orig": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary_bullets": [
+        "GitHub은 기존 내부 DNS 조회 실패 시 원인 파악이 복잡했던 문제를 해결하기 위해 아키텍처를 전면 재설계했습니다.",
+        "리졸버, 권한 있는 DNS 서버, 레코드 동기화 시스템 간의 복잡성을 낮추어 장애 대응력을 높였습니다.",
+        "이를 통해 시스템의 신뢰성을 강화하고 장애 발생 시 근본 원인 분석 과정을 간소화했습니다."
+      ],
+      "takeaway": "대규모 서비스에서 핵심 인프라의 복잡성 제거는 장애 진단 시간을 단축하고 전체 시스템의 회복탄력성을 높이는 데 필수적입니다.",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "dns",
+        "인프라",
+        "아키텍처",
+        "github"
+      ],
+      "published_at": "2026-12-28T16:00:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "2962f1a0774c",
+      "category": "ai-bigtech",
+      "title_ko": "구글 검색을 활용해 2027년 새해 목표를 달성하는 6가지 방법",
+      "title_orig": "6 ways to stick to your 2027 resolutions with Search",
+      "summary_bullets": [
+        "구글 검색 기능들을 활용해 새해 목표를 효과적으로 세우고 유지할 수 있습니다.",
+        "애니메이션과 다양한 제품 인터페이스가 포함된 검색 바를 통해 관련 정보를 쉽게 찾을 수 있습니다.",
+        "개인 맞춤형 검색 도구를 통해 지속적인 목표 관리와 실천을 지원합니다."
+      ],
+      "takeaway": "일상적인 검색 엔진 기능이 개인의 목표 달성과 생산성 향상을 돕는 실용적 도구로 확장되고 있습니다.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "tags": [
+        "구글",
+        "검색",
+        "새해목표",
+        "ai"
+      ],
+      "published_at": "2026-12-28T16:00:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "dab19986ca70",
+      "category": "jp-tech",
+      "title_ko": "Amazon Athena v3와 DuckDB 비교: JOIN, 집계, 정수 나눗셈으로 보는 마이그레이션",
+      "title_orig": "Amazon Athena v3とDuckDBを比較｜JOIN・集計・整数除算から考える移行 | Zenet Tech Blog",
+      "summary_bullets": [
+        "re:Invent 2026에서 발표된 DuckDB 탑재 Amazon Athena와 DuckDB의 특징을 소개합니다.",
+        "Athena v3와 DuckDB 간의 JOIN, 집계, 연산 결과의 차이점을 비교합니다.",
+        "엔진 마이그레이션 시 성능 향상뿐만 아니라 데이터 품질의 검증 필요성을 강조합니다."
+      ],
+      "takeaway": "DuckDB 기반의 Athena로 마이그레이션할 때는 성능 개선 효과뿐만 아니라 쿼리 연산 결과와 데이터 품질의 일치 여부를 철저히 검증해야 합니다.",
+      "url": "https://media.zenet-web.co.jp/entry/2026/12/29/000000",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "athena",
+        "duckdb",
+        "data-engineering"
+      ],
+      "published_at": "2026-12-28T15:00:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "898d455639aa",
+      "category": "streaming",
+      "title_ko": "홀로라이브 인디 레이블, VTuber 팬들이 전쟁을 벌이는 샌드박스 시뮬레이터 발표",
+      "title_orig": "Hololive’s indie label announces Gigi Murin’s World of Whimsy, a chaotic sandbox colony simulator in which you play god and make VTuber fans go to war",
+      "summary_bullets": [
+        "홀로라이브의 인디 레이블이 신작 게임 'Gigi Murin’s World of Whimsy'를 공개했다.",
+        "플레이어가 신이 되어 VTuber 팬들을 전쟁에 참여시키는 혼돈의 샌드박스 콜로니 시뮬레이터이다.",
+        "모든 이가 지지의 세계에 갇히게 되는 독특한 설정을 담고 있다."
+      ],
+      "takeaway": "버추얼 유튜버 IP를 활용한 인디 게임 개발이 독창적인 세계관과 장르 결합으로 확장되고 있습니다.",
+      "url": "https://automaton-media.com/en/news/hololives-indie-label-announces-gigi-murins-world-of-whimsy-a-chaotic-sandbox-colony-simulator-in-which-you-play-god-and-make-vtuber-fans-go-to-war",
+      "source": "AUTOMATON WEST",
+      "lang": "en",
+      "tags": [
+        "hololive",
+        "vtuber",
+        "gamedev",
+        "simulation"
+      ],
+      "published_at": "2026-12-28T14:59:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "07f8480d066f",
+      "category": "jp-tech",
+      "title_ko": "Informatica의 AI 'CLAIRE'란 무엇인가? Flect의 활용 검증 정리",
+      "title_orig": "InformaticaのAI「CLAIRE」で何ができる？ 日本での利用に備えて、フレクトで検証したいことを整理してみた | フレクトのクラウドblog",
+      "summary_bullets": [
+        "Informatica가 제공하는 AI 총칭인 'CLAIRE'의 개념과 주요 구성 요소를 정리했습니다.",
+        "대화형 'CLAIRE GPT'와 작업 지원 'CLAIRE Copilot' 등 다양한 기능의 차이를 분석했습니다.",
+        "일본 내 본격적인 서비스 활용에 대비해 검증해야 할 핵심 사항들을 도출했습니다."
+      ],
+      "takeaway": "데이터 통합 플랫폼 내 AI 기능(CLAIRE)의 실무 적용성을 검증하여 효율적인 데이터 거버넌스를 준비할 수 있습니다.",
+      "url": "https://cloud.flect.co.jp/entry/2026/12/28/230137",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "informatica",
+        "claire",
+        "ai",
+        "데이터통합"
+      ],
+      "published_at": "2026-12-28T14:01:37Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "a1d9678724c2",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 유오푸테이 라덴, 2027년 도쿄국립박물관 토크쇼 개최 확정",
+      "title_orig": "「儒烏風亭らでん」2027年2月7日に東京国立博物館にてトークショー開催決定！ - カバー株式会社",
+      "summary_bullets": [
+        "커버 주식회사는 소속 버튜버 '유오푸테이 라덴'의 토크쇼 개최 소식을 발표했습니다.",
+        "행사 장소는 도쿄국립박물관이며 개최일은 2027년 2월 7일로 예정되어 있습니다.",
+        "버튜버와 전통 문화 및 박물관의 협업을 보여주는 사례로 주목받고 있습니다."
+      ],
+      "takeaway": "버튜버 지식재산권(IP)이 전통 문화 예술 기관과의 협업을 통해 오프라인 문화 예술계로 영향력을 확장하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDLUhwRTJ4WDIxd1VsNGJydU5hRDNlNHVXZW9qOU5EVmV1V2VzaVhVRnBNRDRjM3QwYVRXejZuaWV2cTRPTWhpOWJtLVFiRmU4RFJxVE1ZVWNOQQ",
+      "source": "COVER / Hololive 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "유오푸테이 라덴",
+        "버튜버",
+        "도쿄국립박물관"
+      ],
+      "published_at": "2026-12-28T13:00:36Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "6f443a37556f",
+      "category": "streaming",
+      "title_ko": "오토메이트 팬 이벤트 'Dessert de Otomate 2027' 스트리밍 티켓 판매 개시",
+      "title_orig": "オトメイトのファンイベント「Dessert de Otomate 2027」，配信チケットを販売開始。各種配信チケットの特典も公開",
+      "summary_bullets": [
+        "아이디어 팩토리의 여성향 게임 브랜드 오토메이트가 팬 이벤트 스트리밍 티켓 판매를 시작했습니다.",
+        "해당 이벤트 'Dessert de Otomate 2027'은 2027년 2월 14일에 개최될 예정입니다.",
+        "스트리밍 티켓 종류에 따른 다양한 특전 내용도 함께 공개되었습니다."
+      ],
+      "takeaway": "팬덤 기반의 게임 이벤트들이 온·오프라인 동시 진행 및 스트리밍 특전을 통해 수익 다변화와 글로벌 접근성을 높이고 있습니다.",
+      "url": "https://www.4gamer.net/games/828/G082877/20261228036",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "스트리밍",
+        "오토메이트",
+        "이벤트"
+      ],
+      "published_at": "2026-12-28T11:41:40Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "22828c3b9126",
+      "category": "streaming",
+      "title_ko": "제6회 '요시다P 라디오·나이트' 행사 리포트: 「Finding Polka」 개발 과정과 인디게임 전달법",
+      "title_orig": "「Finding Polka」が生まれるまでと，ゲームメディアが語るインディーゲームの届け方。第6回「吉Pラジオ・吉Pナイト」レポート",
+      "summary_bullets": [
+        "2026년 12월 26일 제6회 '요시다P 라디오·나이트' 행사가 개최되었다.",
+        "「Finding Polka」의 개발자 쿠마자와 신노스케가 게임 크리에이터로서의 여정을 회고했다.",
+        "두 개의 게임 미디어가 인디게임을 바라보는 시선과 퍼블리싱에 대한 의견을 나누었다."
+      ],
+      "takeaway": "인디게임 개발자의 창작 과정과 미디어의 퍼블리싱 관점을 공유하는 유익한 자리였습니다.",
+      "url": "https://www.4gamer.net/games/975/G097539/20261228023",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "indiegame",
+        "streaming",
+        "gamedev"
+      ],
+      "published_at": "2026-12-28T10:00:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "77af5af411e1",
+      "category": "vtuber-mcn",
+      "title_ko": "버추얼 e스포츠 프로젝트 'VSPO!', 로손 편의점 콜라보레이션 캠페인 개최",
+      "title_orig": "「ぶいすぽっ！」×ローソンのキャンペーンがいよいよ明日12月29日から―クリアシートは朝7時スタート、今夜19時には紡木こかげ＆龍巻ちせの告知配信も - FISTBUMP",
+      "summary_bullets": [
+        "버튜버 그룹 'VSPO!'와 일본 편의점 로손의 콜라보레이션 캠페인이 12월 29일부터 시작됩니다.",
+        "한정판 클리어 시트 배포는 아침 7시부터 진행될 예정입니다.",
+        "캠페인 시작 전날 밤 19시에는 소속 멤버 츠무기 코카게와 타츠마키 치세의 사전 고지 방송이 진행됩니다."
+      ],
+      "takeaway": "인기 버튜버 IP와 오프라인 유통업체의 결합을 통한 팬덤 타겟 마케팅이 활발히 이루어지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTRlA1bGstZHNudWpFX3NYbVVZbUFpOHAzbi1pblpUMlc4X21DcE12N0VGX2Y0Rk1iVHFaZ0ZRQ2ZKbDZMalZwYUJLOU5BQWJsZVhDRFllS0YtY2ZWQkJuNWkyRQ",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "vspo",
+        "lawson",
+        "버튜버"
+      ],
+      "published_at": "2026-12-28T09:30:03Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "9e3ad2b4f341",
+      "category": "vtuber-mcn",
+      "title_ko": "포어티 프로젝트(FouRTe Project), 신곡 'Upside Down' 1월 22일 디지털 릴리스 확정",
+      "title_orig": "FouRTe Projectの新曲「Upside Down」デジタルリリースが1/22に決定 楽曲の一部がTikTokにて配信開始",
+      "summary_bullets": [
+        "GENKI의 음악 레이블 JOI MUSIC 소속 7인조 버추얼 아이돌 그룹 FouRTe Project가 신곡 'Upside Down'을 발표합니다.",
+        "신곡의 음원 디지털 릴리스일은 1월 22일로 결정되었습니다.",
+        "정식 발매에 앞서 TikTok을 통해 곡의 일부 구간이 먼저 선공개 및 배포되기 시작했습니다."
+      ],
+      "takeaway": "버추얼 아이돌 그룹이 숏폼 플랫폼을 활용해 신곡 발매 전 화제성을 선점하는 전형적인 마케팅 전략을 보여줍니다.",
+      "url": "https://panora.tokyo/archives/169286",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "아이돌",
+        "음원발매",
+        "틱톡"
+      ],
+      "published_at": "2026-12-28T08:56:20Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "07c85fea3cf5",
+      "category": "vtuber-mcn",
+      "title_ko": "버추얼 아티스트 OИE, 첫 단독 라이브 일반 티켓 발매 및 고후 마키와의 컬래버레이션 신곡 발표",
+      "title_orig": "バーチャルアーティスト・OИE 初ワンマンライブ一般チケット発売開始 OИE × 後藤真希、新曲コラボも決定",
+      "summary_bullets": [
+        "버추얼 아티스트 OИE가 2027년 1월 9일 휴릭 홀 도쿄에서 첫 번째 단독 라이브 'OИE 1st LIVE 111 -BLOSSOM-'을 개최한다.",
+        "일반 티켓 판매가 시작되었으며, 팬들의 기대를 모으고 있다.",
+        "가수 고후 마키(後藤真希)와의 신곡 컬래버레이션이 결정되어 주목을 받고 있다."
+      ],
+      "takeaway": "버추얼 아티스트와 유명 기성 가수의 협업은 IP 확장과 대중성 확보를 위한 효과적인 전략입니다.",
+      "url": "https://panora.tokyo/archives/169277",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "공연",
+        "콜라보"
+      ],
+      "published_at": "2026-12-28T08:54:42Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "77ea59581b32",
+      "category": "streaming",
+      "title_ko": "전 연인에게 폭행을 시도한 남성, 접근금지 명령 처분",
+      "title_orig": "Man who tried to slap and kick former partner banned from contacting her - East Lothian Courier",
+      "summary_bullets": [
+        "전 파트너를 향해 손으로 때리려 하고 발길질을 시도한 남성이 법원으로부터 접근금지 명령을 받았습니다.",
+        "해당 사건은 현지 언론인 East Lothian Courier를 통해 보도되었습니다.",
+        "가해자는 피해자와의 접촉이 엄격히 금지됩니다."
+      ],
+      "takeaway": "개인 간의 폭행 및 스토킹 범죄에 대해 사법 당국이 엄격한 접근금지 조치를 내린 사건입니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1ZWLWNGM3U0YzVQNjRtMmE1eXEzek9GY2FsSFRsX3U3TVlfZUlzTHRGdXoxTV9uWUN2YnV2bmZDZElXdm1aMjUwNXBrU1FMbU5xeDJPcU81Q0s3MWVHZkJtUmxKcWhnd2hwSGIzblp5WjZDSHdDRkM2Q1BZdU12aWdsNmwtTk9nWkltMmRrZEV5enVXeWtUYV9PcGFyRWM",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "사건사고",
+        "법률",
+        "뉴스"
+      ],
+      "published_at": "2026-12-28T07:18:17Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "ee84b31285a0",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 이누가미 코로네, 졸업한 아마네 카나타와의 커버 곡 영상 공개",
+      "title_orig": "ホロライブ戌神ころね、卒業した天音かなたとの歌ってみた動画を公開 - KAI-YOU",
+      "summary_bullets": [
+        "KAI-YOU (Google News)에서 공개한 'ホロライブ戌神ころね、卒業した天音かなたとの歌ってみた動画を公開 - KAI-YOU' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: ホロライブ戌神ころね、卒業した天音かなたとの歌ってみた動画を公開 KAI-YOU",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "인기 버튜버들의 협업 콘텐츠는 멤버 졸업 이후에도 팬들의 지속적인 관심을 이끌어내는 중요한 요소입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DdTc1djMzOWMzWUhIUGJ5R3ZEaHZzVDBQN1NQNnFFOXJYNzd0TnNfUnhySGpWODhoOHVXeGducnBKcEFlN0lscA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "홀로라이브",
+        "vtuber"
+      ],
+      "published_at": "2026-12-28T07:06:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "6d118f135294",
+      "category": "kr-tech",
+      "title_ko": "토스 페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR 개발기",
+      "title_orig": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+      "summary_bullets": [
+        "담당자가 서류를 하나씩 읽고 수동으로 입력하던 업무를 자동화하기 위해 자체 OCR 시스템을 구축했습니다.",
+        "정확도와 효율성을 높이기 위해 AI 모델 개발부터 실제 서비스 운영 구조까지 직접 설계하고 구현했습니다.",
+        "서류 데이터를 미리 채워주는 OCR 도입으로 수작업 입력의 번거로움을 줄이고 처리 시간을 단축했습니다."
+      ],
+      "takeaway": "반복적인 수동 입력 업무를 없애기 위해 모델 개발부터 운영까지 내재화하여 실무 효율성을 극대화한 사례입니다.",
+      "url": "https://toss.tech/article/paper-zero-6",
+      "source": "Toss Tech",
+      "lang": "ko",
+      "tags": [
+        "ocr",
+        "인공지능",
+        "업무자동화",
+        "토스테크"
+      ],
+      "published_at": "2026-12-28T05:32:00Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "57ee14913c59",
+      "category": "streaming",
+      "title_ko": "나고시 토시히로, 폐쇄 직전 'Gang of Dragon' 알파 버전이 완성되어 있었다고 밝혀",
+      "title_orig": "Nagoshi Studio had Gang of Dragon alpha version ready right before its closure, Toshihiro Nagoshi reveals. “I wanted to see it through to the end”",
+      "summary_bullets": [
+        "나고시 토시히로가 유튜브 연말 파티 생방송에서 'Gang of Dragon'에 대해 언급했다.",
+        "게임의 알파 버전이 스튜디오 폐쇄 직전에 마침내 준비된 상태였다고 밝혔다.",
+        "나고시는 프로젝트를 끝까지 완수하고 싶었다는 아쉬움을 드러냈다."
+      ],
+      "takeaway": "개발사의 갑작스러운 폐쇄로 기대를 모았던 프로젝트가 중단되는 게임 업계의 안타까운 단면을 보여줍니다.",
+      "url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end",
+      "source": "AUTOMATON WEST",
+      "lang": "en",
+      "tags": [
+        "게임개발",
+        "나고시스튜디오",
+        "업계소식"
+      ],
+      "published_at": "2026-12-28T03:06:36Z",
+      "collected_at": "2026-12-28T21:24:23Z"
+    },
     {
       "id": "6de7c0427c55",
       "category": "jp-tech",
