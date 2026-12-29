@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T21:24:23Z",
+  "updated_at": "2026-12-29T04:31:23Z",
   "timezone": "Asia/Seoul",
   "retention_days": 90,
   "model": "gemini-3.5-flash-lite",
   "daily": [
     {
       "date": "2026-12-29",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 22,
+      "runs": 2,
+      "attempted": 43,
+      "gemini_success": 35,
       "fallback_429": 0,
-      "fallback_other": 3,
-      "prompt_tokens": 9140,
-      "candidates_tokens": 4636,
-      "total_tokens": 13776
+      "fallback_other": 8,
+      "prompt_tokens": 19866,
+      "candidates_tokens": 7565,
+      "total_tokens": 27431
     },
     {
       "date": "2026-12-28",
@@ -185,17 +185,29 @@
   "monthly": [
     {
       "month": "2026-12",
-      "runs": 33,
-      "attempted": 778,
-      "gemini_success": 646,
+      "runs": 34,
+      "attempted": 796,
+      "gemini_success": 659,
       "fallback_429": 0,
-      "fallback_other": 132,
-      "prompt_tokens": 318442,
-      "candidates_tokens": 138547,
-      "total_tokens": 456989
+      "fallback_other": 137,
+      "prompt_tokens": 329168,
+      "candidates_tokens": 141476,
+      "total_tokens": 470644
     }
   ],
   "recent_runs": [
+    {
+      "run_at": "2026-12-29T04:31:23Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "attempted": 18,
+      "gemini_success": 13,
+      "fallback_429": 0,
+      "fallback_other": 5,
+      "prompt_tokens": 10726,
+      "candidates_tokens": 2929,
+      "total_tokens": 13655
+    },
     {
       "run_at": "2026-12-28T21:24:23Z",
       "provider": "gemini",
@@ -543,18 +555,6 @@
       "prompt_tokens": 11843,
       "candidates_tokens": 4449,
       "total_tokens": 16292
-    },
-    {
-      "run_at": "2026-12-15T01:08:17Z",
-      "provider": "gemini",
-      "model": "gemini-3.5-flash-lite",
-      "attempted": 25,
-      "gemini_success": 19,
-      "fallback_429": 0,
-      "fallback_other": 6,
-      "prompt_tokens": 8043,
-      "candidates_tokens": 3905,
-      "total_tokens": 11948
     }
   ]
 }

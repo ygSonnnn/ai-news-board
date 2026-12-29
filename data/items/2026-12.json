@@ -1,18 +1,316 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-28T21:24:23Z",
+  "updated_at": "2026-12-29T04:31:23Z",
   "counts": {
-    "total": 893,
-    "web-ai": 176,
-    "streaming": 163,
-    "vtuber-mcn": 179,
-    "ai-bigtech": 153,
+    "total": 911,
+    "web-ai": 178,
+    "streaming": 165,
+    "vtuber-mcn": 183,
+    "ai-bigtech": 155,
     "kr-tech": 27,
-    "jp-tech": 137,
-    "geeknews": 58
+    "jp-tech": 143,
+    "geeknews": 60
   },
   "items": [
+    {
+      "id": "959567b92954",
+      "category": "jp-tech",
+      "title_ko": "GoLab 2026 参加記：Go 언어의 뮤테이션 테스트와 현지에서 배운 점들",
+      "title_orig": "GoLab 2026 登壇記：Mutation Testing in Go with gomu と現地で学んだこと",
+      "summary_bullets": [
+        "이탈리아 볼로냐에서 개최된 GoLab 2026에 참가하여 Go 언어의 뮤테이션 테스트 도구인 gomu를 주제로 첫 영어 발표를 진행했습니다.",
+        "CPU 프로파일과 메모리 프로파일을 함께 분석하며 핫스팟과 힙 할당을 최적화하는 기법에 대한 워크숍 세션에 참여했습니다.",
+        "코드 커버리지의 한계를 보완하는 뮤테이션 테스트의 개념을 소개하고, Go의 -overlay 플래그를 활용한 효율적인 구현 방식을 공유했습니다.",
+        "AI 에ージェント 시대에 늘어나는 코드 양 속에서 CI의 'Green Check'를 얼마나 신뢰할 수 있는지에 대한 화두를 던졌습니다."
+      ],
+      "takeaway": "단순한 코드 커버리지를 넘어 테스트가 실제로 결과를 검증하는지 확인하는 뮤테이션 테스트와 런타임 최적화 기법은 고성능 Go 서비스 개발에 중요한 실무 자산이 됩니다.",
+      "url": "https://tech.layerx.co.jp/entry/golab-2026",
+      "source": "LayerX エンジニアブログ",
+      "lang": "ja",
+      "tags": [
+        "golang",
+        "mutation-testing",
+        "gomu",
+        "golab"
+      ],
+      "published_at": "2026-12-29T04:31:24Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "fd1426ac8045",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지 최초의 걸즈 아이돌 페스 'Iris Stage' 현장 리포트",
+      "title_orig": "初のガールズアイドルフェスでオリジナル曲もサプライズ披露！「にじさんじ Girls Idol Festival “Iris Stage”」レポート",
+      "summary_bullets": [
+        "인텍스 오사카에서 니지산지 최초의 걸즈 아이돌 페스가 개최되었습니다.",
+        "양일간 각각 8명씩의 인기 라이버들이 출연해 무대를 꾸몄습니다.",
+        "행사 현장에서 오리지널 곡을 서프라이즈로 공개하여 큰 호응을 얻었습니다."
+      ],
+      "takeaway": "버튜버 IP가 콘서트와 오리지널 곡 공개를 통해 전통적인 아이돌 엔터테인먼트 영역으로 성공적으로 확장하고 있음을 보여줍니다.",
+      "url": "https://panora.tokyo/archives/169292",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "니지산지",
+        "아이돌페스"
+      ],
+      "published_at": "2026-12-29T03:41:04Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "a837d5c2e6b2",
+      "category": "jp-tech",
+      "title_ko": "AI 코딩 에이전트는 Ruby 처리계를 만들 수 있을까? (2026)",
+      "title_orig": "AI Coding agent は Ruby 処理系を作れるのか？（2026） | STORES Product Blog",
+      "summary_bullets": [
+        "STORES Product Blog에서 AI 코딩 에이전트를 활용한 Ruby 인터프리터 개발 연구를 정리했습니다.",
+        "저자는 올해 연구 및 취미 목적으로 ASTro 프로젝트를 통해 여러 개의 독자적인 Ruby 구현체를 제작했습니다.",
+        "naruby, abruby, baruby 등 다양한 실험적 Ruby 인터프리터 개발 사례를 소개하고 있습니다."
+      ],
+      "takeaway": "AI 코딩 에이전트의 발전이 프로그래밍 언어 처리계 개발과 같은 고난도 시스템 연구 영역에서도 실질적인 도구로 활용될 수 있음을 보여줍니다.",
+      "url": "https://product.st.inc/entry/2026/12/29/124004",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "ruby",
+        "ai",
+        "인터프리터"
+      ],
+      "published_at": "2026-12-29T03:40:04Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "c4ab91f2251d",
+      "category": "vtuber-mcn",
+      "title_ko": "일본 XR 센터, 도쿄타워 개최 '에베レスト' XR 체험 영업시간 연장",
+      "title_orig": "日本XRセンター、東京タワーで開催中の没入型エンターテイメント「エベレスト：初登頂の追体験」の営業時間を拡大",
+      "summary_bullets": [
+        "일본 XR 센터는 도쿄타워에서 개최 중인 딩입형 엔터테인먼트 '에베레스트: 초등정의 추체험'의 영업시간을 확대한다고 발표했습니다.",
+        "이번 영업시간 연장은 해당 콘텐츠가 관람객들로부터 큰 호평을 받은 데 따른 조치입니다.",
+        "도쿄타워를 찾은 방문객들은 더욱 여유로운 일정으로 에베레스트 등정 가상현실(VR/XR) 콘텐츠를 즐길 수 있게 되었습니다."
+      ],
+      "takeaway": "XR 기반 몰입형 콘텐츠의 인기가 높아짐에 따라 오프라인 체험 시설의 운영 유연성 확보가 중요해지고 있습니다.",
+      "url": "https://panora.tokyo/archives/169466",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "xr",
+        "vr",
+        "도쿄타워",
+        "일본xr센터"
+      ],
+      "published_at": "2026-12-29T03:30:55Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "43774c162430",
+      "category": "jp-tech",
+      "title_ko": "AIエージェントを活用した勤怠モバイルアプリ開発：LayerXの試行錯誤と高速化の裏側",
+      "title_orig": "AI エージェントと作った勤怠モバイルアプリ。速く作れる時代に、私たちは何を考え、どう動いたか",
+      "summary_bullets": [
+        "AIエージェントの活用により開発スピードが飛躍的に向上する中、プロダクトの価値は依然として「最高のユーザー体験」にあると定義し、改善ループの高速化に投資した。",
+        "開発初期の約3週間でReact Native(Expo)やOTA(Over The Air)配信、GitHub Actionsを導入し、ビルドや配布のボトルネックを徹底的に排除した。",
+        "AIエージェントに手本の実装やドキュメントを学習させ、クラウド上のBackground agent「haro」も活用しながら、テストとフィードバックのサイクルを極限まで回した。",
+        "3ヶ月の開発期間を経て9月末に社内での本番利用を開始し、10月下旬からは一般ユーザー向けの提供を順次開始している。"
+      ],
+      "takeaway": "AI時代における開発の高速化の本質はコードを書く速さだけでなく、ユーザー体験を磨くための試行錯誤のループを安全かつ高速に回す土台作りにある。",
+      "url": "https://tech.layerx.co.jp/entry/initial-launch-of-attendance-mobile-with-ai",
+      "source": "LayerX エンジニアブログ",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "mobile",
+        "reactnative",
+        "layerx"
+      ],
+      "published_at": "2026-12-29T03:09:12Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "733d0d2ad035",
+      "category": "jp-tech",
+      "title_ko": "Anthropic, 'Claude' 데스크톱 앱의 미공표 단말 정보 수집 모듈 삭제 및 경위 설명",
+      "title_orig": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "summary_bullets": [
+        "Anthropic이 AI 서비스 'Claude' 데스크톱 앱에서 부정 이용 방지 테스트를 종료하고 관련 코드를 삭제하는 업데이트를 배포했습니다.",
+        "외부 개발자의 조사로 사전 고지 없이 광범위한 단말 정보를 수집하는 모듈이 포함되었던 사실이 드러나 비판이 확산되었습니다.",
+        "회사는 공식 입장을 통해 경위를 설명하고 해당 모듈을 제거 조치했습니다."
+      ],
+      "takeaway": "AI 애플리케이션 개발 시 사용자 동의 없는 단말 정보 수집은 심각한 신뢰 하락으로 이어질 수 있어 투명한 소통과 사전 고지가 필수적입니다.",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "claude",
+        "anthropic",
+        "보안",
+        "프라이버시"
+      ],
+      "published_at": "2026-12-29T03:07:07Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "aaecbbf47910",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
+      "title_orig": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 中国・上海を拠点とするゲーム開発チーム12AMBLACKOUTは本日，新作ホラーゲーム「叫魂」のPC向け体験版をSteamで配信した。1990年代の中国を舞台に，当時の暮らしや民間信仰を織り交ぜながら恐怖を描く作品だ。体験版では，翡翠ホテルを探索し，そこに隠された過去の出来事を探っていく。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/048/G104888/20261225027",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "steam"
+      ],
+      "published_at": "2026-12-29T03:00:00Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "e3df2d5f373f",
+      "category": "jp-tech",
+      "title_ko": "Ruby 4.1에서 대폭 개선된 ractor 성능과 내부 구현 소개",
+      "title_orig": "Ruby の Ractor がすごくよくなったご報告（2026） - STORES Product Blog",
+      "summary_bullets": [
+        "Ruby 4.1 버전이 출시되면서 병렬 처리를 위한 ractor 기능이 크게 개선되었습니다.",
+        "주로 ractor의 내부 구현 방식이 최적화되어 실무 활용도가 높아졌습니다.",
+        "Ruby 개발팀의 笹田氏가 ractor의 주요 개선 사항을 기술 블로그를 통해 공유했습니다."
+      ],
+      "takeaway": "Ruby 4.1의 ractor 개선으로 인해 향후 멀티코어 환경을 활용한 Ruby 병렬 처리 성능이 한층 향상될 것으로 기대됩니다.",
+      "url": "https://product.st.inc/entry/2026/12/29/114618",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ruby",
+        "ractor",
+        "백엔드"
+      ],
+      "published_at": "2026-12-29T02:52:34Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "7c16ba24bc44",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）",
+      "title_orig": "Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）",
+      "summary_bullets": [
+        "Classmethod DevelopersIO에서 공개한 'Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://dev.classmethod.jp/articles/gcp-terraform-plan-least-privilege-github-actions",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "google",
+        "cloud",
+        "terraform"
+      ],
+      "published_at": "2026-12-29T02:25:13Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "e348331de84c",
+      "category": "web-ai",
+      "title_ko": "클로드(Claude)에서 사기 방지 테스트 기능 제거",
+      "title_orig": "Removing a fraud prevention test from Claude",
+      "summary_bullets": [
+        "앤스로픽(Anthropic)이 자사 AI 모델 클로드에서 사기 방지 테스트(fraud prevention test) 기능을 제거했습니다.",
+        "해당 변경 사항은 공식 지원 문서 및 관련 안내를 통해 사용자들에게 공지되었습니다.",
+        "이번 조치는 보안 및 오용 방지 정책과 관련된 운영상의 조정의 일환으로 진행되었습니다."
+      ],
+      "takeaway": "AI 서비스 제공업체들이 사용자 보안 및 사기 방지 메커니즘을 지속적으로 재검토하고 조정해 나가는 과정의 일환입니다.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "anthropic",
+        "ai보안",
+        "웹개발"
+      ],
+      "published_at": "2026-12-29T01:18:53Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "add17821e751",
+      "category": "geeknews",
+      "title_ko": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+      "title_orig": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+      "summary_bullets": [
+        "GeekNews에서 공개한 '30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택 다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 선언적 구성 방식",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39902",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "30년",
+        "만에",
+        "linux와"
+      ],
+      "published_at": "2026-12-29T00:02:54Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "259d1d09f569",
+      "category": "geeknews",
+      "title_ko": "Traccar: 2천여 종의 GPS 기기 위치를 단일 서버와 API로 통합 관리하는 플랫폼",
+      "title_orig": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
+      "summary_bullets": [
+        "제조사마다 다른 200여 개의 GPS 통신 프로토콜을 Java 서버에서 처리하여 다양한 기종을 하나의 REST API로 통합 관리할 수 있습니다.",
+        "전용 추적기뿐만 아니라 스마트폰에 Traccar Client 앱을 설치하여 위치를 전송하는 방식도 지원합니다.",
+        "브라우저 대시보드와 모바일 앱을 통해 차량 및 장비의 실시간 위치와 이동 기록을 확인할 수 있습니다.",
+        "지도 구역 지정에 따른 진입 및 이탈 알림, 상세 운행 내역 및 운전 습관 보고서 기능을 제공합니다.",
+        "Docker Compose를 통해 서버와 MySQL 등을 손쉽게 함께 실행할 수 있습니다."
+      ],
+      "takeaway": "다양한 제조사의 GPS 추적기와 스마트폰 위치 데이터를 자체 서버에서 통합 관리하고 맞춤형 모니터링 시스템을 구축하려는 개발자에게 유용한 오픈소스 솔루션입니다.",
+      "url": "https://news.hada.io/topic?id=39900",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "gps",
+        "tracking",
+        "api",
+        "opensource"
+      ],
+      "published_at": "2026-12-29T00:00:03Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "5b68bc3f27a7",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「TYPE-MOON Project 大晦日TVスペシャル2026」は12月31日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+      "title_orig": "「TYPE-MOON Project 大晦日TVスペシャル2026」は12月31日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「TYPE-MOON Project 大晦日TVスペシャル2026」は12月31日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: テレビでも放送される番組「TYPE-MOONProject大晦日TVスペシャル2026」は，2026年12月31日22：00から配信予定だ。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/421/G042182/20261228027",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "type-moon",
+        "project",
+        "tv"
+      ],
+      "published_at": "2026-12-28T23:00:00Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
     {
       "id": "20ef8f16fc8b",
       "category": "ai-bigtech",
@@ -239,6 +537,29 @@
       "collected_at": "2026-12-28T21:24:23Z"
     },
     {
+      "id": "fe812e200199",
+      "category": "ai-bigtech",
+      "title_ko": "빠르게 변화하는 파운데이션 모델 생애주기 관리 전략 (Amazon Bedrock)",
+      "title_orig": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary_bullets": [
+        "Amazon Bedrock의 파운데이션 모델은 Active, Legacy, End-of-Life 단계를 거치며 수명 주기가 관리됩니다.",
+        "많은 팀이 모델 수명 주기를 간과하다가 Legacy 공지 후 급하게 대응하는 문제를 겪습니다.",
+        "설계 단계부터 모델 인벤토리 구축, 설정 파일 기반 모델 ID 관리, 사전 평가 및 대체 모델 준비가 필요합니다."
+      ],
+      "takeaway": "파운데이션 모델을 활용하는 시스템은 모델의 빠른 교체 주기에 대비해 설계 단계부터 유연한 아키텍처와 대체 모델을 준비해야 합니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai",
+        "devops"
+      ],
+      "published_at": "2026-12-28T16:30:45Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
       "id": "c84e675bae6b",
       "category": "web-ai",
       "title_ko": "GitHub DNS 인프라 재설계: 더 단순하고 탄력적인 스택 구축",
@@ -307,6 +628,29 @@
       "collected_at": "2026-12-28T21:24:23Z"
     },
     {
+      "id": "60a6b5d2a2d1",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "title_orig": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "summary_bullets": [
+        "Latent Space에서 공개한 'AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://latent.space/p/ai-media-2026",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "ai",
+        "media",
+        "in"
+      ],
+      "published_at": "2026-12-28T15:00:00Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
       "id": "898d455639aa",
       "category": "streaming",
       "title_ko": "홀로라이브 인디 레이블, VTuber 팬들이 전쟁을 벌이는 샌드박스 시뮬레이터 발표",
@@ -351,6 +695,28 @@
       ],
       "published_at": "2026-12-28T14:01:37Z",
       "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "61a019d1886f",
+      "category": "web-ai",
+      "title_ko": "OpenSSH 10.7 릴리스 노트 공개",
+      "title_orig": "OpenSSH 10.7",
+      "summary_bullets": [
+        "OpenSSH의 새로운 버전인 10.7이 공식 릴리스되었습니다.",
+        "상세한 변경 사항과 보안 업데이트 내용은 공식 릴리스 노트를 통해 확인할 수 있습니다.",
+        "시스템 관리자와 개발자는 최신 버전으로 업데이트하여 보안성을 유지해야 합니다."
+      ],
+      "takeaway": "주요 보안 도구인 OpenSSH의 최신 릴리스 동향을 파악하고 업그레이드를 준비해야 합니다.",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "openssh",
+        "보안",
+        "인프라"
+      ],
+      "published_at": "2026-12-28T13:41:43Z",
+      "collected_at": "2026-12-29T04:31:23Z"
     },
     {
       "id": "a1d9678724c2",
@@ -553,6 +919,52 @@
       ],
       "published_at": "2026-12-28T05:32:00Z",
       "collected_at": "2026-12-28T21:24:23Z"
+    },
+    {
+      "id": "d6f5486ec4eb",
+      "category": "vtuber-mcn",
+      "title_ko": "애드웨이즈 자회사 AWU, VTuber 운영 노하우를 살린 Steam 게임 브랜드 신설",
+      "title_orig": "アドウェイズの連結子会社AWU、VTuber運営の知見を生かしたSteam向けゲームブランドを新設",
+      "summary_bullets": [
+        "애드웨이즈의 연결 자회사 AWU가 PC 게임 플랫폼 Steam에서 전개할 3개의 새로운 게임 브랜드를 신설했습니다.",
+        "멀티 및 협력 플레이 전문 레이블인 'FullPa Games'를 통해 퍼블리싱 사전 상담을 시작했습니다.",
+        "VTuber 운영을 통해 쌓아온 지견과 노하우를 게임 사업에 적극 활용할 예정입니다."
+      ],
+      "takeaway": "VTuber MCN 기업들이 IP와 팬덤 운영 노하우를 바탕으로 게임 퍼블리싱 및 독자 브랜드로 사업 영역을 확장하는 추세가 가속화되고 있습니다.",
+      "url": "https://www.moguravr.com/awu-steam-three-game-brands-fullpa-games",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "steam",
+        "게임브랜드",
+        "mcn"
+      ],
+      "published_at": "2026-12-28T04:00:00Z",
+      "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "f6afef23de1e",
+      "category": "vtuber-mcn",
+      "title_ko": "개인세 버튜버 사메마스 코모리, ASMR 포함 비주얼 노벨 '청춘 코모리우타' 발표",
+      "title_orig": "個人VTuber鮫升コモリ、ASMR付きビジュアルノベル『青春コモリウタ』を発表",
+      "summary_bullets": [
+        "개인세 버튜버 사메마스 코모리가 두 번째 노벨 게임 '청춘 코모리우타 -미즈치마 해중 진료소 유메색 처방전-'을 발표했습니다.",
+        "이번 작품은 ASMR 요소를 포함한 비주얼 노벨로 제작될 예정입니다.",
+        "게임의 공식 출시 시기는 2027년 봄으로 예정되어 있습니다."
+      ],
+      "takeaway": "개인세 버튜버가 방송 활동을 넘어 ASMR을 결합한 독자적인 게임 콘텐츠로 IP 확장에 나서고 있습니다.",
+      "url": "https://www.moguravr.com/mizuchima-komori-seishun-komoriuta-novel-game",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "인디게임",
+        "asmr",
+        "비주얼노벨"
+      ],
+      "published_at": "2026-12-28T04:00:00Z",
+      "collected_at": "2026-12-29T04:31:23Z"
     },
     {
       "id": "57ee14913c59",
