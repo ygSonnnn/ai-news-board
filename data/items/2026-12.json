@@ -1,18 +1,581 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-29T04:31:23Z",
+  "updated_at": "2026-12-29T18:37:09Z",
   "counts": {
-    "total": 911,
-    "web-ai": 178,
-    "streaming": 165,
-    "vtuber-mcn": 183,
-    "ai-bigtech": 155,
+    "total": 936,
+    "web-ai": 181,
+    "streaming": 170,
+    "vtuber-mcn": 188,
+    "ai-bigtech": 160,
     "kr-tech": 27,
-    "jp-tech": 143,
-    "geeknews": 60
+    "jp-tech": 148,
+    "geeknews": 62
   },
   "items": [
+    {
+      "id": "53b74e514f92",
+      "category": "ai-bigtech",
+      "title_ko": "AI 엔지니어 퇴사 시 자산 유실을 막는 재사용 레이어(Reuse Layer) 아키텍처",
+      "title_orig": "Reuse Layer: What compounds when AI engineers leave the room",
+      "summary_bullets": [
+        "전진 배치된 AI 엔지니어가 떠날 때 그들이 튜닝한 프롬프트, 파이프라인, 리뷰 내용이 함께 사라지는 문제가 발생한다.",
+        "재사용 레이어는 검증된 빌딩 블록을 수집, 보강, 노출하는 거버넌스 카탈로그 역할을 한다.",
+        "엔지니어와 AI 에이전트 모두 기존 자산을 쉽게 찾고 신뢰하며 재사용할 수 있는 아키텍처를 제공한다."
+      ],
+      "takeaway": "AI 개발 속도가 빨라질수록 파편화된 프롬프트와 파이프라인을 자산화하는 거버넌스 체계가 실무 생존의 핵심이 됩니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aiops",
+        "아키텍처",
+        "지식관리",
+        "aws"
+      ],
+      "published_at": "2026-12-29T16:52:04Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "e305072f15d9",
+      "category": "ai-bigtech",
+      "title_ko": "사람과 브라우저 없이도 안전하게: Amazon Bedrock AgentCore를 활용한 에이전트 모델 접근 제어",
+      "title_orig": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "summary_bullets": [
+        "코딩 에이전트가 브라우저 로그인을 거치지 않고 무인으로 실행되는 경우가 늘어나고 있습니다.",
+        "Amazon Bedrock AgentCore는 각 에이전트에 단기적이고 철회가 가능한 머신 아이덴티티를 부여합니다.",
+        "OAuth 2.0 클라이언트 자격 증명 방식을 사용하여 게이트웨이 추론 타겟을 통한 거버넌스 모델 접근을 지원합니다."
+      ],
+      "takeaway": "무인 AI 에이전트가 증가하는 환경에서 보안과 권한 관리를 위해 머신 아이덴티티와 OAuth 2.0 기반의 거버넌스 도입이 필수적입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai-agent",
+        "security"
+      ],
+      "published_at": "2026-12-29T16:50:05Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "9a829c7294f0",
+      "category": "geeknews",
+      "title_ko": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
+      "title_orig": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
+      "summary_bullets": [
+        "좋은 테크 리드의 성과는 팀이 매달 리드에게 덜 의존하게 되는지로 가늠할 수 있다.",
+        "테크 리드는 아키텍처, 기술적 의사결정, 코드 품질, 멘토링을 통해 팀 역량을 높이는 역할을 한다.",
+        "길어진 설계 논쟁은 토론 대신 하루짜리 실험으로 검증하고, 기술 부채는 명확히 기록해야 한다.",
+        "우선순위와 지향하는 좋은 결과를 팀과 함께 정하고 문서화하는 과정이 중요하다."
+      ],
+      "takeaway": "진정한 테크 리드의 성과는 개인의 탁월함이 아니라 팀의 자립성과 기술적 역량 강화로 증명된다.",
+      "url": "https://news.hada.io/topic?id=39951",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "테크리드",
+        "조직관리",
+        "엔지니어링"
+      ],
+      "published_at": "2026-12-29T16:36:11Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "1b541ee49c95",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title_orig": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary_bullets": [
+        "TechCrunch AI에서 공개한 'Nvidia’s biggest startup bets since 2023, from AI labs to robots' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "nvidia",
+        "biggest",
+        "startup"
+      ],
+      "published_at": "2026-12-29T16:05:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "17b6688eedb4",
+      "category": "vtuber-mcn",
+      "title_ko": "네오포르테 합동 라이브 2026 'Contre-Jour' 세트리스트 정리",
+      "title_orig": "【ネオポルテ セトリ】 Neo-Porte Live 2026「Contre-Jour」セットリストまとめ - もとりょこblog -",
+      "summary_bullets": [
+        "버튜버 MCN 네오포르테의 라이브 콘서트 'Contre-Jour'가 개최되었습니다.",
+        "이번 공연에서 선보인 전체 세트리스트 정보를 정리한 내용입니다.",
+        "소속 아티스트들의 무대 구성과 곡 목록을 확인할 수 있습니다."
+      ],
+      "takeaway": "버튜버 MCN 소속 아티스트들의 합동 라이브 및 이벤트 트렌드를 파악하는 데 참고할 수 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52ekZPZkFKeXpGdmVZMUJZZlNSbkRsdHdkNWh5SzBKNEZET1otYW91STNTZ3I1LTYtd1R1emNuNVN4ZGhXWmhWNEVn",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "neo-porte",
+        "vtuber",
+        "live",
+        "세트리스트"
+      ],
+      "published_at": "2026-12-29T16:04:26Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "123a25d23195",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 223 # Comments: 64",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "marlin-4b",
+        "2.6",
+        "gb"
+      ],
+      "published_at": "2026-12-29T15:45:09Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "ae7d06a23b88",
+      "category": "jp-tech",
+      "title_ko": "로컬 kind 환경에서 AWS Controllers for Kubernetes(ACK) 실행해보기",
+      "title_orig": "ローカルのkindでAWS Controllers for Kubernetes (ACK)を動かしてみる",
+      "summary_bullets": [
+        "로컬 kind(Kubernetes in Docker) 환경에서 AWS Controllers for Kubernetes(ACK)를 구동하여 S3 버킷의 생성, 수정, 삭제를 테스트했습니다.",
+        "AWS 인증 방식으로 OIDC 연동을 활용하여 보안성을 높였습니다.",
+        "CloudFront 및 IAM 설정 방법까지 포함하여 전체적인 연동 과정을 소개합니다."
+      ],
+      "takeaway": "클라우드 리소스를 로컬 쿠버네티스 환경에서 선언적으로 관리하고자 할 때 ACK와 OIDC 연동 조합은 실무 테스트에 매우 유용합니다.",
+      "url": "https://dev.classmethod.jp/articles/ack-local-kind-oidc",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "ack",
+        "kubernetes",
+        "aws",
+        "kind"
+      ],
+      "published_at": "2026-12-29T15:39:13Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "ee8d1bb0d301",
+      "category": "geeknews",
+      "title_ko": "구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출",
+      "title_orig": "구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출",
+      "summary_bullets": [
+        "GeekNews에서 공개한 '구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 12월 24~25일 외부 공격자가 구글의 독립된 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen과 Gemini 4 Carbon의 특정 버전에서 코드를 복사 함 직원 인증 정보와 관련된 취약점을 악용했으며, 내부자가 관여한 정황은 발견되지 않음 구글은 유출 대상을 코드라고만 밝혔으며 학습이 완료된 모델 가중치(Weights)의 유출 여부는 공개하지 않음 모델 변조나 고객, 사용자",
+        "카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.hada.io/topic?id=39947",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "geeknews",
+        "구글",
+        "해킹으로",
+        "gemini"
+      ],
+      "published_at": "2026-12-29T15:31:59Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "3ac32d9c5176",
+      "category": "web-ai",
+      "title_ko": "오픈소스라 할지라도 '바이브 코딩' 프로젝트는 맹신할 수 없다",
+      "title_orig": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "summary_bullets": [
+        "AI 기반 도구로 대량 생성된 일명 '바이브 코딩' 프로젝트가 증가하고 있다.",
+        "오픈소스 프로젝트라 하더라도 소스 코드의 신뢰성과 안전성을 완전히 보장할 수 없다.",
+        "개발자는 AI가 생성한 코드를 사용할 때 철저한 검증과 보안 검토를 거쳐야 한다."
+      ],
+      "takeaway": "AI가 코드를 대신 작성해 주는 시대일수록 오픈소스 생태계에서도 코드의 출처와 품질에 대한 검증 책임이 더욱 중요해지고 있습니다.",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "오픈소스",
+        "보안",
+        "개발"
+      ],
+      "published_at": "2026-12-29T15:20:13Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "005733f455a2",
+      "category": "streaming",
+      "title_ko": "애니메이션 'PUI PUI 모루카' 시리즈 2개 작품, 유튜브 공식 채널서 기간 한정 일괄 공개",
+      "title_orig": "アニメ「PUI PUI モルカー」シリーズ2作品が本日12月30日から公式YouTubeで期間限定一挙配信",
+      "summary_bullets": [
+        "TV 애니메이션 'PUI PUI 모루카' 시리즈 2개 작품이 공식 유튜브 채널을 통해 무료 공개되었습니다.",
+        "시청 가능 기간은 12월 30일 0시부터 2027년 1월 3일 23시 59분까지입니다.",
+        "장기간에 걸쳐 진행되는 이번 스트리밍은 팬들에게 다시 보기 좋은 기회를 제공합니다."
+      ],
+      "takeaway": "인기 IP의 장기 유튜브 무료 스트리밍은 팬덤 유지와 신규 유입을 동시에 도모하는 효과적인 콘텐츠 전략입니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2167118.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "유튜브",
+        "모루카",
+        "스트리밍",
+        "애니메이션"
+      ],
+      "published_at": "2026-12-29T15:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "9e5937cc6f9a",
+      "category": "jp-tech",
+      "title_ko": "사내에서 사외로: Japan AWS Jr. Champion으로 달려온 2026년 회고",
+      "title_orig": "社内から社外へ｜Japan AWS Jr. Champion として駆け抜けた 2026 年 | Zenet Tech Blog",
+      "summary_bullets": [
+        "2026 Japan AWS Jr. Champion 수상 이후 블로그 51편 집필과 사내외 발표 7회를 소화했습니다.",
+        "AWS re:Invent 2026에 현지 참가하여 글로벌 기술 동향을 체득했습니다.",
+        "활발한 커뮤니티 활동을 통해 기술적 성장과 소중한 인맥을 구축했습니다."
+      ],
+      "takeaway": "개인의 적극적인 커뮤니티 활동과 대외 발신은 사내 성장을 넘어 엔지니어로서의 강력한 커리어 자산이 됩니다.",
+      "url": "https://media.zenet-web.co.jp/entry/2026/12/30/000000",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "커리어",
+        "개발자커뮤니티"
+      ],
+      "published_at": "2026-12-29T15:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "cfa353ab78cf",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] 60 of our biggest announcements in 2026",
+      "title_orig": "60 of our biggest announcements in 2026",
+      "summary_bullets": [
+        "Google AI Blog에서 공개한 '60 of our biggest announcements in 2026' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "of",
+        "biggest",
+        "announcements"
+      ],
+      "published_at": "2026-12-29T15:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "e69ef195ac7c",
+      "category": "ai-bigtech",
+      "title_ko": "2026년 12월 구글이 발표한 최신 AI 소식",
+      "title_orig": "The latest AI news we announced in December 2026",
+      "summary_bullets": [
+        "구글이 프론티어 및 창의적 AI 모델 관련 최신 업데이트를 발표했다.",
+        "Gemini Titanium, Nano Banana 3, Lyria 4 등 새로운 AI 모델 카드가 공개되었다.",
+        "다양한 규모의 AI 모델을 통해 사용자 경험과 창의적 기능이 강화되었다."
+      ],
+      "takeaway": "구글은 다양한 성능과 목적을 가진 차세대 AI 모델들을 지속적으로 확장하며 생태계를 고도화하고 있습니다.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "tags": [
+        "google",
+        "ai",
+        "gemini"
+      ],
+      "published_at": "2026-12-29T15:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "a086fe2d2e52",
+      "category": "jp-tech",
+      "title_ko": "구글, 테스팅 환경에서의 무단 데이터 유출 사고 발생 발표",
+      "title_orig": "Unauthorized exfiltration from a testing environment",
+      "summary_bullets": [
+        "구글의 테스팅 환경에서 데이터의 무단 유출(exfiltration) 사건이 발생했습니다.",
+        "구글은 관련 보안 및 안전성 정보를 공식 블로그를 통해 공개했습니다.",
+        "상세한 기술적 분석과 대응 조치는 지속적으로 보안 및 기술 채널을 통해 공유될 예정입니다."
+      ],
+      "takeaway": "글로벌 빅테크 기업의 테스팅 환경에서도 보안 사고가 발생할 수 있으며, 철저한 내부 접근 통제와 모니터링의 중요성을 시사합니다.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "구글",
+        "해킹"
+      ],
+      "published_at": "2026-12-29T14:54:12Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "03065ba63c12",
+      "category": "jp-tech",
+      "title_ko": "GitHub 오픈소스 프로젝트: constantterm/gln",
+      "title_orig": "GitHub - constantterm/gln",
+      "summary_bullets": [
+        "GitHub에 공개된 constantterm/gln 레파지토리입니다.",
+        "개발자들을 위한 소스 코드 및 관련 파일이 포함되어 있습니다.",
+        "상세한 설명은 원문 레파지토리의 README를 통해 확인할 수 있습니다."
+      ],
+      "takeaway": "GitHub 기반의 오픈소스 도구로, 프로젝트별 상세 문서를 확인하여 활용 방식을 검토해야 합니다.",
+      "url": "https://github.com/constantterm/gln",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "github",
+        "opensource",
+        "development"
+      ],
+      "published_at": "2026-12-29T13:40:46Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "5a1c55332d4e",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた",
+      "title_orig": "NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた",
+      "summary_bullets": [
+        "Classmethod DevelopersIO에서 공개한 'NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: NVIDIA NeMo Switchyard の v0.1.0 から v0.5.0 までを、版ごとの主役と位置づけの変化で整理しました。プロキシから組み込みライブラリへの移行、v0.4.0 の判定モデル、v0.5.0 の費用と調整の機能を解説し、合成データでの検証をもとに使いどころを考えます。",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://dev.classmethod.jp/articles/nemo-switchyard-v010-to-v050-evolution",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "nvidia",
+        "nemo",
+        "switchyard"
+      ],
+      "published_at": "2026-12-29T13:02:40Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "499f102449c9",
+      "category": "vtuber-mcn",
+      "title_ko": "일본 로손, 버튜버 그룹 '브이슈포(VSPO!)'와 콜라보 캠페인 개최",
+      "title_orig": "【12月29日から】ローソン×ぶいすぽっ！お菓子3点で限定A5クリアシート、181円のグミも｜ほんみや宮崎 - ほんみや宮崎",
+      "summary_bullets": [
+        "일본 편의점 로손이 버튜버 MCN '브이슈포!'와의 제휴 프로모션을 12월 29일부터 시작한다.",
+        "지정된 과자 3개를 구매하는 고객에게 한정판 A5 클리어 시트를 증정한다.",
+        "콜라보레이션 상품으로 181엔 가격의 전용 구미(젤리) 제품도 함께 출시된다."
+      ],
+      "takeaway": "인기 버튜버 IP의 편의점 오프라인 콜라보레이션은 팬덤의 즉각적인 구매와 매장 방문을 유도하는 효과적인 굿즈 마케팅 수단입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OTnhPVmpXZzBYQWdWMGVvOXJCeGt0UlpDdVYxZE5LTXliajZid3kzTkl3Zl9CUWlEMDMycWs1WmFCdW1RWTVBcGJJcTlJanhsTUl3QkV4WUd3czJHMTBoV21xRS15NWNWMWl0LVB0NlR0clQ3em5MSm5R",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "브이슈포",
+        "로손",
+        "굿즈마케팅"
+      ],
+      "published_at": "2026-12-29T11:31:08Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "e9e2ec101091",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지 카가미 하야토, 12월 30일 유튜브 구독자 100만 명 목표 내구성 노래 방송 개최",
+      "title_orig": "にじさんじ・加賀美ハヤト、12/30に登録者100万人を目指す耐久歌枠 達成にかかわらず100曲を歌う",
+      "summary_bullets": [
+        "PANORA에서 공개한 'にじさんじ・加賀美ハヤト、12/30に登録者100万人を目指す耐久歌枠 達成にかかわらず100曲を歌う' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: にじさんじ所属のVTuber・加賀美ハヤトは、12月30日14時から自身のYouTubeチャンネルで、チャンネル登録者数100万人を目指す耐久歌枠を配信する。 配信タイトルは「【100万人耐久】達しても達さなくても100 The post にじさんじ・加賀美ハヤト、12/30に登録者100万人を目指す耐久歌枠 達成にかかわらず100曲を歌う first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "인기 버튜버의 주요 마일스톤 달성을 위한 기념 방송은 팬덤 결집과 참여를 이끌어내는 강력한 이벤트가 된다.",
+      "url": "https://panora.tokyo/archives/169491",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "니지산지",
+        "버튜버",
+        "유튜브"
+      ],
+      "published_at": "2026-12-29T10:58:38Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "c23617977803",
+      "category": "web-ai",
+      "title_ko": "수동 대 자동 웹 접근성 테스트: 각각의 한계와 결합의 필요성",
+      "title_orig": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "summary_bullets": [
+        "웹 접근성은 장애인뿐만 아니라 모든 사용자 및 비즈니스에 큰 혜택을 제공한다.",
+        "자동화 테스트와 수동 테스트 모두 각각의 장점이 존재하지만 명확한 한계도 가지고 있다.",
+        "두 가지 테스트 방식을 결합하여 사용하는 것이 더 많은 접근성 문제를 발견하는 데 도움을 준다."
+      ],
+      "takeaway": "웹 접근성 확보를 위해서는 자동화 도구와 수동 검증을 상호보완적으로 병행해야 합니다.",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+      "source": "Smashing Magazine",
+      "lang": "en",
+      "tags": [
+        "웹접근성",
+        "accessibility",
+        "qa",
+        "frontend"
+      ],
+      "published_at": "2026-12-29T10:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "9dafb6441d14",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】",
+      "title_orig": "2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】",
+      "summary_bullets": [
+        "PANORA에서 공개한 '2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: KLab株式会社が運営するVTuberプロダクション「ゆめかいろプロダクション」では、現在、2期生オーディションの参加者を募集中だ。 「ゆめかいろ」は、AI VTuberのゆめみななさんと、人間のVTuberが共に所属し The post 2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】 first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/166845",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "pr"
+      ],
+      "published_at": "2026-12-29T09:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "c0e2e7fad43c",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 시라카미 후부키, 첫 솔로 애니메이션 타이업 확정",
+      "title_orig": "ホロライブ白上フブキ、初のソロアニメタイアップ 『凶乱令嬢ニア・リストン』OP主題歌を担当 - KAI-YOU",
+      "summary_bullets": [
+        "홀로라이브 소속 버추얼 유튜버 시라카미 후부키가 첫 솔로 애니메이션 타이업을 맡았다.",
+        "애니메이션 '흉란영애 니아 리스톤'의 오프닝 주제가를 담당할 예정이다.",
+        "이번 타이업은 시라카미 후부키의 음악 활동에 있어 중요한 이정표가 될 것으로 보인다."
+      ],
+      "takeaway": "버추얼 유튜버의 메이저 애니메이션 시장 진출과 음악 활동 영역 확대의 좋은 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0MWJ2c192V3BqaXhLVnIyWE1oRk5tcEozYzI2ajV3NkpKUTFPUjBaa3ZyWTlMcW1HWlpJdGhLYjlHZWwwWDBjLQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "홀로라이브",
+        "애니메이션"
+      ],
+      "published_at": "2026-12-29T09:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "9b2ccd881247",
+      "category": "streaming",
+      "title_ko": "니코니코 생방송, 뮤지컬 '가면라이더 가브' 개막 직전 특별 방송 편성",
+      "title_orig": "山崎夢羽、立石俊樹、滝澤諒、千歳まちが生出演！ミュージカル「仮面ライダーガヴ」開幕直前特番を1月3日（日）19時よりニコニコ生放送にて配信決定！ - RBB TODAY",
+      "summary_bullets": [
+        "야마자키 유하, 타테이시 토시키, 타키자와 료, 치토세 마치 등 주요 출연진이 생방송에 직접 출연한다.",
+        "뮤지컬 '가면라이더 가브'의 개막을 앞두고 기대감을 높이기 위한 특별 프로그램이다.",
+        "해당 방송은 1월 3일 오후 7시부터 니코니코 생방송을 통해 송출될 예정이다."
+      ],
+      "takeaway": "인기 IP 기반 뮤지컬의 흥행을 위해 플랫폼 생방송을 활용한 사전 홍보 및 팬 소통 전략이 적극적으로 활용되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTMUtteVpOcld0b1pSZEdxQklYQV9mSmxHLW10cW1RYVlZSzdXRHJvTnAtYmpTV0FrWEhGdnJRT182RWFXZ21JRmdkMjhtRGhOdnVkc1d2eGZueTQ4ZE82ZDRPUDdLYVhFc0RtRzJYOFBCaTFJMmhIcA",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "니코니코생방송",
+        "뮤지컬",
+        "가면라이더",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-29T08:46:33Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "c06c1a65bee4",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ - ニコニコニュース",
+      "title_orig": "access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ - ニコニコニュース",
+      "summary_bullets": [
+        "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 'access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ - ニコニコニュース' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ ニコニコニュース",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmaE0yRXNXWGQweXZwcUdXdjJfUzhoSEtSM3lCOWxfWkFfZWtyNmlWaGZNWlFQQm5NdWVDQVItd0RzQkd5aUNzNHlkMGRCdHdvUmRueEFoeDR3UzVMRkVxZ1V3Vnp6aHhk",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "access",
+        "sukekiyo"
+      ],
+      "published_at": "2026-12-29T08:30:21Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "736f953bf172",
+      "category": "streaming",
+      "title_ko": "[스트리밍 플랫폼] 「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中",
+      "title_orig": "「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中",
+      "summary_bullets": [
+        "4Gamer.net에서 공개한 '「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: サンボーンジャパンは本日（2026年12月29日），シリーズ最新作の協力型PVEシューター「ガールズフロントライン：ブルーコブナント」（PC/iOS/Android）の事前登録受付を公式サイトで開始した。2027年内の配信を予定している。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.4gamer.net/games/009/G100911/20261229001",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "4gamer-streaming"
+      ],
+      "published_at": "2026-12-29T07:39:40Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
+    {
+      "id": "9fc039066717",
+      "category": "streaming",
+      "title_ko": "진여신전생 D2, 9주년 기념 악마 등장 스페셜 공식 방송 12월 30일 배포",
+      "title_orig": "「D2メガテン」，公式番組「9周年記念悪魔登場スペシャル」を12月30日に配信",
+      "summary_bullets": [
+        "세가의 모바일 게임 '진여신전생 리베레이션(D2메가텐)'이 서비스 9주년을 맞이합니다.",
+        "9주년 기념 악마 등장을 주제로 한 공식 방송이 12월 30일에 진행될 예정입니다.",
+        "이번 방송을 통해 9주년 업데이트 및 신규 악마에 대한 상세 정보가 공개될 것으로 보입니다."
+      ],
+      "takeaway": "장수 모바일 IP의 서비스 지속성을 보여주는 주요 업데이트 및 방송 일정 공지입니다.",
+      "url": "https://www.4gamer.net/games/393/G039361/20261225050",
+      "source": "4Gamer.net",
+      "lang": "ja",
+      "tags": [
+        "d2메가텐",
+        "모바일게임",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-29T07:00:00Z",
+      "collected_at": "2026-12-29T18:37:09Z"
+    },
     {
       "id": "959567b92954",
       "category": "jp-tech",
