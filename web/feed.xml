@@ -5,8 +5,277 @@
     <link>https://ygsonnnn.github.io/ai-news-board/</link>
     <description>웹개발×AI, 스트리밍 플랫폼, 버튜버 MCN, AI 대기업 동향의 한국어 핵심 요약 피드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:11:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:19:21 GMT</lastBuildDate>
     <atom:link href="https://ygsonnnn.github.io/ai-news-board/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[일본기술] AWS Systems Manager 통합 콘솔에서 타계정 노드 상세 조회를 위한 필요 권한 분석</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-b95d274233ab</link>
+      <guid isPermaLink="false">ai-news-board:b95d274233ab</guid>
+      <category>jp-tech</category>
+      <pubDate>Wed, 30 Dec 2026 17:09:03 GMT</pubDate>
+      <description>• AWS Systems Manager 통합 콘솔에서 다른 계정의 노드 상세 정보를 확인하려면 기본 ReadOnlyAccess 외에 추가 권한이 필요합니다.
+• 조사 결과 ssm:ExecuteAPI 및 iam:PassRole 권한의 조합이 필수적이라는 사실이 밝혀졌습니다.
+• CloudTrail을 활용한 원인 조사 과정과 권한 조합 변경을 통한 트러블슈팅 결과를 소개합니다.
+시사점: 멀티 아키텍처 환경의 AWS Systems Manager 통합 관리를 위해서는 크로스 계정 IAM 권한 세분화가 필수적입니다.
+출처: Classmethod DevelopersIO | 원문: https://dev.classmethod.jp/articles/ssm-unified-console-cross-account-node-permissions | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-b95d274233ab</description>
+    </item>
+    <item>
+      <title>[웹×AI] 독자 엔진 기반 웹브라우저 '레이디버드', 윈도우 알파 버전 출시</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-f5abf5aeb9a8</link>
+      <guid isPermaLink="false">ai-news-board:f5abf5aeb9a8</guid>
+      <category>web-ai</category>
+      <pubDate>Wed, 30 Dec 2026 16:50:14 GMT</pubDate>
+      <description>• 독자적인 렌더링 엔진을 사용하는 웹브라우저 레이디버드의 윈도우 알파 버전이 공개되었습니다.
+• 기존의 거대 엔진(blink, webkit 등)으로부터 독립된 새로운 웹 생태계를 목표로 개발을 확장하고 있습니다.
+• 이번 윈도우 지원을 통해 더 많은 플랫폼의 사용자들이 레이디버드를 테스트할 수 있게 되었습니다.
+시사점: 크롬과 사파리 중심의 브라우저 시장에서 독자 엔진 레이디버드의 플랫폼 확장 행보는 웹 표준 다양성 확보 측면에서 주목할 만합니다.
+출처: Hacker News (100+) | 원문: https://ladybird.org/posts/windows-alpha | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-f5abf5aeb9a8</description>
+    </item>
+    <item>
+      <title>[웹×AI] [웹개발 × AI] How LLMs work, an intuitive and visual guide</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-a780ffcf62ac</link>
+      <guid isPermaLink="false">ai-news-board:a780ffcf62ac</guid>
+      <category>web-ai</category>
+      <pubDate>Wed, 30 Dec 2026 16:38:29 GMT</pubDate>
+      <description>• Hacker News (100+)에서 공개한 'How LLMs work, an intuitive and visual guide' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 164 # Comments: 22
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Hacker News (100+) | 원문: https://www.jonathanlhuang.com/llms | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a780ffcf62ac</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] 드롭박스, AWS Quick을 활용해 제품 출시 프로세스 혁신</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-79d711bb4ae6</link>
+      <guid isPermaLink="false">ai-news-board:79d711bb4ae6</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 30 Dec 2026 16:32:47 GMT</pubDate>
+      <description>• 드롭박스가 제품 출시 준비 자동화를 위해 AWS Quick을 도입했습니다.
+• 20개 이상의 시스템에서 출시 노트와 FAQ를 수집하던 40시간 규모의 수동 프로세스를 대체했습니다.
+• 비기술 부서가 직접 관리할 수 있는 AWS Quick Flows와 Knowledge Bases 기반의 AI 파이프라인을 구축했습니다.
+시사점: 반복적인 수동 문서화 작업을 생성형 AI 파이프라인으로 자동화하여 비기술 조직의 업무 효율성과 출시 속도를 크게 높인 사례입니다.
+출처: AWS Machine Learning Blog | 원문: https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-79d711bb4ae6</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] [AI 대기업] From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-ecb7c70eb7b6</link>
+      <guid isPermaLink="false">ai-news-board:ecb7c70eb7b6</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 30 Dec 2026 16:30:52 GMT</pubDate>
+      <description>• AWS Machine Learning Blog에서 공개한 'From first sign-in to working app: AWS Quick User Group – Bengaluru' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one aftern
+• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: AWS Machine Learning Blog | 원문: https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ecb7c70eb7b6</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] 클로드의 오피스 스위트 출시와 업무용 AI의 명암</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-b693adb911cd</link>
+      <guid isPermaLink="false">ai-news-board:b693adb911cd</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 30 Dec 2026 16:07:27 GMT</pubDate>
+      <description>• 앤스로픽이 챗봇 인터페이스 내에서 직접 공유 가능한 문서를 작성할 수 있는 클로드용 오피스 스위트 기능을 선보였다.
+• 사용자가 챗봇과 대화하며 작업물을 바로 문서화할 수 있다는 점에서 자연스러운 확장이라는 평가를 받는다.
+• 일각에서는 이러한 AI 중심의 문서 제작 도구가 저품질의 반복성 콘텐츠인 이른바 '슬롭(slop)'을 양산할 수 있다는 우려도 제기된다.
+시사점: AI 챗봇과 생산성 오피스 툴의 결합은 편리함을 주지만, 동시에 저품질 대량 생산 콘텐츠에 대한 우려도 함께 불식시켜야 하는 과제를 안고 있습니다.
+출처: The Verge AI | 원문: https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-b693adb911cd</description>
+    </item>
+    <item>
+      <title>[웹×AI] GitHub 블로그 2026년 인기글 결산: 코딩 에이전트와 자동화</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-832e0f2060f0</link>
+      <guid isPermaLink="false">ai-news-board:832e0f2060f0</guid>
+      <category>web-ai</category>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>• GitHub 블로그 독자들이 가장 주목했던 AI 코딩 에이전트 관련 인기 게시글을 되돌아봅니다.
+• 반복적인 업무를 줄여주는 다양한 자동화 기술과 활용 사례가 조명되었습니다.
+• 깃(Git)의 내부 동작 원리와 개발 워크플로우 개선에 대한 인사이트를 제공합니다.
+시사점: AI 코딩 에이전트와 자동화 도구가 개발자의 일상을 어떻게 변화시키고 있는지 2026년 트렌드를 통해 확인할 수 있습니다.
+출처: GitHub Blog (Engineering) | 원문: https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-832e0f2060f0</description>
+    </item>
+    <item>
+      <title>[긱뉴스] 신경망 없이 ImageNet에서 AlexNet을 뛰어넘은 코딩 에이전트의 휴리스틱 학습</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-53984fdc71b2</link>
+      <guid isPermaLink="false">ai-news-board:53984fdc71b2</guid>
+      <category>geeknews</category>
+      <pubDate>Wed, 30 Dec 2026 15:35:29 GMT</pubDate>
+      <description>• 코딩 에이전트 6.3 Astra가 작성한 분류기가 신경망과 경사하강법 없이 ImageNet-1K Top-1 정확도 66.0%를 기록했습니다.
+• 이는 AlexNet의 56.5%를 앞서는 수치이며 ResNet-18의 69.8%에 근접한 결과입니다.
+• 휴리스틱 학습(HL)은 가중치 갱신 대신 실행 결과를 바탕으로 코드를 반복 수정하여 문제를 해결하는 방식입니다.
+• ImageNet에서는 피셔 벡터와 릿지 회귀를 결합했으며, 추론 속도는 ResNet-18과 유사했으나 다른 시각 인식 과제 4개에서는 CNN에 뒤졌습니다.
+시사점: 신경망과 경사하강법이라는 전통적 방식 외에도, 코딩 에이전트를 통한 휴리스틱 학습으로 이미지 분류 성능을 높일 수 있는 가능성을 보여줍니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=40015 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-53984fdc71b2</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] 구글 문서에서 거슬리는 AI 팝업창을 없애는 방법</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-fd4f1e2541cf</link>
+      <guid isPermaLink="false">ai-news-board:fd4f1e2541cf</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 30 Dec 2026 15:27:00 GMT</pubDate>
+      <description>• 구글 문서에 나타나는 'Gemini로 작성하기' 등의 AI 팝업을 비활성화하는 방법을 안내합니다.
+• 사용자가 원하지 않는 AI 기능의 방해를 줄이고 편집 화면을 깔끔하게 유지할 수 있습니다.
+• 제품 전반에 AI를 기본 탑재하는 빅테크의 행보 속에서 사용자 피로도를 낮추는 설정 팁입니다.
+시사점: 강제되는 AI 기능 속에서 사용자 경험(UX)과 제어권을 지키려는 니즈가 커지고 있습니다.
+출처: TechCrunch AI | 원문: https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-fd4f1e2541cf</description>
+    </item>
+    <item>
+      <title>[일본기술] [일본 기술] Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-b9ff17d3e5c8</link>
+      <guid isPermaLink="false">ai-news-board:b9ff17d3e5c8</guid>
+      <category>jp-tech</category>
+      <pubDate>Wed, 30 Dec 2026 15:18:55 GMT</pubDate>
+      <description>• Classmethod DevelopersIO에서 공개한 'Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: コネクタの書き込みを承認が必要な設定にしても、Claude Codeの確認画面では書き込み先が分かりません。書き込む前にClaudeに書き込み先を宣言させ、フックで照合してmacOSのダイアログで見せる仕組みを、Google Driveの例で紹介します。
+• 카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Classmethod DevelopersIO | 원문: https://dev.classmethod.jp/articles/claude-code-write-intent-hook | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-b9ff17d3e5c8</description>
+    </item>
+    <item>
+      <title>[스트리밍] &lt;이야기&gt; 시리즈 최신작 '업이야기 카렌 오우거' 2026년 12월 31일 방송 확정</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-a5167866697e</link>
+      <guid isPermaLink="false">ai-news-board:a5167866697e</guid>
+      <category>streaming</category>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <description>• 애니메이션 '이야기 시리즈 오프 &amp; 몬스터 시즌'의 최신작 '업이야기 카렌 오우거'가 2026년 12월 31일 21시에 TV 방송됩니다.
+• ABEMA, d 애니메이션 스토어, Prime Video, U-NEXT 등 주요 스트리밍 플랫폼을 통해 같은 날 22부턴 순차적으로 공개됩니다.
+• 오프닝 테마곡은 아라라기 카렌(성우 키타무라 에리)의 'honey mastered'로 결정되었습니다.
+시사점: 기대작 애니메이션의 편성과 주요 스트리밍 플랫폼 동시 방영 일정이 확정되며 팬들의 관심을 모으고 있습니다.
+출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/news/2168662.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a5167866697e</description>
+    </item>
+    <item>
+      <title>[AI 빅테크] 구글 제미나이 AI 코드 유출 사건, 미 연방수사국(FBI)이 수사 착수</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-8fc32d896660</link>
+      <guid isPermaLink="false">ai-news-board:8fc32d896660</guid>
+      <category>ai-bigtech</category>
+      <pubDate>Wed, 30 Dec 2026 14:28:47 GMT</pubDate>
+      <description>• 최근 출시된 제미나이 AI 모델 두 개의 소스 코드가 해커들에게 유출되는 사이버 공격이 발생했습니다.
+• 파이낸셜타임스에 따르면 구글은 이 사건을 해결하기 위해 미 연방수사국(FBI)과 협력하여 수사를 진행 중입니다.
+• 이번 유출로 인해 도난당한 구글의 제미나이 관련 데이터와 코드의 정확한 피해 범위는 아직 조사가 진행 중입니다.
+시사점: 핵심 AI 모델의 소스 코드 보안은 빅테크 기업의 국가 안보 및 지식재산권 차원에서 매우 엄격한 대응이 필요함을 보여줍니다.
+출처: The Verge AI | 원문: https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-8fc32d896660</description>
+    </item>
+    <item>
+      <title>[일본기술] 메타 AI 책임자, 인간과 AI 비교 발언 논란에 대해 사과</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-80d17ef3c594</link>
+      <guid isPermaLink="false">ai-news-board:80d17ef3c594</guid>
+      <category>jp-tech</category>
+      <pubDate>Wed, 30 Dec 2026 14:08:28 GMT</pubDate>
+      <description>• 메타의 최고AI책임자(CAO)가 비공개 이벤트에서 인간과 AI를 비교하며 인간의 지성을 폄하하는 표현을 사용해 논란이 되었다.
+• 이와 관련해 메타 AI 책임자는 29일 자신의 발언에 대해 공식적으로 사과했다.
+• 해당 발언은 9월 캘리포니아에서 열린 메타 컨퍼런스 이후 이어진 비공개 행사에서 나온 것으로 알려졌다.
+시사점: 빅테크 기업의 고위 임원 리스크 관리와 AI 윤리·발언 수위의 중요성을 보여주는 사례입니다.
+출처: Hatena Bookmark IT | 원문: https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-80d17ef3c594</description>
+    </item>
+    <item>
+      <title>[일본기술] 2026년 12월 개발 환경 현황 점검: Zed에서 Neovim으로의 전환</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-2621cd4e9879</link>
+      <guid isPermaLink="false">ai-news-board:2621cd4e9879</guid>
+      <category>jp-tech</category>
+      <pubDate>Wed, 30 Dec 2026 13:56:34 GMT</pubDate>
+      <description>• 작성자는 2026년 연말을 맞아 현재 개발 환경을 되돌아보는 글을 게재했다.
+• 기존에 사용하던 가볍고 단순한 에디터 Zed가 기능 추가로 무거워져 Neovim으로 전환했다.
+• AI의 발전 덕분에 Neovim의 설정과 플러그인 환경을 쉽게 구축할 수 있었다고 밝혔다.
+시사점: 에디터가 무거워질 때 AI의 도움을 받아 가벼운 Neovim 등으로 환경을 전환하는 흐름이 실무에서 유용하게 활용되고 있습니다.
+출처: 企業テックブログRSS (yamadashy) | 원문: https://zenn.dev/smartcamp/articles/ee8b50090c294b | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-2621cd4e9879</description>
+    </item>
+    <item>
+      <title>[웹×AI] 구글의 모호한 모델 유출 발표에 대한 헬렌 토너의 지적</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-a9672faeed38</link>
+      <guid isPermaLink="false">ai-news-board:a9672faeed38</guid>
+      <category>web-ai</category>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 GMT</pubDate>
+      <description>• 헬렌 토너는 구글의 모델 가중치 유출 관련 발표가 모호하다고 지적했습니다.
+• 그녀는 구글이 가중치 도난 여부를 즉시 명확히 밝혀야 한다고 주장했습니다.
+• 이번 사건은 선도적인 AI 기업에서 발생한 최초의 알려진 무단 유출 사례가 될 수 있습니다.
+시사점: AI 선도 기업의 보안 사고 발생 시 모호한 소통은 시장의 혼란과 불신을 가중시키므로 명확한 사실 공표가 필수적입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/30/helen-toner | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a9672faeed38</description>
+    </item>
+    <item>
+      <title>[긱뉴스] 어린이용 스마트폰 Troomi에서 발생한 심각한 권한 검증 누락 보안 취약점</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-c47ba1dcd5ba</link>
+      <guid isPermaLink="false">ai-news-board:c47ba1dcd5ba</guid>
+      <category>geeknews</category>
+      <pubDate>Wed, 30 Dec 2026 12:33:20 GMT</pubDate>
+      <description>• 어린이용 스마트폰 서비스 Troomi의 부모용 포털 API에서 권한 검증 누락 취약점이 발견되었습니다.
+• 로그인만 하면 다른 사용자 계정의 통화 기록 열람 및 연락처 추가 승인 등 타인 기기 제어가 가능했습니다.
+• 일반 사용자가 다른 사람의 계정을 탈취하거나 모든 Troomi 폰에 악성 앱을 배포할 수 있는 위험이 있었습니다.
+• 제보를 받은 Troomi는 취약점을 인지한 후 단계적인 수정을 거쳐 현재는 접근 권한 검사가 정상 작동하는 것으로 확인되었습니다.
+시사점: 사용자 인증 토큰의 유효성 확인을 넘어, 해당 리소스에 대한 명시적인 접근 권한(Authorization) 검증이 API 설계 시 반드시 동반되어야 합니다.
+출처: GeekNews | 원문: https://news.hada.io/topic?id=40006 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c47ba1dcd5ba</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] 2026년 VTuber·크리에이터 명작 및 명장면 총결산</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-673d8b9b03c8</link>
+      <guid isPermaLink="false">ai-news-board:673d8b9b03c8</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Wed, 30 Dec 2026 10:00:00 GMT</pubDate>
+      <description>• 미디어 MoguLive의 인기 연재 기획 '이 동영상이 대단하다!'에서 2026년 한 해 동안 공개된 VTuber 명작 영상을 되돌아본다.
+• 2026년에도 수많은 버추얼 탤런트와 크리에이터들이 인상적인 걸작 영상과 라이브 방송을 선보였다.
+• 그중에서 특히 화제가 되었던 추천 영상과 명장면들을 엄선하여 소개하고 있다.
+시사점: 한 해 동안의 버추얼 콘텐츠 트렌드와 뛰어난 크리에이터들의 활약상을 압축적으로 살펴볼 수 있는 결산 기사입니다.
+출처: MoguLive | 원문: https://www.moguravr.com/vtuber-weekly-2026-matome | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-673d8b9b03c8</description>
+    </item>
+    <item>
+      <title>[국내기술] 당근의 MySQL CDC 파이프라인 Flink 기반 재구축기</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-def81a707df4</link>
+      <guid isPermaLink="false">ai-news-board:def81a707df4</guid>
+      <category>kr-tech</category>
+      <pubDate>Wed, 30 Dec 2026 09:25:01 GMT</pubDate>
+      <description>• 당근은 기존 Kafka Connect, Pub/Sub, Dataflow로 분산되어 있던 MySQL CDC 파이프라인을 Flink 기반으로 재구축했습니다.
+• 기존 파이프라인은 스키마 변경 시 전체 테이블 업데이트가 중단되거나, 작업은 정상 작동하면서 잘못된 데이터가 유입되는 문제가 있었습니다.
+• pt-osc 사용 시 바이너리 로깅 설정 문제로 발생하던 컬럼 밀림 현상을 DB 팀과의 협업을 통해 해결했습니다.
+• 아키텍처를 단순화하고 몽고DB CDC와 스택을통일하여 데이터 수집 플랫폼의 일관성을 높였습니다.
+시사점: 데이터 파이프라인에서 작업이 정상(Running) 상태라고 해서 데이터의 무결성이 보장되는 것은 아니며, 스키마 변경과 CDC의 동작 방식을 면밀히 검증해야 합니다.
+출처: 당근 테크 블로그 | 원문: https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-def81a707df4</description>
+    </item>
+    <item>
+      <title>[국내기술] 당근의 MySQL CDC Flink 기반 재구축기</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-887e25817d83</link>
+      <guid isPermaLink="false">ai-news-board:887e25817d83</guid>
+      <category>kr-tech</category>
+      <pubDate>Wed, 30 Dec 2026 09:24:20 GMT</pubDate>
+      <description>• 반복되는 장애와 복잡한 컴포넌트 문제를 해결하기 위해 기존 MySQL CDC를 Flink 기반의 단순화된 구조로 재구축했습니다.
+• 스키마 변경 도구(pt-osc) 사용 시 DDL 누락으로 인해 데이터가 한 칸씩 밀려 들어오는 문제를 DB 훅과 Flink 설정으로 해결했습니다.
+• 잡 상태가 정상(RUNNING)이어도 스키마 불일치 등으로 데이터 수집이 멈출 수 있어 데이터 품질(DQ) 모니터링을 도입했습니다.
+• Kafka Connect의 기본값 변환 동작으로 인해 NULL 값이 0으로 저장되던 문제를 커넥터 번들을 직접 수정해 바로잡았습니다.
+• 운영 및 개발 환경의 88개 테이블, 약 77억 행을 대상으로 듀얼 라이트 전수 검증을 거쳐 데이터 정합성을 확인했습니다.
+시사점: 데이터 파이프라인에서 잡의 정상 실행(RUNNING)과 데이터의 정확성은 별개의 문제이므로, 스키마 변경 추적과 철저한 전수 검증 체계가 필수적입니다.
+출처: 당근 테크 블로그 | 원문: https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-887e25817d83</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] [버튜버 MCN] 2026年にデビューしたVTuber＆始動した事務所まとめ</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-c46ef6faf2d5</link>
+      <guid isPermaLink="false">ai-news-board:c46ef6faf2d5</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <description>• MoguLive에서 공개한 '2026年にデビューしたVTuber＆始動した事務所まとめ' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: 2026年も、VTuber業界では多くの新人がデビューし、新しい事務所やプロジェクトが次々と立ち上がりました。ホロライブはタレント育成プロジェクト「mekPark」を始め、約2年ぶりの新ユニット「アソビ★まわり隊！」が登 […] The post 2026年にデビューしたVTuber＆始動した事務所まとめ appeared first on Mogura VR .
+• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: MoguLive | 원문: https://www.moguravr.com/vtuber-debut-agency-2026 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c46ef6faf2d5</description>
+    </item>
+    <item>
+      <title>[스트리밍] 일부 트위치 스트리머들의 24시간 아카이브 콘텐츠 송출, 과연 바람직한가?</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-badec0e7d140</link>
+      <guid isPermaLink="false">ai-news-board:badec0e7d140</guid>
+      <category>streaming</category>
+      <pubDate>Wed, 30 Dec 2026 07:33:51 GMT</pubDate>
+      <description>• 일부 트위치 스트리머들이 과거 방송 아카이브 콘텐츠를 24시간 내내 송출하고 있다.
+• 상시 방송 운영이 채널 성장과 시청자 참여에 긍정적인지 의문이 제기되고 있다.
+• 스트리밍 플랫폼에서 반복 콘텐츠 재생의 실효성에 대한 논의가 이어지고 있다.
+시사점: 무중단 아카이브 송출은 채널 가시성을 높일 수 있으나, 콘텐츠 피로도와 시청자 소통 저하라는 부작용을 고려해야 합니다.
+출처: Google News (Twitch / Kick / Live) | 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDI2eXl3QWFGNDhkamx1eHFxckZxaFo1TTByOExaa3laaVo0YXNQamJwYjVoR041eGVoX0R1UV8xTmQxZVdoY2xLaFRyVUx6dE5MSW42cmJCek5xQ3JkOFBSWVIyUnNBTGpmMEx6ZjhveVk1djVIenRDQ29ic1NnalBZYUlEVU1Ic0RuRXJreTdaSEYyU1hYTjBWTGU5VXFRZFJwNnFKTzF6bEowakE | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-badec0e7d140</description>
+    </item>
+    <item>
+      <title>[버튜버 MCN] 세계 최초의 남성 버튜버 '바차루', 구독자 20명 돌파로 연내 은퇴 위기 모면</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-13d539613bc5</link>
+      <guid isPermaLink="false">ai-news-board:13d539613bc5</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Wed, 30 Dec 2026 04:39:00 GMT</pubDate>
+      <description>• 세계 최초의 남성 버튜버로 알려진 바차루가 유튜브 채널 구독자 수 20만 명을 돌파했다.
+• 이번 구독자 20만 명 달성으로 연내 은퇴를 피할 수 있는 조건을 충족하게 되었다.
+• 관련 업계와 팬들 사이에서 그의 향후 활동 지속 여부에 대한 관심이 집중되고 있다.
+시사점: 오래된 버튜버 IP의 생존 조건 달성 사례로, 팬덤과의 약속과 수치적 목표가 마일스톤으로 작용함을 보여줍니다.
+출처: KAI-YOU (Google News) | 원문: https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUndXYUhqNUZuSmRGZmdiOEgyOUwwUWNxNnJoZnVuOW5oeWl4ZXRxNFUyMzRPWHM4MERrcTNhVlJxQkRXQVJIQQ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-13d539613bc5</description>
+    </item>
     <item>
       <title>[버튜버 MCN] [버튜버 MCN] にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！ - ANYCOLOR株式会社</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-6e1523cde31c</link>
@@ -165,6 +434,18 @@
 출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUjZINzB2ZFBmNllzYjdmZTFrX0g5MHJycUNqeVNsTjJ6NGNqLThQMGowa0NMYnM3dGw3T0c3SnROTEJUOUNIdkthZmtwY3lmeE9Qb19rNUtNMURsZGRNNDUtbFZsWVVJTHBpd3RsZW95eG5oWWVTem5BeEJRM3c | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c639c3e2aa51</description>
     </item>
     <item>
+      <title>[버튜버 MCN] 버추얼 e스포츠 프로젝트 'VSPO!', '스트리트 파이터 6' 온라인 뽑기 제1탄 판매 개시</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-6febb2dfc863</link>
+      <guid isPermaLink="false">ai-news-board:6febb2dfc863</guid>
+      <category>vtuber-mcn</category>
+      <pubDate>Wed, 30 Dec 2026 00:30:03 GMT</pubDate>
+      <description>• 버튜버 MCN 'VSPO!'가 격투게임 '스트리트 파이터 6'와의 컬래버레이션 온라인 뽑기 제1탄을 출시했습니다.
+• 이번 상품에는 '카미나리 큐피'를 포함한 소속 멤버 4명의 한정 의상 및 홈웨어 테마의 일러스트 굿즈가 포함됩니다.
+• 인사이드 매체 등을 통해 관련 이미지와 상세한 굿즈 라인업이 공개되었습니다.
+시사점: 인기 IP와 버튜버 그룹 간의 컬래버레이션 굿즈 판매는 팬덤 비즈니스의 핵심 수익원 중 하나로 꾸준히 확장되고 있습니다.
+출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMid0FVX3lxTE11eU1RdmNDbmY4dEZBSGpLbGtqQkR0RGE0THN2MndWV29FNUZkbkFjbUpYNWpwQVdiVTBtUmR2cDhvOFlFRXRyRjF2UTYyeDRJY1FidXBrRnBRTnlSbW4zWlJZdlpuNC1zTk5iamlac001d1BzeERZ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-6febb2dfc863</description>
+    </item>
+    <item>
       <title>[AI 빅테크] [AI 대기업] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-307960b2b700</link>
       <guid isPermaLink="false">ai-news-board:307960b2b700</guid>
@@ -249,6 +530,18 @@
 출처: Hacker News (100+) | 원문: https://news.ycombinator.com/item?id=51109767 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5f58fa730940</description>
     </item>
     <item>
+      <title>[웹×AI] [웹개발 × AI] Datasette video advent calendar retrospective</title>
+      <link>https://ygsonnnn.github.io/ai-news-board/#item-b43fb694a889</link>
+      <guid isPermaLink="false">ai-news-board:b43fb694a889</guid>
+      <category>web-ai</category>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 GMT</pubDate>
+      <description>• Simon Willison's Weblog에서 공개한 'Datasette video advent calendar retrospective' 소식의 핵심 내용을 정리했습니다.
+• 주요 요약: From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the
+• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
+시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
+출처: Simon Willison's Weblog | 원문: https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-b43fb694a889</description>
+    </item>
+    <item>
       <title>[웹×AI] 어린이용 '군용 보안' 강조한 Troomi 스마트폰, 실제 보안은 취약</title>
       <link>https://ygsonnnn.github.io/ai-news-board/#item-6cbcf3753184</link>
       <guid isPermaLink="false">ai-news-board:6cbcf3753184</guid>
@@ -320,294 +613,6 @@
 • 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
 시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
 출처: TechCrunch AI | 원문: https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-1b541ee49c95</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 네오포르테 합동 라이브 2026 'Contre-Jour' 세트리스트 정리</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-17b6688eedb4</link>
-      <guid isPermaLink="false">ai-news-board:17b6688eedb4</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 16:04:26 GMT</pubDate>
-      <description>• 버튜버 MCN 네오포르테의 라이브 콘서트 'Contre-Jour'가 개최되었습니다.
-• 이번 공연에서 선보인 전체 세트리스트 정보를 정리한 내용입니다.
-• 소속 아티스트들의 무대 구성과 곡 목록을 확인할 수 있습니다.
-시사점: 버튜버 MCN 소속 아티스트들의 합동 라이브 및 이벤트 트렌드를 파악하는 데 참고할 수 있습니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMiSkFVX3lxTE52ekZPZkFKeXpGdmVZMUJZZlNSbkRsdHdkNWh5SzBKNEZET1otYW91STNTZ3I1LTYtd1R1emNuNVN4ZGhXWmhWNEVn | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-17b6688eedb4</description>
-    </item>
-    <item>
-      <title>[웹×AI] [웹개발 × AI] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-123a25d23195</link>
-      <guid isPermaLink="false">ai-news-board:123a25d23195</guid>
-      <category>web-ai</category>
-      <pubDate>Tue, 29 Dec 2026 15:45:09 GMT</pubDate>
-      <description>• Hacker News (100+)에서 공개한 'Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 223 # Comments: 64
-• 카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: Hacker News (100+) | 원문: https://github.com/simeronAI/marlin | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-123a25d23195</description>
-    </item>
-    <item>
-      <title>[일본기술] 로컬 kind 환경에서 AWS Controllers for Kubernetes(ACK) 실행해보기</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ae7d06a23b88</link>
-      <guid isPermaLink="false">ai-news-board:ae7d06a23b88</guid>
-      <category>jp-tech</category>
-      <pubDate>Tue, 29 Dec 2026 15:39:13 GMT</pubDate>
-      <description>• 로컬 kind(Kubernetes in Docker) 환경에서 AWS Controllers for Kubernetes(ACK)를 구동하여 S3 버킷의 생성, 수정, 삭제를 테스트했습니다.
-• AWS 인증 방식으로 OIDC 연동을 활용하여 보안성을 높였습니다.
-• CloudFront 및 IAM 설정 방법까지 포함하여 전체적인 연동 과정을 소개합니다.
-시사점: 클라우드 리소스를 로컬 쿠버네티스 환경에서 선언적으로 관리하고자 할 때 ACK와 OIDC 연동 조합은 실무 테스트에 매우 유용합니다.
-출처: Classmethod DevelopersIO | 원문: https://dev.classmethod.jp/articles/ack-local-kind-oidc | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ae7d06a23b88</description>
-    </item>
-    <item>
-      <title>[긱뉴스] 구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-ee8d1bb0d301</link>
-      <guid isPermaLink="false">ai-news-board:ee8d1bb0d301</guid>
-      <category>geeknews</category>
-      <pubDate>Tue, 29 Dec 2026 15:31:59 GMT</pubDate>
-      <description>• GeekNews에서 공개한 '구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: 12월 24~25일 외부 공격자가 구글의 독립된 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen과 Gemini 4 Carbon의 특정 버전에서 코드를 복사 함 직원 인증 정보와 관련된 취약점을 악용했으며, 내부자가 관여한 정황은 발견되지 않음 구글은 유출 대상을 코드라고만 밝혔으며 학습이 완료된 모델 가중치(Weights)의 유출 여부는 공개하지 않음 모델 변조나 고객, 사용자
-• 카테고리 '긱뉴스' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 긱뉴스 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: GeekNews | 원문: https://news.hada.io/topic?id=39947 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-ee8d1bb0d301</description>
-    </item>
-    <item>
-      <title>[웹×AI] 오픈소스라 할지라도 '바이브 코딩' 프로젝트는 맹신할 수 없다</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-3ac32d9c5176</link>
-      <guid isPermaLink="false">ai-news-board:3ac32d9c5176</guid>
-      <category>web-ai</category>
-      <pubDate>Tue, 29 Dec 2026 15:20:13 GMT</pubDate>
-      <description>• AI 기반 도구로 대량 생성된 일명 '바이브 코딩' 프로젝트가 증가하고 있다.
-• 오픈소스 프로젝트라 하더라도 소스 코드의 신뢰성과 안전성을 완전히 보장할 수 없다.
-• 개발자는 AI가 생성한 코드를 사용할 때 철저한 검증과 보안 검토를 거쳐야 한다.
-시사점: AI가 코드를 대신 작성해 주는 시대일수록 오픈소스 생태계에서도 코드의 출처와 품질에 대한 검증 책임이 더욱 중요해지고 있습니다.
-출처: Hacker News (100+) | 원문: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-3ac32d9c5176</description>
-    </item>
-    <item>
-      <title>[스트리밍] 애니메이션 'PUI PUI 모루카' 시리즈 2개 작품, 유튜브 공식 채널서 기간 한정 일괄 공개</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-005733f455a2</link>
-      <guid isPermaLink="false">ai-news-board:005733f455a2</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
-      <description>• TV 애니메이션 'PUI PUI 모루카' 시리즈 2개 작품이 공식 유튜브 채널을 통해 무료 공개되었습니다.
-• 시청 가능 기간은 12월 30일 0시부터 2027년 1월 3일 23시 59분까지입니다.
-• 장기간에 걸쳐 진행되는 이번 스트리밍은 팬들에게 다시 보기 좋은 기회를 제공합니다.
-시사점: 인기 IP의 장기 유튜브 무료 스트리밍은 팬덤 유지와 신규 유입을 동시에 도모하는 효과적인 콘텐츠 전략입니다.
-출처: GAME Watch | 원문: https://game.watch.impress.co.jp/docs/news/2167118.html | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-005733f455a2</description>
-    </item>
-    <item>
-      <title>[일본기술] 사내에서 사외로: Japan AWS Jr. Champion으로 달려온 2026년 회고</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-9e5937cc6f9a</link>
-      <guid isPermaLink="false">ai-news-board:9e5937cc6f9a</guid>
-      <category>jp-tech</category>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
-      <description>• 2026 Japan AWS Jr. Champion 수상 이후 블로그 51편 집필과 사내외 발표 7회를 소화했습니다.
-• AWS re:Invent 2026에 현지 참가하여 글로벌 기술 동향을 체득했습니다.
-• 활발한 커뮤니티 활동을 통해 기술적 성장과 소중한 인맥을 구축했습니다.
-시사점: 개인의 적극적인 커뮤니티 활동과 대외 발신은 사내 성장을 넘어 엔지니어로서의 강력한 커리어 자산이 됩니다.
-출처: 企業テックブログRSS (yamadashy) | 원문: https://media.zenet-web.co.jp/entry/2026/12/30/000000 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-9e5937cc6f9a</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] [AI 대기업] 60 of our biggest announcements in 2026</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-cfa353ab78cf</link>
-      <guid isPermaLink="false">ai-news-board:cfa353ab78cf</guid>
-      <category>ai-bigtech</category>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
-      <description>• Google AI Blog에서 공개한 '60 of our biggest announcements in 2026' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals
-• 카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: Google AI Blog | 원문: https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-cfa353ab78cf</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] 2026년 12월 구글이 발표한 최신 AI 소식</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-e69ef195ac7c</link>
-      <guid isPermaLink="false">ai-news-board:e69ef195ac7c</guid>
-      <category>ai-bigtech</category>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
-      <description>• 구글이 프론티어 및 창의적 AI 모델 관련 최신 업데이트를 발표했다.
-• Gemini Titanium, Nano Banana 3, Lyria 4 등 새로운 AI 모델 카드가 공개되었다.
-• 다양한 규모의 AI 모델을 통해 사용자 경험과 창의적 기능이 강화되었다.
-시사점: 구글은 다양한 성능과 목적을 가진 차세대 AI 모델들을 지속적으로 확장하며 생태계를 고도화하고 있습니다.
-출처: Google AI Blog | 원문: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-e69ef195ac7c</description>
-    </item>
-    <item>
-      <title>[일본기술] 구글, 테스팅 환경에서의 무단 데이터 유출 사고 발생 발표</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-a086fe2d2e52</link>
-      <guid isPermaLink="false">ai-news-board:a086fe2d2e52</guid>
-      <category>jp-tech</category>
-      <pubDate>Tue, 29 Dec 2026 14:54:12 GMT</pubDate>
-      <description>• 구글의 테스팅 환경에서 데이터의 무단 유출(exfiltration) 사건이 발생했습니다.
-• 구글은 관련 보안 및 안전성 정보를 공식 블로그를 통해 공개했습니다.
-• 상세한 기술적 분석과 대응 조치는 지속적으로 보안 및 기술 채널을 통해 공유될 예정입니다.
-시사점: 글로벌 빅테크 기업의 테스팅 환경에서도 보안 사고가 발생할 수 있으며, 철저한 내부 접근 통제와 모니터링의 중요성을 시사합니다.
-출처: Hatena Bookmark IT | 원문: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-a086fe2d2e52</description>
-    </item>
-    <item>
-      <title>[일본기술] GitHub 오픈소스 프로젝트: constantterm/gln</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-03065ba63c12</link>
-      <guid isPermaLink="false">ai-news-board:03065ba63c12</guid>
-      <category>jp-tech</category>
-      <pubDate>Tue, 29 Dec 2026 13:40:46 GMT</pubDate>
-      <description>• GitHub에 공개된 constantterm/gln 레파지토리입니다.
-• 개발자들을 위한 소스 코드 및 관련 파일이 포함되어 있습니다.
-• 상세한 설명은 원문 레파지토리의 README를 통해 확인할 수 있습니다.
-시사점: GitHub 기반의 오픈소스 도구로, 프로젝트별 상세 문서를 확인하여 활용 방식을 검토해야 합니다.
-출처: Hatena Bookmark IT | 원문: https://github.com/constantterm/gln | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-03065ba63c12</description>
-    </item>
-    <item>
-      <title>[일본기술] [일본 기술] NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-5a1c55332d4e</link>
-      <guid isPermaLink="false">ai-news-board:5a1c55332d4e</guid>
-      <category>jp-tech</category>
-      <pubDate>Tue, 29 Dec 2026 13:02:40 GMT</pubDate>
-      <description>• Classmethod DevelopersIO에서 공개한 'NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: NVIDIA NeMo Switchyard の v0.1.0 から v0.5.0 までを、版ごとの主役と位置づけの変化で整理しました。プロキシから組み込みライブラリへの移行、v0.4.0 の判定モデル、v0.5.0 の費用と調整の機能を解説し、合成データでの検証をもとに使いどころを考えます。
-• 카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: Classmethod DevelopersIO | 원문: https://dev.classmethod.jp/articles/nemo-switchyard-v010-to-v050-evolution | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5a1c55332d4e</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 일본 로손, 버튜버 그룹 '브이슈포(VSPO!)'와 콜라보 캠페인 개최</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-499f102449c9</link>
-      <guid isPermaLink="false">ai-news-board:499f102449c9</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 11:31:08 GMT</pubDate>
-      <description>• 일본 편의점 로손이 버튜버 MCN '브이슈포!'와의 제휴 프로모션을 12월 29일부터 시작한다.
-• 지정된 과자 3개를 구매하는 고객에게 한정판 A5 클리어 시트를 증정한다.
-• 콜라보레이션 상품으로 181엔 가격의 전용 구미(젤리) 제품도 함께 출시된다.
-시사점: 인기 버튜버 IP의 편의점 오프라인 콜라보레이션은 팬덤의 즉각적인 구매와 매장 방문을 유도하는 효과적인 굿즈 마케팅 수단입니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMiekFVX3lxTE9OTnhPVmpXZzBYQWdWMGVvOXJCeGt0UlpDdVYxZE5LTXliajZid3kzTkl3Zl9CUWlEMDMycWs1WmFCdW1RWTVBcGJJcTlJanhsTUl3QkV4WUd3czJHMTBoV21xRS15NWNWMWl0LVB0NlR0clQ3em5MSm5R | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-499f102449c9</description>
-    </item>
-    <item>
-      <title>[AI 빅테크] 앤스로픽, 사용자 기기를 몰래 스캔하던 클로드 데스크톱 기능 삭제</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-5f7be6b405c8</link>
-      <guid isPermaLink="false">ai-news-board:5f7be6b405c8</guid>
-      <category>ai-bigtech</category>
-      <pubDate>Tue, 29 Dec 2026 11:11:29 GMT</pubDate>
-      <description>• 앤스로픽이 클로드 데스크톱 앱에서 사용자 기기 정보를 몰래 수집하던 모듈을 제거했다.
-• 중국 개발자 WildVariable이 이 미공개 'Umber Finch' 모듈이 PC에 대해 153개의 네이티브 시스템 쿼리를 수행하는 것을 발견했다.
-• 해당 검사 기능이 '스파이웨어' 같다는 거센 반발이 일어난 후 조치가 이루어졌다.
-시사점: AI 데스크톱 앱의 과도한 권한 및 시스템 스캔 기능은 사용자 프라이버시 침해 논란으로 이어질 수 있어 투명성 확보가 필수적입니다.
-출처: The Verge AI | 원문: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-5f7be6b405c8</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 니지산지 카가미 하야토, 12월 30일 유튜브 구독자 100만 명 목표 내구성 노래 방송 개최</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-e9e2ec101091</link>
-      <guid isPermaLink="false">ai-news-board:e9e2ec101091</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 10:58:38 GMT</pubDate>
-      <description>• PANORA에서 공개한 'にじさんじ・加賀美ハヤト、12/30に登録者100万人を目指す耐久歌枠 達成にかかわらず100曲を歌う' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: にじさんじ所属のVTuber・加賀美ハヤトは、12月30日14時から自身のYouTubeチャンネルで、チャンネル登録者数100万人を目指す耐久歌枠を配信する。 配信タイトルは「【100万人耐久】達しても達さなくても100 The post にじさんじ・加賀美ハヤト、12/30に登録者100万人を目指す耐久歌枠 達成にかかわらず100曲を歌う first appeared on PANORA .
-• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 인기 버튜버의 주요 마일스톤 달성을 위한 기념 방송은 팬덤 결집과 참여를 이끌어내는 강력한 이벤트가 된다.
-출처: PANORA | 원문: https://panora.tokyo/archives/169491 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-e9e2ec101091</description>
-    </item>
-    <item>
-      <title>[웹×AI] 수동 대 자동 웹 접근성 테스트: 각각의 한계와 결합의 필요성</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-c23617977803</link>
-      <guid isPermaLink="false">ai-news-board:c23617977803</guid>
-      <category>web-ai</category>
-      <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
-      <description>• 웹 접근성은 장애인뿐만 아니라 모든 사용자 및 비즈니스에 큰 혜택을 제공한다.
-• 자동화 테스트와 수동 테스트 모두 각각의 장점이 존재하지만 명확한 한계도 가지고 있다.
-• 두 가지 테스트 방식을 결합하여 사용하는 것이 더 많은 접근성 문제를 발견하는 데 도움을 준다.
-시사점: 웹 접근성 확보를 위해서는 자동화 도구와 수동 검증을 상호보완적으로 병행해야 합니다.
-출처: Smashing Magazine | 원문: https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c23617977803</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] [버튜버 MCN] 2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-9dafb6441d14</link>
-      <guid isPermaLink="false">ai-news-board:9dafb6441d14</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
-      <description>• PANORA에서 공개한 '2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: KLab株式会社が運営するVTuberプロダクション「ゆめかいろプロダクション」では、現在、2期生オーディションの参加者を募集中だ。 「ゆめかいろ」は、AI VTuberのゆめみななさんと、人間のVTuberが共に所属し The post 2期生募集中の「ゆめかいろ」はどんな事務所？ 1期生・水墨まほろが語るデビューの舞台裏と活動の魅力【PR】 first appeared on PANORA .
-• 카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: PANORA | 원문: https://panora.tokyo/archives/166845 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-9dafb6441d14</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 홀로라이브 시라카미 후부키, 첫 솔로 애니메이션 타이업 확정</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-c0e2e7fad43c</link>
-      <guid isPermaLink="false">ai-news-board:c0e2e7fad43c</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
-      <description>• 홀로라이브 소속 버추얼 유튜버 시라카미 후부키가 첫 솔로 애니메이션 타이업을 맡았다.
-• 애니메이션 '흉란영애 니아 리스톤'의 오프닝 주제가를 담당할 예정이다.
-• 이번 타이업은 시라카미 후부키의 음악 활동에 있어 중요한 이정표가 될 것으로 보인다.
-시사점: 버추얼 유튜버의 메이저 애니메이션 시장 진출과 음악 활동 영역 확대의 좋은 사례입니다.
-출처: KAI-YOU (Google News) | 원문: https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0MWJ2c192V3BqaXhLVnIyWE1oRk5tcEozYzI2ajV3NkpKUTFPUjBaa3ZyWTlMcW1HWlpJdGhLYjlHZWwwWDBjLQ | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c0e2e7fad43c</description>
-    </item>
-    <item>
-      <title>[버튜버 MCN] 버튜버 사무소 'VSPO!', 장편 애니메이션 제작 응원 프로젝트 전액 환불 및 사과 발표</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-c7c55ef598d7</link>
-      <guid isPermaLink="false">ai-news-board:c7c55ef598d7</guid>
-      <category>vtuber-mcn</category>
-      <pubDate>Tue, 29 Dec 2026 08:57:41 GMT</pubDate>
-      <description>• 버튜버 사무소 'VSPO!'가 장편 애니메이션 제작 응원 프로젝트와 관련해 전 회원 대상 전額 환불 및 사과를 발표했습니다.
-• 이번 조치는 프로젝트의 진행 상황과 관련하여 발생한 문제에 대한 대응으로 이루어졌습니다.
-• 사무소측은 현재의 제작 상황에 대해 상세히 설명하고 공식 입장을 전했습니다.
-시사점: 팬 참여형 프로젝트에서 진행 상황 투명성과 신뢰 회복은 버튜버 MCN 운영의 핵심 리스크 관리 요소입니다.
-출처: Brave group / VSPO! / Neo-Porte (Google News JP) | 원문: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZaTZLcWYyUXZQQ3VVTnY4Ql9VV1h1SXlGQUViLWNXc01uX1o1NnVPNGMtVTJESzF1WmVhRWVLdjl6b2dZWTFnQ3Uwb0hRb3hNZnFXTmdHZWFUVWFtQ3c | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c7c55ef598d7</description>
-    </item>
-    <item>
-      <title>[스트리밍] 니코니코 생방송, 뮤지컬 '가면라이더 가브' 개막 직전 특별 방송 편성</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-9b2ccd881247</link>
-      <guid isPermaLink="false">ai-news-board:9b2ccd881247</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 08:46:33 GMT</pubDate>
-      <description>• 야마자키 유하, 타테이시 토시키, 타키자와 료, 치토세 마치 등 주요 출연진이 생방송에 직접 출연한다.
-• 뮤지컬 '가면라이더 가브'의 개막을 앞두고 기대감을 높이기 위한 특별 프로그램이다.
-• 해당 방송은 1월 3일 오후 7시부터 니코니코 생방송을 통해 송출될 예정이다.
-시사점: 인기 IP 기반 뮤지컬의 흥행을 위해 플랫폼 생방송을 활용한 사전 홍보 및 팬 소통 전략이 적극적으로 활용되고 있습니다.
-출처: Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM) | 원문: https://news.google.com/rss/articles/CBMieEFVX3lxTFBTMUtteVpOcld0b1pSZEdxQklYQV9mSmxHLW10cW1RYVlZSzdXRHJvTnAtYmpTV0FrWEhGdnJRT182RWFXZ21JRmdkMjhtRGhOdnVkc1d2eGZueTQ4ZE82ZDRPUDdLYVhFc0RtRzJYOFBCaTFJMmhIcA | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-9b2ccd881247</description>
-    </item>
-    <item>
-      <title>[스트리밍] [스트리밍 플랫폼] access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ - ニコニコニュース</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-c06c1a65bee4</link>
-      <guid isPermaLink="false">ai-news-board:c06c1a65bee4</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 08:30:21 GMT</pubDate>
-      <description>• Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)에서 공개한 'access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ - ニコニコニュース' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: access、sukekiyo、大槻ケンヂ、アイドル甲子園ほか追加決定！計45番組のライブがニコ生で配信【冬の音楽ライ ニコニコニュース
-• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM) | 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmaE0yRXNXWGQweXZwcUdXdjJfUzhoSEtSM3lCOWxfWkFfZWtyNmlWaGZNWlFQQm5NdWVDQVItd0RzQkd5aUNzNHlkMGRCdHdvUmRueEFoeDR3UzVMRkVxZ1V3Vnp6aHhk | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-c06c1a65bee4</description>
-    </item>
-    <item>
-      <title>[스트리밍] [스트리밍 플랫폼] 「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-736f953bf172</link>
-      <guid isPermaLink="false">ai-news-board:736f953bf172</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 07:39:40 GMT</pubDate>
-      <description>• 4Gamer.net에서 공개한 '「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中' 소식의 핵심 내용을 정리했습니다.
-• 주요 요약: サンボーンジャパンは本日（2026年12月29日），シリーズ最新作の協力型PVEシューター「ガールズフロントライン：ブルーコブナント」（PC/iOS/Android）の事前登録受付を公式サイトで開始した。2027年内の配信を予定している。
-• 카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다.
-시사점: 스트리밍 플랫폼 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/009/G100911/20261229001 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-736f953bf172</description>
-    </item>
-    <item>
-      <title>[스트리밍] 진여신전생 D2, 9주년 기념 악마 등장 스페셜 공식 방송 12월 30일 배포</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-9fc039066717</link>
-      <guid isPermaLink="false">ai-news-board:9fc039066717</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
-      <description>• 세가의 모바일 게임 '진여신전생 리베레이션(D2메가텐)'이 서비스 9주년을 맞이합니다.
-• 9주년 기념 악마 등장을 주제로 한 공식 방송이 12월 30일에 진행될 예정입니다.
-• 이번 방송을 통해 9주년 업데이트 및 신규 악마에 대한 상세 정보가 공개될 것으로 보입니다.
-시사점: 장수 모바일 IP의 서비스 지속성을 보여주는 주요 업데이트 및 방송 일정 공지입니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/393/G039361/20261225050 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-9fc039066717</description>
-    </item>
-    <item>
-      <title>[스트리밍] 세가 NET 마작 MJ, 신년 특별 방송 '2027 신춘! MJ 왕 결정전' 1월 6일 배포 결정</title>
-      <link>https://ygsonnnn.github.io/ai-news-board/#item-1dcf9d7758bb</link>
-      <guid isPermaLink="false">ai-news-board:1dcf9d7758bb</guid>
-      <category>streaming</category>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <description>• 세가는 온라인 마작 게임 '세가 NET 마작 MJ'의 특별 방송인 '2027 신춘! MJ 왕 결정전'을 1월 6일에 배포한다고 발표했습니다.
-• 이번 방송은 신년 특집으로 기획되어 게임과 관련된 다양한 정보와 대결 등이 진행될 예정입니다.
-• 세부 방송 내용 및 출연진 등에 대한 정보는 공식 채널을 통해 순차적으로 공개될 예정입니다.
-시사점: 장수 온라인 마작 게임들이 신년 명절 시즌을 맞아 유저 참여형 이벤트와 특별 방송으로 지속적인 커뮤니티 활성화를 도모하고 있습니다.
-출처: 4Gamer.net | 원문: https://www.4gamer.net/games/226/G022697/20261225047 | 게시판: https://ygsonnnn.github.io/ai-news-board/#item-1dcf9d7758bb</description>
     </item>
   </channel>
 </rss>

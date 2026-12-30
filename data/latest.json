@@ -1,18 +1,518 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "updated_at": "2026-12-30T03:11:50Z",
+  "updated_at": "2026-12-30T18:19:21Z",
   "counts": {
     "total": 200,
-    "web-ai": 28,
-    "streaming": 22,
-    "vtuber-mcn": 46,
-    "ai-bigtech": 29,
-    "kr-tech": 2,
-    "jp-tech": 53,
-    "geeknews": 20
+    "web-ai": 30,
+    "streaming": 23,
+    "vtuber-mcn": 45,
+    "ai-bigtech": 32,
+    "kr-tech": 4,
+    "jp-tech": 48,
+    "geeknews": 18
   },
   "items": [
+    {
+      "id": "b95d274233ab",
+      "category": "jp-tech",
+      "title_ko": "AWS Systems Manager 통합 콘솔에서 타계정 노드 상세 조회를 위한 필요 권한 분석",
+      "title_orig": "AWS Systems Manager統合コンソールで他アカウントのノード詳細を表示するために必要な権限を調べてみた",
+      "summary_bullets": [
+        "AWS Systems Manager 통합 콘솔에서 다른 계정의 노드 상세 정보를 확인하려면 기본 ReadOnlyAccess 외에 추가 권한이 필요합니다.",
+        "조사 결과 ssm:ExecuteAPI 및 iam:PassRole 권한의 조합이 필수적이라는 사실이 밝혀졌습니다.",
+        "CloudTrail을 활용한 원인 조사 과정과 권한 조합 변경을 통한 트러블슈팅 결과를 소개합니다."
+      ],
+      "takeaway": "멀티 아키텍처 환경의 AWS Systems Manager 통합 관리를 위해서는 크로스 계정 IAM 권한 세분화가 필수적입니다.",
+      "url": "https://dev.classmethod.jp/articles/ssm-unified-console-cross-account-node-permissions",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "systems-manager",
+        "iam",
+        "cloudtrail"
+      ],
+      "published_at": "2026-12-30T17:09:03Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "f5abf5aeb9a8",
+      "category": "web-ai",
+      "title_ko": "독자 엔진 기반 웹브라우저 '레이디버드', 윈도우 알파 버전 출시",
+      "title_orig": "Ladybird is now available for Windows",
+      "summary_bullets": [
+        "독자적인 렌더링 엔진을 사용하는 웹브라우저 레이디버드의 윈도우 알파 버전이 공개되었습니다.",
+        "기존의 거대 엔진(blink, webkit 등)으로부터 독립된 새로운 웹 생태계를 목표로 개발을 확장하고 있습니다.",
+        "이번 윈도우 지원을 통해 더 많은 플랫폼의 사용자들이 레이디버드를 테스트할 수 있게 되었습니다."
+      ],
+      "takeaway": "크롬과 사파리 중심의 브라우저 시장에서 독자 엔진 레이디버드의 플랫폼 확장 행보는 웹 표준 다양성 확보 측면에서 주목할 만합니다.",
+      "url": "https://ladybird.org/posts/windows-alpha",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "브라우저",
+        "ladybird",
+        "windows",
+        "웹개발"
+      ],
+      "published_at": "2026-12-30T16:50:14Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "a780ffcf62ac",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] How LLMs work, an intuitive and visual guide",
+      "title_orig": "How LLMs work, an intuitive and visual guide",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'How LLMs work, an intuitive and visual guide' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 164 # Comments: 22",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "llms",
+        "work",
+        "an"
+      ],
+      "published_at": "2026-12-30T16:38:29Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "79d711bb4ae6",
+      "category": "ai-bigtech",
+      "title_ko": "드롭박스, AWS Quick을 활용해 제품 출시 프로세스 혁신",
+      "title_orig": "Dropbox transforms product launch process with AWS Quick",
+      "summary_bullets": [
+        "드롭박스가 제품 출시 준비 자동화를 위해 AWS Quick을 도입했습니다.",
+        "20개 이상의 시스템에서 출시 노트와 FAQ를 수집하던 40시간 규모의 수동 프로세스를 대체했습니다.",
+        "비기술 부서가 직접 관리할 수 있는 AWS Quick Flows와 Knowledge Bases 기반의 AI 파이프라인을 구축했습니다."
+      ],
+      "takeaway": "반복적인 수동 문서화 작업을 생성형 AI 파이프라인으로 자동화하여 비기술 조직의 업무 효율성과 출시 속도를 크게 높인 사례입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "dropbox",
+        "ai",
+        "자동화"
+      ],
+      "published_at": "2026-12-30T16:32:47Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "ecb7c70eb7b6",
+      "category": "ai-bigtech",
+      "title_ko": "[AI 대기업] From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "title_orig": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "summary_bullets": [
+        "AWS Machine Learning Blog에서 공개한 'From first sign-in to working app: AWS Quick User Group – Bengaluru' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one aftern",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "ai-bigtech",
+        "first",
+        "sign-in",
+        "to"
+      ],
+      "published_at": "2026-12-30T16:30:52Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "b693adb911cd",
+      "category": "ai-bigtech",
+      "title_ko": "클로드의 오피스 스위트 출시와 업무용 AI의 명암",
+      "title_orig": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary_bullets": [
+        "앤스로픽이 챗봇 인터페이스 내에서 직접 공유 가능한 문서를 작성할 수 있는 클로드용 오피스 스위트 기능을 선보였다.",
+        "사용자가 챗봇과 대화하며 작업물을 바로 문서화할 수 있다는 점에서 자연스러운 확장이라는 평가를 받는다.",
+        "일각에서는 이러한 AI 중심의 문서 제작 도구가 저품질의 반복성 콘텐츠인 이른바 '슬롭(slop)'을 양산할 수 있다는 우려도 제기된다."
+      ],
+      "takeaway": "AI 챗봇과 생산성 오피스 툴의 결합은 편리함을 주지만, 동시에 저품질 대량 생산 콘텐츠에 대한 우려도 함께 불식시켜야 하는 과제를 안고 있습니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "claude",
+        "ai",
+        "productivity"
+      ],
+      "published_at": "2026-12-30T16:07:27Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "832e0f2060f0",
+      "category": "web-ai",
+      "title_ko": "GitHub 블로그 2026년 인기글 결산: 코딩 에이전트와 자동화",
+      "title_orig": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary_bullets": [
+        "GitHub 블로그 독자들이 가장 주목했던 AI 코딩 에이전트 관련 인기 게시글을 되돌아봅니다.",
+        "반복적인 업무를 줄여주는 다양한 자동화 기술과 활용 사례가 조명되었습니다.",
+        "깃(Git)의 내부 동작 원리와 개발 워크플로우 개선에 대한 인사이트를 제공합니다."
+      ],
+      "takeaway": "AI 코딩 에이전트와 자동화 도구가 개발자의 일상을 어떻게 변화시키고 있는지 2026년 트렌드를 통해 확인할 수 있습니다.",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "source": "GitHub Blog (Engineering)",
+      "lang": "en",
+      "tags": [
+        "github",
+        "ai agents",
+        "automation",
+        "git"
+      ],
+      "published_at": "2026-12-30T16:00:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "53984fdc71b2",
+      "category": "geeknews",
+      "title_ko": "신경망 없이 ImageNet에서 AlexNet을 뛰어넘은 코딩 에이전트의 휴리스틱 학습",
+      "title_orig": "신경망 없이 ImageNet에서 AlexNet을 이긴 코드",
+      "summary_bullets": [
+        "코딩 에이전트 6.3 Astra가 작성한 분류기가 신경망과 경사하강법 없이 ImageNet-1K Top-1 정확도 66.0%를 기록했습니다.",
+        "이는 AlexNet의 56.5%를 앞서는 수치이며 ResNet-18의 69.8%에 근접한 결과입니다.",
+        "휴리스틱 학습(HL)은 가중치 갱신 대신 실행 결과를 바탕으로 코드를 반복 수정하여 문제를 해결하는 방식입니다.",
+        "ImageNet에서는 피셔 벡터와 릿지 회귀를 결합했으며, 추론 속도는 ResNet-18과 유사했으나 다른 시각 인식 과제 4개에서는 CNN에 뒤졌습니다."
+      ],
+      "takeaway": "신경망과 경사하강법이라는 전통적 방식 외에도, 코딩 에이전트를 통한 휴리스틱 학습으로 이미지 분류 성능을 높일 수 있는 가능성을 보여줍니다.",
+      "url": "https://news.hada.io/topic?id=40015",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "인공지능",
+        "머신러닝",
+        "코딩에이전트",
+        "imagenet"
+      ],
+      "published_at": "2026-12-30T15:35:29Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "fd4f1e2541cf",
+      "category": "ai-bigtech",
+      "title_ko": "구글 문서에서 거슬리는 AI 팝업창을 없애는 방법",
+      "title_orig": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary_bullets": [
+        "구글 문서에 나타나는 'Gemini로 작성하기' 등의 AI 팝업을 비활성화하는 방법을 안내합니다.",
+        "사용자가 원하지 않는 AI 기능의 방해를 줄이고 편집 화면을 깔끔하게 유지할 수 있습니다.",
+        "제품 전반에 AI를 기본 탑재하는 빅테크의 행보 속에서 사용자 피로도를 낮추는 설정 팁입니다."
+      ],
+      "takeaway": "강제되는 AI 기능 속에서 사용자 경험(UX)과 제어권을 지키려는 니즈가 커지고 있습니다.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "tags": [
+        "구글독스",
+        "제미나이",
+        "ai"
+      ],
+      "published_at": "2026-12-30T15:27:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "b9ff17d3e5c8",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた",
+      "title_orig": "Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた",
+      "summary_bullets": [
+        "Classmethod DevelopersIO에서 공개한 'Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: コネクタの書き込みを承認が必要な設定にしても、Claude Codeの確認画面では書き込み先が分かりません。書き込む前にClaudeに書き込み先を宣言させ、フックで照合してmacOSのダイアログで見せる仕組みを、Google Driveの例で紹介します。",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://dev.classmethod.jp/articles/claude-code-write-intent-hook",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "claude",
+        "code"
+      ],
+      "published_at": "2026-12-30T15:18:55Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "a5167866697e",
+      "category": "streaming",
+      "title_ko": "<이야기> 시리즈 최신작 '업이야기 카렌 오우거' 2026년 12월 31일 방송 확정",
+      "title_orig": "「〈物語〉シリーズ」最新作「業物語 かれんオウガ」2026年12月31日21時放送！【2027冬アニメ】OPは阿良々木火憐（喜多村英梨さん）「honey mastered」",
+      "summary_bullets": [
+        "애니메이션 '이야기 시리즈 오프 & 몬스터 시즌'의 최신작 '업이야기 카렌 오우거'가 2026년 12월 31일 21시에 TV 방송됩니다.",
+        "ABEMA, d 애니메이션 스토어, Prime Video, U-NEXT 등 주요 스트리밍 플랫폼을 통해 같은 날 22부턴 순차적으로 공개됩니다.",
+        "오프닝 테마곡은 아라라기 카렌(성우 키타무라 에리)의 'honey mastered'로 결정되었습니다."
+      ],
+      "takeaway": "기대작 애니메이션의 편성과 주요 스트리밍 플랫폼 동시 방영 일정이 확정되며 팬들의 관심을 모으고 있습니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2168662.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "이야기시리즈",
+        "애니메이션",
+        "스트리밍"
+      ],
+      "published_at": "2026-12-30T15:00:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "8fc32d896660",
+      "category": "ai-bigtech",
+      "title_ko": "구글 제미나이 AI 코드 유출 사건, 미 연방수사국(FBI)이 수사 착수",
+      "title_orig": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary_bullets": [
+        "최근 출시된 제미나이 AI 모델 두 개의 소스 코드가 해커들에게 유출되는 사이버 공격이 발생했습니다.",
+        "파이낸셜타임스에 따르면 구글은 이 사건을 해결하기 위해 미 연방수사국(FBI)과 협력하여 수사를 진행 중입니다.",
+        "이번 유출로 인해 도난당한 구글의 제미나이 관련 데이터와 코드의 정확한 피해 범위는 아직 조사가 진행 중입니다."
+      ],
+      "takeaway": "핵심 AI 모델의 소스 코드 보안은 빅테크 기업의 국가 안보 및 지식재산권 차원에서 매우 엄격한 대응이 필요함을 보여줍니다.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "구글",
+        "제미나이",
+        "보안",
+        "fbi"
+      ],
+      "published_at": "2026-12-30T14:28:47Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "80d17ef3c594",
+      "category": "jp-tech",
+      "title_ko": "메타 AI 책임자, 인간과 AI 비교 발언 논란에 대해 사과",
+      "title_orig": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
+      "summary_bullets": [
+        "메타의 최고AI책임자(CAO)가 비공개 이벤트에서 인간과 AI를 비교하며 인간의 지성을 폄하하는 표현을 사용해 논란이 되었다.",
+        "이와 관련해 메타 AI 책임자는 29일 자신의 발언에 대해 공식적으로 사과했다.",
+        "해당 발언은 9월 캘리포니아에서 열린 메타 컨퍼런스 이후 이어진 비공개 행사에서 나온 것으로 알려졌다."
+      ],
+      "takeaway": "빅테크 기업의 고위 임원 리스크 관리와 AI 윤리·발언 수위의 중요성을 보여주는 사례입니다.",
+      "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "메타",
+        "인공지능",
+        "업계동향"
+      ],
+      "published_at": "2026-12-30T14:08:28Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "2621cd4e9879",
+      "category": "jp-tech",
+      "title_ko": "2026년 12월 개발 환경 현황 점검: Zed에서 Neovim으로의 전환",
+      "title_orig": "開発環境現状確認 2026/12 | SMARTCAMP Engineer Blogのフィード",
+      "summary_bullets": [
+        "작성자는 2026년 연말을 맞아 현재 개발 환경을 되돌아보는 글을 게재했다.",
+        "기존에 사용하던 가볍고 단순한 에디터 Zed가 기능 추가로 무거워져 Neovim으로 전환했다.",
+        "AI의 발전 덕분에 Neovim의 설정과 플러그인 환경을 쉽게 구축할 수 있었다고 밝혔다."
+      ],
+      "takeaway": "에디터가 무거워질 때 AI의 도움을 받아 가벼운 Neovim 등으로 환경을 전환하는 흐름이 실무에서 유용하게 활용되고 있습니다.",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "neovim",
+        "zed",
+        "개발환경",
+        "ai"
+      ],
+      "published_at": "2026-12-30T13:56:34Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "a9672faeed38",
+      "category": "web-ai",
+      "title_ko": "구글의 모호한 모델 유출 발표에 대한 헬렌 토너의 지적",
+      "title_orig": "Quoting Helen Toner",
+      "summary_bullets": [
+        "헬렌 토너는 구글의 모델 가중치 유출 관련 발표가 모호하다고 지적했습니다.",
+        "그녀는 구글이 가중치 도난 여부를 즉시 명확히 밝혀야 한다고 주장했습니다.",
+        "이번 사건은 선도적인 AI 기업에서 발생한 최초의 알려진 무단 유출 사례가 될 수 있습니다."
+      ],
+      "takeaway": "AI 선도 기업의 보안 사고 발생 시 모호한 소통은 시장의 혼란과 불신을 가중시키므로 명확한 사실 공표가 필수적입니다.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "google",
+        "security"
+      ],
+      "published_at": "2026-12-30T12:44:22Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "c47ba1dcd5ba",
+      "category": "geeknews",
+      "title_ko": "어린이용 스마트폰 Troomi에서 발생한 심각한 권한 검증 누락 보안 취약점",
+      "title_orig": "‘군사급 보안’을 내세운 Troomi에서 남의 아이 폰도 제어할 수 있었다",
+      "summary_bullets": [
+        "어린이용 스마트폰 서비스 Troomi의 부모용 포털 API에서 권한 검증 누락 취약점이 발견되었습니다.",
+        "로그인만 하면 다른 사용자 계정의 통화 기록 열람 및 연락처 추가 승인 등 타인 기기 제어가 가능했습니다.",
+        "일반 사용자가 다른 사람의 계정을 탈취하거나 모든 Troomi 폰에 악성 앱을 배포할 수 있는 위험이 있었습니다.",
+        "제보를 받은 Troomi는 취약점을 인지한 후 단계적인 수정을 거쳐 현재는 접근 권한 검사가 정상 작동하는 것으로 확인되었습니다."
+      ],
+      "takeaway": "사용자 인증 토큰의 유효성 확인을 넘어, 해당 리소스에 대한 명시적인 접근 권한(Authorization) 검증이 API 설계 시 반드시 동반되어야 합니다.",
+      "url": "https://news.hada.io/topic?id=40006",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "보안취약점",
+        "api보안",
+        "스마트폰",
+        "개인정보"
+      ],
+      "published_at": "2026-12-30T12:33:20Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "673d8b9b03c8",
+      "category": "vtuber-mcn",
+      "title_ko": "2026년 VTuber·크리에이터 명작 및 명장면 총결산",
+      "title_orig": "「この動画がすごい！」2026年振り返り！ VTuber・クリエイターの名作＆名場面ピックアップ",
+      "summary_bullets": [
+        "미디어 MoguLive의 인기 연재 기획 '이 동영상이 대단하다!'에서 2026년 한 해 동안 공개된 VTuber 명작 영상을 되돌아본다.",
+        "2026년에도 수많은 버추얼 탤런트와 크리에이터들이 인상적인 걸작 영상과 라이브 방송을 선보였다.",
+        "그중에서 특히 화제가 되었던 추천 영상과 명장면들을 엄선하여 소개하고 있다."
+      ],
+      "takeaway": "한 해 동안의 버추얼 콘텐츠 트렌드와 뛰어난 크리에이터들의 활약상을 압축적으로 살펴볼 수 있는 결산 기사입니다.",
+      "url": "https://www.moguravr.com/vtuber-weekly-2026-matome",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "mogulive",
+        "버튜버"
+      ],
+      "published_at": "2026-12-30T10:00:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "def81a707df4",
+      "category": "kr-tech",
+      "title_ko": "당근의 MySQL CDC 파이프라인 Flink 기반 재구축기",
+      "title_orig": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+      "summary_bullets": [
+        "당근은 기존 Kafka Connect, Pub/Sub, Dataflow로 분산되어 있던 MySQL CDC 파이프라인을 Flink 기반으로 재구축했습니다.",
+        "기존 파이프라인은 스키마 변경 시 전체 테이블 업데이트가 중단되거나, 작업은 정상 작동하면서 잘못된 데이터가 유입되는 문제가 있었습니다.",
+        "pt-osc 사용 시 바이너리 로깅 설정 문제로 발생하던 컬럼 밀림 현상을 DB 팀과의 협업을 통해 해결했습니다.",
+        "아키텍처를 단순화하고 몽고DB CDC와 스택을통일하여 데이터 수집 플랫폼의 일관성을 높였습니다."
+      ],
+      "takeaway": "데이터 파이프라인에서 작업이 정상(Running) 상태라고 해서 데이터의 무결성이 보장되는 것은 아니며, 스키마 변경과 CDC의 동작 방식을 면밀히 검증해야 합니다.",
+      "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+      "source": "당근 테크 블로그",
+      "lang": "ko",
+      "tags": [
+        "mysql",
+        "cdc",
+        "flink",
+        "data-engineering"
+      ],
+      "published_at": "2026-12-30T09:25:01Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "887e25817d83",
+      "category": "kr-tech",
+      "title_ko": "당근의 MySQL CDC Flink 기반 재구축기",
+      "title_orig": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+      "summary_bullets": [
+        "반복되는 장애와 복잡한 컴포넌트 문제를 해결하기 위해 기존 MySQL CDC를 Flink 기반의 단순화된 구조로 재구축했습니다.",
+        "스키마 변경 도구(pt-osc) 사용 시 DDL 누락으로 인해 데이터가 한 칸씩 밀려 들어오는 문제를 DB 훅과 Flink 설정으로 해결했습니다.",
+        "잡 상태가 정상(RUNNING)이어도 스키마 불일치 등으로 데이터 수집이 멈출 수 있어 데이터 품질(DQ) 모니터링을 도입했습니다.",
+        "Kafka Connect의 기본값 변환 동작으로 인해 NULL 값이 0으로 저장되던 문제를 커넥터 번들을 직접 수정해 바로잡았습니다.",
+        "운영 및 개발 환경의 88개 테이블, 약 77억 행을 대상으로 듀얼 라이트 전수 검증을 거쳐 데이터 정합성을 확인했습니다."
+      ],
+      "takeaway": "데이터 파이프라인에서 잡의 정상 실행(RUNNING)과 데이터의 정확성은 별개의 문제이므로, 스키마 변경 추적과 철저한 전수 검증 체계가 필수적입니다.",
+      "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752",
+      "source": "당근 테크 블로그",
+      "lang": "ko",
+      "tags": [
+        "mysql",
+        "cdc",
+        "flink",
+        "data-pipeline"
+      ],
+      "published_at": "2026-12-30T09:24:20Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "c46ef6faf2d5",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 2026年にデビューしたVTuber＆始動した事務所まとめ",
+      "title_orig": "2026年にデビューしたVTuber＆始動した事務所まとめ",
+      "summary_bullets": [
+        "MoguLive에서 공개한 '2026年にデビューしたVTuber＆始動した事務所まとめ' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 2026年も、VTuber業界では多くの新人がデビューし、新しい事務所やプロジェクトが次々と立ち上がりました。ホロライブはタレント育成プロジェクト「mekPark」を始め、約2年ぶりの新ユニット「アソビ★まわり隊！」が登 […] The post 2026年にデビューしたVTuber＆始動した事務所まとめ appeared first on Mogura VR .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://www.moguravr.com/vtuber-debut-agency-2026",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "vtuber"
+      ],
+      "published_at": "2026-12-30T09:00:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "badec0e7d140",
+      "category": "streaming",
+      "title_ko": "일부 트위치 스트리머들의 24시간 아카이브 콘텐츠 송출, 과연 바람직한가?",
+      "title_orig": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they? - Tubefilter",
+      "summary_bullets": [
+        "일부 트위치 스트리머들이 과거 방송 아카이브 콘텐츠를 24시간 내내 송출하고 있다.",
+        "상시 방송 운영이 채널 성장과 시청자 참여에 긍정적인지 의문이 제기되고 있다.",
+        "스트리밍 플랫폼에서 반복 콘텐츠 재생의 실효성에 대한 논의가 이어지고 있다."
+      ],
+      "takeaway": "무중단 아카이브 송출은 채널 가시성을 높일 수 있으나, 콘텐츠 피로도와 시청자 소통 저하라는 부작용을 고려해야 합니다.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDI2eXl3QWFGNDhkamx1eHFxckZxaFo1TTByOExaa3laaVo0YXNQamJwYjVoR041eGVoX0R1UV8xTmQxZVdoY2xLaFRyVUx6dE5MSW42cmJCek5xQ3JkOFBSWVIyUnNBTGpmMEx6ZjhveVk1djVIenRDQ29ic1NnalBZYUlEVU1Ic0RuRXJreTdaSEYyU1hYTjBWTGU5VXFRZFJwNnFKTzF6bEowakE",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "streaming",
+        "트위치"
+      ],
+      "published_at": "2026-12-30T07:33:51Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "13d539613bc5",
+      "category": "vtuber-mcn",
+      "title_ko": "세계 최초의 남성 버튜버 '바차루', 구독자 20명 돌파로 연내 은퇴 위기 모면",
+      "title_orig": "“世界初の男性VTuber”ばあちゃる、登録者数20万人突破 年内引退を回避する条件を達成 - KAI-YOU",
+      "summary_bullets": [
+        "세계 최초의 남성 버튜버로 알려진 바차루가 유튜브 채널 구독자 수 20만 명을 돌파했다.",
+        "이번 구독자 20만 명 달성으로 연내 은퇴를 피할 수 있는 조건을 충족하게 되었다.",
+        "관련 업계와 팬들 사이에서 그의 향후 활동 지속 여부에 대한 관심이 집중되고 있다."
+      ],
+      "takeaway": "오래된 버튜버 IP의 생존 조건 달성 사례로, 팬덤과의 약속과 수치적 목표가 마일스톤으로 작용함을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUndXYUhqNUZuSmRGZmdiOEgyOUwwUWNxNnJoZnVuOW5oeWl4ZXRxNFUyMzRPWHM4MERrcTNhVlJxQkRXQVJIQQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vtuber",
+        "바차루"
+      ],
+      "published_at": "2026-12-30T04:39:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
     {
       "id": "6e1523cde31c",
       "category": "vtuber-mcn",
@@ -308,6 +808,28 @@
       "collected_at": "2026-12-30T03:11:50Z"
     },
     {
+      "id": "6febb2dfc863",
+      "category": "vtuber-mcn",
+      "title_ko": "버추얼 e스포츠 프로젝트 'VSPO!', '스트리트 파이터 6' 온라인 뽑기 제1탄 판매 개시",
+      "title_orig": "「ぶいすぽっ！」×『スト6』オンラインくじ第1弾が販売中！「神成きゅぴ」ら4名の限定衣装＆部屋着アートグッズを用意 8枚目の写真・画像 - インサイド",
+      "summary_bullets": [
+        "버튜버 MCN 'VSPO!'가 격투게임 '스트리트 파이터 6'와의 컬래버레이션 온라인 뽑기 제1탄을 출시했습니다.",
+        "이번 상품에는 '카미나리 큐피'를 포함한 소속 멤버 4명의 한정 의상 및 홈웨어 테마의 일러스트 굿즈가 포함됩니다.",
+        "인사이드 매체 등을 통해 관련 이미지와 상세한 굿즈 라인업이 공개되었습니다."
+      ],
+      "takeaway": "인기 IP와 버튜버 그룹 간의 컬래버레이션 굿즈 판매는 팬덤 비즈니스의 핵심 수익원 중 하나로 꾸준히 확장되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11eU1RdmNDbmY4dEZBSGpLbGtqQkR0RGE0THN2MndWV29FNUZkbkFjbUpYNWpwQVdiVTBtUmR2cDhvOFlFRXRyRjF2UTYyeDRJY1FidXBrRnBRTnlSbW4zWlJZdlpuNC1zTk5iamlac001d1BzeERZ",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vspo",
+        "vtuber",
+        "streetfighter6"
+      ],
+      "published_at": "2026-12-30T00:30:03Z",
+      "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
       "id": "307960b2b700",
       "category": "ai-bigtech",
       "title_ko": "[AI 대기업] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -464,6 +986,29 @@
       ],
       "published_at": "2026-12-29T20:50:58Z",
       "collected_at": "2026-12-30T03:11:50Z"
+    },
+    {
+      "id": "b43fb694a889",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Datasette video advent calendar retrospective",
+      "title_orig": "Datasette video advent calendar retrospective",
+      "summary_bullets": [
+        "Simon Willison's Weblog에서 공개한 'Datasette video advent calendar retrospective' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "datasette",
+        "video",
+        "advent"
+      ],
+      "published_at": "2026-12-29T20:24:35Z",
+      "collected_at": "2026-12-30T18:19:21Z"
     },
     {
       "id": "6cbcf3753184",
@@ -1164,6 +1709,28 @@
       ],
       "published_at": "2026-12-29T04:31:24Z",
       "collected_at": "2026-12-29T04:31:23Z"
+    },
+    {
+      "id": "d6e7ee99d6be",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 쥬오후테이 라덴, 도쿄국립박물관에서 토크쇼 개최",
+      "title_orig": "ホロライブ儒烏風亭らでん、東京国立博物館でトークショー開催 ミュージアムならではのステージに - KAI-YOU",
+      "summary_bullets": [
+        "버추얼 유튜버 그룹 홀로라이브 소속 쥬오후테이 라덴이 도쿄국립박물관에서 토크쇼를 개최합니다.",
+        "뮤지엄이라는 특수한 공간에 걸맞은 차별화된 무대가 진행될 예정입니다.",
+        "문화예술과 버추얼 인플루언서의 이색적인 협업 사례로 주목받고 있습니다."
+      ],
+      "takeaway": "버튜버 IP의 영향력이 전통 문화 예술 기관과의 협업으로 확장되는 흐름을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwd0czUXdmSS1hdHc0N0NpZExSWC1pVU4wd3hCeHlVc2l4a044S1RERzF0d2hHVHEzM1YySlVrYzE2Y3JINHhrVQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "도쿄국립박물관"
+      ],
+      "published_at": "2026-12-29T04:31:00Z",
+      "collected_at": "2026-12-30T18:19:21Z"
     },
     {
       "id": "fd1426ac8045",
@@ -3971,570 +4538,6 @@
       ],
       "published_at": "2026-12-26T05:10:47Z",
       "collected_at": "2026-12-26T16:47:16Z"
-    },
-    {
-      "id": "bb5707ea4e93",
-      "category": "vtuber-mcn",
-      "title_ko": "구독자 3만 명 미만 VTuber 발굴 프로젝트 '제7회 #VTuberを発掘せよ' 1월 30일 방송 결정",
-      "title_orig": "「#VTuberを発掘せよ」第7弾、1/30に配信 登録者3万人未満のVTuberを1/6まで自薦・他薦で募集",
-      "summary_bullets": [
-        "VTuber 강사인 禰好亭めてお가 유튜브 채널 구독자 3만 명 미만의 VTuber를 소개하는 방송 기획 '제7회 #VTuberを発掘せよ'를 2027년 1월 30일에 방송한다.",
-        "출연을 희망하는 VTuber는 1월 6일까지 자薦 및 타薦 방식으로 참가 신청을 할 수 있다.",
-        "신진 및 마이너 VTuber들에게 새로운 인지도 상승의 기회를 제공하는 프로젝트이다."
-      ],
-      "takeaway": "대형 버튜버뿐만 아니라 신진 크리에이터들에게 주목받을 수 있는 무대를 제공하는 커뮤니티 주도형 기획의 중요성을 보여줍니다.",
-      "url": "https://panora.tokyo/archives/169056",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "버튜버mcn",
-        "라이브방송",
-        "크리에이터발굴"
-      ],
-      "published_at": "2026-12-26T05:00:01Z",
-      "collected_at": "2026-12-27T02:09:48Z"
-    },
-    {
-      "id": "bb692f728a17",
-      "category": "vtuber-mcn",
-      "title_ko": "니지산지, '개운!? Oriens 복주머니 2027' 굿즈 출시 발표",
-      "title_orig": "にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - ANYCOLOR株式会社",
-      "summary_bullets": [
-        "ANYCOLOR 주식회사가 버추얼 라이버 그룹 니지산지의 '개운!? Oriens福袋 2027' 굿즈 발매를 발표했다.",
-        "판매는 2027년 1월 1일 금요일(공휴일) 낮 12시부터 시작될 예정이다.",
-        "Oriens 유닛을 테마로 한 신년 기념 복주머니 상품으로 팬들의 기대를 모으고 있다."
-      ],
-      "takeaway": "버추얼 유튜버 MCN의 IP를 활용한 연례 신년 굿즈 및 이벤트 상술은 팬덤 비즈니스의 핵심 매출원 중 하나입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lLVp3VFFRai1uX0tIdG5xTEF5RDJlVm94LTFVMXcwckZteDctMU5fcC1uSWY4RkxIc3Noa09fcUM0Wkdtd1VuMHhUem5IM0FVQVh3Sg",
-      "source": "ANYCOLOR / 니지산지 공식·IR (Google News)",
-      "lang": "ja",
-      "tags": [
-        "니지산지",
-        "버튜버",
-        "굿즈"
-      ],
-      "published_at": "2026-12-26T03:04:37Z",
-      "collected_at": "2026-12-27T02:09:48Z"
-    },
-    {
-      "id": "90d3a8e0acbe",
-      "category": "vtuber-mcn",
-      "title_ko": "연내 은퇴를 앞둔 세계 최초의 남성 버튜버 바차루, 아리마 기념에 사비 100만 엔 베팅",
-      "title_orig": "年内引退の“世界初の男性VTuber”ばあちゃる、有馬記念に自腹100万円の大勝負 - KAI-YOU",
-      "summary_bullets": [
-        "연내 은퇴를 발표한 세계 최초의 남성 버튜버 바차루가 아리마 기념 경주에 사비 100만 엔을 걸고 도전합니다.",
-        "이번 행보는 은퇴를 앞둔 그의 마지막 대형 이벤트 중 하나로 팬들의 이목을 집중시키고 있습니다.",
-        "바차루는 과거에도 과감한 기획과 도전으로 버튜버 업계에서 큰 주목을 받아왔습니다."
-      ],
-      "takeaway": "버튜버 1세대 개척자의 은퇴를 앞둔 파격적인 행보는 팬들에게 깊은 인상을 남기며 한 시대를 마무리하는 상징적 사건이 되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YakNSejFzSkN1WjROaFZsbFRXTVIxbm5vaFJlMFV3cjhHTkNNZ1d2ME5TdHl4U1lKLUZOMXB3S2M1QlQ5SF82Sg",
-      "source": "KAI-YOU (Google News)",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "바차루",
-        "vtuber",
-        "mcn"
-      ],
-      "published_at": "2026-12-26T03:00:00Z",
-      "collected_at": "2026-12-27T02:09:48Z"
-    },
-    {
-      "id": "49c669f6d62e",
-      "category": "vtuber-mcn",
-      "title_ko": "버추얼 유닛 HIMEHINA, 애니메이션 '쿠로이와 메다카에게 나의 귀여움이 통하지 않아' 제2기 OP곡 발표",
-      "title_orig": "HIMEHINA、アニメ「黒岩メダカに私の可愛いが通じない」第2期OP曲「メチャチュウ!!」を1/13に配信",
-      "summary_bullets": [
-        "가상 아티스트 유닛 HIMEHINA의 신곡 '메차츄!!'가 공개되었습니다.",
-        "이 곡은 애니메이션 '쿠로이와 메다카에게 나의 귀여움이 통하지 않아' 제2기의 오프닝 테마곡입니다.",
-        "신곡 '메차츄!!'는 1월 13일에 디지털 싱글로 음원 배포를 시작합니다."
-      ],
-      "takeaway": "인기 버추얼 아티스트가 메이저 애니메이션 타이업을 통해 팬덤 확장에 나서고 있습니다.",
-      "url": "https://panora.tokyo/archives/169023",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "버튜버",
-        "himehina",
-        "애니메이션"
-      ],
-      "published_at": "2026-12-26T02:21:52Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "9914cf8e6b5f",
-      "category": "vtuber-mcn",
-      "title_ko": "히메히나, TV 애니메이션 '쿠로이와 메다카에게 나의 귀여움이 통하지 않아 Season2' 오프닝 테마 싱글 발매 결정",
-      "title_orig": "HIMEHINA、TVアニメ『黒岩メダカに私の可愛いが通じない Season2』のオープニングテーマ「メチャチュウ!!」のシングル配信が2027年1月13日(水)に決定！ - 株式会社Brave group",
-      "summary_bullets": [
-        "버추얼 유튜버 듀오 히메히나가 TV 애니메이션 오프닝 테마곡을 담당합니다.",
-        "오프닝 곡의 제목은 '메차츄!!'로 확정되었습니다.",
-        "해당 싱글 음원은 2027년 1월 13일 수요일에 디지털 싱글로 발매될 예정입니다."
-      ],
-      "takeaway": "버추얼 아티스트의 메이저 애니메이션 타이업 확대를 통해 IP의 대중적 인지도 확산과 음악 비즈니스가 지속적으로 강화되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10Wjl4NDFfTy1GNG0wN1RkdXB6TWVJdGY1T1JhdHRPa2VORTJrY081dmR3WVVvUWQ1SEJEQkVJVUFoV0lGUGdLeXRBVEo",
-      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "히메히나",
-        "애니메이션",
-        "bravegroup"
-      ],
-      "published_at": "2026-12-26T02:02:17Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "8b2b32dc896b",
-      "category": "streaming",
-      "title_ko": "승리의 여신: 니케, 12월 27일 신년 특별 방송 및 신규 비주얼 공개",
-      "title_orig": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
-      "summary_bullets": [
-        "4Gamer.net에서 공개한 '「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: LevelInfiniteは本日，「勝利の女神：NIKKE」の新年SP放送「アークからの新春だより」を2026年12月27日19：00から配信すると発表した。公式Xアカウントでは，白いベレー帽をかぶった「ラプンツェル」と，赤と白の和装をまとった「紅蓮」のビジュアルも公開された。",
-        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "주요 모바일 게임들의 연말연시 대규모 업데이트 및 특별 방송 일정이 본격적으로 공개되며 유저 참여를 독려하고 있습니다.",
-      "url": "https://www.4gamer.net/games/456/G045622/20261225046",
-      "source": "4Gamer.net",
-      "lang": "ja",
-      "tags": [
-        "니케",
-        "모바일게임",
-        "스트리밍"
-      ],
-      "published_at": "2026-12-26T02:00:00Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "8d608019c770",
-      "category": "ai-bigtech",
-      "title_ko": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월 - AI타임스",
-      "title_orig": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월 - AI타임스",
-      "summary_bullets": [
-        "AI타임스 (Google News)에서 공개한 'MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월 - AI타임스' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월 AI타임스",
-        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "AI 대기업 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TdFNkOW9MSDJ1Rnp3S1EyNlJnVzhKYU1ieTdlUmlPWm1qS0hMZ2sxWnJzRU9hZTlYQWROeXRETHV6SVl2TFgzcm9Va29kTlE1WF83MVdtdU40UkZBdnRkUjhXWXlhZDVVSEE",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "ai-bigtech",
-        "ms",
-        "코딩",
-        "에이전트"
-      ],
-      "published_at": "2026-12-26T01:49:14Z",
-      "collected_at": "2026-12-26T16:47:16Z"
-    },
-    {
-      "id": "8f0cb14d4a09",
-      "category": "geeknews",
-      "title_ko": "한 시대의 끝: 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
-      "title_orig": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
-      "summary_bullets": [
-        "최근 개발 과정에서 직접 코드를 작성하지 않고 AI 에이전트를 활용하는 사례가 늘고 있음",
-        "GPT-6.3 Astra를 활용해 외부 엔진이나 에셋 없이도 하루에 여러 개의 플레이 가능한 게임을 제작함",
-        "코딩 에이전트의 발전으로 전통적인 IDE와 플랫폼 독점력이 약화될 수 있음"
-      ],
-      "takeaway": "AI 코딩 에이전트의 발전으로 소프트웨어 개발 방식과 플랫폼 생태계가 근본적인 변화를 맞이하고 있습니다.",
-      "url": "https://news.hada.io/topic?id=39718",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "코딩에이전트",
-        "개발환경"
-      ],
-      "published_at": "2026-12-26T01:39:25Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "5bfe7b9e1432",
-      "category": "geeknews",
-      "title_ko": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
-      "title_orig": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
-      "summary_bullets": [
-        "LLM을 코딩에 활용할 때는 모르는 일보다 답은 알지만 손이 많이 가는 단순 반복 작업을 맡기는 것이 유리합니다.",
-        "LLM이 생성한 그럴듯하게 틀린 코드를 수정하는 데 오히려 처음부터 직접 작성하는 것보다 더 많은 시간이 소요될 수 있습니다.",
-        "애플리케이션 전체를 맡기기보다 함수 단위로 위임하고, LLM의 가정과 예외 처리 상황을 꼼꼼히 검토하는 접근이 필요합니다."
-      ],
-      "takeaway": "AI 코딩 도구는 만능 해결사가 아니므로, 작업 범위를 좁히고 복잡성 관리에 주의를 기울여야 합니다.",
-      "url": "https://news.hada.io/topic?id=39715",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "ai",
-        "llm",
-        "개발",
-        "생산성"
-      ],
-      "published_at": "2026-12-26T01:06:21Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "6e2f2d56ae53",
-      "category": "vtuber-mcn",
-      "title_ko": "하코넥트 VTuber 미도리모리 아토리, 3D화 크라우드펀딩 개시 2분 만에 목표 달성 및 1시간 만에 1,200만 엔 돌파",
-      "title_orig": "ハコネクトのVTuber・翠森アトリ、3D化クラファンが開始2分で目標達成 1時間で1200万円突破",
-      "summary_bullets": [
-        "버튜버 사무소 하코넥트 소속 '미도리모리 아토리'의 3D 모델 제작 프로젝트 크라우드펀딩이 시작됨",
-        "펀딩 개시 불과 2분 만에 초기 목표 금액을 달성하는 기력을 보여줌",
-        "시작 후 1시간 만에 후원금 1,200만 엔을 돌파하며 팬들의 높은 기대를 증명함"
-      ],
-      "takeaway": "인기 버튜버의 3D화 프로젝트에서 강력한 팬덤 화력과 크라우드펀딩의 파급력을 다시 한번 입증한 사례입니다.",
-      "url": "https://panora.tokyo/archives/169012",
-      "source": "PANORA",
-      "lang": "ja",
-      "tags": [
-        "vtuber",
-        "하코넥트",
-        "크라우드펀딩"
-      ],
-      "published_at": "2026-12-26T00:46:14Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "8f6f6dab3359",
-      "category": "jp-tech",
-      "title_ko": "타이미 애드벤트 캘린더 2026 운영을 지탱하는 기술",
-      "title_orig": "タイミーアドベントカレンダー2026運営を支える技術 ― Devin AppsとNotion AIで運営を楽にする | Timee Product Team Blog",
-      "summary_bullets": [
-        "타이미 프로덕트 애드벤트 캘린더 2026은 2개 트랙에서 총 50개 글을 공개하는 대규모 기획으로 진행되었습니다.",
-        "3명의 운영 멤버가 집필자 연락, 원고 리뷰, 홍보 체크, 진행 상황 관리를 병행해야 하는 과제가 있었습니다.",
-        "Devin Apps와 Notion AI를 활용하여 운영 업무를 효율화하고 자동화했습니다."
-      ],
-      "takeaway": "대규모 사내 행사나 애드벤트 캘린더 운영 시 AI 도구를 적극 활용하면 소규모 인력으로도 복잡한 진행 단계를 효율적으로 관리할 수 있습니다.",
-      "url": "https://tech.timee.co.jp/entry/2026/12/26/090000",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "notion ai",
-        "devin apps",
-        "애드벤트캘린더",
-        "업무자동화"
-      ],
-      "published_at": "2026-12-26T00:00:00Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "43d954e1a7e3",
-      "category": "jp-tech",
-      "title_ko": "WSL 컨테이너에서 ClickHouse를 구동하고 SQL로 집계해보기",
-      "title_orig": "WSL containerでClickHouseを動かしてSQLで集計してみた",
-      "summary_bullets": [
-        "Docker Desktop을 사용하지 않고 WSL 컨테이너와 PowerShell을 활용해 ClickHouse를 실행했습니다.",
-        "컨테이너의 기동부터 SQL 집계, 데이터 영속화까지의 실제 수행 절차를 정리했습니다.",
-        "로컬 환경에서 가볍게 분석용 데이터베이스를 구축하고 테스트하는 방법을 소개합니다."
-      ],
-      "takeaway": "Docker 없이 WSL 환경만으로 고성능 분석 DB인 ClickHouse를 로컬에 구축하여 가볍게 검증할 수 있는 실용적인 방법입니다.",
-      "url": "https://dev.classmethod.jp/articles/try-clickhouse-with-wsl-container",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "clickhouse",
-        "wsl",
-        "database"
-      ],
-      "published_at": "2026-12-25T23:42:01Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "95767b063dd6",
-      "category": "jp-tech",
-      "title_ko": "Amazon Aurora PostgreSQL 18.7 및 Babelfish 6.3 업데이트 내용 정리",
-      "title_orig": "[アップデート] Amazon Aurora PostgreSQL 18.7 がリリースされたので、Babelfish 6.3 のアップデート内容を確認してみた",
-      "summary_bullets": [
-        "Amazon Aurora PostgreSQL 18.7 버전이 새롭게 릴리스되었습니다.",
-        "이번 업데이트에는 Babelfish 6.3 버전의 새로운 기능과 변경 사항이 포함되어 있습니다.",
-        "Babelfish를 활용한 SQL Server 호환성 기능이 한층 더 개선되었습니다."
-      ],
-      "takeaway": "Aurora PostgreSQL에서 SQL Server 마이그레이션을 고려하는 실무자는 최신 Babelfish 6.3의 개선 사항을 검토할 필요가 있습니다.",
-      "url": "https://dev.classmethod.jp/articles/aurora-postgresql-18-7-babelfish-6-3",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "aws",
-        "aurora",
-        "postgresql",
-        "babelfish"
-      ],
-      "published_at": "2026-12-25T23:03:18Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "15f180fed8b8",
-      "category": "ai-bigtech",
-      "title_ko": "구글, 안티그래비티 기능 대폭 강화... 한국어 포함 30개 언어 지원",
-      "title_orig": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원 - AI타임스",
-      "summary_bullets": [
-        "구글이 '안티그래비티' 기능을 대폭 강화하며 지원 언어를 확대했습니다.",
-        "이번 업데이트로 한국어를 포함한 총 30개 언어를 지원합니다.",
-        "다국어 사용자들의 접근성과 편의성이 크게 향상될 것으로 기대됩니다."
-      ],
-      "takeaway": "글로벌 서비스의 다국어 지원 확대는 현지화 사용자 경험을 개선하는 핵심 요소입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EVGpQODg4X3RuYUd3clQ5djVCaWtlZGZzYm02THBSNDRCYkJzdjRwZm04Skh6VGtvRkdIalFPeWdTSldScU0ySWtMSmx0VGxHSm05bzB6RmxReVFYRVFuak5zLW9SWGo4LWc",
-      "source": "AI타임스 (Google News)",
-      "lang": "ko",
-      "tags": [
-        "구글",
-        "안티그래비티",
-        "ai",
-        "다국어지원"
-      ],
-      "published_at": "2026-12-25T22:59:52Z",
-      "collected_at": "2026-12-26T16:47:16Z"
-    },
-    {
-      "id": "30c9e9989bca",
-      "category": "web-ai",
-      "title_ko": "Hyperbox: 고성능 크로스플랫폼 이메일 클라이언트",
-      "title_orig": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary_bullets": [
-        "Linux, macOS, Windows를 지원하는 초고속 이메일 클라이언트입니다.",
-        "개발자 Daedlock이 GitHub를 통해 소스코드를 공개한 오픈소스 프로젝트입니다.",
-        "Hacker News에서 100포인트 이상의 관심을 받으며 주목을 받고 있습니다."
-      ],
-      "takeaway": "데스크톱 환경에서 가볍고 빠른 네이티브 성능을 추구하는 대안 이메일 클라이언트들의 수요가 지속되고 있음을 보여줍니다.",
-      "url": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "email",
-        "opensource",
-        "desktop",
-        "rust"
-      ],
-      "published_at": "2026-12-25T20:26:59Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "fc7fd75a45fb",
-      "category": "jp-tech",
-      "title_ko": "소스코드 문자 수로 시스템 개발비를 산정하려던 출판사 일화 화제",
-      "title_orig": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
-      "summary_bullets": [
-        "출판사 대상 시스템 개발 현장에서 고객이 소스코드를 글자 수로 환산해 가격을 매기려 한 일화가 소개됨.",
-        "고객이 라이터 단가를 기준으로 20만 자에 10만 원이라는 황당한 적정 가격을 주장했다고 함.",
-        "소프트웨어 개발의 가치와 복잡성을 이해하지 못하는 비전문가와의 소통 어려움을 보여주는 사례로 공감을 얻음."
-      ],
-      "takeaway": "무형의 소프트웨어 개발 가치와 노동의 대가를 비개발자에게 설명하는 것은 여전히 업계의 큰 과제입니다.",
-      "url": "https://togetter.com/li/2789654",
-      "source": "Hatena Bookmark IT",
-      "lang": "ja",
-      "tags": [
-        "개발일화",
-        "소프트웨어개발",
-        "it업계"
-      ],
-      "published_at": "2026-12-25T20:03:09Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "1259f653ad58",
-      "category": "web-ai",
-      "title_ko": "앤트로픽 직원이 확인한 Opus 5.6의 규칙 및 가이드라인 관련 과도한 집착(Paranoia)",
-      "title_orig": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary_bullets": [
-        "앤트로픽 직원이 Opus 5.6 모델이 규칙과 가이드라인에 대해 보여주는 과도한 집착과 경계심을 확인했습니다.",
-        "해당 AI 모델의 엄격한 제어 및 가이드라인 준수 성향이 개발자들 사이에서 논의되고 있습니다.",
-        "이와 관련된 구체적인 내용이 X(구 트위터)와 해커뉴스에서 큰 관심을 끌고 있습니다."
-      ],
-      "takeaway": "AI 모델의 안전 장치와 가이드라인이 지나치게 엄격해질 경우, 실무 활용 시 예상치 못한 제약이나 사용성 저하로 이어질 수 있어 적절한 균형 조율이 중요합니다.",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News (100+)",
-      "lang": "en",
-      "tags": [
-        "anthropic",
-        "ai",
-        "opus"
-      ],
-      "published_at": "2026-12-25T19:58:31Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "59b5b4b4dbc3",
-      "category": "jp-tech",
-      "title_ko": "디지털청 디자인 시스템을 Claude에 학습시켜 색상을 이름으로 제어하기",
-      "title_orig": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "summary_bullets": [
-        "디지털청 디자인 시스템의 색상 팔레트를 Claude에 적용하여 RGB 코드 대신 이름으로 색상을 지정할 수 있게 되었습니다.",
-        "기존에 감각적이고 추상적이던 색상 관련 지시를 명확하고 일관된 디자인 시스템 기반의 용어로 대체할 수 있습니다.",
-        "AI와의 디자인 협업 과정에서 정확도를 높이고 불필요한 수정 소요를 줄이는 실효성 있는 접근법을 제시합니다."
-      ],
-      "takeaway": "공식 디자인 시스템을 LLM에 컨텍스트로 주입하면 UI/UX 디자인 작업의 커뮤니케이션 비용을 대폭 줄일 수 있습니다.",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "source": "Hatena Bookmark IT",
-      "lang": "ja",
-      "tags": [
-        "claude",
-        "designsystem",
-        "ai",
-        "ux"
-      ],
-      "published_at": "2026-12-25T17:30:31Z",
-      "collected_at": "2026-12-26T02:42:44Z"
-    },
-    {
-      "id": "3c2a6036e6a1",
-      "category": "jp-tech",
-      "title_ko": "[일본 기술] OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす",
-      "title_orig": "OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす",
-      "summary_bullets": [
-        "Classmethod DevelopersIO에서 공개한 'OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Ollamaで動かすGemma 4とLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かしました。LiveKit Cloudへの登録は不要で、音声認識と音声合成はElevenLabsです。エージェントが会話に入ってこない原因の見分け方も整理します。",
-        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "jp-tech",
-        "ollama",
-        "livekit",
-        "agents"
-      ],
-      "published_at": "2026-12-25T16:41:56Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "e788b278a38c",
-      "category": "geeknews",
-      "title_ko": "약 1년간 놓친 Anacron 백도어 사태와 오픈소스 보안의 과제",
-      "title_orig": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
-      "summary_bullets": [
-        "Anacron 백도어는 코드 리뷰를 거쳤음에도 약 1년간 발견되지 않고 데비안 테스팅과 우분투 26.10에 포함되었습니다.",
-        "xz 공격과 달리 사회공학적 기법 없이 깃 저장소 내 코드에 직접 백도어가 포함된 형태로 발견되었습니다.",
-        "중급 및 최하위 LLM을 활용한 실험에서 백도어 코드를 탐지해내는 성과를 보였습니다."
-      ],
-      "takeaway": "오픈소스 생태계에서 기여자 신뢰도와 수동 코드 리뷰의 한계를 보완하기 위해 AI 기반 코드 분석 도구의 도입이 필수적입니다.",
-      "url": "https://news.hada.io/topic?id=39692",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "보안",
-        "오픈소스",
-        "백도어",
-        "ai"
-      ],
-      "published_at": "2026-12-25T16:34:40Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "6808078777b5",
-      "category": "web-ai",
-      "title_ko": "Claude로 생성한 펠리컨 브라스 밴드의 크리스마스 캐럴 애니메이션",
-      "title_orig": "Pelican brass band Christmas carols",
-      "summary_bullets": [
-        "크리스마스를 맞아 Claude (Opus 5.6)를 이용해 제작된 애니메이션 장면이 공개되었습니다.",
-        "해당 애니메이션에는 항구 물개 관중 앞에서 클래식 크리스마스 캐럴을 연주하는 펠리컨 브라스 밴드의 모습이 담겨 있습니다.",
-        "장면 뒷편의 선물 상자 안에는 숨겨진 디바 펠리컨 캐릭터도 포함되어 있습니다."
-      ],
-      "takeaway": "생성형 AI 모델의 발전으로 상세한 프롬프트 지시를 통해 독창적인 시각적 콘텐츠와 애니메이션 장면을 손쉽게 구현할 수 있음을 보여줍니다.",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
-      "source": "Simon Willison's Weblog",
-      "lang": "en",
-      "tags": [
-        "claude",
-        "ai",
-        "animation"
-      ],
-      "published_at": "2026-12-25T15:45:33Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "0c84711b4064",
-      "category": "geeknews",
-      "title_ko": "작은 머리로 복잡성과 싸우는 개발자 그루그",
-      "title_orig": "작은 머리로 복잡성과 싸우는 개발자 그루그",
-      "summary_bullets": [
-        "개발자 그루그는 복잡성을 줄이기 위해 새로운 기능이나 추상화 요청에 먼저 '아니요'라고 답합니다.",
-        "프로젝트 초반에는 추상화를 서두르지 않고 프로토타입부터 만든 뒤 시스템의 윤곽이 드러나면 경계를 찾습니다.",
-        "시스템 경계가 안정되면 구현 변경에 유연하고 실패 원인 추적이 쉬운 통합 테스트에 집중합니다."
-      ],
-      "takeaway": "불필요한 복잡성을 거부하고 단순함과 명확한 시스템 경계를 유지하는 것이 시니어 개발의 핵심입니다.",
-      "url": "https://news.hada.io/topic?id=39690",
-      "source": "GeekNews",
-      "lang": "ko",
-      "tags": [
-        "소프트웨어개발",
-        "아키텍처",
-        "시니어"
-      ],
-      "published_at": "2026-12-25T15:36:54Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "9f78c957a30a",
-      "category": "jp-tech",
-      "title_ko": "절차서 없는 AWS 핸즈온! 'Serverless Quest on AWS' 개최 후기",
-      "title_orig": "手順書のないAWSハンズオン！Jr. Champions主催「Serverless Quest on AWS」をゼネットで開催しました | Zenet Tech Blog",
-      "summary_bullets": [
-        "AWS 초보자도 즐길 수 있는 서버리스 장애 대응 핸즈온 이벤트가 제넷에서 개최되었습니다.",
-        "AWS Jr. Champions 멤버들이 주축이 되어 회사 경계를 넘어 기획 및 운영을 진행했습니다.",
-        "정형화된 절차서 없이 참가자가 직접 문제를 해결하는 방식으로 높은 호응을 얻었습니다."
-      ],
-      "takeaway": "정형화된 매뉴얼을 벗어난 실전형 핸즈온은 주니어 엔지니어의 문제 해결 능력을 기르는 데 효과적입니다.",
-      "url": "https://media.zenet-web.co.jp/entry/2026/12/26/000000",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "aws",
-        "serverless",
-        "핸즈온"
-      ],
-      "published_at": "2026-12-25T15:00:00Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "44fa568e486f",
-      "category": "jp-tech",
-      "title_ko": "[일본 기술] [レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
-      "title_orig": "[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
-      "summary_bullets": [
-        "Classmethod DevelopersIO에서 공개한 '[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent' 소식의 핵심 내용을 정리했습니다.",
-        "주요 요약: Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡単な依頼は安価なモデルへ自動で振り分けて生成AIのコストを抑えます。導入手順と、コストを最大71%削減したmonday.comの検証結果も紹介します。",
-        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
-      ],
-      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
-      "url": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218",
-      "source": "Classmethod DevelopersIO",
-      "lang": "ja",
-      "tags": [
-        "jp-tech",
-        "amazon",
-        "bedrock",
-        "gateway"
-      ],
-      "published_at": "2026-12-25T14:53:59Z",
-      "collected_at": "2026-12-25T17:30:37Z"
-    },
-    {
-      "id": "6ebc83e9d183",
-      "category": "jp-tech",
-      "title_ko": "1년 반 동안 진화한 나의 AI 비서 변천사",
-      "title_orig": "１年半でこうなった僕の秘書AI変遷 | スタフェステックブログのフィード",
-      "summary_bullets": [
-        "자신의 모든 행동을 Obsidian에 기록하고 싶다는 동기로 AI 비서 활용을 시작했습니다.",
-        "일각에서 유행했던 Obsidian과 Claude 조합의 AI 비서 구축 흐름에서 영감을 받았습니다.",
-        "스타페스티벌 어드벤트 캘린더 2026의 12일자 기고 글입니다."
-      ],
-      "takeaway": "개인 지식 관리 툴(Obsidian)과 LLM을 연동한 AI 비서는 개인의 기록 습관과 업무 생산성 향상에 실질적인 도움을 줍니다.",
-      "url": "https://zenn.dev/stafes_blog/articles/nano72mkn-ai-secretary",
-      "source": "企業テックブログRSS (yamadashy)",
-      "lang": "ja",
-      "tags": [
-        "ai비서",
-        "obsidian",
-        "claude",
-        "생산성"
-      ],
-      "published_at": "2026-12-25T14:52:35Z",
-      "collected_at": "2026-12-26T02:42:44Z"
     }
   ]
 }
