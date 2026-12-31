@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T18:19:21Z",
+  "updated_at": "2026-12-31T03:18:25Z",
   "timezone": "Asia/Seoul",
   "retention_days": 90,
   "model": "gemini-3.5-flash-lite",
   "daily": [
     {
       "date": "2026-12-31",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 20,
+      "runs": 2,
+      "attempted": 45,
+      "gemini_success": 40,
       "fallback_429": 0,
       "fallback_other": 5,
-      "prompt_tokens": 12564,
-      "candidates_tokens": 4586,
-      "total_tokens": 17150
+      "prompt_tokens": 20850,
+      "candidates_tokens": 8807,
+      "total_tokens": 29657
     },
     {
       "date": "2026-12-30",
@@ -207,17 +207,29 @@
   "monthly": [
     {
       "month": "2026-12",
-      "runs": 37,
-      "attempted": 871,
-      "gemini_success": 715,
+      "runs": 38,
+      "attempted": 891,
+      "gemini_success": 735,
       "fallback_429": 0,
       "fallback_other": 156,
-      "prompt_tokens": 356465,
-      "candidates_tokens": 153543,
-      "total_tokens": 510008
+      "prompt_tokens": 364751,
+      "candidates_tokens": 157764,
+      "total_tokens": 522515
     }
   ],
   "recent_runs": [
+    {
+      "run_at": "2026-12-31T03:18:25Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "attempted": 20,
+      "gemini_success": 20,
+      "fallback_429": 0,
+      "fallback_other": 0,
+      "prompt_tokens": 8286,
+      "candidates_tokens": 4221,
+      "total_tokens": 12507
+    },
     {
       "run_at": "2026-12-30T18:19:21Z",
       "provider": "gemini",
@@ -565,18 +577,6 @@
       "prompt_tokens": 8431,
       "candidates_tokens": 4093,
       "total_tokens": 12524
-    },
-    {
-      "run_at": "2026-12-16T10:02:30Z",
-      "provider": "gemini",
-      "model": "gemini-3.5-flash-lite",
-      "attempted": 25,
-      "gemini_success": 14,
-      "fallback_429": 0,
-      "fallback_other": 11,
-      "prompt_tokens": 6017,
-      "candidates_tokens": 2902,
-      "total_tokens": 8919
     }
   ]
 }

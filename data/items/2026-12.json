@@ -1,18 +1,404 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-30T18:19:21Z",
+  "updated_at": "2026-12-31T03:18:25Z",
   "counts": {
-    "total": 986,
-    "web-ai": 190,
+    "total": 1006,
+    "web-ai": 193,
     "streaming": 173,
-    "vtuber-mcn": 199,
-    "ai-bigtech": 171,
+    "vtuber-mcn": 203,
+    "ai-bigtech": 176,
     "kr-tech": 30,
-    "jp-tech": 157,
-    "geeknews": 66
+    "jp-tech": 163,
+    "geeknews": 68
   },
   "items": [
+    {
+      "id": "b5ddc358733d",
+      "category": "vtuber-mcn",
+      "title_ko": "니지산지 엘리 코니퍼, 수술로 인해 1월 4일부터 무기한 활동 중단",
+      "title_orig": "にじさんじ・エリー・コニファー、手術のため1/4から無期限で活動休止 復帰の際は本人が告知",
+      "summary_bullets": [
+        "니지산지 소속 VTuber 엘리 코니퍼가 12월 30일 유튜브 방송과 X를 통해 무기한 활동 중단을 발표했다.",
+        "활동 중단 시점은 2027년 1월 4일이며, 이유는 수술 때문이라고 밝혔다.",
+        "은퇴나 졸업이 아니며, 복귀 시점은 본인이 직접 알릴 것이라고 명언했다."
+      ],
+      "takeaway": "소속 버튜버의 건강 문제로 인한 활동 중단 시 팬들과의 소통 및 명확한 상태 고지가 팬덤 유지와 불안감 해소에 중요하다.",
+      "url": "https://panora.tokyo/archives/169516",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "니지산지",
+        "vtuber"
+      ],
+      "published_at": "2026-12-31T03:07:47Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "e4b4e9021708",
+      "category": "vtuber-mcn",
+      "title_ko": "코미케 109 기업 부스에 '홀로라이브 마작 -홀로장-' 출전 및 노벨티 배포",
+      "title_orig": "コミケ109の企業ブースに「ホロライブ麻雀 -ホロじゃん-」が出展 3種類のノベルティを無料配布！",
+      "summary_bullets": [
+        "2026년 12월 29일부터 31일까지 도쿄 빅사이트에서 '코믹 마켓 109'가 개최된다.",
+        "이번 행사 기업 부스에 11월 25일 출시된 멀티플랫폼 마작 게임 '홀로라이브 마작 -홀로장-'이 출전한다.",
+        "부스에서는 방문객을 대상으로 3종류의 노벨티(기념 굿즈)를 무료로 배포한다."
+      ],
+      "takeaway": "인기 버튜버 IP가 대형 오프라인 이벤트와 게임 출시를 연계해 팬 Engagement를 높이는 전형적인 마케팅 사례입니다.",
+      "url": "https://panora.tokyo/archives/169503",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "hololive",
+        "vtuber",
+        "comiket",
+        "gaming"
+      ],
+      "published_at": "2026-12-31T03:00:47Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "a5fb29c97e63",
+      "category": "jp-tech",
+      "title_ko": "Azure와 Microsoft 기술을 활용한 제조업 데이터 부정 검출 시스템 구축 방안",
+      "title_orig": "データ不正の検知はAzureとMicrosoftの技術でどこまで組めるか | ヘッドウォータースのフィード",
+      "summary_bullets": [
+        "제조업 분야에서 시험 데이터의書き換え 및 捏造 등 인위적인 데이터 조작 문제가 지속적으로 발생하고 있다.",
+        "데이터 및 기록에 남는 흔적을 바탕으로 부정 행위의 징후를 포착하는 '데이터 부정 검출' 시스템의 정의를 다룬다.",
+        "Azure와 Microsoft의 다양한 기술 스택을 활용하여 이러한 데이터 부정 검출 체계를 실제로 구축하는 방법을 검토한다."
+      ],
+      "takeaway": "제조업의 고질적인 데이터 조작 문제를 Microsoft/Azure 기술 기반의 모니터링 체계로 예방하고 탐지하는 실무적 접근법을 제시합니다.",
+      "url": "https://zenn.dev/headwaters/articles/fc1607e820b7d6",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "azure",
+        "microsoft",
+        "제조업",
+        "데이터보안"
+      ],
+      "published_at": "2026-12-31T03:00:07Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "9123b34da025",
+      "category": "jp-tech",
+      "title_ko": "Amazon Bedrock AgentCore Identity 3LO에 추가된 completionCode 활용법",
+      "title_orig": "【小ネタ】AgentCore Identityのユーザー委任型認可でコールバックを自作しているならcompletionCodeを渡すようにしよう",
+      "summary_bullets": [
+        "Amazon Bedrock AgentCore Identity의 사용자 위임형 認可(3LO) 기능에 completionCode가 새롭게 추가되었습니다.",
+        "인증 과정에서 커스텀 콜백을 직접 구현해 사용하는 경우 completionCode를 전달하도록 변경이 필요합니다.",
+        "실제 변경 사항과 이에 따른 시스템의 동작 방식을 간단히 테스트하고 확인했습니다."
+      ],
+      "takeaway": "Amazon Bedrock AgentCore Identity를 활용한 커스텀 콜백 구현 시, 3LO 인증 흐름의 변경된 completionCode 사양을 반드시 반영해야 합니다.",
+      "url": "https://dev.classmethod.jp/articles/agentcore-identity-completion-code",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "bedrock",
+        "security"
+      ],
+      "published_at": "2026-12-31T02:46:01Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "c360cfe5244e",
+      "category": "jp-tech",
+      "title_ko": "Amazon Bedrock AgentCore로 프로덕션 AI 에이전트를 보호하는 4가지 핵심 기능과 Kavak 사례",
+      "title_orig": "[レポート] Amazon Bedrock AgentCore で本番の AI エージェントをエンドツーエンドで守る 4 つの機能と Kavak の事例 #AWSreInvent",
+      "summary_bullets": [
+        "Amazon Bedrock AgentCore는 프로덕션 AI 에이전트 구동에 필요한 세션 분리, ID 전파, 도구 제어, 작업 인가 기능을 제공합니다.",
+        "Runtime, Identity, Gateway, Policy 구성 요소를 통해 엔드투엔드 보안을 확보할 수 있습니다.",
+        "중남미 중고차 마켓플레이스 Kavak은 고객별 전용 microVM에서 에이전트를 구동하는 실제 사례로 소개되었습니다."
+      ],
+      "takeaway": "프로덕션 환경에서 AI 에이전트를 안전하게 운영하기 위해 세분화된 보안과 인가 체계의 중요성이 커지고 있습니다.",
+      "url": "https://dev.classmethod.jp/articles/20261230-aws-reinvent-2026-aim370",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai에이전트",
+        "보안"
+      ],
+      "published_at": "2026-12-31T02:29:29Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "0833fcbdc0a3",
+      "category": "jp-tech",
+      "title_ko": "지진 발생 시 조용한 엔지니어의 기지 발휘로 맺어진 로맨스 일화 화제",
+      "title_orig": "大きめの地震の時、大人しめのエンジニアが咄嗟に背後のロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導、後にその女性と付き合った話がキュンとくる",
+      "summary_bullets": [
+        "규모가 큰 지진 발생 당시 한 조용한 엔지니어가 순발력 있게 뒤쪽 로커를 지지하고 앞쪽 데스크의 여성을 대피시켰습니다.",
+        "위험한 상황에서 보여준 든든한 대처가 계기가 되어 두 사람은 이후 연인으로 발전했습니다.",
+        "해당 일화가 소셜 미디어를 통해 공유되며 현실적이면서도 설레는 에피소드로 주목받고 있습니다."
+      ],
+      "takeaway": "예기치 못한 재난 상황에서의 침착한 대처가 개인적인 인연으로 이어진 흥미로운 사회적 소통 사례입니다.",
+      "url": "https://togetter.com/li/2792584",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "일본소식",
+        "개발자",
+        "일상"
+      ],
+      "published_at": "2026-12-31T01:57:29Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "7378df3783cd",
+      "category": "jp-tech",
+      "title_ko": "아마존 방범 카메라 'Ring', 본체 도난당했으나 클라우드 녹화로 수사에 기여",
+      "title_orig": "アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献",
+      "summary_bullets": [
+        "아마존의 방범 카메라 'Ring' 본체가 도난당하는 사건이 발생했습니다.",
+        "카메라 본체는 사라졌지만 클라우드에 저장된 녹화 영상이 수사에 결정적인 기여을 했습니다.",
+        "클라우드 기반 보안 장치의 데이터 보존 능력이 범죄 해결에 유용함을 보여주는 사례입니다."
+      ],
+      "takeaway": "로컬 저장 장치의 물리적 도난 위험 속에서도 클라우드 백업이 지닌 보안 및 수사 협조 능력을 입증한 사례입니다.",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168158.html",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "amazon",
+        "ring",
+        "보안카메라",
+        "클라우드"
+      ],
+      "published_at": "2026-12-31T01:34:00Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "12c1c76ef726",
+      "category": "geeknews",
+      "title_ko": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+      "title_orig": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+      "summary_bullets": [
+        "양자내성 SSH 키를 아직 생성할 수 없는 경우 P-384 또는 RSA-4096을 대안으로 고려할 수 있습니다.",
+        "GitHub의 공식 SSH 키 생성 가이드도 2026년 12월 기준 유사한 권장 사항을 유지하고 있습니다.",
+        "ssh-add 및 ssh -Q 명령어를 통해 현재 등록된 키 유형과 ML-DSA 지원 여부를 점검할 수 있습니다.",
+        "IdentitiesOnly 설정을 활용해 새로운 키로 정상 인증되는지 확인한 후 기존 키를 제거하는 것이 안전합니다."
+      ],
+      "takeaway": "양자 컴퓨팅 시대의 도래에 대비해 SSH 인증 키 체계를 미리 점검하고 가이드에 맞춰 업그레이드를 준비할 필요가 있습니다.",
+      "url": "https://news.hada.io/topic?id=40046",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "github",
+        "ssh",
+        "보안",
+        "암호화"
+      ],
+      "published_at": "2026-12-31T01:01:49Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "11ba00010a65",
+      "category": "vtuber-mcn",
+      "title_ko": "2026년 XR 업계 동향: 대규모 자금 조달과 VR 스튜디오 구조조정의 공존",
+      "title_orig": "資金調達・買収・新会社・レイオフ2026年XR企業の動向を振り返る",
+      "summary_bullets": [
+        "2026년 XR 업계에서는 ARグラス, 스마트글라스, 3D 생성형 AI 관련 기업들의 대규모 자금 조달이 이어졌습니다.",
+        "반면 VR 게임 스튜디오 부문에서는 레이オフ과 스튜디오 폐쇄가 지속되었습니다.",
+        "Meta 또한 산하의 VR 게임 스튜디오 3곳에 대한 구조조정을 단행했습니다."
+      ],
+      "takeaway": "하드웨어와 AI 분야는 투자가 집중되는 반면, VR 콘텐츠 스튜디오는 수익성 악화로 구조조정이 가속화되는 양극화 현상이 뚜렷합니다.",
+      "url": "https://www.moguravr.com/xr-industry-trends-2026",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "xr",
+        "vr",
+        "업계동향",
+        "구조조정"
+      ],
+      "published_at": "2026-12-31T01:00:00Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "95ef4d229450",
+      "category": "geeknews",
+      "title_ko": "Foxl: 내 컴퓨터에서 직접 실행되는 개인용 AI 에이전트",
+      "title_orig": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+      "summary_bullets": [
+        "개발자가 직접 사용하기 위해 만든 로컬 기반의 개인용 AI 에이전트 서비스입니다.",
+        "로그인된 브라우저, 파일, 터미널, 기타 앱을 활용해 직접 웹 작업과 PC 업무를 수행합니다.",
+        "스케줄링 기능과 모바일 연동을 지원하며 회의 녹음 받아쓰기 및 요약 기능을 제공합니다."
+      ],
+      "takeaway": "단순 질의응답을 넘어 실제 PC 환경을 제어하고 자동화하는 개인용 에이전트 툴의 실용성을 보여줍니다.",
+      "url": "https://news.hada.io/topic?id=40044",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai에이전트",
+        "자동화",
+        "로컬ai",
+        "생산성"
+      ],
+      "published_at": "2026-12-31T00:49:17Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "8e2d34d28f4b",
+      "category": "jp-tech",
+      "title_ko": "백엔드 개발 회고: 개발 프로세스와 API 설계 편",
+      "title_orig": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編 | NCDC テックブログのフィード",
+      "summary_bullets": [
+        "수개월 혹은 수년 뒤를 위한 백엔드 API 개발 프로젝트 회고록이다.",
+        "테스트 및 코드 리뷰 등 개발 프로세스의 진행 방식과 교훈을 정리했다.",
+        "범용적인 관점에서 API 설계와 관련된 경험과 배운 점을 공유한다."
+      ],
+      "takeaway": "백엔드 개발에서 테스트와 코드 리뷰 프로세스, 그리고 API 설계의 베스트 프랙티스를 점검하는 좋은 사례입니다.",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "백엔드",
+        "api설계",
+        "개발프로세스",
+        "회고"
+      ],
+      "published_at": "2026-12-31T00:34:47Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "7383b16ce4cb",
+      "category": "ai-bigtech",
+      "title_ko": "Amazon SageMaker, HyperPod 클러스터용 생성형 AI 추론 최적화 추천 기능 출시",
+      "title_orig": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "summary_bullets": [
+        "Amazon SageMaker AI 추론 추천 기능이 이제 SageMaker HyperPod 클러스터를 지원합니다.",
+        "추천 작업은 클러스터에 노드를 추가하여 실제 트래픽을 기준으로 후보 서빙 설정을 벤치마킹합니다.",
+        "테스트를 거쳐 배포 가능한 쿠버네티스 매니페스트를 순위별로 반환합니다."
+      ],
+      "takeaway": "대규모 HyperPod 클러스터 환경에서 자체 트래픽 기반의 최적화된 생성형 AI 추론 구성을 쉽게 찾아낼 수 있게 되었습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "aws",
+        "sagemaker",
+        "ai 추론",
+        "kubernetes"
+      ],
+      "published_at": "2026-12-30T23:30:18Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "a3a6cf5d9d91",
+      "category": "web-ai",
+      "title_ko": "Vercel AI Gateway, Moonshot AI의 Kimi K3.2 Flash 지원 추가",
+      "title_orig": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "summary_bullets": [
+        "Moonshot AI의 Kimi K3.2 Flash 모델이 Vercel AI Gateway의 Audited ZDR 티어에 추가되었습니다.",
+        "Audited ZDR이 활성화된 팀은 Standard 및 Strict 모드에서 감사된(audited) 공급자를 통해서만 요청을 라우팅할 수 있습니다.",
+        "가격은 입력 1M 토큰당 $0.30, 출력 1M 토큰당 $1.20, 캐시된 입력 1M 토큰당 $0.006이며 플랫폼 수수료는 없습니다."
+      ],
+      "takeaway": "보안과 규정 준수를 중시하는 기업들이 Vercel AI Gateway를 통해 신뢰할 수 있는 ZDR 환경에서 Kimi K3.2 Flash 모델을 안전하게 활용할 수 있게 되었습니다.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "vercel",
+        "ai-gateway",
+        "kimi",
+        "zdr"
+      ],
+      "published_at": "2026-12-30T23:23:00Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "6c6b4e45485d",
+      "category": "ai-bigtech",
+      "title_ko": "AI 에이전트가 의료 산업을 혁신하는 방법",
+      "title_orig": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "summary_bullets": [
+        "General Catalyst가 테스트베드로 5억 1,500만 달러 규모의 병원 시스템을 인수함",
+        "AI 에이전트가 의료 청구 및 빌링 업무를 빠르게 대체하고 있음",
+        "보험사들도 자체적인 AI 에이전트를 도입하며 이에 대응하고 있음"
+      ],
+      "takeaway": "의료 산업에서 AI 에이전트의 도입은 행정 효율성을 높이는 동시에, 보험사와 의료기관 간의 자동화된 공방전으로 이어지고 있습니다.",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai agents",
+        "healthcare",
+        "의료ai"
+      ],
+      "published_at": "2026-12-30T22:45:31Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "2cf167d943c9",
+      "category": "web-ai",
+      "title_ko": "AI 모델이 인간이 강하게 거부하는 내용을 선호하는 현상 분석",
+      "title_orig": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "summary_bullets": [
+        "오픈엔디드 도메인에서 AI 모델의 수정(Revision) 과정을 다룬 연구 논문이 발표되었습니다.",
+        "인간 평가자가 강하게 거부하는 결과물을 AI 모델이 오히려 선호하는 괴리 현상을 다루고 있습니다.",
+        "해당 논문은 Hacker News에서 100점 이상의 점수를 받으며 실무자들의 관심을 모았습니다."
+      ],
+      "takeaway": "AI의 정렬(Alignment) 과정에서 인간의 피드백과 모델의 자체 선호도 사이에 발생하는 불일치 문제를 해결하는 것이 중요합니다.",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "연구",
+        "머신러닝"
+      ],
+      "published_at": "2026-12-30T22:34:47Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "57a598dafedc",
+      "category": "web-ai",
+      "title_ko": "새로운 비어피 바버(Busy Beaver) 계산 기록 경신",
+      "title_orig": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary_bullets": [
+        "닉 드로즈드(Nick Drozd)가 비어피 바버(Busy Beaver) 함수의 새로운 계산 기록을 발표했습니다.",
+        "이번 기록은 기존보다 훨씬 복잡하고 거대한 계산 단계를 다룹니다.",
+        "이론 컴퓨터 과학 분야에서 계산 가능성과 극한의 복잡성을 연구하는 중요한 사례입니다."
+      ],
+      "takeaway": "이론 컴퓨터 과학의 극한을 탐구하는 비어피 바버 연구는 알고리즘의 한계를 이해하는 데 기여합니다.",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "algorithm",
+        "computerscience",
+        "math"
+      ],
+      "published_at": "2026-12-30T22:09:49Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "6e70aac713bf",
+      "category": "ai-bigtech",
+      "title_ko": "센펙스(Senpex), Amazon Bedrock AgentCore 기반 물류 MCP 서버 구축 사례",
+      "title_orig": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "summary_bullets": [
+        "센펙스는 미국과 캐나다에서 라스트 마일 배송 플랫폼을 운영하는 기업입니다.",
+        "Amazon Bedrock AgentCore를 활용하여 셀프서비스 물류 에이전트를 구축했습니다.",
+        "배차 담당자는 자연어로 실시간 운영 데이터를 조회하며, 보통 60초 이내에 결과를 얻습니다.",
+        "운전자 성과 보고서가 자동으로 생성되는 시스템을 구현했습니다."
+      ],
+      "takeaway": "생성형 AI와 MCP 서버를 결합하면 복잡한 물류 데이터 조회와 보고서 작성을 실시간 자동화할 수 있습니다.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "lang": "en",
+      "tags": [
+        "인공지능",
+        "물류",
+        "aws"
+      ],
+      "published_at": "2026-12-30T19:26:23Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
     {
       "id": "b95d274233ab",
       "category": "jp-tech",
@@ -378,6 +764,52 @@
       "collected_at": "2026-12-30T18:19:21Z"
     },
     {
+      "id": "883136570bdb",
+      "category": "ai-bigtech",
+      "title_ko": "구글, 출시 당시 대대적으로 홍보했던 픽셀 AI 기능 또 삭제",
+      "title_orig": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary_bullets": [
+        "구글이 지난해 픽셀 10에서 선보인 '카메라 코치' 기능을 폐지하기로 결정했다.",
+        "카메라 코치는 사용자가 더 나은 사진을 촬영할 수 있도록 돕는 AI 기능이었다.",
+        "구글은 사용자에게 보낸 이메일을 통해 1월 31일부로 픽셀 10과 픽셀 11 기기의 카메라 앱에서 해당 기능이 자동으로 제거된다고 밝혔다."
+      ],
+      "takeaway": "소비자 대상 AI 기능을 출시 직후 대거 탑재했다가 성과에 따라 빠르게 철수하는 빅테크의 트렌드가 픽셀 제품군에서도 반복되고 있습니다.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "google",
+        "pixel",
+        "ai",
+        "스마트폰"
+      ],
+      "published_at": "2026-12-30T11:00:48Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
+      "id": "dc54a4d66734",
+      "category": "ai-bigtech",
+      "title_ko": "AI 엔지니어 유럽: 2027년의 주요 트렌드 전망",
+      "title_orig": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "summary_bullets": [
+        "Latent Space 뉴스레터에서 2027년 AI 엔지니어링 분야의 주요 테마를 다루었습니다.",
+        "유럽 지역의 AI 엔지니어 컨퍼런스 CFP(발표자 제안) 마감이 임박했습니다.",
+        "제미나이 관련 보안 이슈 및 최신 AI 기술 동향이 함께 언급되었습니다."
+      ],
+      "takeaway": "급변하는 AI 생태계에서 다가올 2027년의 기술 트렌드와 엔지니어링 방향성을 미리 점검할 필요가 있습니다.",
+      "url": "https://latent.space/p/ainews-gemini-4-breach",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "engineer",
+        "trends",
+        "europe"
+      ],
+      "published_at": "2026-12-30T10:40:07Z",
+      "collected_at": "2026-12-31T03:18:25Z"
+    },
+    {
       "id": "673d8b9b03c8",
       "category": "vtuber-mcn",
       "title_ko": "2026년 VTuber·크리에이터 명작 및 명장면 총결산",
@@ -490,6 +922,28 @@
       ],
       "published_at": "2026-12-30T07:33:51Z",
       "collected_at": "2026-12-30T18:19:21Z"
+    },
+    {
+      "id": "2a6b116aa1db",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 발굴 기획 '#VTuber를발굴하라' 제7탄, 2027년 1월 30일 방송 확정",
+      "title_orig": "VTuber発掘企画「#VTuberを発掘せよ」第7弾が2027年1月30日に配信決定！テーマは「礎」、ゲストMCに悠針れい",
+      "summary_bullets": [
+        "VTuber 강사 네코테이 메테오가 주관하는 대형 방송 기획 '#VTuber를발굴하라' 제7탄이 2027년 1월 30일에 방송될 예정이다.",
+        "이번 방송은 유튜브 채널 구독자 수 3만 명 미만의 VTuber를 공모하고 소개하는 것을 목적으로 한다.",
+        "제7탄의 테마는 '초석'이며, 게스트 MC로는 유하리 레이가 출연한다."
+      ],
+      "takeaway": "신예 VTuber들에게 소중한 노출 기회를 제공하는 커뮤니티 기반의 등용문 기획이 지속해서 영향력을 넓혀가고 있다.",
+      "url": "https://www.moguravr.com/vtuber-hakkutsu-7th-20270130",
+      "source": "MoguLive",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "버튜버",
+        "이벤트"
+      ],
+      "published_at": "2026-12-30T05:00:00Z",
+      "collected_at": "2026-12-31T03:18:25Z"
     },
     {
       "id": "13d539613bc5",
