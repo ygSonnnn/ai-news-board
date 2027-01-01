@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:29:54Z",
+  "updated_at": "2027-01-01T03:27:08Z",
   "timezone": "Asia/Seoul",
   "retention_days": 90,
   "model": "gemini-3.5-flash-lite",
   "daily": [
     {
       "date": "2027-01-01",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 19,
+      "runs": 2,
+      "attempted": 50,
+      "gemini_success": 44,
       "fallback_429": 0,
       "fallback_other": 6,
-      "prompt_tokens": 8033,
-      "candidates_tokens": 4060,
-      "total_tokens": 12093
+      "prompt_tokens": 18785,
+      "candidates_tokens": 9357,
+      "total_tokens": 28142
     },
     {
       "date": "2026-12-31",
@@ -218,14 +218,14 @@
   "monthly": [
     {
       "month": "2027-01",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 19,
+      "runs": 2,
+      "attempted": 50,
+      "gemini_success": 44,
       "fallback_429": 0,
       "fallback_other": 6,
-      "prompt_tokens": 8033,
-      "candidates_tokens": 4060,
-      "total_tokens": 12093
+      "prompt_tokens": 18785,
+      "candidates_tokens": 9357,
+      "total_tokens": 28142
     },
     {
       "month": "2026-12",
@@ -240,6 +240,18 @@
     }
   ],
   "recent_runs": [
+    {
+      "run_at": "2027-01-01T03:27:08Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "attempted": 25,
+      "gemini_success": 25,
+      "fallback_429": 0,
+      "fallback_other": 0,
+      "prompt_tokens": 10752,
+      "candidates_tokens": 5297,
+      "total_tokens": 16049
+    },
     {
       "run_at": "2026-12-31T18:29:54Z",
       "provider": "gemini",
@@ -587,18 +599,6 @@
       "prompt_tokens": 7905,
       "candidates_tokens": 4090,
       "total_tokens": 11995
-    },
-    {
-      "run_at": "2026-12-17T02:57:26Z",
-      "provider": "gemini",
-      "model": "gemini-3.5-flash-lite",
-      "attempted": 25,
-      "gemini_success": 24,
-      "fallback_429": 0,
-      "fallback_other": 1,
-      "prompt_tokens": 12012,
-      "candidates_tokens": 5054,
-      "total_tokens": 17066
     }
   ]
 }
