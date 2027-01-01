@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2027-01-01T03:27:08Z",
+  "updated_at": "2027-01-01T18:46:30Z",
   "counts": {
-    "total": 1046,
-    "web-ai": 198,
-    "streaming": 184,
+    "total": 1051,
+    "web-ai": 200,
+    "streaming": 185,
     "vtuber-mcn": 209,
-    "ai-bigtech": 185,
+    "ai-bigtech": 187,
     "kr-tech": 30,
     "jp-tech": 170,
     "geeknews": 70
@@ -58,6 +58,30 @@
       ],
       "published_at": "2026-12-31T23:47:39Z",
       "collected_at": "2027-01-01T03:27:08Z"
+    },
+    {
+      "id": "1ccd002b76f4",
+      "category": "web-ai",
+      "title_ko": "스페이스엑스의 Grok 5와 전 xAI 공동창업자의 River-1-Base 연말 동시 공개",
+      "title_orig": "Grok 5 and River-1-Base",
+      "summary_bullets": [
+        "스페이스엑스 슈퍼 인텔리전스가 1조 8천억 파라미터 규모의 루프 트랜스포머 모델 'Grok 5'를 발표했다.",
+        "Grok 5는 22만 개의 엔비디아 GPU를 활용해 11일 만에 학습을 완료했으며 내부 벤치마크에서 우수한 성과를 기록했다.",
+        "전 xAI 공동창업자가 이끄는 신생 기업 리버는 2조 6천6백억 파라미터 규모의 오픈 웨이트 모델 'River-1-Base'를 공개했다.",
+        "두 모델 모두 학습에 사용된 인프라와 컴퓨팅 자원에 대한 상세한 정보를 투명하게 공개해 주목을 받고 있다."
+      ],
+      "takeaway": "폐쇄형과 개방형 진영 모두에서 대규모 모델의 학습 인프라와 컴퓨팅 자원 투명성이 점차 강조되는 추세다.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "source": "Simon Willison's Weblog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "llms",
+        "grok",
+        "xai"
+      ],
+      "published_at": "2026-12-31T23:33:36Z",
+      "collected_at": "2027-01-01T18:46:30Z"
     },
     {
       "id": "f1ae40b8f953",
@@ -807,6 +831,28 @@
       "collected_at": "2027-01-01T03:27:08Z"
     },
     {
+      "id": "c3a391db7a0a",
+      "category": "web-ai",
+      "title_ko": "새로운 해를 위한 바탕화면 캘린더 (2027년 1월 에디션)",
+      "title_orig": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+      "summary_bullets": [
+        "스매싱 매거진이 2027년 1월을 위한 새로운 데스크톱 배경화면 캘린더 에디션을 공개했습니다.",
+        "새해 분위기로 데스크톱 환경을 단장할 수 있는 다양한 디자인의 월페이퍼를 제공합니다.",
+        "독자들이 새로운 해를 맞아 자신의 기기를 새롭게 꾸밀 수 있도록 지원합니다."
+      ],
+      "takeaway": "개발자나 디자이너들이 개인 업무 공간의 분위기를 새롭게 전환하는 데 소소한 영감을 줍니다.",
+      "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027",
+      "source": "Smashing Magazine",
+      "lang": "en",
+      "tags": [
+        "wallpaper",
+        "design",
+        "calendar"
+      ],
+      "published_at": "2026-12-31T09:00:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
       "id": "b346b344de23",
       "category": "ai-bigtech",
       "title_ko": "MS 개발자, 앱 개발을 '잔디 깎기'에 비유하며 코딩 기술의 변화 시사",
@@ -873,6 +919,29 @@
       ],
       "published_at": "2026-12-31T07:41:25Z",
       "collected_at": "2026-12-31T18:29:54Z"
+    },
+    {
+      "id": "c35b107a1ee4",
+      "category": "ai-bigtech",
+      "title_ko": "알리바바, 고성능 Qwen Image 3.5 및 Qwen Audio 4 출시... 그러나 더 이상 오픈소스가 아님",
+      "title_orig": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "summary_bullets": [
+        "Latent Space에서 공개한 '[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+        "카테고리 'AI 대기업' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "오픈소스 AI 생태계를 주도하던 중국 빅테크 기업들이 고성능 모델의 상용화 단계에서 폐쇄형 전략으로 선회하는 추세를 보여줍니다.",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "source": "Latent Space",
+      "lang": "en",
+      "tags": [
+        "알리바바",
+        "qwen",
+        "ai",
+        "llm"
+      ],
+      "published_at": "2026-12-31T06:33:49Z",
+      "collected_at": "2027-01-01T18:46:30Z"
     },
     {
       "id": "fe01d7306a38",
@@ -1148,6 +1217,29 @@
       "collected_at": "2026-12-31T03:18:25Z"
     },
     {
+      "id": "bd9980bea664",
+      "category": "ai-bigtech",
+      "title_ko": "에이전트 자원 발견 1.0 및 Banyan: AI 에이전트를 오픈 데이터와 연결하기",
+      "title_orig": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary_bullets": [
+        "Hugging Face가 AI 에이전트를 전 세계 오픈 데이터와 연결하는 'Agentic Resource Discovery 1.0'을 공개했습니다.",
+        "Banyan 프레임워크를 도입하여 에이전트가 복잡한 데이터 자원을 능동적으로 탐색하고 활용할 수 있도록 지원합니다.",
+        "에이전트 생태계가 정적인 데이터 접근을 넘어 동적이고 자율적인 자원 발견 단계로 진화하고 있습니다."
+      ],
+      "takeaway": "AI 에이전트의 활용도가 단순 작업 자동화를 넘어 웹상의 방대한 오픈 데이터를 자율적으로 탐색하고 결합하는 방향으로 확장되고 있습니다.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "tags": [
+        "ai agents",
+        "hugging face",
+        "open data",
+        "banyan"
+      ],
+      "published_at": "2026-12-31T00:00:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
       "id": "7383b16ce4cb",
       "category": "ai-bigtech",
       "title_ko": "Amazon SageMaker, HyperPod 클러스터용 생성형 AI 추론 최적화 추천 기능 출시",
@@ -1281,6 +1373,29 @@
       ],
       "published_at": "2026-12-30T21:36:13Z",
       "collected_at": "2027-01-01T03:27:08Z"
+    },
+    {
+      "id": "35e533fc2d7c",
+      "category": "streaming",
+      "title_ko": "트위치의 고인 모독 논란: 故 토탈비스킷의 외형을 활용한 랜덤 박스형 이모티콘에 유가족이 분노",
+      "title_orig": "TotalBiscuit’s Widow Condems Twitch's 'Ghoulish' New Lootbox-Style Emotes Based On Her Deceased Husband's Likeness [Update] - Kotaku",
+      "summary_bullets": [
+        "트위치가 고(故) 유명 크리에이터 토탈비스킷의 외형을 본뜬 새로운 '루박스(Lootbox)' 스타일 이모티콘을 출시했습니다.",
+        "토탈비스킷의 아내가 트위치의 이러한 행위를 '구울(Ghoulish)' 같다고 강하게 비판하며 유가족의 동의 없이 고인의 초상이 상업적으로 이용된 것에 유감을 표명했습니다.",
+        "이번 논란은 플랫폼의 무분별한 콘텐츠 제작 및 수익화 방식에 대한 업계의 윤리적 비판을 불러일으키고 있습니다."
+      ],
+      "takeaway": "플랫폼 기업의 무분별한 수익화 모델과 IP 활용이 고인의 명예와 유가족의 권리를 침해할 수 있음을 보여주는 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTlBfV0dYcGp6eWQ2N0dXNmtiMnczaU5UXzgybWpUT0RqeU9NQXJ2ckNGdEN0d3lxOHY3SjhuYlEzc0R5VHJKR0VxZmRnUVJRaTVfckZaTW44R3hzTW1KcUhlWk5hajZKaDZTQUc2a0ljMUVMbWZXRllvcS1yWEh1UDNGMEJsSTdhTC1WRlhWQXN3OXRoV2V5anlqb3RkbGhVaVJ4Y0plNmlUNG92U0RHOFBwQ0U2LVprdkxGRnh0OUhPeXNsMHFOUE1SekR3azZJcFJra0Vn",
+      "source": "Google News (Twitch / Kick / Live)",
+      "lang": "en",
+      "tags": [
+        "twitch",
+        "트위치",
+        "크리에이터",
+        "저작권"
+      ],
+      "published_at": "2026-12-30T19:49:10Z",
+      "collected_at": "2027-01-01T18:46:30Z"
     },
     {
       "id": "6e70aac713bf",

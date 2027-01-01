@@ -1,18 +1,425 @@
 {
   "schema_version": 1,
   "month": "2027-01",
-  "updated_at": "2027-01-01T03:27:08Z",
+  "updated_at": "2027-01-01T18:46:30Z",
   "counts": {
-    "total": 10,
-    "web-ai": 1,
-    "streaming": 0,
-    "vtuber-mcn": 4,
-    "ai-bigtech": 1,
+    "total": 30,
+    "web-ai": 3,
+    "streaming": 1,
+    "vtuber-mcn": 10,
+    "ai-bigtech": 4,
     "kr-tech": 0,
-    "jp-tech": 2,
-    "geeknews": 2
+    "jp-tech": 8,
+    "geeknews": 4
   },
   "items": [
+    {
+      "id": "31c2425ad323",
+      "category": "geeknews",
+      "title_ko": "아이폰을 개인용 SSH 인증기관(CA)으로 활용하는 Pocket Signer",
+      "title_orig": "노트북에 장기 SSH 개인 키를 두지 않는 법",
+      "summary_bullets": [
+        "Pocket Signer는 아이폰을 개인용 SSH 인증기관으로 사용하는 오픈소스 SSH 에이전트 및 iOS 앱입니다.",
+        "노트북이 생성한 임시 키의 공개 키에 대해 Face ID로 한 번 승인하면 기본 12시간 동안 추가 인증 없이 SSH 접속이 가능합니다.",
+        "노트북 침해에 대비해 아이폰이 서명할 원본 데이터를 직접 해석하고 노트북이 보낸 설명과 구분하여 표시합니다.",
+        "Secure Enclave 안에서 양자내성 서명(ML-DSA-87)과 P-384 개인 키를 생성하고 안전하게 보관합니다."
+      ],
+      "takeaway": "노트북에 장기 SSH 개인 키를 저장하지 않고 아이폰의 Secure Enclave와 Face ID를 활용해 보안성을 크게 높일 수 있는 실용적인 도구입니다.",
+      "url": "https://news.hada.io/topic?id=40151",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ssh",
+        "security",
+        "ios",
+        "opensource"
+      ],
+      "published_at": "2027-01-01T17:39:48Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "3554f714a50c",
+      "category": "geeknews",
+      "title_ko": "TapirUpscale: AI 이미지 및 동영상 업스케일링 도구",
+      "title_orig": "Show GN: TapirUpscale - AI 이미지 및 동영상 업스케일링 도구",
+      "summary_bullets": [
+        "베트남의 1인 개발자가 지난 두 달간 개발한 AI 기반 이미지 및 동영상 업스케일링 도구입니다.",
+        "일반 영상, 애니메이션, 이미지 등 대상에 적합한 다양한 AI 모델을 제공하며 2배 및 4배 업스케일링을 지원합니다.",
+        "전체 처리 전 모델별 결과 미리보기 및 비교 기능을 제공하며, 회원가입 없이 워터마크 없이 무료로 사용할 수 있습니다."
+      ],
+      "takeaway": "개인 개발자가 처리 속도와 화질의 균형을 고민하며 실용적인 AI 멀티미디어 도구를 무료로 선보인 사례입니다.",
+      "url": "https://news.hada.io/topic?id=40149",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "upscale",
+        "video",
+        "development"
+      ],
+      "published_at": "2027-01-01T17:23:18Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "84992e71ae9f",
+      "category": "ai-bigtech",
+      "title_ko": "앤트로픽, 클로드 대화 및 위치 데이터를 제3자에 실수로 전송했다고 밝혀",
+      "title_orig": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary_bullets": [
+        "앤트로픽이 클로드의 대화 제목과 위치 데이터를 제3자 사기 방지 플랫폼인 시프트(Sift)에 의도치 않게 전송했다고 시인했습니다.",
+        "해당 데이터 전송은 2년이 넘는 기간 동안 이루어진 것으로 확인되었습니다.",
+        "앤트로픽은 시프트가 해당 데이터 전체를 필요로 하지 않으며 데이터를 전송하지 말았어야 했다고 입장을 밝혔습니다."
+      ],
+      "takeaway": "AI 서비스 제공업체들의 철저한 데이터 프라이버시 관리와 제3자 데이터 공유에 대한 엄격한 감사의 필요성을 보여줍니다.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "lang": "en",
+      "tags": [
+        "anthropic",
+        "privacy",
+        "ai"
+      ],
+      "published_at": "2027-01-01T16:56:47Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "4db3c5b99318",
+      "category": "web-ai",
+      "title_ko": "AI 시대의 Show HN이 겪는 좌절과 고민들",
+      "title_orig": "The frustrations of Show HN in the AI age",
+      "summary_bullets": [
+        "AI 기술의 급격한 발전으로 인해 해커뉴스 Show HN 게시물의 성격과 반응이 크게 변화하고 있습니다.",
+        "쏟아지는 AI 관련 프로젝트들 속에서 개발자들이 주목을 받거나 피드백을 얻기가 점점 더 어려워지고 있습니다.",
+        "플랫폼 내에서 실질적인 가치를 지닌 프로젝트와 단순 AI 래퍼(wrapper)를 구분하는 기준에 대한 논프가 이어지고 있습니다."
+      ],
+      "takeaway": "AI 서비스 범람 속에서 개발자 커뮤니티가 본질적인 기술적 가치를 어떻게 평가하고 주목받을 것인가에 대한 고민이 깊어지고 있습니다.",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "hackernews",
+        "개발자커뮤니티"
+      ],
+      "published_at": "2027-01-01T15:42:20Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "ba12e2fed4ed",
+      "category": "jp-tech",
+      "title_ko": "Grafana와 Ductus로 1000대 규모 DynamoDB 시계열 데이터 및 RCU 실측",
+      "title_orig": "[Grafana] Ductus で、1000 台分の DynamoDB の時系列を表示して、応答時間と RCU を実測してみました",
+      "summary_bullets": [
+        "DynamoDB에 저장된 1000대 분량의 디바이스 데이터를 Grafana로 시각화했습니다.",
+        "조회하는 기기 대수와 기간을 변경하면서 응답 시간과 소비 RCU의 변화를 실측했습니다.",
+        "대규모 시계열 데이터 조회 시 성능과 리소스 소비 경향을 구체적인 검증 결과로 확인했습니다."
+      ],
+      "takeaway": "대규모 IoT 기기의 시계열 데이터를 DynamoDB에서 Grafana로 연동할 때, 쿼리 조건과 기간 설정에 따른 RCU 소모량과 응답 시간을 미리 실측하여 비용과 성능을 최적화해야 합니다.",
+      "url": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "grafana",
+        "dynamodb",
+        "iot",
+        "aws"
+      ],
+      "published_at": "2027-01-01T15:39:59Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "5b127232d9d9",
+      "category": "web-ai",
+      "title_ko": "문학 분야의 2027년 퍼블릭 도메인 데이 미리보기",
+      "title_orig": "Public Domain Day 2027 in Literature",
+      "summary_bullets": [
+        "스탠다드 이북스(Standard Ebooks) 블로그에서 2027년에 퍼블릭 도메인에 진입하는 문학 작품들을 조명했습니다.",
+        "저작권 보호 기간이 만료됨에 따라 다양한 고전 문학 작품들이 자유로운 배포와 활용이 가능해질 예정입니다.",
+        "디지털 아카이브와 오픈 소스 전자책 프로젝트에 참여하는 실무자들에게 중요한 참고 자료가 됩니다."
+      ],
+      "takeaway": "저작권 만료 예정인 고전 문학의 디지털 아카이빙과 오픈 액세스 활용 전략을 미리 준비할 필요가 있습니다.",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "publicdomain",
+        "ebooks",
+        "copyright",
+        "literature"
+      ],
+      "published_at": "2027-01-01T15:09:29Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "8e3c4f3bcfe8",
+      "category": "streaming",
+      "title_ko": "영화 '더 슈퍼 마리오 갤럭시 무비', 오늘부터 프라임 비디오 무제한 시청 시작",
+      "title_orig": "「ザ・スーパーマリオギャラクシー・ムービー」が本日1月2日からプライムビデオで見放題配信スタート",
+      "summary_bullets": [
+        "GAME Watch에서 공개한 '「ザ・スーパーマリオギャラクシー・ムービー」が本日1月2日からプライムビデオで見放題配信スタート' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: Amazon Prime Videoにて映画「ザ・スーパーマリオギャラクシー・ムービー」の見放題配信が本日1月2日より開始される。",
+        "카테고리 '스트리밍 플랫폼' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "인기 IP 기반 애니메이션 영화가 주요 스트리밍 플랫폼을 통해 접근성을 확대하며 연초 콘텐츠 경쟁력을 높이고 있습니다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2168258.html",
+      "source": "GAME Watch",
+      "lang": "ja",
+      "tags": [
+        "아마존프라임",
+        "마리오",
+        "스트리밍",
+        "영화"
+      ],
+      "published_at": "2027-01-01T15:00:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "e998f8ab5ceb",
+      "category": "jp-tech",
+      "title_ko": "AI 시대에 왜 발표하는가? 1년간 18회 발표하며 느낀 점",
+      "title_orig": "AI時代に、なぜ登壇するのか。1年で18回登壇して感じたこと",
+      "summary_bullets": [
+        "저자는 사외 첫 발표의 두려움을 극복하고 1년 동안 총 18회의 기술 발표를 경험했습니다.",
+        "발표를 통해 얻은 학습 효과, 발표 활동의 이점, 그리고 지속할 수 있는 원동력에 대해 정리했습니다.",
+        "사내에서 젊은 개발자들이 발표 경험을 쌓을 수 있는 'LT 도장'에 대한 생각을 밝혔습니다."
+      ],
+      "takeaway": "AI 시대라 할지라도 지식을 공유하고 피드백을 받는 기술 발표 활동은 개발자 개인의 성장에 강력한 동기부여가 됩니다.",
+      "url": "https://dev.classmethod.jp/articles/hasuto-why-i-give-talks-in-ai-era",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "개발자",
+        "발표",
+        "커리어",
+        "jp-tech"
+      ],
+      "published_at": "2027-01-01T14:42:15Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "0dd2b46a09b6",
+      "category": "jp-tech",
+      "title_ko": "우주외 타이히뮬러 이론의 형식화와 AI 성능 한계에의 도전",
+      "title_orig": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+      "summary_bullets": [
+        "모치즈키 신이치는 정리증명지원 시스템 Lean을 활용한 우주외 타이히뮬러(IUT) 이론의 형식화 연구 현황을 공유했다.",
+        "방대한 분량과 고도의 복잡성을 가진 수학 이론을 컴퓨터로 형식화하는 과정에서 겪는 어려움과 시간이 소요되는 이유를 설명했다.",
+        "인공지능(AI)의 현재 성능이 지닌 한계에 도전하며 수학 연구와 AI의 관계에 대한 시각을 제시했다."
+      ],
+      "takeaway": "초고난도 현대 수학 이론의 컴퓨터 형식화 과정은 AI의 추론 및 성능 한계를 시험하는 중요한 리트머스 시험지가 되고 있습니다.",
+      "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "수학",
+        "ai",
+        "lean",
+        "연구"
+      ],
+      "published_at": "2027-01-01T14:16:53Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "81c9348413f9",
+      "category": "jp-tech",
+      "title_ko": "목차: AI 주도형 시큐어 설계 및 개발",
+      "title_orig": "目次 — AI駆動型セキュア設計・開発",
+      "summary_bullets": [
+        "AI 기반의 안전한 소프트웨어 설계 및 개발 방법에 대한 도서의 목차 정보를 제공합니다.",
+        "인공지능 기술을 활용한 보안 설계 프로세스를 다루고 있습니다.",
+        "현대 개발 환경에서 AI를 도입하면서 고려해야 할 보안 가이드를 담고 있습니다."
+      ],
+      "takeaway": "AI 도입이 가속화되는 개발 환경에서 보안 설계의 패러다임 변화를 파악할 수 있는 유용한 자료입니다.",
+      "url": "https://sorane.dev/books/security/ja/toc",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "보안",
+        "ai개발",
+        "소프트웨어설계"
+      ],
+      "published_at": "2027-01-01T12:39:48Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "c6419cfb5220",
+      "category": "vtuber-mcn",
+      "title_ko": "2027년 미년 맞아, 홀로라이브  Tsunomaki Watame의 연간 기획 '초ドド드급 양축제!' 개막",
+      "title_orig": "2027年・未年、角巻わためによる年間企画「超ドドド級羊祭（ひつじまつり）！」が開幕！ - カバー株式会社",
+      "summary_bullets": [
+        "커버 주식회사가 소속 버튜버 츠노마키 와타메의 연간 기획 개최를 발표했다.",
+        "2027년 양의 해(미년)를 기념하여 '초ドド드급 양축제!'라는 타이틀로 진행된다.",
+        "아티스트 본인의 상징성을 살린 대규모 연간 프로젝트로 다양한 전개가 예상된다."
+      ],
+      "takeaway": "소속 탤런트의 개성과 상징성을 극대화한 장기 연간 기획은 팬덤 결속력 강화와 IP 가치 제고에 효과적인 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tejFtcWtOeDk0R2RpNEM2d1BhYzBSamI4aXdxSkh0MEVQcEI3NWprS0s5aWZfWS1lTUJOMUE4QVY1VC1TUnNsUnZZcFE3b2lfM0ZnMmRDQjg1QQ",
+      "source": "COVER / Hololive 공식·IR (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "커버주식회사"
+      ],
+      "published_at": "2027-01-01T12:31:12Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "558cf6881b36",
+      "category": "vtuber-mcn",
+      "title_ko": "'초카구야히메!' 카구야와 츠키미 야치요가 부른 '해피 싱시사이저' MV 공개",
+      "title_orig": "「超かぐや姫！」かぐや&月見ヤチヨが歌唱する「ハッピーシンセサイザ」のMVが公開",
+      "summary_bullets": [
+        "트윈엔진은 '츠쿠요미 감사제'에서 서프라이즈로 선보인 커버 곡 뮤직비디오를 유튜브에 공개했다.",
+        "이번 뮤직비디오는 '초카구야히메!'의 캐릭터인 카구야와 츠키미 야치요가 가창에 참여했다.",
+        "곡명은 인기 보컬로이드 곡인 '해피 싱시사이저'의 커버 버전이다."
+      ],
+      "takeaway": "버튜버 IP의 음악 콘텐츠 확장과 팬덤 참여형 이벤트 연계 마케팅이 활발히 이뤄지고 있습니다.",
+      "url": "https://panora.tokyo/archives/168906",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "뮤직비디오",
+        "보컬로이드"
+      ],
+      "published_at": "2027-01-01T12:00:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "37d020916fd9",
+      "category": "vtuber-mcn",
+      "title_ko": "애니메이션 '초카구야 공주!' 극중가 MV 공개, 보컬로이드 곡 '해피 합성기' 커버",
+      "title_orig": "アニメ『超かぐや姫！』劇中歌のMV公開 ボカロ曲「ハッピーシンセサイザ」をカバー - KAI-YOU",
+      "summary_bullets": [
+        "애니메이션 '초카구야 공주!'의 극중가 뮤직비디오가 공식 공개되었습니다.",
+        "이번 공개된 곡은 유명 보컬로이드 곡인 '해피 합성기'를 커버한 것입니다.",
+        "작품 내 음악과 관련된 다양한 콘텐츠가 팬들의 기대를 모으고 있습니다."
+      ],
+      "takeaway": "인기 보컬로이드 곡의 커버를 통해 애니메이션의 대중성과 화제성을 높이는 전략이 돋보입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EcllfY204VWpmc1JlN19lSXZXSE05b29fcUp6X24xQU1ZNEtYYjZSbkVaZkZwQkFmR3AtSTdjVWdQaTRMSnoxRA",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "애니메이션",
+        "보컬로이드"
+      ],
+      "published_at": "2027-01-01T12:00:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "48ee566ac54e",
+      "category": "vtuber-mcn",
+      "title_ko": "버스포! 페스 2027, 10월 9일부터 GMO 아레나 사이타마 개최 결정",
+      "title_orig": "ぶいすぽっ! フェス2027 10.9よりGMOアリーナさいたま 開催決定! - コラボカフェ",
+      "summary_bullets": [
+        "버추얼 e스포츠 프로젝트 '버스포!'가 대규모 오프라인 페스티벌인 '버스포! 페스 2027'의 개최를 발표했습니다.",
+        "행사는 2027년 10월 9일부터 GMO 아레나 사이타마에서 진행될 예정입니다.",
+        "개최 발표와 함께 팬들을 위한 콜라보레이션 카페 운영 소식도 함께 공개되었습니다."
+      ],
+      "takeaway": "버튜버 MCN의 대형 IP들이 오프라인 아레나 공연 및 콜라보 카페를 통해 팬덤 비즈니스와 수익 다변화를 가속화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2F1RGFvZnhBRnlNTG84V2JDemtsQ1dldnVaMlpNT3hjRF9RaGNwUlg2R196TnlfcTNuVmw4S1M1M2R3cllfc3hjNXFiMGNSX1ZUOEZYNWU5TUo1ZURGdlBOWXA0b2d6cUNoc2ZMUDFTSkVUN2VNcVJRaW9PTjdpMnRQbncteTRPUUtJ",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "vspo",
+        "버스포",
+        "오프라인이벤트"
+      ],
+      "published_at": "2027-01-01T11:56:42Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "79fa6537c36f",
+      "category": "ai-bigtech",
+      "title_ko": "AI에게 자동차 가격 협상을 맡겨 리스 비용 1000달러 절감",
+      "title_orig": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감 - AI타임스",
+      "summary_bullets": [
+        "인공지능(AI)을 활용해 자동차 가격 협상을 진행한 사례가 공개되었습니다.",
+        "AI 에이전트와의 협상을 통해 차량 리스 비용을 1000달러 절감하는 데 성공했습니다.",
+        "소비자 금융 및 구매 과정에서 AI의 활용 가능성을 보여주는 흥미로운 사례입니다."
+      ],
+      "takeaway": "AI 기술이 단순 정보 제공을 넘어 소비자의 실질적인 경제적 협상 대리인으로 활약할 수 있는 가능성을 증명합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByN3RlTUJEQjJVaGlDbnQ0ajNBZ25Ccy01b0FDRTh6al9DWkdKS0tXR0paOUdTbDhlRUNJcU5RUWI0NllVZTN3ZGVNQ1QxakdLVHhjbXo2M2RlbEczZEpvU29NaGJZWHVVd2c",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "소비자금융",
+        "협상"
+      ],
+      "published_at": "2027-01-01T10:43:05Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "560095559326",
+      "category": "vtuber-mcn",
+      "title_ko": "REJECT, 소속 VTuber 15명 출연하는 9시간 분량의 신년 특番 프리미어 공개",
+      "title_orig": "「REJECT TV 新春スペシャル2027」1/2 13時にプレミア公開 所属VTuber15人が出演する約9時間の特番",
+      "summary_bullets": [
+        "e스포츠 팀 REJECT가 운영하는 'REJECT TV 신춘 스페셜 2027'이 1월 2일 오후 1시에 프리미어 공개됩니다.",
+        "소속 스트리머와 VTuber 15명이 출연하여 약 9시간 동안 다양한 콘텐츠를 선보일 예정입니다.",
+        "새해를 맞아 기획된 대규모 장시간 특별 방송으로 팬들의 큰 기대를 모으고 있습니다."
+      ],
+      "takeaway": "e스포츠 MCN이 소속 IP(VTuber/스트리머)를 활용해 대규모 자체 콘텐츠로 팬 Engagement를 높이는 전형적인 사례입니다.",
+      "url": "https://panora.tokyo/archives/169728",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "reject",
+        "esports",
+        "mcn"
+      ],
+      "published_at": "2027-01-01T10:24:22Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "6226ad533049",
+      "category": "ai-bigtech",
+      "title_ko": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "title_orig": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발 - AI타임스",
+      "summary_bullets": [
+        "xAI의 공동 창업자가 단 4명의 인원으로 60일 만에 새로운 AI 모델을 개발했습니다.",
+        "이번 프로젝트는 최근 주목받고 있는 딥시크의 대항마 성격을 띠고 있습니다.",
+        "소규모 인원과 짧은 개발 기간으로 고성능 AI 모델을 선보이며 업계의 이목을 끌고 있습니다."
+      ],
+      "takeaway": "소규모 정예 인력과 빠른 실행력이 AI 시장에서 새로운 경쟁력을 증명하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ya0dmZ2R3dFF0RmpfekxzSUlVeEQyUUo3ak1rOE0ybTJ6aWoydkgzc2IwSHhBZjFBN0NjR0hXazluMTU1VTdDdDJIQmkwZjlISUNIdEJsdGtDRGpBMEpOVGxqNGV6aWFwYmc",
+      "source": "AI타임스 (Google News)",
+      "lang": "ko",
+      "tags": [
+        "xai",
+        "인공지능",
+        "딥시크",
+        "스타트업"
+      ],
+      "published_at": "2027-01-01T09:05:28Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "8d543d5a3820",
+      "category": "vtuber-mcn",
+      "title_ko": "홀로라이브 연말 특판, 약 29만 명이 시청하며 12시간 생방송 성황리 종료",
+      "title_orig": "ホロライブの年越し特番を約29万人が見守る 約12時間のバラエティ＆音楽ライブを配信 - KAI-YOU",
+      "summary_bullets": [
+        "홀로라이브가 약 12시간 동안 진행한 연말 버라이어티 및 음악 라이브 특판 방송을 송출했다.",
+        "최고 동시 시청자 수를 포함해 약 29만 명의 시청자가 방송을 지켜보며 높은 관심을 입증했다.",
+        "버튜버 업계의 연말 대형 이벤트로서 팬들과의 소통과 콘텐츠 파워를 다시 한번 확인하는 계기가 되었다."
+      ],
+      "takeaway": "버튜버 MCN의 대규모 연말 특방은 팬덤 결집력과 플랫폼 영향력을 극대화하는 핵심 콘텐츠로 자리 잡고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsbEpDcjROUE1MaFl6RTZETkZqSjNvU3phR2twZjVxZHRpVnZfM0QyVm9ZZWt6dGhmWU1NUVVIZTB4eTVsYzhiZw",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "홀로라이브",
+        "버튜버",
+        "mcn"
+      ],
+      "published_at": "2027-01-01T07:07:00Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
     {
       "id": "6da43c454271",
       "category": "jp-tech",
@@ -167,6 +574,51 @@
       ],
       "published_at": "2027-01-01T01:39:12Z",
       "collected_at": "2027-01-01T03:27:08Z"
+    },
+    {
+      "id": "dbb267ef014a",
+      "category": "jp-tech",
+      "title_ko": "올해 생성 AI의 핵심 테마는 '국소와 대역'이다",
+      "title_orig": "今年の生成AIのテーマは「局所と大域」である",
+      "summary_bullets": [
+        "2026년 AI 에ージェント는 병렬화와 장시간 자율 실행 능력을 갖추며 '국소' 영역을 해결하는 능력이 크게 향상되었다.",
+        "국소적인 합리성을 쌓아올린다고 해서 대역적인 바람직함이 보장되지는 않는다.",
+        "2027년은 국소와 대역을 오가며 세계 모델 그 자체를 갱신해 나가는 해가 될 것이다."
+      ],
+      "takeaway": "AI 에ージェント의 발전은 단순한 국소적 업무 자동화를 넘어, 대역적 관점과의 유기적 통합과 세계 모델 갱신 단계로 진입하고 있습니다.",
+      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+      "source": "Zenn Trending",
+      "lang": "ja",
+      "tags": [
+        "생성ai",
+        "ai에ージェント",
+        "세계모델"
+      ],
+      "published_at": "2027-01-01T01:38:39Z",
+      "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "30e004e46c4b",
+      "category": "jp-tech",
+      "title_ko": "T3 Code와 VPS로 구축하는 개인용 AI 개발 및 지식 관리 환경",
+      "title_orig": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "summary_bullets": [
+        "T3 Code와 Linux VPS를 활용해 개발, 정보 수집, 지식 관리를 통합한 개인용 AI 환경을 구축했습니다.",
+        "스마트폰으로 Codex에 개발을 의뢰하고 Claude Code의 코드 리뷰를 받을 수 있는 멀티 에이전트 체계를 갖췄습니다.",
+        "AI 에이전트 간에 과거 대화와 판단 이유를 공유하며, 전용 웹사이트를 통해 프로젝트 진행 상황을 확인할 수 있습니다."
+      ],
+      "takeaway": "클라우드 VPS와 AI 에이전트를 결합하여 모바일과 PC를 넘나드는 개인 맞춤형 고성능 개발 워크스페이스를 실현할 수 있습니다.",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "source": "Zenn Trending",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "vps",
+        "개발환경",
+        "생산성"
+      ],
+      "published_at": "2027-01-01T01:32:34Z",
+      "collected_at": "2027-01-01T18:46:30Z"
     },
     {
       "id": "5fbf1b595cca",
