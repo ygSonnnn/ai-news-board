@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "updated_at": "2027-01-01T18:46:30Z",
+  "updated_at": "2027-01-02T03:01:30Z",
   "counts": {
-    "total": 1051,
+    "total": 1052,
     "web-ai": 200,
     "streaming": 185,
-    "vtuber-mcn": 209,
+    "vtuber-mcn": 210,
     "ai-bigtech": 187,
     "kr-tech": 30,
     "jp-tech": 170,
@@ -942,6 +942,29 @@
       ],
       "published_at": "2026-12-31T06:33:49Z",
       "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "58712a947f80",
+      "category": "vtuber-mcn",
+      "title_ko": "피나츠군, VTuber의 '환생'을 다룬 신곡 '린네 Remix' 발표… kson 등 4명 참여",
+      "title_orig": "ピーナッツくん、VTuberの転生に切り込む楽曲「輪廻 Remix」発表 ksonら4名を“召喚” - KAI-YOU",
+      "summary_bullets": [
+        "VTuber 피나츠군이 VTuber의 환생과 전생을 주제로 한 신곡 '린네 Remix'를 발표했다.",
+        "이번 곡에는 kson을 비롯한 4명의 유명 인물이 참여하여 시선을 모았다.",
+        "버튜버 업계의 민감한 주제인 '환생'을 음악적으로 날카롭게 다뤘다."
+      ],
+      "takeaway": "버튜버 업계의 이면인 '환생'이라는 민감한 소재를 크리에이티브한 음악 콘텐츠로 승화시킨 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vQTNicERLMWxOX0xGaVFPRjh5ZFE2MzlsSXVfMktUX2ZkQ2dGcEJPbFpwQU5DS01RSG5FVThxU2dPbWh6NXN0Yg",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "피나츠군",
+        "음원발표",
+        "버튜버"
+      ],
+      "published_at": "2026-12-31T04:18:00Z",
+      "collected_at": "2027-01-02T03:01:30Z"
     },
     {
       "id": "fe01d7306a38",

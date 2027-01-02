@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T18:46:30Z",
+  "updated_at": "2027-01-02T03:01:30Z",
   "timezone": "Asia/Seoul",
   "retention_days": 90,
   "model": "gemini-3.5-flash-lite",
   "daily": [
     {
       "date": "2027-01-02",
-      "runs": 1,
-      "attempted": 25,
-      "gemini_success": 25,
+      "runs": 2,
+      "attempted": 43,
+      "gemini_success": 40,
       "fallback_429": 0,
-      "fallback_other": 0,
-      "prompt_tokens": 10991,
-      "candidates_tokens": 5450,
-      "total_tokens": 16441
+      "fallback_other": 3,
+      "prompt_tokens": 17817,
+      "candidates_tokens": 8791,
+      "total_tokens": 26608
     },
     {
       "date": "2027-01-01",
@@ -229,14 +229,14 @@
   "monthly": [
     {
       "month": "2027-01",
-      "runs": 3,
-      "attempted": 75,
-      "gemini_success": 69,
+      "runs": 4,
+      "attempted": 93,
+      "gemini_success": 84,
       "fallback_429": 0,
-      "fallback_other": 6,
-      "prompt_tokens": 29776,
-      "candidates_tokens": 14807,
-      "total_tokens": 44583
+      "fallback_other": 9,
+      "prompt_tokens": 36602,
+      "candidates_tokens": 18148,
+      "total_tokens": 54750
     },
     {
       "month": "2026-12",
@@ -251,6 +251,18 @@
     }
   ],
   "recent_runs": [
+    {
+      "run_at": "2027-01-02T03:01:30Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "attempted": 18,
+      "gemini_success": 15,
+      "fallback_429": 0,
+      "fallback_other": 3,
+      "prompt_tokens": 6826,
+      "candidates_tokens": 3341,
+      "total_tokens": 10167
+    },
     {
       "run_at": "2027-01-01T18:46:30Z",
       "provider": "gemini",
@@ -598,18 +610,6 @@
       "prompt_tokens": 6105,
       "candidates_tokens": 3086,
       "total_tokens": 9191
-    },
-    {
-      "run_at": "2026-12-18T01:53:16Z",
-      "provider": "gemini",
-      "model": "gemini-3.5-flash-lite",
-      "attempted": 25,
-      "gemini_success": 21,
-      "fallback_429": 0,
-      "fallback_other": 4,
-      "prompt_tokens": 10077,
-      "candidates_tokens": 4509,
-      "total_tokens": 14586
     }
   ]
 }

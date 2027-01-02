@@ -1,18 +1,245 @@
 {
   "schema_version": 1,
   "month": "2027-01",
-  "updated_at": "2027-01-01T18:46:30Z",
+  "updated_at": "2027-01-02T03:01:30Z",
   "counts": {
-    "total": 30,
-    "web-ai": 3,
-    "streaming": 1,
-    "vtuber-mcn": 10,
+    "total": 47,
+    "web-ai": 6,
+    "streaming": 2,
+    "vtuber-mcn": 15,
     "ai-bigtech": 4,
     "kr-tech": 0,
-    "jp-tech": 8,
-    "geeknews": 4
+    "jp-tech": 14,
+    "geeknews": 6
   },
   "items": [
+    {
+      "id": "780a9788708a",
+      "category": "streaming",
+      "title_ko": "뮤지컬 '가면라이더 가브' 특별 방송, 니코니코 생방송에서 배포",
+      "title_orig": "ミュージカル「仮面ライダーガヴ」特番をニコ生で配信、山崎夢羽・立石俊樹ら4名が生トーク - ナタリー",
+      "summary_bullets": [
+        "뮤지컬 '가면라이더 가브'의 특별 방송이 니코니코 생방송을 통해 배포된다.",
+        "야마자키 유하, 타테이시 토시키 등 출연진 4명이 생방송 토크를 진행한다.",
+        "작품 관련 다양한 이야기와 함께 실시간 소통이 이루어질 예정"
+      ],
+      "takeaway": "IP 기반 뮤지컬 홍보를 위해 라이브 스트리밍 플랫폼을 활용한 팬 소통 마케팅이 활발히 이루어지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXOExEMXF2eGFNUDJxOEdvQmo4enBNR2JjUlFPVFdLbG00MGVIc01zeHdXdTZMTDU4a09kaEFSSV9YTGhmX2NSQWxjS3g",
+      "source": "Google News JP (ニコニコ·ツイキャス·OPENREC·SHOWROOM)",
+      "lang": "ja",
+      "tags": [
+        "streaming",
+        "니코니코생방송",
+        "가면라이더"
+      ],
+      "published_at": "2027-01-02T02:56:00Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "56199d0415a5",
+      "category": "geeknews",
+      "title_ko": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 사용하시나요?",
+      "title_orig": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "summary_bullets": [
+        "2026년 AI 코딩 에이전트가 핵심 업무 인프라로 자리 잡은 가운데 특정 업체 의존 위험성이 대두되었습니다.",
+        "급격한 모델 변화와 기업 평판 하락, 향후 AI 업계 거품 붕괴 우려 등으로 벤더 락인 방지 필요성이 커졌습니다.",
+        "해커뉴스 커뮤니티에서는 특정 모델이나 코딩 에이전트에 종속되지 않고 유연하게 교체해 쓰는 다양한 도구와 전략이 공유되었습니다."
+      ],
+      "takeaway": "빠르게 변화하는 AI 생태계에서 특정 벤더에 대한 종속(Lock-in)을 방지하고 유연성을 확보하는 멀티 모델/에이전트 전략이 실무의 핵심 과제로 떠오르고 있습니다.",
+      "url": "https://news.hada.io/topic?id=40171",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "ai",
+        "코딩에이전트",
+        "개발도구",
+        "벤더락인"
+      ],
+      "published_at": "2027-01-02T01:31:59Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "e7f91c00d22e",
+      "category": "jp-tech",
+      "title_ko": "Grafana와 Ductus를 활용한 DynamoDB 소비 RCU 및 중단(Truncation) 시각화",
+      "title_orig": "[Grafana] Ductus で、DynamoDB を読むときの消費 RCU と打ち切りを、ダッシュボードで見えるようにしてみました",
+      "summary_bullets": [
+        "DynamoDB 시계열 데이터를 Grafana로 조회할 때 백엔드의 읽기 부하를 가시화하는 방법을 소개합니다.",
+        "Ductus API가 반환하는 메타정보와 Lambda 로그를 활용해 소비 RCU와 데이터 짤림 현상을 모니터링합니다.",
+        "동일한 대시보드 화면에서 성능 지표와 쿼리 제한 상황을 실시간으로 확인할 수 있습니다."
+      ],
+      "takeaway": "서버리스 환경에서 DynamoDB를 모니터링할 때 쿼리당 RCU 소비량과 중단 여부를 함께 추적하면 비용 절감과 성능 최적화에 큰 도움이 됩니다.",
+      "url": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-consumed-rcu-truncation-dashboard",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "grafana",
+        "dynamodb",
+        "ductus",
+        "모니터링"
+      ],
+      "published_at": "2027-01-02T00:32:30Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "027ca57f9029",
+      "category": "geeknews",
+      "title_ko": "Lynxtron: Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "title_orig": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "summary_bullets": [
+        "Chromium 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현하는 오픈소스 프레임워크입니다.",
+        "중국판 TikTok인 Douyin의 Windows 앱 적용 결과, 첫 영상 재생 시간이 6.4초에서 3.6초로 44% 단축되었습니다.",
+        "Electron 대비 런타임 다운로드 크기는 78~82%, 유휴 메모리 사용량은 40~57% 감소하는 효과를 보였습니다.",
+        "기존 Electron API와 Node.js 네이티브 모듈을 재사용할 수 있으나 HTML/DOM 기반 화면은 Lynx에 맞춰 재작성해야 합니다."
+      ],
+      "takeaway": "무거운 Electron 앱의 성능과 용량 문제를 해결하기 위해 네이티브 렌더링 엔진 Lynx를 대안으로 고려할 수 있습니다.",
+      "url": "https://news.hada.io/topic?id=40168",
+      "source": "GeekNews",
+      "lang": "ko",
+      "tags": [
+        "lynxtron",
+        "electron",
+        "lynx",
+        "데스크톱앱"
+      ],
+      "published_at": "2027-01-02T00:30:02Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "11436c6d7183",
+      "category": "jp-tech",
+      "title_ko": "Amazon Bedrock AgentCore Evaluations의 커스텀 평가기로 독자적인 답변 규칙 검증하기",
+      "title_orig": "独自の回答ルールは採点できる？AgentCore Evaluationsのカスタム評価器で検証してみた",
+      "summary_bullets": [
+        "Amazon Bedrock AgentCore Evaluations의 커스텀 평가기를 활용해 AI 에이전트가 사내 답변 규칙을 준수하는지 채점했습니다.",
+        "규칙을 준수한 답변과 위반한 답변에 따라 점수가 명확히 구분되는지 검증했습니다.",
+        "내장된 기본 평가기와 커스텀 평가기의 점수 차이를 비교하여 소개합니다."
+      ],
+      "takeaway": "AI 에이전트가 비즈니스 로직과 사내 가이드라인을 엄격히 준수하는지 평가하려면 커스텀 평가기의 도입이 필수적입니다.",
+      "url": "https://dev.classmethod.jp/articles/agentcore-evaluations-custom-evaluator-answer-rules",
+      "source": "Classmethod DevelopersIO",
+      "lang": "ja",
+      "tags": [
+        "amazonbedrock",
+        "ai에이전트",
+        "평가",
+        "llm"
+      ],
+      "published_at": "2027-01-02T00:00:22Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "a7f2efd1e8ca",
+      "category": "jp-tech",
+      "title_ko": "시스템 개발 비용 시세 및 규모별 5년간 총비용 가이드 (2027년 기준)",
+      "title_orig": "システム開発の費用相場は、小規模で 100〜300 万円。規模別の目安と 5 年の合計 | キャスターアプリケーションズ",
+      "summary_bullets": [
+        "시스템 개발 비용 시세는 소규모 100만~300만 엔, 중규모 300만~800만 엔, 대규모 800만 엔 이상이 기준이다.",
+        "규모별 금액과 구체적인 예시를 비롯해 비용이 결정되는 구조 및 보수를 포함한 5년간의 총비용을 정리했다.",
+        "캐스터 애플리케이션즈의 개발비 0엔, 월액 2만 5,000엔부터 시작하는 요금 체계도 함께 소개하고 있다."
+      ],
+      "takeaway": "시스템 개발 예산을 산정할 때 초기 개발 비용뿐만 아니라 보수 비용을 포함한 5년간의 총비용을 함께 고려해야 한다.",
+      "url": "https://caster-applications.com/blog/system-development-cost",
+      "source": "企業テックブログRSS (yamadashy)",
+      "lang": "ja",
+      "tags": [
+        "시스템개발",
+        "개발비용",
+        "일본it"
+      ],
+      "published_at": "2027-01-02T00:00:00Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "6bae569e2a79",
+      "category": "jp-tech",
+      "title_ko": "프로그래밍도 야구도 미 경험, AI로 전략을 입안하는 도쿄대 야구부 학생 분석가 조직",
+      "title_orig": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "summary_bullets": [
+        "도쿄대 야구부가 2026년 5월 도쿄 6대학 야구에서 9년 만에 승점 획득에 성공했다.",
+        "스포츠 추천 제도가 없는 도쿄대 야구부는 AI를 활용해 전략을 수립하는 학생 분석가 조직을 운영하고 있다.",
+        "프로그래밍과 야구 경험이 없는 학생들도 AI 기술을 통해 팀의 전력 분석과 전략 입안에 기여하고 있다."
+      ],
+      "takeaway": "비전문가 중심의 조직이라도 AI를 적극 활용하면 고도화된 데이터 분석과 전략 수립이 가능하다는 것을 보여주는 사례입니다.",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "ai",
+        "스포츠테크",
+        "도쿄대"
+      ],
+      "published_at": "2027-01-01T23:29:27Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "9c4614ecf232",
+      "category": "jp-tech",
+      "title_ko": "아마존 베스트셀러 순위에 셰익스피어 작품이 오르기 시작한 미스터리",
+      "title_orig": "【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ",
+      "summary_bullets": [
+        "최근 일본 아마존 베스트셀러 목록에 셰익스피어의 작품들이 예기치 않게 진입하기 시작했습니다.",
+        "온라인 커뮤니티 등에서 이 현상을 두고 원인에 대한 다양한 추측과 유머러스한 반응이 이어지고 있습니다.",
+        "명작이라는 기본적인 이유 외에 구체적인 판매 급상승 배경은 아직 명확히 밝혀지지 않았습니다."
+      ],
+      "takeaway": "온라인 플랫폼의 베스트셀러 알고리즘이나 이색적인 트렌드가 독특한 베스트셀러 현상을 만들어낸 사례입니다.",
+      "url": "https://goldennews.blog.jp/archives/52312043.html",
+      "source": "Hatena Bookmark IT",
+      "lang": "ja",
+      "tags": [
+        "amazon",
+        "셰익스피어",
+        "일본커뮤니티"
+      ],
+      "published_at": "2027-01-01T23:21:35Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "0869366599d4",
+      "category": "web-ai",
+      "title_ko": "AI 없이 단 18 KiB의 C언어로 음성을 감지하는 방법",
+      "title_orig": "Detecting speech without AI in just 18 KiB of C",
+      "summary_bullets": [
+        "AI 모델을 사용하지 않고 초경량인 18 KiB 크기의 C 코드로 음성을 감지하는 연구 논문이 공개되었습니다.",
+        "리소스가 극도로 제한된 임베디드 환경이나 저사양 시스템에서 효율적으로 활용할 수 있습니다.",
+        "복잡한 신경망 의존성을 제거하여 가볍고 빠른 실행 성능을 제공합니다."
+      ],
+      "takeaway": "무거운 AI 모델 없이도 저사양 환경에서 순수 C언어로 음성 감지 기능을 구현할 수 있는 실용적인 대안을 제시합니다.",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "c",
+        "audio",
+        "embedded",
+        "ai"
+      ],
+      "published_at": "2027-01-01T20:54:03Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "a96bccb46a8c",
+      "category": "web-ai",
+      "title_ko": "[웹개발 × AI] Tell HN: Travis CI shutting down by July 2027",
+      "title_orig": "Tell HN: Travis CI shutting down by July 2027",
+      "summary_bullets": [
+        "Hacker News (100+)에서 공개한 'Tell HN: Travis CI shutting down by July 2027' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our d",
+        "카테고리 '웹개발 × AI' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "웹개발 × AI 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News (100+)",
+      "lang": "en",
+      "tags": [
+        "web-ai",
+        "tell",
+        "hn",
+        "travis"
+      ],
+      "published_at": "2027-01-01T18:48:35Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
     {
       "id": "31c2425ad323",
       "category": "geeknews",
@@ -81,6 +308,29 @@
       ],
       "published_at": "2027-01-01T16:56:47Z",
       "collected_at": "2027-01-01T18:46:30Z"
+    },
+    {
+      "id": "29e0d245cbc0",
+      "category": "jp-tech",
+      "title_ko": "[일본 기술] 2027 年は Applied AI と Anything Factory の元年になる",
+      "title_orig": "2027 年は Applied AI と Anything Factory の元年になる",
+      "summary_bullets": [
+        "Zenn Trending에서 공개한 '2027 年は Applied AI と Anything Factory の元年になる' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上",
+        "카테고리 '일본 기술' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "일본 기술 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+      "source": "Zenn Trending",
+      "lang": "ja",
+      "tags": [
+        "jp-tech",
+        "applied",
+        "ai",
+        "anything"
+      ],
+      "published_at": "2027-01-01T16:42:30Z",
+      "collected_at": "2027-01-02T03:01:30Z"
     },
     {
       "id": "4db3c5b99318",
@@ -421,6 +671,115 @@
       "collected_at": "2027-01-01T18:46:30Z"
     },
     {
+      "id": "5b5d341867e8",
+      "category": "vtuber-mcn",
+      "title_ko": "버스포! 소속 카미나리 큐피, 유튜브 구독자 50만 명 달성 및 신년 인사",
+      "title_orig": "【謹賀新年】50万人ありがとう😭そしてあけおめ🎍【ぶいすぽっ！/神成きゅぴ】 - Howl.Link",
+      "summary_bullets": [
+        "버추얼 유튜버 그룹 '브이 스포크(ぶいすぽっ！)' 소속 카미나리 큐피가 유튜브 채널 구독자 50만 명을 돌파했다.",
+        "구독자 50만 명 달성과 함께 새해를 맞이하는 신년 기념 방송 및 인사를 전했다.",
+        "팬들의 성원에 감사를 표하며 앞으로의 활동에 대한 기대감을 높였다."
+      ],
+      "takeaway": "버튜버 개인 채널의 50만 구독자 달성은 팬덤 기반의 지속적인 성장세를 보여주는 지표입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DV0hMbWw1WTY4X21ZTldmZ25aVDEzcjQxalY4eGM2UXM5NEgwNmZYSFFnWjQ5YWRxdXM0",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "브이스포",
+        "카미나리큐피"
+      ],
+      "published_at": "2027-01-01T06:43:52Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "5a5f9bc1cf01",
+      "category": "vtuber-mcn",
+      "title_ko": "[버튜버 MCN] 「ぶいすぽっ！フェス 2027」10/9〜10/11にGMOアリーナさいたまで開催 7月から初の全国キャラバンも",
+      "title_orig": "「ぶいすぽっ！フェス 2027」10/9〜10/11にGMOアリーナさいたまで開催 7月から初の全国キャラバンも",
+      "summary_bullets": [
+        "PANORA에서 공개한 '「ぶいすぽっ！フェス 2027」10/9〜10/11にGMOアリーナさいたまで開催 7月から初の全国キャラバンも' 소식의 핵심 내용을 정리했습니다.",
+        "주요 요약: 株式会社Brave group 2027年1月1日 11時00分 次世代Virtual esports Project「ぶいすぽっ！」は、2026年12月30日(水)・31日(木)に東京・秋葉原で開催した『ぶいすぽっ！年 The post 「ぶいすぽっ！フェス 2027」10/9〜10/11にGMOアリーナさいたまで開催 7月から初の全国キャラバンも first appeared on PANORA .",
+        "카테고리 '버튜버 MCN' 관점에서 기술·업계 변화를 추적할 수 있는 항목입니다."
+      ],
+      "takeaway": "버튜버 MCN 분야의 최신 동향을 빠르게 파악할 수 있는 핵심 브리핑입니다.",
+      "url": "https://panora.tokyo/archives/169715",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "vtuber-mcn",
+        "gmo"
+      ],
+      "published_at": "2027-01-01T04:36:33Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "a204443fa27d",
+      "category": "vtuber-mcn",
+      "title_ko": "버스포!, 첫 전국 카라반 거쳐 역대 최대 규모 '버스포! 페스 2027' 개최 결정",
+      "title_orig": "ぶいすぽっ!、初となる全国キャラバンを通じ過去最大のステージ GMOアリーナさいたま『ぶいすぽっ!フェス 2027』開催決定 - ニコニコニュース",
+      "summary_bullets": [
+        "버추얼 e스포츠 프로젝트 '버스포!'가 첫 전국 카라반 진행을 발표했다.",
+        "역대 최대 규모의 스테이지인 'GMO 아레나 사이타마'에서 페스티벌 개최가 결정되었다.",
+        "행사명은 '부이스포! 페스 2027'로 확정되어 팬들의 기대를 모으고 있다."
+      ],
+      "takeaway": "버튜버 MCN의 IP가 온라인을 넘어 대규모 오프라인 페스티벌과 전국 투어로 영향력을 확장하는 대표적 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBalpKMVkwQ2lWSUZLcTY5aGRxZ3VrVmJCQXVpZkh4a3RIcjBYcnpmQzdEMV9aaDZEcjh4NUstT2VIU3JESWRyM2kxUm9JT25qV3FhWWZSdUVqbXJCUEphak9xUFNYRDdUSC1qeUJlZHZYQm8xZEE",
+      "source": "Brave group / VSPO! / Neo-Porte (Google News JP)",
+      "lang": "ja",
+      "tags": [
+        "버튜버",
+        "vspo",
+        "이벤트"
+      ],
+      "published_at": "2027-01-01T04:36:17Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "1de231a3b85d",
+      "category": "vtuber-mcn",
+      "title_ko": "REJECT, 소속 스트리머 '로제꾹핀' 유튜브 구독자 10만 명 기념 굿즈 판매 개시",
+      "title_orig": "REJECT、ろぜっくぴんのYouTube登録者10万人記念グッズを1/29まで販売 誕生日Tシャツも再販",
+      "summary_bullets": [
+        "e스포츠 팀 REJECT가 소속 스트리머 '로제꾹핀'의 유튜브 채널 구독자 10만 명 달성 기념 굿즈를 발매했다.",
+        "판매 기간은 1월 29일까지이며, 기념 굿즈와 함께 생일 T셔츠도 재판매된다.",
+        "해당 굿즈는 PANORA를 통해 관련 정보가 보도되었다."
+      ],
+      "takeaway": "e스포츠 및 스트리머 IP의 팬덤을 활용한 굿즈 커머스 사업이 지속적으로 활성화되고 있습니다.",
+      "url": "https://panora.tokyo/archives/169716",
+      "source": "PANORA",
+      "lang": "ja",
+      "tags": [
+        "reject",
+        "vtuber",
+        "굿즈"
+      ],
+      "published_at": "2027-01-01T04:35:10Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
+      "id": "9457588ba60a",
+      "category": "vtuber-mcn",
+      "title_ko": "VTuber 그룹 '브이스포!', 대형 이벤트 '브이스포! 페스 2027' 개최 발표",
+      "title_orig": "大型イベント「ぶいすぽっ！フェス 2027」を開催するVTuberグループ・ぶいすぽっ！の画像 - KAI-YOU",
+      "summary_bullets": [
+        "인기 VTuber 그룹 '브이스포!'가 대형 이벤트 '브이스포! 페스 2027'의 개최를 발표했습니다.",
+        "이번 행사는 브이스포! IP의 영향력을 확대하고 팬들과 소통하기 위한 대규모 오프라인 이벤트입니다.",
+        "행사와 관련된 상세한 정보와 이미지 등이 KAI-YOU를 통해 보도되었습니다."
+      ],
+      "takeaway": "인기 VTuber 그룹들의 대규모 오프라인 페스티벌 개최가 팬덤 비즈니스의 핵심 전략으로 자리 잡고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94VHdVUzFtV095WENURXJfZ001dTc2RTRfZTZtQ1BZazl1MEZfNWRUbUhCYXdPZXgzN0ctbTlYbjdpLWEzUklNOUJDZWJ4Z21DZi1lUQ",
+      "source": "KAI-YOU (Google News)",
+      "lang": "ja",
+      "tags": [
+        "vtuber",
+        "버튜버",
+        "이벤트"
+      ],
+      "published_at": "2027-01-01T04:16:00Z",
+      "collected_at": "2027-01-02T03:01:30Z"
+    },
+    {
       "id": "6da43c454271",
       "category": "jp-tech",
       "title_ko": "AWS Ops Agent for FinOps로 비용 이상 징후 원인을 정확히 파악할 수 있는지 검증해 보았다",
@@ -687,6 +1046,30 @@
       ],
       "published_at": "2027-01-01T01:00:00Z",
       "collected_at": "2027-01-01T03:27:08Z"
+    },
+    {
+      "id": "6111ff9b616e",
+      "category": "web-ai",
+      "title_ko": "Vercel AI Gateway, 100만 토큰 컨텍스트의 River-1-Base 모델 지원 시작",
+      "title_orig": "River-1-Base now available on AI Gateway",
+      "summary_bullets": [
+        "River AI의 오픈 웨이트 사전 학습 모델인 River-1-Base가 Vercel AI Gateway에 추가되었습니다.",
+        "2.66조 개의 총 파라미터와 100만 토큰의 네이티브 컨텍스트 윈도우를 지원하며 코드와 수학에 특화되어 있습니다.",
+        "인스트럭션 튜닝이 되지 않은 베이스 모델로 텍스트 이어쓰기 용도로 최적화되어 있습니다.",
+        "2027년 1월 8일까지 50% 할인된 가격으로 이용할 수 있습니다."
+      ],
+      "takeaway": "초대형 컨텍스트와 코드 특화 성능을 가진 새로운 베이스 모델을 Vercel의 통합 API를 통해 손쉽게 테스트하고 연동할 수 있게 되었습니다.",
+      "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "source": "Vercel Blog",
+      "lang": "en",
+      "tags": [
+        "ai",
+        "vercel",
+        "llm",
+        "web-ai"
+      ],
+      "published_at": "2027-01-01T00:00:00Z",
+      "collected_at": "2027-01-02T03:01:30Z"
     }
   ]
 }
